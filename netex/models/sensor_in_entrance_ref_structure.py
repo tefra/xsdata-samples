@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SensorInEntranceRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a SENSOR IN ENTRANCE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SensorInEntranceRefStructure
+    """
+
     name_of_ref_class: NameOfClassSensorInEntranceRefStructureType = field(
         default=NameOfClassSensorInEntranceRefStructureType.SENSOR_IN_ENTRANCE,
         metadata={

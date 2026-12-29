@@ -646,6 +646,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GeneralFrameMemberStructure(VersionedChildStructure):
+    """
+    Type for a GENERAL FRAME MEMBER.
+
+    Attributes:
+        name: Name of Network Version.
+        choice:
+    """
+
     name: MultilingualString | None = field(
         default=None,
         metadata={

@@ -6,5 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassTypeOfActivationRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    TypeOfActivation.
+    """
+
     TYPE_OF_ACTIVATION = "TypeOfActivation"
     TYPE_OF_ENTITY = "TypeOfEntity"

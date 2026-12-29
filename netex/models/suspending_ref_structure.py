@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SuspendingRefStructure(UsageParameterRefStructure):
+    """
+    Type for Reference to a SUSPENDING.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SuspendingRefStructure
+    """
+
     name_of_ref_class: NameOfClassSuspendingRefStructureType = field(
         default=NameOfClassSuspendingRefStructureType.SUSPENDING,
         metadata={

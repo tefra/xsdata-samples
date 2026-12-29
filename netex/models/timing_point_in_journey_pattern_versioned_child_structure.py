@@ -30,6 +30,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TimingPointInJourneyPatternVersionedChildStructure(
     PointInLinkSequenceVersionedChildStructure
 ):
+    """
+    Type for TIMING POINT IN JOURNEY PATTERN.
+
+    Attributes:
+        choice_1:
+        onward_timing_link_ref: Used to disambiguate if multiple links
+            between the same points.
+        is_wait_point: Whether point is a wait point.
+        wait_time_or_wait_times:
+        headways: Set of HEADWAYs (frequency of services) that applies
+            at a (TIMING) POINT IN JOURNEY PATTERN.
+        notice_assignments: NOTICEs for TIMING POINT IN JOURNEY PATTERN.
+    """
+
     class Meta:
         name = "TimingPointInJourneyPattern_VersionedChildStructure"
 

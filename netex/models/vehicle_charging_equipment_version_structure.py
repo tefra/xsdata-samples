@@ -14,6 +14,23 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleChargingEquipmentVersionStructure(PlaceEquipmentVersionStructure):
+    """
+    Type for a VEHICLE CHARGING EQUIPMENT.
+
+    Attributes:
+        free_recharging: Whether the charging can be used without a fee.
+        reservation_required: Whether reservation is required.
+        reservation_url: Type of storage.
+        plug_type: Type of Plug supported (fixed choice).
+        type_of_plug_ref:
+        maximum_power: Maximum charging power of the grid supply [W].
+            The sum of the current power of all connected charging
+            points cannot exceed this value.
+        grid_voltage: Grid Voltage to the equipment.
+        current_type: Classification of Current as AC, DC, etc +v2.0
+        power_coupling_type: Classification of Power Coupling. +v2.0
+    """
+
     class Meta:
         name = "VehicleChargingEquipment_VersionStructure"
 

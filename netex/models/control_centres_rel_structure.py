@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ControlCentresRelStructure(ContainmentAggregationStructure):
+    """
+    A list of CONTROL CENTREs.
+    """
+
     class Meta:
         name = "ControlCentres_RelStructure"
 

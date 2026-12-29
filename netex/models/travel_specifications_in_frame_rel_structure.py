@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TravelSpecificationsInFrameRelStructure(FrameContainmentStructure):
+    """
+    Type for containment in frame of SALES TRANSACTIONs.
+    """
+
     class Meta:
         name = "travelSpecificationsInFrame_RelStructure"
 

@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ValidityConditionRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    A collection of one or more VALIDITY CONDITIONs.
+    """
+
     class Meta:
         name = "validityConditionRefs_RelStructure"
 

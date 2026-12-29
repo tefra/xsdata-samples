@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RoundingsRelStructure(FrameContainmentStructure):
+    """
+    Set of FARE ROUNDING parameters such as rounding steps.
+    """
+
     class Meta:
         name = "roundings_RelStructure"
 

@@ -9,6 +9,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ManagementAgent(ManagementAgentVersionStructure):
+    """
+    ORGANISATION that manages data or a SITE or FACILITY.
+
+    Attributes:
+        id: Identifier of MANAGEMENT AGENT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

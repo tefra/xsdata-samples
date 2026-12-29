@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class OutputDetailEnumeration(StrEnum):
+    """
+    Detail Levels for Network Request.
+    """
+
     ALL = "All"
     BASIC = "Basic"
     NO_GEOMETRY = "NoGeometry"

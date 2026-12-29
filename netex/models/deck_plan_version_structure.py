@@ -16,6 +16,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckPlanVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a DECK PLAN.
+
+    Attributes:
+        name: Name of DECK PLAN.
+        description: Description of DECK PLAN.
+        orientation: Description of DECK PLAN.
+        configuration_conditions: VALIDITY CONDITIONs used to configure
+            DECK PLAN
+        deck_levels: DECK LEVELs in DECK PLAN.
+        decks: DECKs in DECK PLAN.
+    """
+
     class Meta:
         name = "DeckPlan_VersionStructure"
 

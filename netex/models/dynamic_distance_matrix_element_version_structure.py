@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class DynamicDistanceMatrixElementVersionStructure(
     DistanceMatrixElementVersionStructure
 ):
+    """
+    Type for DYNAMIC DISTANCE MATRIX ELEMENT.
+    """
+
     class Meta:
         name = "DynamicDistanceMatrixElement_VersionStructure"

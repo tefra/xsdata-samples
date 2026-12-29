@@ -54,6 +54,43 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DistributionAssignmentVersionStructure(AssignmentVersionStructureDummy):
+    """
+    Type for DISTRIBUTION ASSIGNMENT.
+
+    Attributes:
+        choice:
+        sales_offer_package_ref:
+        group_of_sales_offer_packages_ref:
+        distribution_rights: Override the following rights allowed by
+            channel.
+        all_countries_ref_or_country_ref:
+        allowed_in_country: Whether distribution is allowed or forbidden
+            for given country.
+        topographic_place_ref:
+        all_distribution_channels_ref_or_group_of_distribution_channels_ref_or_distribution_channel_ref:
+        distribution_channel_type: Classification of DISTRIBUTION
+            CHANNEL.
+        allowed_in_channel: Whether distribution is allowed or forbidden
+            for given channel.
+        restricted_to_channel: Whether distribution is restricted to a
+            given country and / or channel.
+        mandatory_product: Whether product is mandatory, i.e. must be
+            provided.
+        initial_carrier: Whether initial carrier has rights.
+        transit_carrier: Whether intermediate transit carrier has
+            rights.
+        final_carrier: Whether final carrier has rights.
+        choice_1:
+        responsibility_set_ref:
+        ticketing_service_facility_list:
+        payment_methods: Payment methods allowed. May override Channel
+            to be more specific.
+        requires_registration: Whether distribution requires the user to
+            register.
+        fulfilment_method_ref:
+        notice_assignments: NOTICEs for SALES PACKAGE.
+    """
+
     class Meta:
         name = "DistributionAssignment_VersionStructure"
 

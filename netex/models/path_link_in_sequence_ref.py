@@ -9,5 +9,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PathLinkInSequenceRef(PathLinkInSequenceRefStructure):
+    """
+    Reference to a PATH LINK IN SEQUENCE.
+
+    If given by context does not need to be stated.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

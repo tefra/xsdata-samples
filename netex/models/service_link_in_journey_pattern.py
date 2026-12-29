@@ -13,6 +13,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ServiceLinkInJourneyPattern(
     ServiceLinkInJourneyPatternVersionedChildStructure
 ):
+    """
+    The use of a SERVICE LINK in a specified order. within a JOURNEY
+    PATTERN or SERVICE PATTERN.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

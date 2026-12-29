@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class TransitionEnumeration(StrEnum):
+    """
+    Allowed values for path transition.
+    """
+
     UP = "up"
     DOWN = "down"
     LEVEL = "level"

@@ -223,6 +223,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ValidityParametersRelStructure(OneToManyRelationshipStructure):
+    """
+    One to many Relationship for scoping validity parameters.
+    """
+
     class Meta:
         name = "validityParameters_RelStructure"
 

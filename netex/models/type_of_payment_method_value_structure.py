@@ -10,6 +10,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfPaymentMethodValueStructure(TypeOfValueVersionStructure):
+    """
+    Type for a TYPE OF TYPE OF PAYMENT METHOD.
+
+    Attributes:
+        payment_method: Payment method value.
+        automated_use: Whether PAYMENT METHOD can be used for automated
+            payments.
+    """
+
     class Meta:
         name = "TypeOfPaymentMethod_ValueStructure"
 

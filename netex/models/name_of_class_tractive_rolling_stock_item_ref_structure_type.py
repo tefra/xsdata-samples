@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassTractiveRollingStockItemRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    TractiveRollingStockItem.
+    """
+
     TRACTIVE_ROLLING_STOCK_ITEM = "TractiveRollingStockItem"

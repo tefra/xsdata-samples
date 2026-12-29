@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrafficControlPointRefStructure(PointRefStructure):
+    """
+    Type for a reference to a TRAFFIC CONTROL POINT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TrafficControlPointRefStructure
+    """
+
     name_of_ref_class: NameOfClassTrafficControlPointRefStructureType = field(
         default=NameOfClassTrafficControlPointRefStructureType.TRAFFIC_CONTROL_POINT,
         metadata={

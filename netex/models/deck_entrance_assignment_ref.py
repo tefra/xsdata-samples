@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckEntranceAssignmentRef(DeckEntranceAssignmentRefStructure):
+    """
+    Reference to a DECK ENTRANCE ASSIGNMENT. +v2.0.
+    """
+
     class Meta:
         name = "deckEntranceAssignmentRef"
         namespace = "http://www.netex.org.uk/netex"

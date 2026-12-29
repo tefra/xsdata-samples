@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassSensorInSpotRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    SensorInSpot.
+    """
+
     SENSOR_IN_SPOT = "SensorInSpot"

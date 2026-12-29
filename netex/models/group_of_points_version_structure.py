@@ -12,6 +12,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfPointsVersionStructure(GroupOfEntitiesVersionStructure):
+    """
+    Type for GROUP OF POINTs.
+
+    Attributes:
+        members: POINTs in GROUP OF POINTs.
+    """
+
     class Meta:
         name = "GroupOfPoints_VersionStructure"
 

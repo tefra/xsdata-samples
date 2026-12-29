@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class PassengerSpaceTypeEnumeration(StrEnum):
+    """
+    Allowed values for TYPE OF PASSENGER SPACE.
+    """
+
     SEATING_AREA = "seatingArea"
     PASSENGER_CABIN = "passengerCabin"
     VEHICLE_AREA = "vehicleArea"

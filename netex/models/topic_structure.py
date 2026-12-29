@@ -12,6 +12,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TopicStructure:
+    """
+    Type for abstract Request filter.
+
+    Attributes:
+        description: Description of what filter does.
+        sources: Data Sources to include. If more than one source is
+            specified it is logically ORed with the others.
+        codespace_ref:
+        responsibility_role_assignment:
+    """
+
     description: MultilingualString | None = field(
         default=None,
         metadata={

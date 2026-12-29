@@ -653,6 +653,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SchematicMapMemberVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for a SCHEMATIC MAP MEMBER.
+
+    Attributes:
+        name: Name of Element.
+        choice:
+        hide: Whether element is to be hidden on map.
+        display_as_icon: Whether element is to be displayed on map as an
+            icon.
+        info_link:
+        x: X pixel coordinate of member on map image from origin at
+            Bottom Left.
+        y: Y pixel coordinate from origin at Bottom Left.
+        projection:
+    """
+
     class Meta:
         name = "SchematicMapMember_VersionedChildStructure"
 

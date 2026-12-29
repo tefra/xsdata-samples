@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class TypeOfInfoLinkEnumeration(StrEnum):
+    """
+    Enumeration of functional classification of an info link.
+    """
+
     CONTACT = "contact"
     RESOURCE = "resource"
     INFO = "info"

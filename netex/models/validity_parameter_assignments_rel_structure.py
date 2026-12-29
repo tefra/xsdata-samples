@@ -24,6 +24,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ValidityParameterAssignmentsRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    Type for a list of VALIDITY PARAMETER ASSIGNMENT.
+    """
+
     class Meta:
         name = "validityParameterAssignments_RelStructure"
 

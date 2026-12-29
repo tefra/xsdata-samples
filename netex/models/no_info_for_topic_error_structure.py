@@ -9,4 +9,6 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class NoInfoForTopicErrorStructure(ErrorCodeStructure):
-    pass
+    """
+    Type for Error: No Info for Topic.
+    """

@@ -12,6 +12,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ContactVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a CONTACT.
+
+    Attributes:
+        name: The name of the CONTACT.
+        contact_details: Contact details for CONTACT.
+        contact_type: Classification of ContactType. Used for arbitrary
+            documentation.
+    """
+
     class Meta:
         name = "Contact_VersionStructure"
 

@@ -9,6 +9,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TariffZone(TariffZoneVersionStructure):
+    """
+    A ZONE used to define a zonal fare structure in a zone-counting or
+    zone-matrix system.
+
+    Attributes:
+        id: Reference to a TYPE OF TARIFF ZONE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

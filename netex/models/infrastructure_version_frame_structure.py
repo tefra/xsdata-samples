@@ -41,6 +41,40 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class InfrastructureVersionFrameStructure(CommonVersionFrameStructure):
+    """
+    Type for an INFRASTRUCTURE FRAME.
+
+    Attributes:
+        meetings_restricted: Default sense for MEETING RESTRICTIONs in
+            frame. If 'true', meetings at all points are restricted
+            unless explicitly permitted, If 'false', meetings at all
+            points are allowed, unless explicitly forbidden by a MEETING
+            RESTRICTION. Default is 'false'.
+        restricted_manoeuvres: Default sense for RESTRICTED MANOEUVRE in
+            frame. If 'true', manoeuvres at all points are restricted
+            unless explicitly permitted, If 'false', meeting at all
+            points is allowed, unless explicitly forbidden by a
+            RESTRICTED MANOEUVRE. Default is 'false'.
+        overtaking_possibilities_restricted: Default sense for
+            OVERTAKING POSSIBILITY restrictions in frame. If true,
+            overtaking at all points is restricted unless explicitly
+            permitted, If 'false', meeting at all points is allowed,
+            unless explicitly forbidden by an OVERTAKING POSSIBILITY.
+            Default is 'false'.
+        spatial_features: TARIFF ZONEs in frame.
+        junctions: Junctions in Network in frame.
+        elements: Elements (links) in Network in frame.
+        restrictions: restrictions on network.
+        crew_bases: Vehicle and CREW POINTs in frame.
+        garages: Vehicle and CREW POINTs in frame.
+        vehicle_and_crew_points: Vehicle and CREW POINTs in frame.
+        traffic_control_points: points in frame.
+        activation_points: points in frame.
+        activation_links: links in frame.
+        activated_equipments: equipment in frame.
+        vehicle_types: VEHICLE TYPEs in frame.
+    """
+
     class Meta:
         name = "Infrastructure_VersionFrameStructure"
 

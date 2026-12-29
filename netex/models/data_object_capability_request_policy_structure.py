@@ -13,4 +13,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class DataObjectCapabilityRequestPolicyStructure(
     CapabilityRequestPolicyStructure
 ):
-    pass
+    """
+    Type for Monitoring Service Capability Request Policy.
+    """

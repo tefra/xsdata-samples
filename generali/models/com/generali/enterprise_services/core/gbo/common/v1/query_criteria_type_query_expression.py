@@ -14,16 +14,6 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 
 @dataclass(kw_only=True)
 class QueryCriteriaTypeQueryExpression:
-    """
-    :ivar value_expression: The value to be matched in a query criteria.
-        The repeating structure allows more than one value to be
-        specified, these must be taken as an implict OR function, i.e.
-        This Value-1 OR Value-2 OR Value-3.
-    :ivar query_expression: A query expression that allows complex
-        queries to be formulated out of a series of value expressions
-        (criteria).
-    """
-
     class Meta:
         global_type = False
 
@@ -33,6 +23,12 @@ class QueryCriteriaTypeQueryExpression:
             "name": "ValueExpression",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "The value to be matched in a query criteria. The repeating "
+                "structure allows more than one value to be specified, these "
+                "must be taken as an implict OR function, i.e. This Value-1 OR"
+                " Value-2 OR Value-3."
+            ),
         },
     )
     query_expression: QueryExpressionType | None = field(
@@ -41,5 +37,9 @@ class QueryCriteriaTypeQueryExpression:
             "name": "QueryExpression",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "A query expression that allows complex queries to be "
+                "formulated out of a series of value expressions (criteria)."
+            ),
         },
     )

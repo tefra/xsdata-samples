@@ -12,11 +12,11 @@ __NAMESPACE__ = "http://www.crossref.org/clinicaltrials.xsd"
 @dataclass(kw_only=True)
 class ClinicalTrialNumber:
     """
-    :ivar registry: The clinical trial identifier related to the
-        article.
-    :ivar type_value: Used to identify the article publication date in
-        relation to the issuance of the trial results
-    :ivar content:
+    Attributes:
+        registry: The clinical trial identifier related to the article.
+        type_value: Used to identify the article publication date in
+            relation to the issuance of the trial results
+        content:
     """
 
     class Meta:

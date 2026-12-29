@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ReservingRefStructure(BookingPolicyRefStructure):
+    """
+    Type for Reference to a RESERVING USAGE PARAMETER.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ReservingRefStructure
+    """
+
     name_of_ref_class: NameOfClassReservingRefStructureType = field(
         default=NameOfClassReservingRefStructureType.RESERVING,
         metadata={

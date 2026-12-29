@@ -40,6 +40,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class NetworkFrameTopicStructure(TopicStructure):
+    """
+    Type for a Data Object Filter Topic.
+    """
+
     choice: (
         EmptyType2
         | NetworkFrameTopicStructure.ChangedSince

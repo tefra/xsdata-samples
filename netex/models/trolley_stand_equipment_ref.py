@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrolleyStandEquipmentRef(TrolleyStandEquipmentRefStructure):
+    """
+    Identifier of an TROLLEY STAND EQUIPMENT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

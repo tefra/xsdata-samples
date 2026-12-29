@@ -21,6 +21,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ConnectingServiceJourneyDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for CONNECTING SERVICE JOURNEY VIEW.
+
+    Attributes:
+        service_journey_ref: Service Journey to which service connects.
+        departure_time_or_frequency:
+        name: Name of journey.
+        destination_display_view:
+        day_type_ref:
+        journey_pattern_ref:
+        connecting_order: Order of Point within Connecting journey as an
+            absolute number.
+        connecting_visit_number: Order of Point within Connecting as
+            number of visits to the same stop. Default is 1.
+    """
+
     class Meta:
         name = "ConnectingServiceJourney_DerivedViewStructure"
 

@@ -11,6 +11,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CycleStorageEquipmentVersionStructure(PlaceEquipmentVersionStructure):
+    """
+    Type for a CYCLE STORAGE EQUIPMENT.
+
+    Attributes:
+        number_of_spaces: Number of spaces available.
+        cycle_storage_type: Type of storage.
+        cage: Whether the parking space is fenced off.
+        covered: Whether the parking space is protected from the
+            weather.
+    """
+
     class Meta:
         name = "CycleStorageEquipment_VersionStructure"
 

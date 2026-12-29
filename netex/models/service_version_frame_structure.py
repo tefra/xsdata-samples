@@ -96,6 +96,55 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceVersionFrameStructure(CommonVersionFrameStructure):
+    """
+    Type for a SERVICE FRAME.
+
+    Attributes:
+        network:
+        additional_networks: Additional networks referenced in frame in
+            addition to the primary NETWORK.
+        directions: DIRECTIONs in frame.
+        route_points: ROUTE POINTs in frame.
+        route_links: ROUTE LINKs in frame.
+        routes: ROUTEs in frame.
+        flexible_point_properties: FLEXIBLE POINT PROPERTIES in frame.
+        flexible_link_properties: FLEXIBLE LINK PROPERTIES in frame.
+        common_sections: COMMON SECTIONs in frame.
+        general_sections: GENERAL SECTIONs in frame.
+        projections: PROJECTIONs of LINK SEQUENCE onto another ENTITY or
+            layer.
+        groups_of_links: GROUPs of LINKs in frame.
+        groups_of_points: GROUPs of POINTs in frame.
+        lines: LINEs in frame.
+        groups_of_lines: GROUPs of LINEs in frame.
+        destination_displays: DESTINATION DISPLAYs in frame.
+        line_networks: LINE NETWORKs in frame.
+        scheduled_stop_points: SCHEDULED STOP POINTs in frame.
+        service_links: SERVICE LINKs in frame.
+        service_patterns: SERVICE PATTERNs in frame.
+        stop_areas: STOP AREAS in frame.
+        connections: CONNECTIONs in frame.
+        tariff_zones: TARIFF ZONEs in frame.
+        stop_assignments: STOP ASSIGNMENTs in frame.
+        timing_points: TIMING POINTs in frame.
+        timing_links: TIMING LINKs in frame.
+        timing_patterns: TIMING PATTERNs in frame.
+        journey_patterns: JOURNEY PATTERNs in frame.
+        transfer_restrictions: TRANSFER RESTRICTIONS in frame.
+        routing_constraint_zones: ROUTING CONSTRAINT ZONEs in frame.
+        service_exclusions: SERVICE EXCLUSIONs in frame.
+        time_demand_types: TIME DEMAND TYPEs in frame.
+        time_demand_type_assignments: TIME DEMAND TYPE ASSIGNMENTs in
+            frame.
+        timing_link_groups: TIMING LINK GROUPs in frame.
+        notices: NOTICEs in frame.
+        notice_assignments: NOTICE ASSIGNMENTs in frame.
+        logical_displays: LOGICAL DISPLAYs in frame.
+        display_assignments: DISPLAY ASSIGNMENTs in frame.
+        passenger_information_equipments: PASSENGER INFORMATION
+            EQUIPMENT in frame.
+    """
+
     class Meta:
         name = "Service_VersionFrameStructure"
 

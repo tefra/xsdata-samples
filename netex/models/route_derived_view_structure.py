@@ -19,6 +19,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RouteDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for ROUTE VIEW.
+
+    Attributes:
+        route_ref:
+        vehicle_mode: PT MODE of ROUTE.
+        name: Name of Link Sequence.
+        flexible_line_ref_or_line_ref_or_line_view:
+        direction_view:
+        link_sequence_projection_ref:
+    """
+
     class Meta:
         name = "Route_DerivedViewStructure"
 

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfRetailDeviceRefStructure(TypeOfValueRefStructure):
+    """
+    Type for Reference to a TYPE OF RETAIL DEVICE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfRetailDeviceRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfRetailDeviceRefStructureType = field(
         default=NameOfClassTypeOfRetailDeviceRefStructureType.TYPE_OF_RETAIL_DEVICE,
         metadata={

@@ -17,6 +17,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CompanionProfileVersionStructure(UsageParameterVersionStructure):
+    """
+    Type for COMPANION PROFILE.
+
+    Attributes:
+        parent_ref: Parent USER PROFILE or GROUP TICKET for which this
+            specifies the member rules.
+        user_profile_ref:
+        companion_relationship_type: Required Relationship of companion
+            to eligible user +V1.1.
+        minimum_number_of_persons: Minimum number of persons of this
+            type allowed as companions..
+        maximum_number_of_persons: Maximum number of persons of this
+            type allowed as companions.
+        discount_basis: Nature of discount for this profile.
+    """
+
     class Meta:
         name = "CompanionProfile_VersionStructure"
 

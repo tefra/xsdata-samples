@@ -7,4 +7,8 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class ItemRefStructure:
+    """
+    Type for reference to an Item.
+    """
+
     value: str = field()

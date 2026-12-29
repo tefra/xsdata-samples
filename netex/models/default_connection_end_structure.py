@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DefaultConnectionEndStructure:
+    """
+    Type for a DEFAULT TRANSFER.
+
+    Attributes:
+        transport_mode: Identifier of PT MODE of end point of TRANSFER.
+        operator_view:
+    """
+
     transport_mode: AllPublicTransportModesEnumeration | None = field(
         default=None,
         metadata={

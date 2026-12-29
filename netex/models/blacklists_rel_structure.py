@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BlacklistsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of BLACKLISTs.
+    """
+
     class Meta:
         name = "blacklists_RelStructure"
 

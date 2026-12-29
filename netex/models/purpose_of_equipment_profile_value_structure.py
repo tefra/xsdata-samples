@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PurposeOfEquipmentProfileValueStructure(TypeOfValueVersionStructure):
+    """
+    Type for a PURPOSE OF EQUIPMENT.
+    """
+
     class Meta:
         name = "PurposeOfEquipmentProfile_ValueStructure"

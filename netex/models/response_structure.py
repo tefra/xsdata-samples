@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class ResponseStructure:
+    """
+    General Type for General SIRI Response.
+    """
+
     response_timestamp: ResponseTimestamp = field(
         metadata={
             "name": "ResponseTimestamp",

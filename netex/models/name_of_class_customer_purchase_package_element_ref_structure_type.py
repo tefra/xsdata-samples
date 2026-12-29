@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassCustomerPurchasePackageElementRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    CustomerPurchasePackageElement.
+    """
+
     CUSTOMER_PURCHASE_PACKAGE_ELEMENT = "CustomerPurchasePackageElement"

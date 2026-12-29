@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfFleetValueStructure(TypeOfValueVersionStructure):
+    """
+    Type for a TYPE OF FLEET.
+    """
+
     class Meta:
         name = "TypeOfFleet_ValueStructure"

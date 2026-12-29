@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LinksOnSectionRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of LINKS on SECTION. +v1.1.
+    """
+
     class Meta:
         name = "linksOnSection_RelStructure"
 

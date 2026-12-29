@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyPatternDummy(LinkSequenceVersionStructure):
+    """
+    Dummy Supertype for JOURNEY PATTERN.
+    """
+
     class Meta:
         name = "JourneyPattern_Dummy"
         namespace = "http://www.netex.org.uk/netex"

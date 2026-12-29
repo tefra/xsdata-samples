@@ -11,14 +11,6 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 
 @dataclass(kw_only=True)
 class BaseReferenceComponentOptionalTypeCategories:
-    """
-    :ivar category_code: A classification applied to the business object
-        or component. More than one classification scheme can be applied
-        using the @listName attribute to identify the type of code list
-        being used. The classification scheme can be used to group
-        instances of the object or component.
-    """
-
     class Meta:
         global_type = False
 
@@ -31,5 +23,12 @@ class BaseReferenceComponentOptionalTypeCategories:
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
             "min_occurs": 1,
+            "doc": (
+                "A classification applied to the business object or component."
+                " More than one classification scheme can be applied using the"
+                " @listName attribute to identify the type of code list being "
+                "used. The classification scheme can be used to group "
+                "instances of the object or component."
+            ),
         },
     )

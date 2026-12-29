@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class ResidenceTypeEnumeration(StrEnum):
+    """
+    Allowed values for RESIDENCE TYPE.
+    """
+
     LIVE = "live"
     WORK = "work"
     STUDY = "study"

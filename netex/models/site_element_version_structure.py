@@ -22,6 +22,36 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SiteElementVersionStructure(AddressablePlaceVersionStructure):
+    """
+    Type for a SITE ELEMENT.
+
+    Attributes:
+        accessibility_assessment:
+        access_modes: Allowed MODEs to access SITE ELEMENT.
+        name_suffix: Further suffix to name that may be used in some
+            contexts.
+        alternative_names: Alternative names.
+        cross_road: Name of a Road that crosses the Road the street near
+            the SITE ELEMENT that can be used to describe its relative
+            location.
+        landmark: Name of a Landmark near the SITE ELEMENT that can be
+            used to describe its relative location.
+        public_use: Whether the component is available for public use or
+            is restricted.
+        covered: Whether the component is Indoors or outdoors. Default
+            is Indoors.
+        gated: Whether the component is within a gated area or freely
+            accessible without a pass or ticket.
+        lighting: Whether the component is lit or not. Default is well
+            Lit.
+        all_areas_wheelchair_accessible: Whether all areas of the
+            component are wheelchair accessible.
+        person_capacity: Total number of people that component can
+            contain.
+        presentation: Presentation defaults for SITE ELEMENT. +V1.2.2
+        facilities: Facilities available at SITE.
+    """
+
     class Meta:
         name = "SiteElement_VersionStructure"
 

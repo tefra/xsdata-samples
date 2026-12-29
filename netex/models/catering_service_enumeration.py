@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class CateringServiceEnumeration(StrEnum):
+    """
+    Allowed values for CATERING SERVICEs.
+    """
+
     BAR = "bar"
     BEVERAGE_VENDING_MACHINE = "beverageVendingMachine"
     BUFFET = "buffet"

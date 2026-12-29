@@ -13,6 +13,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class CustomerPurchasePackageElement(
     CustomerPurchasePackageElementVersionStructure
 ):
+    """
+    The assignment of a SALES OFFER PACKAGE ELEMENT, for use in a CUSTOMER
+    SALES PACKAGE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

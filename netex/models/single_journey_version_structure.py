@@ -26,6 +26,23 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SingleJourneyVersionStructure(JourneyVersionStructure):
+    """
+    Type for SINGLE JOURNEY.
+
+    Attributes:
+        common_vehicle_service_ref_or_vehicle_pooling_service_ref:
+        rolling_stock_item_ref_or_vehicle_ref:
+        single_journey_path_ref:
+        departure_time: Departure time.
+        departure_day_offset: Departure Time Day Offset.
+        operating_day_ref:
+        dated_passing_times: DATED PASSING TIMEs for SINGLE JOURNEY.
+        meeting_point_assignments: MEETING POINT ASSIGNMENTS for SINGLE
+            JOURNEY.
+        vehicle_pooling_driver_info_ref: Possible relation to a VEHICLE
+            POOLING DRIVER, as defined in Transmodel.
+    """
+
     class Meta:
         name = "SingleJourney_VersionStructure"
 

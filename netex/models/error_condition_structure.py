@@ -21,6 +21,14 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class ErrorConditionStructure:
+    """
+    Type for RequestErrorCondition.
+
+    Attributes:
+        choice:
+        description: Text description of error.
+    """
+
     choice: (
         ServiceNotAvailableError
         | CapabilityNotSupportedError

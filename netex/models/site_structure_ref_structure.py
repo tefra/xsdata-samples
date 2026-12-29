@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SiteStructureRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for identifier of a SITE STRUCTURE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SiteStructureRefStructure
+    """
+
     name_of_ref_class: NameOfClassSiteStructureRefStructureType = field(
         default=NameOfClassSiteStructureRefStructureType.SITE_STRUCTURE,
         metadata={

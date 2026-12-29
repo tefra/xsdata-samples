@@ -13,6 +13,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleJourneyStopAssignmentsInFrameRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    Type for containment in frame of VEHICLE JOURNEY STOP ASSIGNMENTs.
+
+    Attributes:
+        vehicle_journey_stop_assignment: The allocation of a SCHEDULED
+            STOP POINT (i.e. a SCHEDULED STOP POINT of a SERVICE PATTERN
+            or JOURNEY PATTERN) to a specific STOP PLACE or QUAY, for
+            either a Passenger JOURNEY or VEHICLE SERVICE.
+    """
+
     class Meta:
         name = "vehicleJourneyStopAssignmentsInFrame_RelStructure"
 

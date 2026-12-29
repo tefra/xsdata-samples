@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassRentalPenaltyPolicyRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    RentalPenaltyPolicy.
+    """
+
     RENTAL_PENALTY_POLICY = "RentalPenaltyPolicy"

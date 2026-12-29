@@ -15,6 +15,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ZoneVersionStructure(GroupOfPointsVersionStructure):
+    """
+    Type for a ZONE.
+
+    Attributes:
+        types: Classification of ZONE. Used for arbitrary documentation
+            -.
+        centroid: Centre Coordinates of ZONE.
+        polygon_or_multi_surface:
+        projections: Projections of ZONE onto another layer.
+        parent_zone_ref: Parent ZONE that contains this ZONE.
+    """
+
     class Meta:
         name = "Zone_VersionStructure"
 

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AssistanceBookingServiceRefStructure(LocalServiceRefStructure):
+    """
+    Type for a reference to an ASSISTANCE BOOKING SERVICE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            AssistanceBookingServiceRefStructure
+    """
+
     name_of_ref_class: NameOfClassAssistanceBookingServiceRefStructureType = field(
         default=NameOfClassAssistanceBookingServiceRefStructureType.ASSISTANCE_BOOKING_SERVICE,
         metadata={

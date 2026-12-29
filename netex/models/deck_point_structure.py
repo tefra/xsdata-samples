@@ -19,6 +19,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckPointStructure:
+    """
+    Valid endpoint on a DECK, either a DECK ENTRANCE, LOCATABLE SPOT.
+    """
+
     deck_ref: DeckRef | None = field(
         default=None,
         metadata={

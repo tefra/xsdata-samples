@@ -10,6 +10,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfMediumAccessDeviceValueStructure(TypeOfValueVersionStructure):
+    """
+    Type for a TYPE OF MEDIUM ACCESS DEVICE.
+    """
+
     class Meta:
         name = "TypeOfMediumAccessDevice_ValueStructure"
 

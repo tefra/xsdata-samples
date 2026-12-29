@@ -12,6 +12,16 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class AbstractCapabilitiesStructure:
+    """
+    Type for Capabilities of StopMonitopring Service.
+
+    Attributes:
+        general_interaction: General capabilities common to all SIRI
+            service request types.
+        transport_description: Implementation properties common to all
+            request types.
+    """
+
     general_interaction: CapabilityGeneralInteractionStructure | None = field(
         default=None,
         metadata={

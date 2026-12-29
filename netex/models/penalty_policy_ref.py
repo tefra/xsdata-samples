@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PenaltyPolicyRef(PenaltyPolicyRefStructure):
+    """
+    Reference to a PENALTY POLICY usage parameter.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

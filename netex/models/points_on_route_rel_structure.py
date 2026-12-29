@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PointsOnRouteRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of POINTs ON ROUTE.
+    """
+
     class Meta:
         name = "pointsOnRoute_RelStructure"
 

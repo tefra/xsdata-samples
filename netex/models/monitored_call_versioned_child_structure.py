@@ -14,6 +14,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class MonitoredCallVersionedChildStructure(CallVersionedChildStructure):
+    """
+    Data type for Monitored CALL.
+
+    Attributes:
+        target_passing_time_view:
+        estimated_passing_time_view:
+        observed_passing_time_view:
+        previous_calls: Previous stops in the SERVICE PATTERN.
+        onward_calls: Onwards stops in the SERVICE PATTERN.
+    """
+
     class Meta:
         name = "MonitoredCall_VersionedChildStructure"
 

@@ -9,6 +9,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CountryRefStructure:
+    """
+    Type for a reference to a Country Identifier.
+
+    Attributes:
+        value:
+        ref: ISO 3166-1 Two Character country code.
+        ref_principality: Iso3166-3 Three character country code
+    """
+
     value: str = field()
     ref: IanaCountryTldEnumeration | None = field(
         default=None,

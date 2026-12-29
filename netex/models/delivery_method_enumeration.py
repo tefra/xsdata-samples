@@ -6,5 +6,9 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 
 class DeliveryMethodEnumeration(StrEnum):
+    """
+    Delivery Method: Fetched or Direct Delivery.
+    """
+
     DIRECT = "direct"
     FETCHED = "fetched"

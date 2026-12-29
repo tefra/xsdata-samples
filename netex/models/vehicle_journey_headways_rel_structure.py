@@ -15,6 +15,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleJourneyHeadwaysRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of a VEHICLE JOURNEY FREQUENCies.
+
+    Attributes:
+        vehicle_journey_headway: VEHICLE JOURNEY FREQUENCY for a
+            specified TIME DEMAND TYPE.
+    """
+
     class Meta:
         name = "vehicleJourneyHeadways_RelStructure"
 

@@ -9,6 +9,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PriceUnitVersionStructure(TypeOfValueVersionStructure):
+    """
+    Type for PRICE UNIT.
+
+    Attributes:
+        precision: Precision to use for units.
+    """
+
     class Meta:
         name = "PriceUnit_VersionStructure"
 

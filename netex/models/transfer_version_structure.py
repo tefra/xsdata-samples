@@ -14,6 +14,25 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TransferVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a TRANSFER.
+
+    Attributes:
+        name: Name of TRANSFER.
+        type_of_transfer_ref:
+        description: Name of TRANSFER.
+        distance: Distance of TRANSFER.
+        transfer_duration: Timings for the TRANSFER to use in journey
+            planning, etc.
+        walk_transfer_duration: Timings for walking over TRANSFER if
+            different from the JOURNEY PATTERN transfer duration,
+        both_ways: Whether timings and validity applies to both
+            directions (true) or just to the from-to direction of the
+            TRANSFER.
+        transfer_mode: If a special transfer mode is needed. ACCESS MODE
+            enumeration is also used for the TransferMode. +v2.0
+    """
+
     class Meta:
         name = "Transfer_VersionStructure"
 

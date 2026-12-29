@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LevelsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of LEVELs.
+    """
+
     class Meta:
         name = "levels_RelStructure"
 

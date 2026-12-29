@@ -92,6 +92,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypesOfValueInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of TYPE OF VALUEs.
+    """
+
     class Meta:
         name = "typesOfValueInFrame_RelStructure"
 

@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfConcessionsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of TYPE OF CONCESSIONs.
+    """
+
     class Meta:
         name = "typeOfConcessions_RelStructure"
 

@@ -24,6 +24,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class RestrictedServiceFacilitySetVersionStructure(
     ServiceFacilitySetVersionStructure
 ):
+    """
+    Type for a restricted SERVICE FACILITY.
+
+    Attributes:
+        service_facility_set_ref:
+        choice:
+        availability_condition_ref: AVAILABILITY CONDITION (further)
+            restricting the applicability.
+    """
+
     class Meta:
         name = "RestrictedServiceFacilitySet_VersionStructure"
 

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ReliefPointRefStructure(TimingPointRefStructure):
+    """
+    Type for a reference to a RELIEF POINT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ReliefPointRefStructure
+    """
+
     name_of_ref_class: NameOfClassReliefPointRefStructureType = field(
         default=NameOfClassReliefPointRefStructureType.RELIEF_POINT,
         metadata={

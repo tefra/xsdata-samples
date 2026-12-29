@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfLinkSequenceRefStructure(TypeOfValueRefStructure):
+    """
+    Type for a reference to a TYPE OF LINK SEQUENCE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfLinkSequenceRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfLinkSequenceRefStructureType = field(
         default=NameOfClassTypeOfLinkSequenceRefStructureType.TYPE_OF_LINK_SEQUENCE,
         metadata={

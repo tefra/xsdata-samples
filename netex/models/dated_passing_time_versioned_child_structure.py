@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class DatedPassingTimeVersionedChildStructure(
     PassingTimeVersionedChildStructure
 ):
+    """
+    Type for DATED PASSING TIME.
+
+    Attributes:
+        dated_journey_ref: Dated journey for which this is the PASSING
+            TIME. If given by context does not need to be restated.
+    """
+
     class Meta:
         name = "DatedPassingTime_VersionedChildStructure"
 

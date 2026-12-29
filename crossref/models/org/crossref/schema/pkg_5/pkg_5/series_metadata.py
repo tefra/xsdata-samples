@@ -38,21 +38,22 @@ class SeriesMetadata:
     """
     Container for metadata about a series publication.
 
-    :ivar contributors:
-    :ivar titles:
-    :ivar abstract: The abstract element allows depositors to include
-        abstracts extracted from NLM or JATS XML in Crossref deposits.
-        The jats: namespace prefix must be included.
-    :ivar issn:
-    :ivar coden:
-    :ivar series_number:
-    :ivar publisher_item:
-    :ivar crossmark:
-    :ivar program:
-    :ivar program_1:
-    :ivar program_2:
-    :ivar archive_locations:
-    :ivar doi_data:
+    Attributes:
+        contributors:
+        titles:
+        abstract: The abstract element allows depositors to include
+            abstracts extracted from NLM or JATS XML in Crossref
+            deposits. The jats: namespace prefix must be included.
+        issn:
+        coden:
+        series_number:
+        publisher_item:
+        crossmark:
+        program:
+        program_1:
+        program_2:
+        archive_locations:
+        doi_data:
     """
 
     class Meta:

@@ -16,6 +16,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class UsedInRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for use of fare table.
+    """
+
     class Meta:
         name = "usedInRefs_RelStructure"
 

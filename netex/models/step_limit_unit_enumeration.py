@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class StepLimitUnitEnumeration(StrEnum):
+    """
+    Allowed values for STEP LIMIT UNIT Type.
+    """
+
     STOPS = "stops"
     STOPS_INCLUDING_PASS_THROUGH_STOPS = "stopsIncludingPassThroughStops"
     SECTIONS = "sections"

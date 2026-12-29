@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BoardingPositionsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of BOARDING POSITIONs.
+    """
+
     class Meta:
         name = "boardingPositions_RelStructure"
 

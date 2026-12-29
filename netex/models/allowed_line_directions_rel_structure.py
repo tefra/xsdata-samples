@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AllowedLineDirectionsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of ALLOWED LINE DIRECTIONs.
+    """
+
     class Meta:
         name = "allowedLineDirections_RelStructure"
 

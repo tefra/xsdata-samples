@@ -6,6 +6,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassPriceableObjectRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    PriceableObject.
+    """
+
     ADDITIONAL_DRIVER_OPTION = "AdditionalDriverOption"
     AMOUNT_OF_PRICE_UNIT_PRODUCT = "AmountOfPriceUnitProduct"
     CANCELLING = "Cancelling"

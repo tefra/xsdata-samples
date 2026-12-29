@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class ExchangableToEnumeration(StrEnum):
+    """
+    Allowed values for Exchangeable to.
+    """
+
     ANY_PRODUCT = "anyProduct"
     SAME_PRODUCT_SAME_DAY = "sameProductSameDay"
     SAME_PRODUCT_ANY_DAY = "sameProductAnyDay"

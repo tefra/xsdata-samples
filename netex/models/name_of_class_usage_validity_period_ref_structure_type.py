@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassUsageValidityPeriodRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    UsageValidityPeriod.
+    """
+
     USAGE_VALIDITY_PERIOD = "UsageValidityPeriod"

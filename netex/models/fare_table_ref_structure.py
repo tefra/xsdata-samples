@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareTableRefStructure(GroupOfEntitiesRefStructure):
+    """
+    Type for Reference to a FARE FARE TABLEs.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            FareTableRefStructure
+    """
+
     name_of_ref_class: NameOfClassFareTableRefStructureType = field(
         default=NameOfClassFareTableRefStructureType.FARE_TABLE,
         metadata={

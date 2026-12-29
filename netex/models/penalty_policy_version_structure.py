@@ -15,6 +15,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PenaltyPolicyVersionStructure(UsageParameterVersionStructure):
+    """
+    Type for PENALTY POLICY.
+
+    Attributes:
+        penalty_policy_type: Type of PENALTY POLICY type.
+        same_station_rentry_policy: Policy on re-entering at same
+            station within a limited period.
+        minimum_time_before_reentry: Minimum time before reentry at the
+            same station.
+        maximum_number_of_fail_to_check_out_events: Limit on the number
+            of fail-to-checkout events allowed before suspension. +v1.1
+    """
+
     class Meta:
         name = "PenaltyPolicy_VersionStructure"
 

@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class FareStructureElementInSequenceRef(
     FareStructureElementInSequenceRefStructure
 ):
+    """
+    Reference to a FARE STRUCTURE ELEMENT IN SEQUENCE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

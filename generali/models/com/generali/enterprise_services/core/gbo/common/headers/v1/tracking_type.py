@@ -15,14 +15,6 @@ __NAMESPACE__ = (
 class TrackingType(BaseHeaderType):
     """
     Holds in-flight tracking information.
-
-    :ivar tracking_id: A identifier used to track a set of messages
-        across a number of individual request/response interactions.
-        This ID may exceed a process boundary.
-    :ivar conversation_id: A identifier used to track a set of messages
-        across a number of individual request/response interactions
-        within a process, identifies the process instance. This ID may
-        not exceed a process boundary.
     """
 
     tracking_id: str = field(
@@ -30,6 +22,11 @@ class TrackingType(BaseHeaderType):
             "name": "TrackingID",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/headers/v1",
+            "doc": (
+                "A identifier used to track a set of messages across a number "
+                "of individual request/response interactions. This ID may "
+                "exceed a process boundary."
+            ),
         }
     )
     conversation_id: str = field(
@@ -37,5 +34,11 @@ class TrackingType(BaseHeaderType):
             "name": "ConversationID",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/headers/v1",
+            "doc": (
+                "A identifier used to track a set of messages across a number "
+                "of individual request/response interactions within a process,"
+                " identifies the process instance. This ID may not exceed a "
+                "process boundary."
+            ),
         }
     )

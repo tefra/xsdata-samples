@@ -14,6 +14,27 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EquipmentVersionStructure(DataManagedObjectStructure):
+    """
+    Type for EQUIPMENT.
+
+    Attributes:
+        name: Name of EQUIPMENT.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        public_code: A Public code which may be displayed on equipment
+            to identify it.
+        image: Default image for EQUIPMENT.
+        type_of_equipment_ref:
+        description: Further description or other comment for EQUIPMENT.
+        note: Further description or other comment for internal use by
+            OPERATOR.
+        info_links: INFO LINKs associated with EQUIPMENT +v1.1
+        out_of_service: Whether the EQUIPMENT is out of service for
+            protracted time. A separate Real time services should be
+            used for short term outages. e.g. SIRI FM.
+        monitored: Whether real-time data is normally available for the
+            EQUIPMENT.
+    """
+
     class Meta:
         name = "Equipment_VersionStructure"
 

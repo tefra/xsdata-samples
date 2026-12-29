@@ -11,6 +11,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfValueVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a TYPE OF VALUE.
+
+    Abstract supertype used to define open classifications of value types.
+
+    Attributes:
+        name: Name of TYPE OF VALUE.
+        short_name: Short Name for TYPE OF VALUE.
+        description: Description of TYPE OF VALUE.
+        image: Default image for TYPE OF VALUE.
+        url: Default URL for TYPE OF VALUE.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+    """
+
     class Meta:
         name = "TypeOfValue_VersionStructure"
 

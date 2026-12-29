@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimingLinkInJourneyPatternRefStructure(LinkInJourneyPatternRefStructure):
+    """
+    Type for reference to a TIMING LINK JOURNEY PATTERN.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TimingLinkInJourneyPatternRefStructure
+    """
+
     name_of_ref_class: NameOfClassTimingLinkInJourneyPatternRefStructureType = field(
         default=NameOfClassTimingLinkInJourneyPatternRefStructureType.TIMING_LINK_IN_JOURNEY_PATTERN,
         metadata={

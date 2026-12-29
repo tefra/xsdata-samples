@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class AccessFeatureEnumeration(StrEnum):
+    """
+    Allowed values for an access feature.
+    """
+
     LIFT = "lift"
     ESCALATOR = "escalator"
     FREIGHT_ELEVATOR = "freightElevator"

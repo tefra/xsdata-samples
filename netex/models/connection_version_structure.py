@@ -11,6 +11,21 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ConnectionVersionStructure(TransferVersionStructure):
+    """
+    Type for a CONNECTION link restricts id.
+
+    Attributes:
+        external_connection_link_ref: An alternative code that uniquely
+            identifies the CONNECTION link Specifically for use in AVMS
+            systems that require an alias, if. For VDV compatibility.
+            DEPRECATED - use privateCodes. -v2.0
+        from_value: Origin end of CONNECTION.
+        to: Destination end of CONNECTION.
+        transfer_only: Whether connecting at this stop passengers may
+            only transfer. If true, then they may not enter or exit at
+            the station.
+    """
+
     class Meta:
         name = "Connection_VersionStructure"
 

@@ -10,6 +10,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DiscountingRuleVersionedStructure(PricingRuleVersionedStructure):
+    """
+    Type for DISCOUNTING RULE.
+
+    Attributes:
+        discount_as_percentage: Discount as a percentage of the full
+            price.
+        discount_as_value: Discount amount. i.e. Difference between full
+            and discounted price.
+        can_be_cumulative: Whether this discount can be used
+            cumulatively with other discounts.
+    """
+
     class Meta:
         name = "DiscountingRule_VersionedStructure"
 

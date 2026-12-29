@@ -16,6 +16,21 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RechargingPlanVersionStructure(DataManagedObjectStructure):
+    """
+    Type for RECHARGING PLAN.
+
+    Attributes:
+        name: Name of RECHARGING PLAN.
+        description: Description of RECHARGING PLAN.
+        recharging_process_type: Type of recharging process
+        total_charge_energy: Overall quantity of energy for charging in
+            Watt Hours [Wh].
+        charging_duration: Overall duration of the charging process in
+            seconds, without preparation time.
+        recharging_steps: Parts of a RECHARGING PLAN.
+        block_refs: Blocks using RECHARGING PLAN.
+    """
+
     class Meta:
         name = "RechargingPlan_VersionStructure"
 

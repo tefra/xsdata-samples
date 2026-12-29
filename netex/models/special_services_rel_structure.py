@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SpecialServicesRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of SPECIAL SERVICE s.
+    """
+
     class Meta:
         name = "specialServices_RelStructure"
 

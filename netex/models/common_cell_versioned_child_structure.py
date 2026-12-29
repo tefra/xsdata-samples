@@ -14,6 +14,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CommonCellVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for a CELL.
+
+    Attributes:
+        name: Name of CELL.
+        description: Description of CELL.
+        fare_table_ref:
+        column_ref: Column for CELL.
+        row_ref: Row for CELL.
+        order: Order in which cell is to appear in a view. -v2.0
+    """
+
     class Meta:
         name = "CommonCell_VersionedChildStructure"
 

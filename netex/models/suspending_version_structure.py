@@ -14,6 +14,25 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SuspendingVersionStructure(UsageParameterVersionStructure):
+    """
+    Type for SUSPENDING.
+
+    Attributes:
+        suspension_policy: Allowed policies for suspending term of
+            product.
+        qualification_period: Minimum duration that must have occurred
+            before a suspension is allowed.
+        qualification_percent: Minimum proportion of term that must have
+            occurred before a suspension is allowed.
+        minimum_suspension_period: Minimum duration allowed for a
+            suspension.
+        maximum_suspension_period: Maximum duration allowed for a
+            suspension.
+        maximum_number_of_suspensions_per_term: Maximum duration allowed
+            for a suspension. with the term of the fare product or
+            subscription.
+    """
+
     class Meta:
         name = "Suspending_VersionStructure"
 

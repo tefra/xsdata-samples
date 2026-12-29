@@ -10,6 +10,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CodespaceStructure(EntityStructure):
+    """
+    Type for CODESPACE.
+
+    Attributes:
+        xmlns: Prefix used to identify CODESPACE, e.g. 'napt', 'oda',
+            'ratp' etc.
+        xmlns_url: CODESPACE path. The URL associated which with the
+            CODESPACE defines a unique system for identifying objects
+            within the CODESPACE.
+        description: Description of CODESPACE.
+        data_source_ref: Data Source of ENTITY.
+    """
+
     xmlns: str = field(
         metadata={
             "name": "Xmlns",

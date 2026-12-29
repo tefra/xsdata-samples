@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BoardingPositionRefStructure(StopPlaceSpaceRefStructure):
+    """
+    Type for reference to a BOARDING POSITION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            BoardingPositionRefStructure
+    """
+
     name_of_ref_class: NameOfClassBoardingPositionRefStructureType = field(
         default=NameOfClassBoardingPositionRefStructureType.BOARDING_POSITION,
         metadata={

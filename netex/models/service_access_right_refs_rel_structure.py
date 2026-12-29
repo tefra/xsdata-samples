@@ -20,6 +20,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceAccessRightRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for references to a SERVICE ACCESS RIGHT.
+    """
+
     class Meta:
         name = "serviceAccessRightRefs_RelStructure"
 

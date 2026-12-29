@@ -11,6 +11,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfDeliveryVariant(TypeOfDeliveryVariantValueStructure):
+    """
+    A classification of DELIVERY VARIANT according to its functional
+    purpose.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

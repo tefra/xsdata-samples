@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class ViaTypeEnumeration(StrEnum):
+    """
+    Allowed values Classification of Via.
+    """
+
     STOP_POINT = "stopPoint"
     NAME = "name"
     OTHER = "other"

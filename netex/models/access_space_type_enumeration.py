@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class AccessSpaceTypeEnumeration(StrEnum):
+    """
+    Allowed values for ACCESS SPACE TYPEs.
+    """
+
     CONCOURSE = "concourse"
     BOOKING_HALL = "bookingHall"
     FORECOURT = "forecourt"

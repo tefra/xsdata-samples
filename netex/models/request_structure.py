@@ -12,6 +12,22 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class RequestStructure(AuthenticatedRequestStructure):
+    """
+    Type for General SIRI Request.
+
+    Attributes:
+        address: Address to which response is to be sent. This may also
+            be determined from RequestorRef and preconfigured data.
+        requestor_ref:
+        message_identifier: Arbitrary unique identifier that can be used
+            to reference this message in subsequent interactions.
+        delegator_address: Address of original Consumer, i.e. requesting
+            system to which delegating response is to be returned. +SIRI
+            2.0
+        delegator_ref: Identifier of delegating system that originated
+            message. +SIRI 2.0
+    """
+
     address: str | None = field(
         default=None,
         metadata={

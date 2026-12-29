@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TrainComponentStopAssignmentVersionStructure(
     PassengerBoardingPositionAssignmentVersionStructure
 ):
+    """
+    Type for a TRAIN COMPONENT STOP ASSIGNMENT.
+    """
+
     class Meta:
         name = "TrainComponentStopAssignment_VersionStructure"

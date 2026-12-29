@@ -12,6 +12,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BorderPointValueStructure(TimingPointVersionStructure):
+    """
+    Type for a BORDER POINT.
+
+    Attributes:
+        short_name: Short Name of BORDER POINT.
+        description: Description of BORDER POINT.
+        group_of_operators_ref_or_group_of_operators:
+    """
+
     class Meta:
         name = "BorderPoint_ValueStructure"
 

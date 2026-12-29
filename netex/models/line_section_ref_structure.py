@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LineSectionRefStructure(SectionRefStructure):
+    """
+    Type for a reference to a LINE SECTION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            LineSectionRefStructure
+    """
+
     name_of_ref_class: NameOfClassLineSectionRefStructureType = field(
         default=NameOfClassLineSectionRefStructureType.LINE_SECTION,
         metadata={

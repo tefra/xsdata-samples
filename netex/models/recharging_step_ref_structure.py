@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RechargingStepRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for Reference to a RECHARGING STEP.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            RechargingStepRefStructure
+    """
+
     name_of_ref_class: NameOfClassRechargingStepRefStructureType = field(
         default=NameOfClassRechargingStepRefStructureType.RECHARGING_STEP,
         metadata={

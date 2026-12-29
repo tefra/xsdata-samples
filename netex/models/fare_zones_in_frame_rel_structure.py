@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareZonesInFrameRelStructure(FrameContainmentStructure):
+    """
+    Type for containment in frame of FARE ZONE.
+    """
+
     class Meta:
         name = "fareZonesInFrame_RelStructure"
 

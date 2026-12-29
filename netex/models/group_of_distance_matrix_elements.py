@@ -13,6 +13,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class GroupOfDistanceMatrixElements(
     GroupOfDistanceMatrixElementsVersionStructure
 ):
+    """
+    A group of DISTANCE MATRIX ELEMENTs; may set common properties for a
+    given set of origin and destination pairs.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

@@ -14,6 +14,29 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SiteEntranceVersionStructure(SiteComponentVersionStructure):
+    """
+    Type for SITE ENTRANCE.
+
+    Attributes:
+        public_code: Alternative identifier of ENTRANCE shown to Public.
+        label: Label of ENTRANCE.
+        entrance_type: Classification of ENTRANCE. Use EntrancePurpose
+            and EQUIPMENT elements to describe in further detail.
+        entrance_purpose: Classification of ENTRANCE regarding its
+            purpose (e.g., main entrance, side entrance, etc.).
+        is_external: Whether ENTRANCE is external to STOP PLACE. Default
+            is true.
+        is_entry: Whether ENTRANCE can be used for entry. Default is
+            true.
+        is_exit: Whether ENTRANCE can be used for exit. Default is true.
+        width: Width of ENTRANCE in metres.
+        height: Height of ENTRANCE In metres.
+        dropped_kerb_outside: Whether nearest crossing to ENTRANCE has
+            dropped kerb.
+        drop_off_point_close: Whether there is a drop off point close by
+            to ENTRANCE.
+    """
+
     class Meta:
         name = "SiteEntrance_VersionStructure"
 

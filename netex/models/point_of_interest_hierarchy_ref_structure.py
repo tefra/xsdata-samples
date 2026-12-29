@@ -9,4 +9,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PointOfInterestHierarchyRefStructure(GroupOfEntitiesRefStructure):
-    pass
+    """
+    Type for a POINT OF INTEREST CLASSIFICATION HIERARCHY.
+    """

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleTypeRefStructure(TransportTypeRefStructure):
+    """
+    Type for a reference to a VEHICLE TYPE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            VehicleTypeRefStructure
+    """
+
     name_of_ref_class: NameOfClassVehicleTypeRefStructureType = field(
         default=NameOfClassVehicleTypeRefStructureType.VEHICLE_TYPE,
         metadata={

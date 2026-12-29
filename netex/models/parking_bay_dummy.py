@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ParkingBayDummy(SiteComponentVersionStructure):
+    """
+    Dummy Type to get round SG limitations.
+    """
+
     class Meta:
         name = "ParkingBay_Dummy"
         namespace = "http://www.netex.org.uk/netex"

@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ValidityRuleParameterRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    A collection of one or more VALIDITY RULE PARAMETERs.
+    """
+
     class Meta:
         name = "validityRuleParameterRefs_RelStructure"
 

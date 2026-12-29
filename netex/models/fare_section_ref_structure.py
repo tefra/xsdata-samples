@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareSectionRefStructure(GeneralSectionRefStructure):
+    """
+    Type for Reference to a FARE SECTION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            FareSectionRefStructure
+    """
+
     name_of_ref_class: NameOfClassFareSectionRefStructureType = field(
         default=NameOfClassFareSectionRefStructureType.FARE_SECTION,
         metadata={

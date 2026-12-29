@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OperationalContextRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to an OPERATIONAL CONTEXT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            OperationalContextRefStructure
+    """
+
     name_of_ref_class: NameOfClassOperationalContextRefStructureType = field(
         default=NameOfClassOperationalContextRefStructureType.OPERATIONAL_CONTEXT,
         metadata={

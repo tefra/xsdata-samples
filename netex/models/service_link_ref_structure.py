@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceLinkRefStructure(TimingLinkRefStructure):
+    """
+    Type for a reference to a SERVICE LINK.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ServiceLinkRefStructure
+    """
+
     name_of_ref_class: NameOfClassServiceLinkRefStructureType = field(
         default=NameOfClassServiceLinkRefStructureType.SERVICE_LINK,
         metadata={

@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TypeOfPassengerInformationEquipmentValueStructure(
     TypeOfEntityVersionStructure
 ):
+    """
+    Type for a TYPE OF PASSENGER INFORMATION EQUIPMENT.
+    """
+
     class Meta:
         name = "TypeOfPassengerInformationEquipment_ValueStructure"
 

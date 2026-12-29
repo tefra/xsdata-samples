@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareContractEntryDummy(DataManagedObjectStructure):
+    """
+    Dummy type for FARE CONTRACT ENTRY.
+    """
+
     class Meta:
         name = "FareContractEntry_Dummy"
         namespace = "http://www.netex.org.uk/netex"

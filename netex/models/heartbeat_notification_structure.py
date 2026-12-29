@@ -18,6 +18,23 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class HeartbeatNotificationStructure(ProducerRequestEndpointStructure):
+    """
+    Type for Service Heartbeat Notification.
+
+    Attributes:
+        status:
+        data_ready: Whether data delivery is ready to be fetched SIRI v
+            2.0
+        error_condition: Description of any error or warning condition
+            that applies to the status check.
+        valid_until: End of data horizon of the data producer.
+        shortest_possible_cycle: Minimum interval at which updates can
+            be sent.
+        service_started_time: Time at which current instantiation of
+            service started.
+        extensions:
+    """
+
     status: Status | None = field(
         default=None,
         metadata={
@@ -79,6 +96,12 @@ class HeartbeatNotificationStructure(ProducerRequestEndpointStructure):
 
     @dataclass(kw_only=True)
     class ErrorCondition:
+        """
+        Attributes:
+            service_not_available_error_or_other_error:
+            description: Text description of error.
+        """
+
         service_not_available_error_or_other_error: (
             ServiceNotAvailableError | OtherError
         ) = field(

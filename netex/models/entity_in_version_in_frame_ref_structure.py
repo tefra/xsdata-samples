@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EntityInVersionInFrameRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a VERSION FRAME MEMBER.
+    """
+
     id: str | None = field(
         default=None,
         metadata={

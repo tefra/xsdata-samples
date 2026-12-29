@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class RelativeDirectionEnumeration(StrEnum):
+    """
+    Allowed values for RELATIVE DIRECTIONS.
+    """
+
     BOTH = "both"
     FORWARDS = "forwards"
     BACKWARDS = "backwards"

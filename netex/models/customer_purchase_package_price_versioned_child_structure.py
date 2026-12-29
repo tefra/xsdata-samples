@@ -17,6 +17,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class CustomerPurchasePackagePriceVersionedChildStructure(
     FarePriceVersionedChildStructure
 ):
+    """
+    Type for a CUSTOMER PURCHASE PACKAGE PRICEs.
+    """
+
     class Meta:
         name = "CustomerPurchasePackagePrice_VersionedChildStructure"
 

@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TramSubmode:
+    """
+    TPEG pti06 Tram submodes.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

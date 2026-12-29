@@ -14,6 +14,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class NetworkDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for a NETWORK VIEW.
+
+    Attributes:
+        network_ref:
+        name: Name of NETWORK.
+        transport_mode: PUBLIC TRANSPORT MODE of NETWORK.
+    """
+
     class Meta:
         name = "Network_DerivedViewStructure"
 

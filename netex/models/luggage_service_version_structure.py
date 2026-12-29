@@ -14,6 +14,24 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LuggageServiceVersionStructure(LocalServiceVersionStructure):
+    """
+    Type for LUGGAGE SERVICE.
+
+    Attributes:
+        luggage_service_facility_list: LUGGAGE SERVICEs available.
+        luggage_trolleys: Whether there are trolleys.
+        wheelchair_luggage_trolleys: Whether there are wheel chair
+            trolleys.
+        free_to_use: Whether the service is free to use.
+        maximum_bag_width: Maximum width of luggage accepted by service.
+        maximum_bag_height: Maximum height of luggage accepted by
+            service.
+        maximum_bag_depth: Maximum depth of luggage accepted by service.
+        maximum_bag_weight: Maximum weight of the luggage. +v1.1
+        luggage_maximal_weigth: Maximum weight of the luggage (in
+            kilograms).
+    """
+
     class Meta:
         name = "LuggageService_VersionStructure"
 

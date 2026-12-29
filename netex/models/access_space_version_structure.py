@@ -12,6 +12,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccessSpaceVersionStructure(StopPlaceSpaceVersionStructure):
+    """
+    Type for an ACCESS SPACE.
+
+    Attributes:
+        access_space_type: Type of ACCESS SPACE.
+        passage_type: Type of passage associated with ACCESS SPACE.
+        parent_access_space_ref: if ACCESS SPACE is a subzone of another
+            ACCESS SPACE identifies parent,
+    """
+
     class Meta:
         name = "AccessSpace_VersionStructure"
 

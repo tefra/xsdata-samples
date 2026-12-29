@@ -12,6 +12,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DataObjectServiceCapabilitiesStructure(AbstractCapabilitiesStructure):
+    """
+    Type for DATA OBJECT Capabilities.
+
+    This is a stub - needs developing .
+
+    Attributes:
+        topic_filtering: Available Filtering Capabilities.
+        request_policy: Available Request Policy capabilities.
+        subscription_policy: Available Subscription Policy capabilities.
+        response_features: Available Optional Response capabilities.
+    """
+
     topic_filtering: (
         DataObjectServiceCapabilitiesStructure.TopicFiltering | None
     ) = field(
@@ -51,6 +63,12 @@ class DataObjectServiceCapabilitiesStructure(AbstractCapabilitiesStructure):
 
     @dataclass(kw_only=True)
     class TopicFiltering:
+        """
+        Attributes:
+            filter_by_frame: Whether results can be filtered by
+                VistitType, e.g. arrivals, departures. Default True.
+        """
+
         filter_by_frame: bool | None = field(
             default=None,
             metadata={
@@ -63,6 +81,12 @@ class DataObjectServiceCapabilitiesStructure(AbstractCapabilitiesStructure):
 
     @dataclass(kw_only=True)
     class SubscriptionPolicy:
+        """
+        Attributes:
+            has_incremental_updates: Whether incremental updates can be
+                specified for updates Default is ' true'.
+        """
+
         has_incremental_updates: bool | None = field(
             default=None,
             metadata={

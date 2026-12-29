@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfJourneyPatternValueStructure(TypeOfEntityVersionStructure):
+    """
+    Type for a TYPE OF JOURNEY PATTERN.
+    """
+
     class Meta:
         name = "TypeOfJourneyPattern_ValueStructure"

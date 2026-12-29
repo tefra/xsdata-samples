@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleTypeStopAssignmentsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment of VEHICLE TYPE STOP ASSIGNMENTs.
+    """
+
     class Meta:
         name = "vehicleTypeStopAssignments_RelStructure"
 

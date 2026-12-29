@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StandardFareTableRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of FARE STANDARD FARE TABLEs.
+    """
+
     class Meta:
         name = "StandardFareTableRefs_RelStructure"
 

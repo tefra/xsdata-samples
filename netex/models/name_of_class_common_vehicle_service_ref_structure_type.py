@@ -6,6 +6,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassCommonVehicleServiceRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    CommonVehicleService.
+    """
+
     CAR_POOLING_SERVICE = "CarPoolingService"
     CHAUFFEURED_VEHICLE_SERVICE = "ChauffeuredVehicleService"
     TAXI_SERVICE = "TaxiService"

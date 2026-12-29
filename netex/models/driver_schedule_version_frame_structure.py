@@ -12,6 +12,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DriverScheduleVersionFrameStructure(CommonVersionFrameStructure):
+    """
+    Type for a DRIVER SCHEDULE FRAME.
+
+    Attributes:
+        duties: DUTIes in frame.
+        duty_parts: DUTY PARTs (Runs) in frame.
+        driver_trips: DRIVER TRIPs in frame.
+    """
+
     class Meta:
         name = "DriverSchedule_VersionFrameStructure"
 

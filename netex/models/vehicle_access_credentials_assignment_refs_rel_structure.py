@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleAccessCredentialsAssignmentRefsRelStructure(
     OneToManyRelationshipStructure
 ):
+    """
+    Type for a list of VEHICLE ACCESS CREDENTIALS ASSIGNMENTs. +v1.2.2.
+    """
+
     class Meta:
         name = "vehicleAccessCredentialsAssignmentRefs_RelStructure"
 

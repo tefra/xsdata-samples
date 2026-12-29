@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RefundingRefStructure(ResellingRefStructure):
+    """
+    Type for Reference to a REFUNDING USAGE PARAMETER.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            RefundingRefStructure
+    """
+
     name_of_ref_class: NameOfClassRefundingRefStructureType = field(
         default=NameOfClassRefundingRefStructureType.REFUNDING,
         metadata={

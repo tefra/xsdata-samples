@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassPathLinkInSequenceRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    PathLinkInSequence.
+    """
+
     PATH_LINK_IN_SEQUENCE = "PathLinkInSequence"

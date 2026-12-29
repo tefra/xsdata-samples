@@ -14,6 +14,23 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LuggageAllowanceVersionStructure(UsageParameterVersionStructure):
+    """
+    Type for LUGGAGE ALLOWANCE.
+
+    Attributes:
+        baggage_use_type: Type of Baggage use.
+        baggage_type: Type of Baggage described by this allowance.
+        luggage_allowance_type: Summary of luggage allowance type.
+        maximum_number_items: Maximum number of items allowed for hand
+            luggage.
+        maximum_bag_height: Maximum height of a bag.
+        maximum_bag_width: Maximum width of a bag.
+        maximum_bag_depth: Maximum depth of a bag.
+        maximum_bag_weight: Maximum weight of a bag.
+        total_weight: Maximum weight of a bag.
+        luggage_charging_basis: Basis on which luggage is charged.
+    """
+
     class Meta:
         name = "LuggageAllowance_VersionStructure"
 

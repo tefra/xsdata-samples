@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class CrowdingEnumeration(StrEnum):
+    """
+    Allowed values for Crowdedness.
+    """
+
     VERY_QUIET = "veryQuiet"
     QUIET = "quiet"
     NORMAL = "normal"

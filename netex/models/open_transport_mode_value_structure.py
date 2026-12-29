@@ -23,6 +23,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OpenTransportModeValueStructure(TypeOfValueVersionStructure):
+    """
+    Type for a TRANSPORT MODE.
+
+    Attributes:
+        transport_mode: Categorisation of MODE.
+        choice:
+        submode_ref:
+    """
+
     class Meta:
         name = "OpenTransportMode_ValueStructure"
 

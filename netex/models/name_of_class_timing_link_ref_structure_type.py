@@ -6,5 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassTimingLinkRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    TimingLink.
+    """
+
     SERVICE_LINK = "ServiceLink"
     TIMING_LINK = "TimingLink"

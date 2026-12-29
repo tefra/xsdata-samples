@@ -12,6 +12,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceLinkVersionStructure(LinkVersionStructure):
+    """
+    Type for SERVICE LINK.
+
+    Attributes:
+        from_point_ref: Identifier of SCHEDULED STOP POINT from which
+            Link starts.
+        to_point_ref: Identifier of SCHEDULED STOP POINT at which Link
+            ends.
+        vehicle_mode:
+        operational_context_ref:
+    """
+
     class Meta:
         name = "ServiceLink_VersionStructure"
 

@@ -9,6 +9,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceLink(ServiceLinkVersionStructure):
+    """
+    A LINK between an ordered pair of STOP POINTs.
+
+    Service links are directional - there will be separate links for each
+    direction of a route.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

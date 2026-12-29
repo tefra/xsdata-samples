@@ -13,6 +13,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AllowedLineDirectionVersionStructure(DataManagedObjectStructure):
+    """
+    Type for an ALLOWED LINE DIRECTION.
+
+    Attributes:
+        line_ref:
+        direction_ref:
+        presentation: Presentation to use for DIRECTION. +v1.1..
+    """
+
     class Meta:
         name = "AllowedLineDirection_VersionStructure"
 

@@ -7,6 +7,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PaymentByMobileStructure:
+    """
+    Type for Payment By Mobile details.
+
+    Attributes:
+        phone_number_to_pay: Phone number to call or text to pay.
+        support_phone_number: Phone number for support.
+        payment_url: URL to make payment.
+        payment_app_download_url: URL to download app to pay.
+    """
+
     phone_number_to_pay: str | None = field(
         default=None,
         metadata={

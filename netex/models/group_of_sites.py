@@ -9,6 +9,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfSites(GroupOfSitesVersionStructure):
+    """
+    A grouping of SITEs which will be commonly referenced for a specific
+    purpose. +v2.0.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

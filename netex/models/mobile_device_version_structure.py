@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class MobileDeviceVersionStructure(MediumAccessDeviceVersionStructure):
+    """
+    Type for MOBILE DEVICE restricts id.
+    """
+
     class Meta:
         name = "MobileDevice_VersionStructure"

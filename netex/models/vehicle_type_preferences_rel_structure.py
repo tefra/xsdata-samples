@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleTypePreferencesRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of VEHICLE TYPE PREFERENCEs.
+    """
+
     class Meta:
         name = "vehicleTypePreferences_RelStructure"
 

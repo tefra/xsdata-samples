@@ -11,6 +11,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CountryVersionStructure(PlaceVersionStructure):
+    """
+    Type for a COUNTRY.
+
+    Attributes:
+        uic_code: Code given to COUNTRY by UIC.
+        alternative_names: Alternative names for COUNTRY.
+        principality: ISO Country Subdivision code type, eg GB-WLS,
+            GB-SCT, GB-NIR, GB-ENG. +v1.1.
+    """
+
     class Meta:
         name = "Country_VersionStructure"
 

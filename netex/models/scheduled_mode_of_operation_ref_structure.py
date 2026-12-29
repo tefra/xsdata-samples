@@ -13,4 +13,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ScheduledModeOfOperationRefStructure(
     ConventionalModeOfOperationRefStructure
 ):
-    pass
+    """
+    Type for a reference to a SCHEDULED MODE OF OPERATION.
+    """

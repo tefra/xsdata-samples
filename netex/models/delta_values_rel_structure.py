@@ -10,6 +10,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeltaValuesRelStructure:
+    """
+    A collection of one or more DELTA VALUEs.
+    """
+
     class Meta:
         name = "deltaValues_RelStructure"
 

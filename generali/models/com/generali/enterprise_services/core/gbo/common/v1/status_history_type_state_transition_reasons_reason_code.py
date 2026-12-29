@@ -11,11 +11,6 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 
 @dataclass(kw_only=True)
 class StatusHistoryTypeStateTransitionReasonsReasonCode(CodeType):
-    """
-    :ivar list_hierarchy_id: An indication of the depth in a
-        classification hierarchy
-    """
-
     class Meta:
         global_type = False
 
@@ -24,5 +19,6 @@ class StatusHistoryTypeStateTransitionReasonsReasonCode(CodeType):
         metadata={
             "name": "listHierarchyID",
             "type": "Attribute",
+            "doc": "An indication of the depth in a classification hierarchy",
         },
     )

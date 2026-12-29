@@ -9,5 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StairEquipment(StairEquipmentVersionStructure):
+    """
+    Specialisation of ACCESS EQUIPMENT for stairs (stair, escalator,
+    staircase, etc.).
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

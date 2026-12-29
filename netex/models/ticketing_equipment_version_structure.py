@@ -22,6 +22,39 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TicketingEquipmentVersionStructure(PassengerEquipmentVersionStructure):
+    """
+    Type for a TICKETING EQUIPMENT.
+
+    Attributes:
+        vehicle_modes: PT MODEs for which ticketing services apply.
+        ticket_machines: Whether there are ticket machines.
+        number_of_machines: Number of ticket machines.
+        height_of_machine_interface: Height of the ticket machine
+            interface. +v1.1
+        ticketing_facility_list:
+        ticketing_service_facility_list:
+        ticket_office: Whether there is a distinct ticket office.
+        ticket_counter: Whether there is a ticket counter.
+        number_of_tills: Number of ticket windows.
+        queue_management: Queue management.
+        payment_methods: Payment methods allowed.
+        ticket_types_available: Types of Ticket available.
+        scope_of_tickets_available: Scope of Ticket available.
+        low_counter_access: Whether there is a low counter for
+            accessibility.
+        height_of_low_counter: Height of counter for accessibility.
+        induction_loops: Whether there are induction loops.
+        tactile_interface_available: Indicates whether there is a
+            tactile interface +v1.1.
+        audio_interface_available: Indicates whether there is an
+            accessible audio interface (allowing a use closed eyes).
+            +v1.1
+        disabled_priority: Indicates a priority access for disabled
+            (no-queue). +v1.1
+        wheelchair_suitable: Indicates whether equipment may be used
+            while seated in a wheelchair. +v1.1
+    """
+
     class Meta:
         name = "TicketingEquipment_VersionStructure"
 

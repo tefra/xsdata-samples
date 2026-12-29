@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupsOfSitesRelStructure(ContainmentAggregationStructure):
+    """
+    Type for list of GROUP OF SITES.
+    """
+
     class Meta:
         name = "groupsOfSites_RelStructure"
 

@@ -6,6 +6,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassLocalServiceRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    LocalService.
+    """
+
     ASSISTANCE_BOOKING_SERVICE = "AssistanceBookingService"
     ASSISTANCE_SERVICE = "AssistanceService"
     CATERING_SERVICE = "CateringService"

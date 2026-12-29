@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RoundTripRefStructure(UsageParameterRefStructure):
+    """
+    Type for Reference to a ROUND TRIP PARAMETER.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            RoundTripRefStructure
+    """
+
     name_of_ref_class: NameOfClassRoundTripRefStructureType = field(
         default=NameOfClassRoundTripRefStructureType.ROUND_TRIP,
         metadata={

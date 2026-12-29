@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfLinkSequencesRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of GROUPs OF LINK SEQUENCEs.
+    """
+
     class Meta:
         name = "groupOfLinkSequences_RelStructure"
 

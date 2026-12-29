@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AllowedLineDirectionRef(AllowedLineDirectionRefStructure):
+    """
+    Reference to an ALLOWED LINE DIRECTION.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

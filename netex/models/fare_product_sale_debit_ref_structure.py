@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareProductSaleDebitRefStructure(FareDebitRefStructure):
+    """
+    Type for Reference to a FARE PRODUCT SALES DEBIT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            FareProductSaleDebitRefStructure
+    """
+
     name_of_ref_class: NameOfClassFareProductSaleDebitRefStructureType = field(
         default=NameOfClassFareProductSaleDebitRefStructureType.FARE_PRODUCT_SALE_DEBIT,
         metadata={

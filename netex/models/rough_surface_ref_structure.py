@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RoughSurfaceRefStructure(AccessEquipmentRefStructure):
+    """
+    Type for a reference to an ROUGH SURFACE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            RoughSurfaceRefStructure
+    """
+
     name_of_ref_class: NameOfClassRoughSurfaceRefStructureType = field(
         default=NameOfClassRoughSurfaceRefStructureType.ROUGH_SURFACE,
         metadata={

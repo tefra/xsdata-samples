@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class FareDemandTypeEnumeration(StrEnum):
+    """
+    Allowed values for Fare demand type.
+    """
+
     PEAK = "peak"
     MIDDLE = "middle"
     OFF_PEAK = "offPeak"

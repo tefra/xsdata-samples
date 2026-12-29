@@ -11,6 +11,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RechargingStation(RechargingStationVersionStructure):
+    """
+    A PARKING with bays specifically equipped for recharging VEHICLEs.
+    +v2.0.
+
+    Attributes:
+        id: Identifier of RECHARGING STATION.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

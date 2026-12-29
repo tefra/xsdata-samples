@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class CongestionEnumeration(StrEnum):
+    """
+    Allowed values for a congestion.
+    """
+
     NO_WAITING = "noWaiting"
     QUEUE = "queue"
     CROWDING = "crowding"

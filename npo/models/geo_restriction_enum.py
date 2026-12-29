@@ -20,7 +20,7 @@ GeoRestrictionEnum.BENELUX.__doc__ = (
     "Media only playable in the Benelux (Belgium, Netherlands, Luxembourg). "
     "This is unused."
 )
-GeoRestrictionEnum.NLBES.__doc__ = "New in 5.6.  Nederland plus BES gemeentes"
+GeoRestrictionEnum.NLBES.__doc__ = "New in 5.6. Nederland plus BES gemeentes"
 GeoRestrictionEnum.NLALL.__doc__ = (
     "New in 5.6. Nederland plus BES gemeentes plus Curacao, St. Maarten en "
     "Aruba"

@@ -16,6 +16,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AvailabilityConditionsRelStructure(ContainmentAggregationStructure):
+    """
+    A collection of one or more AVAILABILITY CONDITIONs.
+    """
+
     class Meta:
         name = "availabilityConditions_RelStructure"
 

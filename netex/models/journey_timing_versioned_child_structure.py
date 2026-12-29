@@ -14,6 +14,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyTimingVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for JOURNEY TIMING.
+
+    Attributes:
+        name: Name of JOURNEY TIMING.
+        time_demand_type_ref_or_timeband_ref:
+        vehicle_mode:
+        operational_context_ref:
+    """
+
     class Meta:
         name = "JourneyTiming_VersionedChildStructure"
 

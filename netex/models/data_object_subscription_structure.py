@@ -14,6 +14,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DataObjectSubscriptionStructure(AbstractSubscriptionStructure):
+    """
+    Data type for Subscription Request for NeTEx Data Object Service.
+
+    Attributes:
+        data_object_request:
+        subscription_policy: Policy to use when processing Network
+            Subscriptions.
+        extensions:
+    """
+
     data_object_request: DataObjectRequest = field(
         metadata={
             "name": "DataObjectRequest",

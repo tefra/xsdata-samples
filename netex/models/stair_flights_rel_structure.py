@@ -13,6 +13,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StairFlightsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of FLIGHTs.
+
+    Attributes:
+        stair_flight: FLIGHT of Stairs.
+    """
+
     class Meta:
         name = "stairFlights_RelStructure"
 

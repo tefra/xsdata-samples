@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ParkingPassengerEntranceRef(ParkingPassengerEntranceRefStructure):
+    """
+    Reference to a PARKING VEHICLE ENTRANCE.
+
+    Attributes:
+        name_of_ref_class: Name of Class of the referenced entity.
+            Allows reflection. Fixed for each entity type.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

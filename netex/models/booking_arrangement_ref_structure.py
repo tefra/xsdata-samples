@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BookingArrangementRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a BOOKING ARRANGEMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            BookingArrangementRefStructure
+    """
+
     name_of_ref_class: NameOfClassBookingArrangementRefStructureType = field(
         default=NameOfClassBookingArrangementRefStructureType.BOOKING_ARRANGEMENT,
         metadata={

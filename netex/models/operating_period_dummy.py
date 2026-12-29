@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OperatingPeriodDummy(DataManagedObjectStructure):
+    """
+    Dummy Operating Period.
+    """
+
     class Meta:
         name = "OperatingPeriod_Dummy"
         namespace = "http://www.netex.org.uk/netex"

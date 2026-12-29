@@ -17,6 +17,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ResidentialQualificationEligibilityVersionedChildStructure(
     CustomerEligibilityVersionedChildStructure
 ):
+    """
+    Type for RESIDENTIAL QUALIFICATION ELIGIBILITY.
+
+    Attributes:
+        residential_qualification_ref:
+        residency_type: Type of Residency. +v1.1
+        start_date: Date residence started. +v1.1
+        end_date: Date residence started +v1.1.
+    """
+
     class Meta:
         name = "ResidentialQualificationEligibility_VersionedChildStructure"
 

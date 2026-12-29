@@ -13,5 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleSharingPlaceAssignment(
     VehicleSharingPlaceAssignmentVersionStructure
 ):
+    """
+    The allocation of a VEHICLE SHARING AREA to any vehicle sharing or
+    rental service. +V1.2.2.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

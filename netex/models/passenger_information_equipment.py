@@ -13,6 +13,12 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PassengerInformationEquipment(
     PassengerInformationEquipmentVersionStructure
 ):
+    """
+    A public transport information facility, as for instance terminals (on
+    street, at information desks, telematic, ...) or printed material
+    (leaflets displayed at stops, booklets, ...).
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

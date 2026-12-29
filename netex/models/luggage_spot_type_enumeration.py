@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class LuggageSpotTypeEnumeration(StrEnum):
+    """
+    Allowed values for TYPE OF LUGGAGE SPOT +v2.0.
+    """
+
     RACK_ABOVE_SEATS = "rackAboveSeats"
     SPACE_UNDER_SEAT = "spaceUnderSeat"
     LUGGAGE_BAY = "luggageBay"

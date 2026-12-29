@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfProofValueStructure(TypeOfValueVersionStructure):
+    """
+    Type for a TYPE OF PROOF.
+    """
+
     class Meta:
         name = "TypeOfProof_ValueStructure"

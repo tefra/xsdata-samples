@@ -10,6 +10,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehiclePoolerProfileVersionStructure(UserProfileVersionStructure):
+    """
+    Type for VEHICLE POOLER PROFILE.
+
+    Attributes:
+        host_user_profile_ref: Host user profile offering these pooler
+            preferences
+        smoking_allowed: Whether pets are is allowed by the host pooler.
+        pets_allowed: Whether smoking is allowed by the host pooler.
+        luggage_allowed: Whether the pooler is prepared to carry luggage
+            for the passenger. The nature of the luggage accepted can be
+            specified by one or more separate LUGGAGE ALLOWANCE
+            elements. (It may be different on different journeys)
+        detour_accepted: Whether the pooler is prepared to make a
+            detour.
+    """
+
     class Meta:
         name = "VehiclePoolerProfile_VersionStructure"
 

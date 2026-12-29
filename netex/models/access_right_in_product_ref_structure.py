@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccessRightInProductRefStructure(FareElementInSequenceRefStructure):
+    """
+    Type for Reference to an ACCESS RIGHT IN PRODUCT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            AccessRightInProductRefStructure
+    """
+
     name_of_ref_class: NameOfClassAccessRightInProductRefStructureType = field(
         default=NameOfClassAccessRightInProductRefStructureType.ACCESS_RIGHT_IN_PRODUCT,
         metadata={

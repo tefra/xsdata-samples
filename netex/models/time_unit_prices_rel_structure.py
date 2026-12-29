@@ -17,6 +17,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimeUnitPricesRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of TIME UNIT PRICEs.
+    """
+
     class Meta:
         name = "timeUnitPrices_RelStructure"
 

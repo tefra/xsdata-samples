@@ -16,6 +16,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TimeDemandProfileMemberVersionStructure(
     GroupMemberVersionedChildStructure
 ):
+    """
+    Type for TIME DEMAND PROFILE Member.
+
+    Attributes:
+        name: Name of TIME DEMAND PROFILE MEMBER.
+        time_demand_type_ref:
+        journey_pattern_run_time:
+    """
+
     class Meta:
         name = "TimeDemandProfileMember_VersionStructure"
 

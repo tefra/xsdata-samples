@@ -10,6 +10,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OccupancyViewInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in FRAME of OCCUPANCYs.
+    """
+
     class Meta:
         name = "OccupancyViewInFrame_RelStructure"
 

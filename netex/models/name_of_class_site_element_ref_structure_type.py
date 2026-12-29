@@ -6,6 +6,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassSiteElementRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    SiteElement.
+    """
+
     ACCESS_SPACE = "AccessSpace"
     BOARDING_POSITION = "BoardingPosition"
     ENTRANCE = "Entrance"

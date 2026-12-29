@@ -17,6 +17,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareDemandFactorVersionStructure(QualityStructureFactorVersionStructure):
+    """
+    Type for FARE DEMAND FACTOR.
+
+    Attributes:
+        fare_demand_type: Classification of demand using standard
+            allowed values.
+        time_demand_type_ref:
+        stop_use_constraint: Nature of constraint on uses of stop
+        start_times_at_stop_points: Start times at SCHEDULED STOP POINTS
+            refining FARE DEMAND FACTOR.
+    """
+
     class Meta:
         name = "FareDemandFactor_VersionStructure"
 

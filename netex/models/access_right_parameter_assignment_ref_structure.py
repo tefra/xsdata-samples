@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccessRightParameterAssignmentRefStructure(AssignmentRefStructure):
+    """
+    Type for Reference to an ACCESS RIGHT PARAMETER ASSIGNMENT.
+
+    Attributes:
+        name_of_ref_class: Name of Class of the referenced entity.
+            Allows reflection. Fixed for each entity type.
+    """
+
     name_of_ref_class: NameOfClassAssignmentRefStructureType = field(
         default=NameOfClassAssignmentRefStructureType.ACCESS_RIGHT_PARAMETER_ASSIGNMENT,
         metadata={

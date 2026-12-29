@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ContactsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of reusable CONTACT details. +v1.2.2.
+    """
+
     class Meta:
         name = "contacts_RelStructure"
 

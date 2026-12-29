@@ -15,17 +15,18 @@ __NAMESPACE__ = "http://www.crossref.org/relations.xsd"
 @dataclass(kw_only=True)
 class IntraWorkRelation:
     """
-    :ivar relationship_type: Used to define relations between items that
-        are essentially the same work but may differ in some way that
-        impacts citation, for example a difference in format, language,
-        or revision. Assigning different identifers to exactly the same
-        item available in one place or as copies in multiple places can
-        be problematic and should be avoided.
-    :ivar identifier_type:
-    :ivar namespace: An identifier systems may require a namespace that
-        is needed in addition to the identifer value to provide
-        uniqueness.
-    :ivar content:
+    Attributes:
+        relationship_type: Used to define relations between items that
+            are essentially the same work but may differ in some way
+            that impacts citation, for example a difference in format,
+            language, or revision. Assigning different identifers to
+            exactly the same item available in one place or as copies in
+            multiple places can be problematic and should be avoided.
+        identifier_type:
+        namespace: An identifier systems may require a namespace that is
+            needed in addition to the identifer value to provide
+            uniqueness.
+        content:
     """
 
     class Meta:

@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class GeographicalIntervalPriceVersionedChildStructure(
     FarePriceVersionedChildStructure
 ):
+    """
+    Type for a GEOGRAPHICAL INTERVAL PRICEs.
+    """
+
     class Meta:
         name = "GeographicalIntervalPrice_VersionedChildStructure"
 

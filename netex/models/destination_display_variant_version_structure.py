@@ -17,6 +17,26 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DestinationDisplayVariantVersionStructure(DataManagedObjectStructure):
+    """
+    Type for DESTINATION DISPLAY VARIANT.
+
+    Attributes:
+        destination_display_ref:
+        destination_display_context: Context in which to use the
+            secondary name. Default is 'any'+v1.1
+        destination_display_variant_media_type: Type of DESTINATION
+            DISPLAY VARIANT. Default is 'any'.
+        name: Name of destination on DESTINATION DISPLAY.
+        short_name: Short Name on DESTINATION DISPLAY.
+        side_text: Name of destination to show on side of VEHICLE.
+        front_text: Name of destination to show on front of VEHICLE.
+        driver_display_text: Text to show to Driver or Staff for the
+            DESTINATION DISPLAY.
+        presentation: Presentation values to use when rendering
+            DESTINATION DISPLAY VARIANT, such as a colour.
+        vias: Destinations that the Service goes via.
+    """
+
     class Meta:
         name = "DestinationDisplayVariant_VersionStructure"
 

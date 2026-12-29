@@ -19,6 +19,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CompoundBlockStructure(DataManagedObjectStructure):
+    """
+    Type for COMPOUND BLOCK.
+
+    Attributes:
+        name: Name of COMPOUND BLOCK.
+        description: Description of COMPOUND BLOCK.
+        vehicle_type_ref_or_train_ref:
+        start_point_ref: Staring timing point of COMPOUND BLOCK.
+        end_point_ref: Ending timing point of COMPOUND BLOCK.
+        parts: BLOCK PARTs which make up COMPOUND BLOCK.
+    """
+
     name: MultilingualString | None = field(
         default=None,
         metadata={

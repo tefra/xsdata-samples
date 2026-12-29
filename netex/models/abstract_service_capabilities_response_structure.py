@@ -15,6 +15,21 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class AbstractServiceCapabilitiesResponseStructure(ResponseStructure):
+    """
+    Type for capabilities response.
+
+    Attributes:
+        request_message_ref: Arbitrary unique reference to the request
+            which gave rise to this message.
+        delegator_address: Address of original Consumer, i.e. requesting
+            system to which delegating response is to be returned. +SIRI
+            2.0
+        delegator_ref: Identifier of delegating system that originated
+            message. +SIRI 2.0
+        status:
+        error_condition: Description of any error or warning condition.
+    """
+
     request_message_ref: MessageQualifierStructure | None = field(
         default=None,
         metadata={

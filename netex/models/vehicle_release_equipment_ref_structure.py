@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleReleaseEquipmentRefStructure(InstalledEquipmentRefStructure):
+    """
+    Type for a reference to an VEHICLE RELEASE EQUIPMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            VehicleReleaseEquipmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassVehicleReleaseEquipmentRefStructureType = field(
         default=NameOfClassVehicleReleaseEquipmentRefStructureType.VEHICLE_RELEASE_EQUIPMENT,
         metadata={

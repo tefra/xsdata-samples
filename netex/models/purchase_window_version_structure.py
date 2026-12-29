@@ -16,6 +16,27 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PurchaseWindowVersionStructure(UsageParameterVersionStructure):
+    """
+    Type for PURCHASE WINDOW.
+
+    Attributes:
+        purchase_action: Action governed by Purchase Window. default is
+            purchase. See allowed values.+v1.1
+        purchase_when: When ticket can be purchased. See allowed values.
+        latest_time: Latest time on specified last day when ticket can
+            be purchased.
+        minimum_period_before_departure: Minimum period before departure
+            that purchase must be made.
+        minimum_period_interval_ref: Minimum period before departure
+            that purchase must be made - as arbitrary interval.
+        maximum_period_before_departure: Maximum period before departure
+            that purchase can be made.
+        maximum_period_interval_ref: Maximum period before departure
+            that purchase must be made - as arbitrary interval.
+        purchase_moment: Permitted moments of purchase. See allowed
+            values +v1.1
+    """
+
     class Meta:
         name = "PurchaseWindow_VersionStructure"
 

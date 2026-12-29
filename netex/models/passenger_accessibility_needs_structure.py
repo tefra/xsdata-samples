@@ -11,6 +11,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassengerAccessibilityNeedsStructure:
+    """
+    Type for accessibility needs.
+
+    Records the requirements of a passenger that may affect choice of
+    facilities.
+
+    Attributes:
+        accompanied_by_carer: Whether the passenger is accompanied by a
+            carer or assistant.
+        user_needs: Mobility needs of a user.
+        suitabilities: Suitability needs of a user.
+    """
+
     accompanied_by_carer: bool | None = field(
         default=None,
         metadata={

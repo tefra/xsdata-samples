@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class DestinationDisplayVariantsRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of DESTINATION DISPLAY VARIANTs.
+    """
+
     class Meta:
         name = "destinationDisplayVariants_RelStructure"
 

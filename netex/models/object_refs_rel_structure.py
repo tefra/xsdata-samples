@@ -646,6 +646,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ObjectRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of references to an NeTEx Object.
+    """
+
     class Meta:
         name = "objectRefs_RelStructure"
 

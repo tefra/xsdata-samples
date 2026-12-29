@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CustomerRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of references to CUSTOMER.
+    """
+
     class Meta:
         name = "customerRefs_RelStructure"
 

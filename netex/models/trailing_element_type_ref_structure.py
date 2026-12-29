@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrailingElementTypeRefStructure(TrainElementTypeRefStructure):
+    """
+    Type for a reference to a TRAILING ELEMENT TYPE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TrailingElementTypeRefStructure
+    """
+
     name_of_ref_class: NameOfClassTrailingElementTypeRefStructureType = field(
         default=NameOfClassTrailingElementTypeRefStructureType.TRAILING_ELEMENT_TYPE,
         metadata={

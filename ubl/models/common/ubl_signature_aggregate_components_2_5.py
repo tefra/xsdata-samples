@@ -11,6 +11,42 @@ __NAMESPACE__ = "urn:oasis:names:specification:ubl:schema:xsd:SignatureAggregate
 
 @dataclass(frozen=True, kw_only=True)
 class SignatureInformationType:
+    """
+    - ComponentType: ABIE
+    - DictionaryEntryName: Signature Information. Details
+    - Definition: This class captures a single signature and optionally
+      associates to a signature in the document with the corresponding
+      identifier.
+    - ObjectClass: Signature Information
+
+    Parameters
+    ----------
+    id
+        - ComponentType: BBIE
+        - DictionaryEntryName: Signature Information. Identifier
+        - Definition: This specifies the identifier of the signature
+          distinguishing it from other signatures.
+        - Cardinality: 0..1
+        - ObjectClass: Signature Information
+        - PropertyTerm: Identifier
+        - RepresentationTerm: Identifier
+        - DataType: Identifier. Type
+    referenced_signature_id
+        - ComponentType: BBIE
+        - DictionaryEntryName: Signature Information. Referenced Signature
+          Identifier. Identifier
+        - Definition: This associates this signature with the identifier of
+          a signature business object in the document.
+        - Cardinality: 0..1
+        - ObjectClass: Signature Information
+        - PropertyTerm: Referenced Signature Identifier
+        - RepresentationTerm: Identifier
+        - DataType: Identifier. Type
+    signature
+        This is a single digital signature as defined by the W3C
+        specification.
+    """
+
     id: Id | None = field(
         default=None,
         metadata={

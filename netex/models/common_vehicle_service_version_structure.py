@@ -10,6 +10,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CommonVehicleServiceVersionStructure(MobilityServiceVersionStructure):
+    """
+    Type for COMMON VEHICLE SERVICE.
+
+    Attributes:
+        booking_required: Whether booking is required.
+        registration_required: Whether registration is required.
+        proposed_by_services: Online services proposing this service,
+    """
+
     class Meta:
         name = "CommonVehicleService_VersionStructure"
 

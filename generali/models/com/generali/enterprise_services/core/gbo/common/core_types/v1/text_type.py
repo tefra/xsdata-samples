@@ -18,19 +18,6 @@ class TextType:
       generally in the form of words of a language.
     - PrimaryRepresentationTerm: Text
     - PrimitiveType: string
-
-    :ivar value:
-    :ivar language_id:
-
-        - Name: Language. Identifier
-        - Definition: The identifier of the language used in the content
-          component.
-        - PrimitiveType: string
-    :ivar language_locale_id:
-
-        - Name: Language Locale. Identifier
-        - Definition: The identification of the locale of the language.
-        - PrimitiveType: string
     """
 
     value: str = field()
@@ -39,6 +26,11 @@ class TextType:
         metadata={
             "name": "languageID",
             "type": "Attribute",
+            "doc": (
+                "- Name: Language. Identifier\n- Definition: The identifier of"
+                " the language used in the content component.\n- "
+                "PrimitiveType: string"
+            ),
         },
     )
     language_locale_id: str | None = field(
@@ -46,5 +38,10 @@ class TextType:
         metadata={
             "name": "languageLocaleID",
             "type": "Attribute",
+            "doc": (
+                "- Name: Language Locale. Identifier\n- Definition: The "
+                "identification of the locale of the language.\n- "
+                "PrimitiveType: string"
+            ),
         },
     )

@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleServicePartRef(VehicleServicePartRefStructure):
+    """
+    Reference to a VEHICLE SERVICE PART.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

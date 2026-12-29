@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrainStopAssignmentsRelStructure(ContainmentAggregationStructure):
+    """
+    DEPRECATED - Use PASSENGER BOARDING POSITION ASSIGNMENT.
+    """
+
     class Meta:
         name = "trainStopAssignments_RelStructure"
 

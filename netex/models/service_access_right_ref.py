@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceAccessRightRef(ServiceAccessRightRefStructure):
+    """
+    Reference to a SERVICE ACCESS RIGHT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

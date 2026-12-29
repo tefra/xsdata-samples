@@ -13,6 +13,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GeneralGroupOfEntitiesVersionStructure(GroupOfEntitiesVersionStructure):
+    """
+    Type for a GENERAL GROUP OF ENTITies.
+
+    Attributes:
+        members: Members of GROUP OF ENTITies.
+        name_of_member_class: If group is homogeneous, name of CLASS of
+            members.
+    """
+
     class Meta:
         name = "GeneralGroupOfEntities_VersionStructure"
 

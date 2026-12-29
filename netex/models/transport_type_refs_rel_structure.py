@@ -17,6 +17,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TransportTypeRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of TRANSPORT TYPEs.
+    """
+
     class Meta:
         name = "transportTypeRefs_RelStructure"
 

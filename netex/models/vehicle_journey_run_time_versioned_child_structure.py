@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleJourneyRunTimeVersionedChildStructure(
     JourneyRunTimeVersionedChildStructure
 ):
+    """
+    Type for VEHICLE JOURNEY RUN TIME.
+    """
+
     class Meta:
         name = "VehicleJourneyRunTime_VersionedChildStructure"
 

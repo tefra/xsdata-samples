@@ -18,6 +18,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ObservedPassingTimeVersionedChildStructure(
     DatedPassingTimeVersionedChildStructure
 ):
+    """
+    Type for OBSERVED PASSING TIME.
+
+    Attributes:
+        choice_1:
+        actual_headway: Actual Frequency of service as a set of
+            intervals.
+    """
+
     class Meta:
         name = "ObservedPassingTime_VersionedChildStructure"
 

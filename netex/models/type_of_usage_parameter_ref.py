@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfUsageParameterRef(TypeOfUsageParameterRefStructure):
+    """
+    Reference to a TYPE OF USAGE PARAMETER.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

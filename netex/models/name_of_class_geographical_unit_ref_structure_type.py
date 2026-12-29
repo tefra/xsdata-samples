@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassGeographicalUnitRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    GeographicalUnit.
+    """
+
     GEOGRAPHICAL_UNIT = "GeographicalUnit"

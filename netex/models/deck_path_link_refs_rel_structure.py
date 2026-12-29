@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckPathLinkRefsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of DECK PATH LINKs.
+    """
+
     class Meta:
         name = "deckPathLinkRefs_RelStructure"
 

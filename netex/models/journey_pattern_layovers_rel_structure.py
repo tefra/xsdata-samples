@@ -15,6 +15,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class JourneyPatternLayoversRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of JOURNEY PATTERN LAYOVERs.
+
+    Attributes:
+        journey_pattern_layover: JOURNEY PATTERN LAYOVER for a specified
+            TIME DEMAND TYPE.
+    """
+
     class Meta:
         name = "journeyPatternLayovers_RelStructure"
 

@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FarePointInPatternRef(FarePointInPatternRefStructure):
+    """
+    Reference to a FARE POINT IN JOURNEY PATTERN.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

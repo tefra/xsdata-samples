@@ -9,6 +9,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LineShape(LineShapeStructure2):
+    """
+    The graphical shape of a LINK obtained from a formula or other means,
+    using the LOCATION of its limiting POINTs and depending on the LOCATING
+    SYSTEM used for the graphical representation.
+
+    Attributes:
+        id: Identifier of ENTITY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

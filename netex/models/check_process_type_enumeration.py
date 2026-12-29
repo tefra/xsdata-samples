@@ -6,6 +6,48 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class CheckProcessTypeEnumeration(StrEnum):
+    """
+    Allowed values for a CHECK CONSTRAINT process.
+
+    Attributes:
+        NONE:
+        UNKNOWN:
+        BOARDING:
+        ALIGHTING:
+        TICKET_PURCHASE:
+        TICKET_COLLECTION:
+        TICKET_VALIDATION:
+        BAGGAGE_CHECK_IN:
+        CHECK_IN:
+        CHECK_OUT:
+        CHECKOUT_1: DEPRECATED
+        OVERSIZE_BAGGAGE_CHECK_IN:
+        OVERSIZE_BAGGAGE_RECLAIM:
+        BAGGAGE_RECLAIM:
+        LEFT_LUGGAGE_DEPOSIT:
+        LEFT_LUGGAGE_RECLAIM:
+        FIRSTCLASS_CHECKIN:
+        SPECIAL_NEEDS_CHECKIN:
+        BAGGAGE_SECURITY_CHECK:
+        SECURITY_CHECK:
+        OUTGOING_PASSPORT_CONTROL:
+        INCOMING_PASSPORT_CONTROL:
+        FASTTRACK_DEPARTURES:
+        FASTTRACK_ARRIVALS:
+        INCOMING_DUTY_FREE:
+        OUTGOING_DUTY_FREE:
+        TAX_REFUNDS:
+        OUTGOING_CUSTOMS:
+        INCOMING_CUSTOMS:
+        WAIT_FOR_LIFT:
+        INGRESS:
+        EGRESS:
+        QUEUE:
+        VEHICLE_LOADING:
+        VEHICLE_UNLOADING:
+        OTHER:
+    """
+
     NONE = "none"
     UNKNOWN = "unknown"
     BOARDING = "boarding"

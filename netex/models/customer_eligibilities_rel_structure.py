@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CustomerEligibilitiesRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of CUSTOMER ELIGIBILITY.s.
+    """
+
     class Meta:
         name = "customerEligibilities_RelStructure"
 

@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ModeRef(ModeRefStructure):
+    """
+    Reference to a MODE and SUBMODE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

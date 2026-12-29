@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DatedSpecialServiceRefStructure(SpecialServiceRefStructure):
+    """
+    Type for a reference to a DATED SPECIAL SERVICE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            DatedSpecialServiceRefStructure
+    """
+
     name_of_ref_class: NameOfClassDatedSpecialServiceRefStructureType = field(
         default=NameOfClassDatedSpecialServiceRefStructureType.DATED_SPECIAL_SERVICE,
         metadata={

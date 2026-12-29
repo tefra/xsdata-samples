@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeadRunRefStructure(VehicleJourneyRefStructure):
+    """
+    Type for a reference to a DEAD RUN.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            DeadRunRefStructure
+    """
+
     name_of_ref_class: NameOfClassDeadRunRefStructureType = field(
         default=NameOfClassDeadRunRefStructureType.DEAD_RUN,
         metadata={

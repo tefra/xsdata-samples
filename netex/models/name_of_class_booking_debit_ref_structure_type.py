@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassBookingDebitRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    BookingDebit.
+    """
+
     BOOKING_DEBIT = "BookingDebit"

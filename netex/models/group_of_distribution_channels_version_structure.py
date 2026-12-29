@@ -16,6 +16,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class GroupOfDistributionChannelsVersionStructure(
     GroupOfEntitiesVersionStructure
 ):
+    """
+    Type for GROUP OF DISTRIBUTION CHANNELs.
+
+    Attributes:
+        members: DISTRIBUTION CHANNELs in Group.
+    """
+
     class Meta:
         name = "GroupOfDistributionChannels_VersionStructure"
 

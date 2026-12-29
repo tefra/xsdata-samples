@@ -16,6 +16,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FlexibleQuayVersionStructure(PlaceVersionStructure):
+    """
+    Type for FLEXIBLE QUAY.
+
+    Attributes:
+        name_suffix: Further suffix to name that may be used in some
+            contexts.
+        alternative_names: Alternative names.
+        flexible_stop_place_ref:
+        transport_mode: Primary PT MODE.
+        boarding_use: Whether space can be used for boarding or en route
+            to boarding. Default is true.
+        alighting_use: Whether space can be used for alighting or en
+            route to boarding. Default is true.
+        public_code: Public identifier code of FLEXIBLE QUAY.
+    """
+
     class Meta:
         name = "FlexibleQuay_VersionStructure"
 

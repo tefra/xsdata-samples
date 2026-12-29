@@ -42,6 +42,60 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CallVersionedChildStructure(VersionedChildStructure):
+    """
+    Data type for CALL.
+
+    Attributes:
+        visit_number: Count of number of visits to this stop - as per
+            SIRI use. Default is 1
+        fare_scheduled_stop_point_ref_or_scheduled_stop_point_ref_or_scheduled_stop_point_view:
+        onward_timing_link_view:
+        onward_service_link_ref_or_onward_service_link_view:
+        timing_point_status: Nature of TIMING POINT. Default is primary.
+        service_journey_ref:
+        point_in_journey_pattern_ref: Point in JOURNEY PATTERN upon
+            which this call is based. Can be used to obtain full
+            association sets.
+        arrival: Arrival at CALL.
+        departure: Departure from a CALL.
+        frequency: Frequency of service at CALL.
+        destination_display_ref_or_destination_display_view:
+        vias: Destinations that the SERVICE goes via.
+        flexible_point_properties:
+        change_of_destination_display: Whether DESTINATION DISPLAY
+            should be updated at this point. If DESTINATION NAME value
+            is different from Previous stop this is implicit.
+        change_of_service_requirements: Whether Service Requirements
+            Change at this point.
+        notice_assignments: NOTICEs for POINT IN JOURNEY PATTERN.
+        request_stop: Whether stop is a request stop for this journey.
+            Default is false.
+        request_method: Method to Request Stop in this particular
+            service pattern; if none specified, as as per stop.
+            DEPRECATED: USE BoardingRquestMethod OR
+            AlightingRequestMethod INSTEAD. -v2.0
+        boarding_request_method: Methods to Request Stop for boarding in
+            this particular service pattern; Default is noneRequired.
+            +v2.0
+        alighting_request_method: Methods to Request Stop for alighting
+            in this particular service pattern; Default is noneRequired.
+            +v2.0
+        stop_use: Nature of use of stop, e.g. access, interchange only,
+            or pass through. Default is Access.
+        booking_arrangements_or_booking_arrangements:
+        print: Whether the stop is included in printed media. Default is
+            true. +v1.1
+        dynamic: When STOP POINT IN JOURNEY PATTERN is to be publicised
+            in dynamic media. Default is always. +v1.1
+        passenger_carrying_requirement_ref_or_passenger_carrying_requirements_view:
+        train_size:
+        equipments: VEHICLE EQUIPMENT available on service.
+        note: Text annotation that applies to this CALL. This is for
+            internal use. Customer facing should be added to footnote.
+        order: Order of Call within Journey. -v2.0
+        constrained:
+    """
+
     class Meta:
         name = "Call_VersionedChildStructure"
 

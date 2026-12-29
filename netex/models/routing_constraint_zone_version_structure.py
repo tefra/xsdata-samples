@@ -20,6 +20,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RoutingConstraintZoneVersionStructure(ZoneVersionStructure):
+    """
+    Type for ROUTING CONSTRAINT ZONE.
+
+    Attributes:
+        zone_use: How ZONE may be used.
+        maximum_speed: Maximum speed in ZONE. +v1.2.2ne
+        points_in_pattern: Points between which constraint applies, in
+            sequence.
+        line_directions: LINE and DIRECTION combinations to which
+            exclusion applies. +V2.0
+        lines: LINEs to which exclusion applies.
+        group_of_lines_ref:
+    """
+
     class Meta:
         name = "RoutingConstraintZone_VersionStructure"
 

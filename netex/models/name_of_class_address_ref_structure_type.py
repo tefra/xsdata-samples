@@ -6,5 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassAddressRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    Address.
+    """
+
     POSTAL_ADDRESS = "PostalAddress"
     ROAD_ADDRESS = "RoadAddress"

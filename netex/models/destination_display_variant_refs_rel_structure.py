@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class DestinationDisplayVariantRefsRelStructure(
     OneToManyRelationshipStructure
 ):
+    """
+    Type for a list of references to a DESTINATION DISPLAY VARIANT.
+    """
+
     class Meta:
         name = "destinationDisplayVariantRefs_RelStructure"
 

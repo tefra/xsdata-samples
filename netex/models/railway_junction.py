@@ -9,6 +9,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RailwayJunction(RailwayJunctionVersionStructure):
+    """
+    A type of INFRASTRUCTURE POINT used to describe a RAILWAY network.
+
+    Attributes:
+        id: Identifier of RAILWAY JUNCTION.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

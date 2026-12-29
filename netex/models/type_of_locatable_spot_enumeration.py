@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class TypeOfLocatableSpotEnumeration(StrEnum):
+    """
+    Allowed values for type of passenger space.
+    """
+
     SEAT = "seat"
     BED = "bed"
     STANDING_SPACE = "standingSpace"

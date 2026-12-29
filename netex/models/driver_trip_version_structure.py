@@ -15,6 +15,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DriverTripVersionStructure(DataManagedObjectStructure):
+    """
+    Type for DRIVER TRIP.
+
+    Attributes:
+        description: Description of DRIVER TRIP.
+        start_point_ref: TIMING POINT at which run starts.
+        end_point_ref: TIMING POINT at which run starts.
+        accounting_time: How long the run takes.
+        accounting_factor: Accounting Factor to use for the DRIVER TRIP.
+        trip_times: DRIVER TRIP TIMEs for DRIVER TRIP.
+    """
+
     class Meta:
         name = "DriverTrip_VersionStructure"
 

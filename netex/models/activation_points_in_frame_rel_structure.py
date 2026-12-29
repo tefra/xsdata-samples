@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ActivationPointsInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of ACTIVATION POINTs.
+    """
+
     class Meta:
         name = "activationPointsInFrame_RelStructure"
 

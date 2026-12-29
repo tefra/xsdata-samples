@@ -11,6 +11,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimeIntervalPrice(TimeIntervalPriceVersionedChildStructure):
+    """
+    A set of all possible price features of a TIME INTERVAL: default total
+    price etc.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

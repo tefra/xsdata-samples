@@ -23,20 +23,6 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 
 @dataclass(kw_only=True)
 class StatusHistoryTypeStateTransition(BaseSimpleComponentType):
-    """
-    :ivar from_status_code: The source lifecycle state of the
-        transition, i.e. the state from which the transition is moving,
-        for example: from "Active" to "Cancelled".
-    :ivar to_status_code: The target lifecycle state of the transition,
-        i.e. the state to which the transition is moving, for example:
-        from "Active" to "Cancelled".
-    :ivar effective_date_time: The date and time of the transistion,
-        i.e. the timestamp of when the target state was entered.
-    :ivar reasons:
-    :ivar changed_by_user_id: A reference to the User [Account] who
-        initiated the lifecycle state transition.
-    """
-
     class Meta:
         global_type = False
 
@@ -46,6 +32,11 @@ class StatusHistoryTypeStateTransition(BaseSimpleComponentType):
             "name": "FromStatusCode",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "The source lifecycle state of the transition, i.e. the state "
+                "from which the transition is moving, for example: from "
+                '"Active" to "Cancelled".'
+            ),
         },
     )
     to_status_code: CodeType | None = field(
@@ -54,6 +45,11 @@ class StatusHistoryTypeStateTransition(BaseSimpleComponentType):
             "name": "ToStatusCode",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "The target lifecycle state of the transition, i.e. the state "
+                "to which the transition is moving, for example: from "
+                '"Active" to "Cancelled".'
+            ),
         },
     )
     effective_date_time: DateTimeType | None = field(
@@ -62,6 +58,10 @@ class StatusHistoryTypeStateTransition(BaseSimpleComponentType):
             "name": "EffectiveDateTime",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "The date and time of the transistion, i.e. the timestamp of "
+                "when the target state was entered."
+            ),
         },
     )
     reasons: StatusHistoryTypeStateTransitionReasons | None = field(
@@ -78,5 +78,9 @@ class StatusHistoryTypeStateTransition(BaseSimpleComponentType):
             "name": "ChangedByUserID",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "A reference to the User [Account] who initiated the lifecycle"
+                " state transition."
+            ),
         },
     )

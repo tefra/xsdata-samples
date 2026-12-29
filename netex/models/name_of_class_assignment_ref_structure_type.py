@@ -6,6 +6,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassAssignmentRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    Assignment.
+    """
+
     ACCESS_RIGHT_PARAMETER_ASSIGNMENT = "AccessRightParameterAssignment"
     ACTIVATION_ASSIGNMENT = "ActivationAssignment"
     CHECK_CONSTRAINT = "CheckConstraint"

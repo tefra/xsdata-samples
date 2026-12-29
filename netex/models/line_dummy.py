@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LineDummy(DataManagedObjectStructure):
+    """
+    Dummy Supertype for LINE & FLEXIBLE LINE.
+    """
+
     class Meta:
         name = "Line_Dummy"
         namespace = "http://www.netex.org.uk/netex"

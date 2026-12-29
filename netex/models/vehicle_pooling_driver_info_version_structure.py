@@ -19,6 +19,25 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehiclePoolingDriverInfoVersionStructure(DataManagedObjectStructure):
+    """
+    Type for VEHICLE POOLING DRIVER INFO.
+
+    Attributes:
+        individual_traveller_ref:
+        ranking: Mean rating for driver.
+        last_trip_date: Date of last trip.
+        comments_about: Comments on driver.
+        travelling_with_pet: Whether driver has pet.
+        driving_licence_verified: Whether driving licence has been
+            verified.
+        insurance_verified: Whether insurance has been verified.
+        driving_style: Preferred style of driving.
+        number_of_proposed_trips: Number of trips proposed
+        number_of_travellers_carried: Number of travellers carried
+        rolling_stock_item_ref_or_vehicle_ref:
+        reviews: Reviews associated to the vehicle pooling driver. +v2.0
+    """
+
     class Meta:
         name = "VehiclePoolingDriverInfo_VersionStructure"
 

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfWheelchairRefStructure(TypeOfValueRefStructure):
+    """
+    Type for a reference to a TYPE OF WHEELCHAIR.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfWheelchairRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfWheelchairRefStructureType = field(
         default=NameOfClassTypeOfWheelchairRefStructureType.TYPE_OF_WHEELCHAIR,
         metadata={

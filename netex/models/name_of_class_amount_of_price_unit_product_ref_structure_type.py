@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassAmountOfPriceUnitProductRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    AmountOfPriceUnitProduct.
+    """
+
     AMOUNT_OF_PRICE_UNIT_PRODUCT = "AmountOfPriceUnitProduct"

@@ -19,6 +19,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class MediumApplicationInstanceVersionedChildStructure(
     VersionedChildStructure
 ):
+    """
+    Type for MEDIUM APPLICATION INSTANCE restricts id.
+
+    Attributes:
+        name: Name for application instance.
+        identity_token: Secure token used to identify MEDIUM APPLICATION
+            INSTANCE DEVICE.
+        medium_access_device_ref:
+        customer_account_ref:
+        type_of_travel_document_ref:
+        travel_document_ref:
+    """
+
     class Meta:
         name = "MediumApplicationInstance_VersionedChildStructure"
 

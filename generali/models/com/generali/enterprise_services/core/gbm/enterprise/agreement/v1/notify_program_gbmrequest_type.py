@@ -18,8 +18,6 @@ __NAMESPACE__ = (
 class NotifyProgramGbmrequestType(BaseGbmheaderType):
     """
     The definition of the message used to retrieve an agreement.
-
-    :ivar program_gbo: The business object to retrieve
     """
 
     class Meta:
@@ -30,5 +28,6 @@ class NotifyProgramGbmrequestType(BaseGbmheaderType):
             "name": "ProgramGBO",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbm/enterprise/agreement/v1",
+            "doc": "The business object to retrieve",
         }
     )

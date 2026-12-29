@@ -34,6 +34,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PointInJourneyPatternVersionedChildStructure(
     PointInLinkSequenceVersionedChildStructure
 ):
+    """
+    Type for POINT IN JOURNEY PATTERN.
+
+    Attributes:
+        choice_1:
+        destination_display_ref_or_destination_display_view:
+        vias: Destinations that the SERVICE goes via.
+        flexible_point_properties:
+        change_of_destination_display: Whether DESTINATION DISPLAY
+            should be updated at this point. If DESTINATION NAME value
+            is different from Previous stop this is implicit.
+        change_of_service_requirements: Whether Service Requirements
+            Change at this point.
+        notice_assignments: NOTICEs for POINT IN JOURNEY PATTERN.
+    """
+
     class Meta:
         name = "PointInJourneyPattern_VersionedChildStructure"
 

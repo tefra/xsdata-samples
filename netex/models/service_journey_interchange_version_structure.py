@@ -17,6 +17,25 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceJourneyInterchangeVersionStructure(InterchangeVersionStructure):
+    """
+    Type for SERVICE JOURNEY INTERCHANGE.
+
+    Attributes:
+        from_point_ref: SCHEDULED STOP POINT feeding INTERCHANGE.
+        from_visit_number: Visit number to distinguish which visit to
+            FROM SCHEDULED STOP POINT this is. Default is one. Only
+            needed for circular routes with connections at the same stop
+            on different visits.
+        to_point_ref: SCHEDULED STOP POINT distributing from
+            INTERCHANGE.
+        to_visit_number: Visit number to distinguish which visit to TO
+            SCHEDULED STOP POINT this is. Default is one. Only needed
+            for circular routes with connections at the same stop on
+            different visits.
+        choice:
+        service_journey_pattern_interchange_ref:
+    """
+
     class Meta:
         name = "ServiceJourneyInterchange_VersionStructure"
 

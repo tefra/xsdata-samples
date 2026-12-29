@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class AssistanceFacilityEnumeration(StrEnum):
+    """
+    Allowed values for Assistance Facility.
+    """
+
     PERSONAL_ASSISTANCE = "personalAssistance"
     BOARDING_ASSISTANCE = "boardingAssistance"
     WHEELCHAIR_ASSISTANCE = "wheelchairAssistance"

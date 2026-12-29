@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassResourceFrameRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    ResourceFrame.
+    """
+
     RESOURCE_FRAME = "ResourceFrame"

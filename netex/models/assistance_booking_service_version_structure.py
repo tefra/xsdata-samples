@@ -28,6 +28,24 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AssistanceBookingServiceVersionStructure(LocalServiceVersionStructure):
+    """
+    Type for ASSISTANCE BOOKING SERVICE.
+
+    Attributes:
+        assistance_availability: Availability of assistance.
+        wheelchair_booking_required: Whether a booking is needed to use
+            a wheelchair.
+        booking_contact: Contact details for ASSISTANCE BOOKING SERVICE.
+        booking_arrangements_or_booking_arrangements:
+        vehicle_mode:
+        mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref:
+        transport_organisation_ref:
+        line_ref:
+        booked_object_ref: Specific object to which booking relates,
+            e.g. SCHEDULED STOP POINT, STOP, VEHICLE JOURNEY, etc.
+        notice_assignments: NOTICEs for ASSISTANCE BOOKING SERVICE.
+    """
+
     class Meta:
         name = "AssistanceBookingService_VersionStructure"
 

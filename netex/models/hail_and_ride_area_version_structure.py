@@ -14,6 +14,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class HailAndRideAreaVersionStructure(FlexibleQuayVersionStructure):
+    """
+    Type for a HAIL AND RIDE AREA.
+
+    Attributes:
+        bearing_compass: Bearing of Road at point in compass octants to
+            North.
+        bearing_degrees: Bearing of Road in absolute degrees against
+            North.
+        destinations: Destination headings for HAIL AND RIDE AREA.
+        start_point_ref: Start of HAIL AND RIDE section.
+        end_point_ref: End of HAIL AND RIDE section.
+    """
+
     class Meta:
         name = "HailAndRideArea_VersionStructure"
 

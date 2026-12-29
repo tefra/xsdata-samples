@@ -23,6 +23,29 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ParkingPropertiesVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for a PARKING PROPERTies.
+
+    Attributes:
+        name: Name of PARKING PROPERTIes.+V1.2.2
+        parking_ref:
+        parking_user_types: Type of users: disabled, all etc.
+        parking_vehicle_types: Type of vehicle that PARKING allows.
+        vehicle_types: TRANSPORT TYPEs that may use PARKING - open
+            codes. +v1.2.2
+        parking_stay_list: Nature of stay in PARKING.
+        maximum_stay: Maximum allowed Stay as Duration.
+        secure_parking: Whether Parking is secured by surveillance and
+            other measures.surveillance.
+        bay_geometry: Relative positioning of Parking bays. +v1.2.2
+        parking_visibility: Visible Indication of parking area. +v1.2.2
+        monitored_bays: Whether real-time availability data is normally
+            available for any of the individual BAYs of the PARKING or
+            PARKING AREA.
+        areas: PARKING AREA to which properties apply +v1.1.
+        spaces: Available spaces within PARKING AREA.
+    """
+
     class Meta:
         name = "ParkingProperties_VersionedChildStructure"
 

@@ -11,6 +11,25 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassengerSpotVersionStructure(LocatableSpotVersionStructure):
+    """
+    Type for a PASSENGER SPOT.
+
+    Attributes:
+        table_type: Whether PASSENGER SPOT faces table.
+        has_armrest: Whether PASSENGER SPOT has an armrest
+        leg_space: Leg space available.
+        has_power: Whether PASSENGER SPOT has a power socket.
+        is_by_window: Whether PASSENGER SPOT is near a window.
+        is_by_aisle: Whether PASSENGER SPOT is next to an aisle.
+        is_between_seats: Whether PASSENGER SPOT is between two seats,
+            i.e. not next to aisle or a window with seat on either side.
+        is_in_front_row: Whether PASSENGER SPOT is in the front row.
+        is_in_end_row: Whether PASSENGER SPOT is in the end row, next to
+            a wall.
+        is_facing_window: Whether PASSENGER SPOT is facing a window.
+        is_facing_aisle: Whether PASSENGER SPOT is facing an aisle.
+    """
+
     class Meta:
         name = "PassengerSpot_VersionStructure"
 

@@ -12,6 +12,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckSpaceCapacityVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for a DECK SPACE CAPACITY.
+
+    Attributes:
+        name: Name of capacity,
+        locatable_spot_type: Type of Locatable Spot for which this is
+            the capacity.
+        type_of_locatable_spot_ref:
+        capacity: The total capacity for passengers or vehicles of the
+            type.
+    """
+
     class Meta:
         name = "DeckSpaceCapacity_VersionedChildStructure"
 

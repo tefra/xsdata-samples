@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DefaultInterchangeRefStructure(InterchangeRefStructure):
+    """
+    Type for a reference to a DEFAULT INTERCHANGE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            DefaultInterchangeRefStructure
+    """
+
     name_of_ref_class: NameOfClassDefaultInterchangeRefStructureType = field(
         default=NameOfClassDefaultInterchangeRefStructureType.DEFAULT_INTERCHANGE,
         metadata={

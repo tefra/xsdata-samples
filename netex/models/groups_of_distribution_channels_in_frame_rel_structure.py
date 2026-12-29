@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class GroupsOfDistributionChannelsInFrameRelStructure(
     FrameContainmentStructure
 ):
+    """
+    Type for containment in frame of DISTRIBUTION CHANNEL.
+    """
+
     class Meta:
         name = "groupsOfDistributionChannelsInFrame_RelStructure"
 

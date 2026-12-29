@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class HelpPointEquipmentRefStructure(PassengerEquipmentRefStructure):
+    """
+    Type for a reference to an HELP POINT EQUIPMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            HelpPointEquipmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassHelpPointEquipmentRefStructureType = field(
         default=NameOfClassHelpPointEquipmentRefStructureType.HELP_POINT_EQUIPMENT,
         metadata={

@@ -14,6 +14,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PublicationDeliveryStructure:
+    """
+    Type for Publication Delivery.
+
+    Attributes:
+        publication_timestamp: Time of output of data.
+        participant_ref:
+        publication_request: Echo Request used to create bulk response.
+        publication_refresh_interval: How often data in publication is
+            refreshed.
+        description: Description of contents.
+        data_objects: NeTEx Entities of any type.
+        version:
+    """
+
     publication_timestamp: XmlDateTime = field(
         metadata={
             "name": "PublicationTimestamp",

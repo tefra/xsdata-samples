@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ValidityConditionRef(ValidityConditionRefStructure):
+    """
+    Reference to a VALIDITY CONDITION.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

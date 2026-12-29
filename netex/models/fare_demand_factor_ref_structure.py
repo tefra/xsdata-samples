@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareDemandFactorRefStructure(QualityStructureFactorRefStructure):
+    """
+    Type for Reference to a FARE DEMAND FACTOR.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            FareDemandFactorRefStructure
+    """
+
     name_of_ref_class: NameOfClassFareDemandFactorRefStructureType = field(
         default=NameOfClassFareDemandFactorRefStructureType.FARE_DEMAND_FACTOR,
         metadata={

@@ -26,6 +26,58 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ScheduledStopPointVersionStructure(TimingPointVersionStructure):
+    """
+    Type for SCHEDULED STOP POINT restricts id.
+
+    Attributes:
+        stop_areas: Whether by default a passenger can alight at
+            SCHEDULED STOP POINT.
+        tariff_zones: TARIFF ZONEs for SCHEDULED STOP POINT.
+        short_name: Short Name of SCHEDULED STOP POINT.
+        name_suffix: Optional suffix for Name of SCHEDULED STOP POINT.
+        description: Further description of SCHEDULED STOP POINT.
+        label: Label of SCHEDULED STOP POINT.
+        short_stop_code: An alternative short code that t identifies the
+            STOP POINT.
+        public_code: A PUBLIC code that uniquely identifies the STOP
+            POINT.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        external_stop_point_ref: An alternative code that uniquely
+            identifies the STOP POINT. Specifically for use in AVMS
+            systems that require an alias, introduced for VDV
+            compatibility. DEPRECATED - use privateCodes. -v2.0
+        url: URL for SCHEDULED STOP POINT.
+        stop_type: Categorisation of SCHEDULED STOP POINT.
+        compass_bearing: Heading of STOP relative to street. Degrees
+            from North. This should be considered as a derived value
+            that can be used for presentation purposes when information
+            about the physical stop is not available. . The definitive
+            value is the compass bearing found on the QUAY (i.e.
+            physical stop) to which a SCHEDULED STOP POINT is assigned.
+        presentation: Presentation values to use when rendering STOP
+            POINT such as a colour. and font.
+        vehicle_modes: PUBLIC TRANSPORT MODEs of STOP POINT.
+        for_alighting: Default for whether SCHEDULED STOP POINT may be
+            used for alighting. May be overridden on specific services.
+        for_boarding: Default for whether SCHEDULED STOP POINT may be
+            used for boarding. May be overridden on specific services.
+        request_stop: Whether stop is by default a request stop in the
+            timetable. May be overridden in specific SERVICE PATTERNs.
+        request_method_type: Method of request stop. Default is
+            noneRequired. DEPRECATED: USE BoardingRquestMethod OR
+            AlightingRequestMethod INSTEAD. -v2.0
+        boarding_request_method: Methods to Request Stop for boarding in
+            this particular service pattern; Default is noneRequired.
+            +v2.0
+        alighting_request_method: Methods to Request Stop for alighting
+            in this particular service pattern; Default is noneRequired.
+            +v2.0
+        country_ref:
+        topographic_place_ref_or_topographic_place_view:
+        at_centre: Whether STOP POINT can be considered as being at the
+            centre of a TOPOGRAPHIC PLACE. Default is false.
+    """
+
     class Meta:
         name = "ScheduledStopPoint_VersionStructure"
 

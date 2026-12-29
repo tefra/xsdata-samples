@@ -9,6 +9,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfPlaces(GroupOfPlacesVersionStructure):
+    """
+    A grouping of PLACEs which will be commonly referenced for a specific
+    purpose.
+
+    Attributes:
+        id: Identifier of GROUP OF PLACES.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

@@ -26,12 +26,6 @@ class ContactPointType(BaseSimpleComponentType):
     A type defining a contact point.
 
     This is the address at which someone or something may be contacted.
-
-    :ivar email: The contact point is an Email Address.
-    :ivar telephone: Telephone as contact point
-    :ivar postal: Postal as contact point
-    :ivar sms: SMS as contact point
-    :ivar fax: SMS as contact point
     """
 
     email: EmailAddressFullType | None = field(
@@ -40,6 +34,7 @@ class ContactPointType(BaseSimpleComponentType):
             "name": "Email",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "The contact point is an Email Address.",
         },
     )
     telephone: TelephoneNumberType | None = field(
@@ -48,6 +43,7 @@ class ContactPointType(BaseSimpleComponentType):
             "name": "Telephone",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "Telephone as contact point",
         },
     )
     postal: GeographyType | None = field(
@@ -56,6 +52,7 @@ class ContactPointType(BaseSimpleComponentType):
             "name": "Postal",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "Postal as contact point",
         },
     )
     sms: TelephoneNumberType | None = field(
@@ -64,6 +61,7 @@ class ContactPointType(BaseSimpleComponentType):
             "name": "SMS",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "SMS as contact point",
         },
     )
     fax: TelephoneNumberType | None = field(
@@ -72,5 +70,6 @@ class ContactPointType(BaseSimpleComponentType):
             "name": "Fax",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "SMS as contact point",
         },
     )

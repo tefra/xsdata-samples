@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class SalesOfferPackageEntitlementRequiredRef(
     SalesOfferPackageEntitlementRequiredRefStructure
 ):
+    """
+    Reference to a SALES OFFER ENTITLEMENT REQUIRED parameter.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

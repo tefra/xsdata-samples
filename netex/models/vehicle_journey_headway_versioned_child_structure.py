@@ -16,6 +16,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleJourneyHeadwayVersionedChildStructure(
     JourneyHeadwayVersionedChildStructure
 ):
+    """
+    Type for a VEHICLE JOURNEY FREQUENCY.
+    """
+
     class Meta:
         name = "VehicleJourneyHeadway_VersionedChildStructure"
 

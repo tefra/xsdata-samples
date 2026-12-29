@@ -10,6 +10,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfPricingRuleVersionStructure(TypeOfValueVersionStructure):
+    """
+    Type for TYPE OF PRICING RULE.
+
+    Attributes:
+        tax_category: Tax category associated with pricing rule.
+    """
+
     class Meta:
         name = "TypeOfPricingRule_VersionStructure"
 

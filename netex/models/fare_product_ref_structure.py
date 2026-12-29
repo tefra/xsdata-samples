@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareProductRefStructure(ServiceAccessRightRefStructure):
+    """
+    Type for Reference to a FARE PRODUCT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            FareProductRefStructure
+    """
+
     name_of_ref_class: NameOfClassFareProductRefStructureType | None = field(
         default=None,
         metadata={

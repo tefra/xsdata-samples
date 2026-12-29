@@ -23,6 +23,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EntitlementGivenVersionStructure(UsageParameterVersionStructure):
+    """
+    Type for ENTITLEMENT GIVEN.
+
+    Attributes:
+        choice:
+        minimum_qualification_period: Minimum duration that required
+            product must be held to be eligible.
+        entitlement_constraint: Limits on choices associated with
+            entitlement +v1.1
+        entitlement_type: Type of Entitlement given.
+    """
+
     class Meta:
         name = "EntitlementGiven_VersionStructure"
 

@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class RequestedTravelSpecificationRefStructure(
     TravelSpecificationRefStructure
 ):
+    """
+    Type for Reference to a REQUESTED TRAVEL SPECIFICATION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            RequestedTravelSpecificationRefStructure
+    """
+
     name_of_ref_class: NameOfClassRequestedTravelSpecificationRefStructureType = field(
         default=NameOfClassRequestedTravelSpecificationRefStructureType.REQUESTED_TRAVEL_SPECIFICATION,
         metadata={

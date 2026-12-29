@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ControllableElementInSequenceRef(
     ControllableElementInSequenceRefStructure
 ):
+    """
+    Reference to an CONTROLLABLE ELEMENT IN SEQUENCE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

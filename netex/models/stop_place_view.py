@@ -10,6 +10,12 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StopPlaceView(StopPlaceDerivedViewStructure):
+    """
+    Simplified view of STOP PLACE.
+
+    Contains.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

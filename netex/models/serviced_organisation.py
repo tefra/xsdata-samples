@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServicedOrganisation(ServicedOrganisationVersionStructure):
+    """
+    ORGANISATION for which Service is provided, e.g. school college.
+
+    Attributes:
+        id: Identifier of SERVICED ORGANISATION.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

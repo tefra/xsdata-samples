@@ -16,6 +16,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class FareStructureElementsInSequenceRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of FARE STRUCTURE ELEMENT PRICEs.
+    """
+
     class Meta:
         name = "fareStructureElementsInSequence_RelStructure"
 

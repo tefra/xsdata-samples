@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SaleDiscountRightRefStructure(FareProductRefStructure):
+    """
+    Type for Reference to a SALES DISCOUNT RIGHT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SaleDiscountRightRefStructure
+    """
+
     name_of_ref_class: NameOfClassSaleDiscountRightRefStructureType = field(
         default=NameOfClassSaleDiscountRightRefStructureType.SALE_DISCOUNT_RIGHT,
         metadata={

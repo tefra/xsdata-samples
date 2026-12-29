@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class LineSectionPointTypeEnumeration(StrEnum):
+    """
+    Allowed values for a type of section point.
+    """
+
     NORMAL = "normal"
     INTERCHANGE = "interchange"
     MAJOR_INTERCHANGE = "majorInterchange"

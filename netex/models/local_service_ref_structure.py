@@ -9,4 +9,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LocalServiceRefStructure(EquipmentRefStructure):
-    pass
+    """
+    Type for a reference to a LOCAL SERVICE.
+    """

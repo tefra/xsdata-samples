@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class StopPointsInJourneyPatternRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of STOP POINTs IN JOURNEY PATTERN.
+    """
+
     class Meta:
         name = "stopPointsInJourneyPattern_RelStructure"
 

@@ -35,78 +35,6 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/enterprise/org
 
 @dataclass(kw_only=True)
 class ExtendedRecordType:
-    """
-    :ivar domestic_ultimate_dunsnumber:
-    :ivar domestic_ultimate_gunsnumber:
-    :ivar domestic_ultimate_gunsname:
-    :ivar global_ultimate_country_code:
-    :ivar company_levels:
-    :ivar company_legal_status:
-    :ivar year_started:
-    :ivar turnover:
-    :ivar turnover_currency:
-    :ivar turnover_accuracy:
-    :ivar number_of_employees:
-    :ivar employee_accuracy:
-    :ivar assigned_turnover_tree_below_eur: Turnover value (EUR at
-        today's FX rate?????) assigned by D&B to this legal entity and
-        all entities below in the in the corporate tree. Only available
-        for legal entities that are part of a corporate family, blank
-        for all standalone or unlinked entities
-    :ivar assigned_turnover_domestic_group_eur:
-    :ivar assigned_turnover_global_group_eur:
-    :ivar assigned_number_of_employees_tree_below: Number of employees
-        assigned by D&B to this legal entity and all entities below in
-        the corporate tree.
-    :ivar assigned_number_of_employees_domestic_group:
-    :ivar assigned_number_of_employees_global_group:
-    :ivar assigned_sic4_du:
-    :ivar assigned_sic4_name_du:
-    :ivar assigned_sic2_du:
-    :ivar assigned_sic2_name_du:
-    :ivar assigned_sicduproportion_code:
-    :ivar assigned_sic4_gu:
-    :ivar assigned_sic4_name_gu:
-    :ivar assigned_sic2_gu:
-    :ivar assigned_sic2_name_gu:
-    :ivar assigned_sicguproportion_code:
-    :ivar is_part_of_corporate_tree:
-    :ivar is_standalone:
-    :ivar this_level_in_corporate_tree:
-    :ivar number_of_level_in_corporate_tree:
-    :ivar number_of_countries_in_group: Number of countries in the
-        corporate tree. Blank if this is a standalone company or no data
-        is available
-    :ivar national_or_multinational_code:
-    :ivar national_or_multinational_code_exc_branches:
-    :ivar tree_below_sites:
-    :ivar tree_below_sites_excluding_branch:
-    :ivar number_of_sites_gugroup:
-    :ivar number_of_sites_gugroup_exc_branches:
-    :ivar number_of_sites_gugroup_in_this_country:
-    :ivar number_of_sites_gugroup_in_this_country_exc_branches:
-    :ivar number_of_sites_dugroup:
-    :ivar number_of_sites_dugroup_exc_branches:
-    :ivar number_of_eusites_gugroup:
-    :ivar number_of_eusites_gugroup_exc_branches:
-    :ivar business_lines: ID is the business line this legal entity is
-        in use e.g. EAGCS (Europe Assistance - GCS division)
-    :ivar domestic_ultimate:
-    :ivar global_ultimate:
-    :ivar senders:
-    :ivar duplicated_gunsnumbers:
-    :ivar acquired_from_dn_b: The date on which the organisation was
-        incorporated, i.e. registered with the local Companies House or
-        similar.
-    :ivar refreshed_by_dand_b:
-    :ivar refresh_count:
-    :ivar user_created_by:
-    :ivar exported_date:
-    :ivar local_ids: @deprecated: keep for local reference, should be
-        removed soon
-    :ivar party_local_ids:
-    """
-
     domestic_ultimate_dunsnumber: str | None = field(
         default=None,
         metadata={
@@ -215,6 +143,13 @@ class ExtendedRecordType:
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v1",
             "nillable": True,
+            "doc": (
+                "Turnover value (EUR at today's FX rate?????) assigned by D&B "
+                "to this legal entity and all entities below in the in the "
+                "corporate tree. Only available for legal entities that are "
+                "part of a corporate family, blank for all standalone or "
+                "unlinked entities"
+            ),
         },
     )
     assigned_turnover_domestic_group_eur: AmountType | None = field(
@@ -241,6 +176,10 @@ class ExtendedRecordType:
             "name": "AssignedNumberOfEmployeesTreeBelow",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v1",
+            "doc": (
+                "Number of employees assigned by D&B to this legal entity and "
+                "all entities below in the corporate tree."
+            ),
         },
     )
     assigned_number_of_employees_domestic_group: Decimal | None = field(
@@ -377,6 +316,10 @@ class ExtendedRecordType:
             "name": "NumberOfCountriesInGroup",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v1",
+            "doc": (
+                "Number of countries in the corporate tree. Blank if this is a"
+                " standalone company or no data is available"
+            ),
         },
     )
     national_or_multinational_code: int | None = field(
@@ -481,6 +424,10 @@ class ExtendedRecordType:
             "name": "BusinessLines",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v1",
+            "doc": (
+                "ID is the business line this legal entity is in use e.g. "
+                "EAGCS (Europe Assistance - GCS division)"
+            ),
         },
     )
     domestic_ultimate: bool | None = field(
@@ -523,6 +470,10 @@ class ExtendedRecordType:
             "name": "AcquiredFromDnB",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v1",
+            "doc": (
+                "The date on which the organisation was incorporated, i.e. "
+                "registered with the local Companies House or similar."
+            ),
         },
     )
     refreshed_by_dand_b: XmlDateTime | None = field(
@@ -563,6 +514,9 @@ class ExtendedRecordType:
             "name": "LocalIds",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v1",
+            "doc": (
+                "@deprecated: keep for local reference, should be removed soon"
+            ),
         },
     )
     party_local_ids: ExtendedRecordTypePartyLocalIds | None = field(

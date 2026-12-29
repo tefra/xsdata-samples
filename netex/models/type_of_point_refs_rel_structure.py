@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfPointRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of TYPEs OF POINT.
+    """
+
     class Meta:
         name = "typeOfPointRefs_RelStructure"
 

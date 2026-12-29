@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrainDummy(DataManagedObjectStructure):
+    """
+    Dummy type to work around SG limitations.
+    """
+
     class Meta:
         name = "Train_Dummy"
         namespace = "http://www.netex.org.uk/netex"

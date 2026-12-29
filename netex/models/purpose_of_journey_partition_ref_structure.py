@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PurposeOfJourneyPartitionRefStructure(TypeOfValueRefStructure):
+    """
+    Type for a PURPOSE OF JOURNEY PARTITION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            PurposeOfJourneyPartitionRefStructure
+    """
+
     name_of_ref_class: NameOfClassPurposeOfJourneyPartitionRefStructureType = field(
         default=NameOfClassPurposeOfJourneyPartitionRefStructureType.PURPOSE_OF_JOURNEY_PARTITION,
         metadata={

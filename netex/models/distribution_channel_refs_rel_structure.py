@@ -11,6 +11,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DistributionChannelRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a collection of one or more references to a DISTRIBUTION
+    CHANNEL.
+    """
+
     class Meta:
         name = "distributionChannelRefs_RelStructure"
 

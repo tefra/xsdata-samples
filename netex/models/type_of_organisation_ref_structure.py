@@ -12,6 +12,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfOrganisationRefStructure(TypeOfValueRefStructure):
+    """
+    Type for Reference to an ADMINISTRATIVE ZONE.
+
+    Left untyped so as to avoid forwards dependency.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfOrganisationRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfOrganisationRefStructureType = field(
         default=NameOfClassTypeOfOrganisationRefStructureType.TYPE_OF_ORGANISATION,
         metadata={

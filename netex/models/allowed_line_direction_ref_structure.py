@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AllowedLineDirectionRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for an ALLOWED LINE DIRECTION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            AllowedLineDirectionRefStructure
+    """
+
     name_of_ref_class: NameOfClassAllowedLineDirectionRefStructureType = field(
         default=NameOfClassAllowedLineDirectionRefStructureType.ALLOWED_LINE_DIRECTION,
         metadata={

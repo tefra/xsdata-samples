@@ -16,6 +16,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TrainComponentLabelAssignmentsRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    Type for containment of TRAIN COMPONENT NUMBER ASSIGNMENTs.
+    """
+
     class Meta:
         name = "trainComponentLabelAssignments_RelStructure"
 

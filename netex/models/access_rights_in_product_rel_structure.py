@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccessRightsInProductRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of ACCESS RIGHT IN PRODUCTs.
+    """
+
     class Meta:
         name = "accessRightsInProduct_RelStructure"
 

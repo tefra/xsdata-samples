@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BusSubmode:
+    """
+    TPEG pti05 Bus submodes.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

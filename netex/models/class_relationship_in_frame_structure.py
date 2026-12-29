@@ -13,6 +13,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ClassRelationshipInFrameStructure:
+    """
+    Type for Relationship of Class of Entity.
+
+    Attributes:
+        relationship_ref:
+        mandatory: Whether relationship is required, optional or not
+            allowed.
+        containment: Whether reference elements can be inline or by
+            reference. This is constrained by schema usage.
+        modification_set: Whether contained elements must be whole set
+            or can be just a Delta.
+        name: Name of attribute in CLASS IN REPOSITORY.
+    """
+
     relationship_ref: RelationshipRef = field(
         metadata={
             "name": "RelationshipRef",

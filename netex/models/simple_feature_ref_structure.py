@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SimpleFeatureRefStructure(GroupOfPointsRefStructure):
+    """
+    Type for a reference to a SIMPLE FEATURE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SimpleFeatureRefStructure
+    """
+
     name_of_ref_class: NameOfClassSimpleFeatureRefStructureType = field(
         default=NameOfClassSimpleFeatureRefStructureType.SIMPLE_FEATURE,
         metadata={

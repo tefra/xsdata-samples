@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FlexibleQuaysRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of FLEXIBLE QUAYs.
+    """
+
     class Meta:
         name = "flexibleQuays_RelStructure"
 

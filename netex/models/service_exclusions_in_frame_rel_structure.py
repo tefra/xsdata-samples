@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceExclusionsInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of SERVICE EXCLUSION.
+    """
+
     class Meta:
         name = "serviceExclusionsInFrame_RelStructure"
 

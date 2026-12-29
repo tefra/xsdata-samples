@@ -11,6 +11,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SiteConnectionVersionStructure(TransferVersionStructure):
+    """
+    Type for a SITE CONNECTION.
+
+    Attributes:
+        from_value: Origin end of SITE CONNECTION.
+        to: Destination end of SITE CONNECTION.
+        navigation_paths: NAVIGATION PATHs between SITEs.
+    """
+
     class Meta:
         name = "SiteConnection_VersionStructure"
 

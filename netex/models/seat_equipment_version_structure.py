@@ -10,6 +10,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SeatEquipmentVersionStructure(SpotEquipmentVersionStructure):
+    """
+    Type for a SEAT EQUIPMENT.
+
+    Attributes:
+        seat_back_height: Height of Seat back from seat bottom.
+        seat_depth: Depth of Seat from front to back.
+        is_foldup: Whether seat folds up. Default is false.
+        is_reclining: Whether seat reclines. Default is false.
+        maximum_recline: Maximum seat reclines angle in degrees.
+        is_reversible: Whether seat can be reversed in direction.
+            Default is false.
+        can_rotate: Whether seat can be rotated. Default is false.
+    """
+
     class Meta:
         name = "SeatEquipment_VersionStructure"
 

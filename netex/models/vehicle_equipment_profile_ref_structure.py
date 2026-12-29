@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleEquipmentProfileRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a VEHICLE EQUIPMENT PROFILE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            VehicleEquipmentProfileRefStructure
+    """
+
     name_of_ref_class: NameOfClassVehicleEquipmentProfileRefStructureType = field(
         default=NameOfClassVehicleEquipmentProfileRefStructureType.VEHICLE_EQUIPMENT_PROFILE,
         metadata={

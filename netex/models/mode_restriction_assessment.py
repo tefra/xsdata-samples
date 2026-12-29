@@ -11,6 +11,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ModeRestrictionAssessment(ModeRestrictionAssessmentVersionStructure):
+    """
+    Qualification of a ROUTE LINK resulting from the analysis of
+    restrictions concerning the related INFRASTRUCTURE LINKs +v1.2.2.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

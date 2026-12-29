@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class PreassignedFareProductEnumeration(StrEnum):
+    """
+    Allowed values for PREASSIGNED FARE PRODUCT ProductType. +v1.1.
+    """
+
     SINGLE_TRIP = "singleTrip"
     SHORT_TRIP = "shortTrip"
     TIME_LIMITED_SINGLE_TRIP = "timeLimitedSingleTrip"

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyMeetingRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a JOURNEY MEETING.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            JourneyMeetingRefStructure
+    """
+
     name_of_ref_class: NameOfClassJourneyMeetingRefStructureType = field(
         default=NameOfClassJourneyMeetingRefStructureType.JOURNEY_MEETING,
         metadata={

@@ -25,6 +25,39 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BlockVersionStructure(DataManagedObjectStructure):
+    """
+    Type for BLOCK.
+
+    Attributes:
+        name: Name of BLOCK.
+        description: Description of BLOCK.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        preparation_duration: Preparation time before starting BLOCK.
+        start_time: Start time of BLOCK. In principle this can be
+            derived from the Start time of the first journey and the
+            preparation duration but may be stated explicitly as well.
+        start_time_day_offset: Day offset of Start time from current
+            OPERATING DAY.
+        finishing_duration: Time to complete BLOCK.
+        end_time: End time of BLOCK. In principle this can be derived
+            from the Start time of the last journey and the finishing
+            duration but may be stated explicitly as well.
+        end_time_day_offset: Day offset of end time from current
+            OPERATING DAY.
+        day_types: DAY TYPEs for BLOCK.
+        vehicle_service_part_ref:
+        vehicle_type_ref_or_train_ref:
+        start_point_ref: Point at which BLOCK starts Should be a PARKING
+            POINT but might be of unknown type.
+        end_point_ref: Point at which BLOCK ends Point at which BLOCK
+            starts Should be a PARKING POINT but might be of unknown
+            type.
+        journeys: JOURNEYS making up BLOCK.
+        courses_of_journeys: Runs in BLOCK PART.
+        block_parts: BLOCK PARTS in BLOCK.
+        relief_opportunities: RELIEF OPPORTUNITIES of a BLOCK-
+    """
+
     class Meta:
         name = "Block_VersionStructure"
 

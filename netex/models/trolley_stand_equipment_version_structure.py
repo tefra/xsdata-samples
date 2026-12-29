@@ -12,6 +12,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrolleyStandEquipmentVersionStructure(SiteEquipmentVersionStructure):
+    """
+    Type for a Trolley Stand EQUIPMENT.
+
+    Attributes:
+        free_to_use: Whether Trolley is free or if a payment is
+            required.
+        charge: Charge for using a trolley.
+        currency: Currency of Charge for using the facility.
+        payment_methods: Allowed methods of payment.
+    """
+
     class Meta:
         name = "TrolleyStandEquipment_VersionStructure"
 

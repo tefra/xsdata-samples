@@ -21,6 +21,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TransportModeStructure:
+    """
+    Type for a MODE.
+
+    Attributes:
+        transport_mode: Categorisation of MODE.
+        choice:
+    """
+
     transport_mode: AllModesEnumeration = field(
         metadata={
             "name": "TransportMode",

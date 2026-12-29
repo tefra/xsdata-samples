@@ -18,6 +18,24 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PassengerAtStopTimeVersionedChildStructure(
     PassingTimeVersionedChildStructure
 ):
+    """
+    Type for PASSENGER AT STOP TIME.
+
+    Attributes:
+        description: Description of PASSENGER AT STOP TIME.
+        earliest_time: Earliest time that passenger should be at stop
+            for specified process, e.g. baggage check in, customs etc.
+        earliest_day_offset: Number of days after the starting time of
+            the journey if not same calendar day. Default is 0 for same
+            day.
+        latest_time: Latest time that passenger should be at stop for
+            specified process.
+        latest_day_offset: Number of days after the starting time of the
+            journey.
+        check_constraint_ref:
+        check_constraint_process: Nature of process.
+    """
+
     class Meta:
         name = "PassengerAtStopTime_VersionedChildStructure"
 

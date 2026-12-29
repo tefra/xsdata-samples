@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TemplateServiceJourneyRefStructure(ServiceJourneyRefStructure):
+    """
+    Type for a reference to a TEMPLATE VEHICLE JOURNEY.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TemplateServiceJourneyRefStructure
+    """
+
     name_of_ref_class: NameOfClassTemplateServiceJourneyRefStructureType = field(
         default=NameOfClassTemplateServiceJourneyRefStructureType.TEMPLATE_SERVICE_JOURNEY,
         metadata={

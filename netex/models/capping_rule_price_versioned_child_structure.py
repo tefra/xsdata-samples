@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class CappingRulePriceVersionedChildStructure(
     FarePriceVersionedChildStructure
 ):
+    """
+    Type for a CAPPING RULE PRICE.
+    """
+
     class Meta:
         name = "CappingRulePrice_VersionedChildStructure"
 

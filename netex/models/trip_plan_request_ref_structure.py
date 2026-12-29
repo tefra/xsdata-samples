@@ -11,4 +11,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TripPlanRequestRefStructure(PassengerInformationRequestRefStructure):
-    pass
+    """
+    Type for Reference to a TRIP PLAN REQUEST.
+    """

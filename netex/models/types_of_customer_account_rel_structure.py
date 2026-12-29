@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypesOfCustomerAccountRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of TYPE OF CUSTOMER ACCOUNTs.
+    """
+
     class Meta:
         name = "typesOfCustomerAccount_RelStructure"
 

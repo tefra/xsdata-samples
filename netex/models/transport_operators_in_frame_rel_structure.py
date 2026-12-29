@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TransportOperatorsInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of TRANSPORT OPERATORs.
+    """
+
     class Meta:
         name = "transportOperatorsInFrame_RelStructure"
 

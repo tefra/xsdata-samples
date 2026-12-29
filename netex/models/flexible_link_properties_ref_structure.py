@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FlexibleLinkPropertiesRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a FLEXIBLE LINK PROPERTies.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            FlexibleLinkPropertiesRefStructure
+    """
+
     name_of_ref_class: NameOfClassFlexibleLinkPropertiesRefStructureType = field(
         default=NameOfClassFlexibleLinkPropertiesRefStructureType.FLEXIBLE_LINK_PROPERTIES,
         metadata={

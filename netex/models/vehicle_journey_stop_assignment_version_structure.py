@@ -21,6 +21,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleJourneyStopAssignmentVersionStructure(
     PassengerStopAssignmentVersionStructure
 ):
+    """
+    Type for VEHICLE JOURNEY STOP ASSIGNMENT.
+    """
+
     class Meta:
         name = "VehicleJourneyStopAssignment_VersionStructure"
 

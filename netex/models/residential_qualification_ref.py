@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ResidentialQualificationRef(ResidentialQualificationRefStructure):
+    """
+    Reference to a RESIDENTIAL QUALIFICATION usage parameter.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

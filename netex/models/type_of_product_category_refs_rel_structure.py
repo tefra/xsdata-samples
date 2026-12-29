@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfProductCategoryRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of TYPEs OF PRODUCT CATEGORY.
+    """
+
     class Meta:
         name = "typeOfProductCategoryRefs_RelStructure"
 

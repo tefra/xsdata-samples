@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ReplacedJourneysRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of (NORMAL) DATED VEHICLE JOURNEY references.
+    """
+
     class Meta:
         name = "replacedJourneys_RelStructure"
 

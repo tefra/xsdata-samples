@@ -19,6 +19,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OnboardStayVersionedChlldStructure(VersionedChildStructure):
+    """
+    Type for allowed combinations of boarding permission.
+
+    Attributes:
+        name: Name of ON BOARD STAY +v1.1
+        service_facility_set_ref:
+        fare_class: Fare class of Boarding permission.
+        class_of_use_ref:
+        boarding_permission: Type of Accommodation . Default is seating.
+        period: Period allowed for boarding/ alighting before journey
+            start /end.
+    """
+
     class Meta:
         name = "OnboardStay_VersionedChlldStructure"
 

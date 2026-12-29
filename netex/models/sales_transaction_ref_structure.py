@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SalesTransactionRefStructure(FareContractEntryRefStructure):
+    """
+    Type for Reference to a SALES TRANSACTION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SalesTransactionRefStructure
+    """
+
     name_of_ref_class: NameOfClassSalesTransactionRefStructureType = field(
         default=NameOfClassSalesTransactionRefStructureType.SALES_TRANSACTION,
         metadata={

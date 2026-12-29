@@ -11,6 +11,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ActivationLinkVersionStructure(LinkVersionStructure):
+    """
+    Type for an ACTIVATION LINK.
+
+    Attributes:
+        type_of_activation_ref:
+        from_point_ref: ACTIVATION POINT from which ACTIVATION LINK
+            starts.
+        to_point_ref: ACTIVATION POINT at which ACTIVATION LINK ends.
+    """
+
     class Meta:
         name = "ActivationLink_VersionStructure"
 

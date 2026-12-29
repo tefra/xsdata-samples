@@ -97,6 +97,33 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CheckConstraintVersionStructure(AssignmentVersionStructure):
+    """
+    Type for a CHECK CONSTRAINT.
+
+    Attributes:
+        place_ref:
+        check_direction: For CHECK CONSTRAINTs associated with PATH
+            LINKs, the direction in which the check applies. Forwards =
+            from/to, backwards = to/from. For Check constraints
+            associated with an external ENTRANCE, forwards is into the
+            SITE, backwards is out of the SITE.
+        check_process: Type of process that may occur at CHECK
+            CONSTRAINT.
+        check_service: Nature of service that may occur at CHECK
+            CONSTRAINT.
+        access_feature_type: Type of physical feature that may slow use
+            of CHECK CONSTRAINT.
+        congestion: Type of crowding that may slow use of CHECK
+            CONSTRAINT.
+        type_of_congestion_ref:
+        class_of_use_ref:
+        type_of_equipment_ref:
+        facility_ref:
+        choice:
+        delays: Delays for CHECK CONSTRAINT .process.
+        throughput: Throughput for CHECK CONSTRAINT.
+    """
+
     class Meta:
         name = "CheckConstraint_VersionStructure"
 

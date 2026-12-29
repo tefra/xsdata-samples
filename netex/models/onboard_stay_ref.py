@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OnboardStayRef(OnboardStayRefStructure):
+    """
+    Reference to a ONBOARD STAY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

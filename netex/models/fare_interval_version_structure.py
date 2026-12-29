@@ -10,6 +10,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareIntervalVersionStructure(PriceableObjectVersionStructure):
+    """
+    Type for FARE INTERVAL.
+
+    Attributes:
+        name_of_class_of_unit: Name of implementation class associated
+            with e.g. gDay, t.
+    """
+
     class Meta:
         name = "FareInterval_VersionStructure"
 

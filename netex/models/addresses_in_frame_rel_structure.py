@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AddressesInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of ADDRESSes.
+    """
+
     class Meta:
         name = "addressesInFrame_RelStructure"
 

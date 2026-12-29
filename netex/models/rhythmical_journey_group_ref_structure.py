@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RhythmicalJourneyGroupRefStructure(JourneyFrequencyGroupRefStructure):
+    """
+    Type for a reference to a RHYTHMICAL JOURNEY GROUP.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            RhythmicalJourneyGroupRefStructure
+    """
+
     name_of_ref_class: NameOfClassRhythmicalJourneyGroupRefStructureType = field(
         default=NameOfClassRhythmicalJourneyGroupRefStructureType.RHYTHMICAL_JOURNEY_GROUP,
         metadata={

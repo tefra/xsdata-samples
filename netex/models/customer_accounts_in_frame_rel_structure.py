@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CustomerAccountsInFrameRelStructure(FrameContainmentStructure):
+    """
+    Type for containment in frame of CUSTOMER ACCOUNTs.
+    """
+
     class Meta:
         name = "customerAccountsInFrame_RelStructure"
 

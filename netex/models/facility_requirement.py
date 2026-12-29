@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FacilityRequirement(FacilityRequirementVersionStructure):
+    """
+    Requirements for carrying passengers.
+
+    Attributes:
+        id: Identifier of FACILITY REQUIREMENT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

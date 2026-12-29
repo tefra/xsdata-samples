@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ModeRestrictionAssessmentsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of MODE RESTRICTION ASSESSMENT.
+    """
+
     class Meta:
         name = "modeRestrictionAssessments_RelStructure"
 

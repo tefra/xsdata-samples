@@ -13,6 +13,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OnwardCallsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for List of ONWARD CALLs.
+
+    Attributes:
+        onward_call: Onward class after the current call.
+    """
+
     class Meta:
         name = "onwardCalls_RelStructure"
 

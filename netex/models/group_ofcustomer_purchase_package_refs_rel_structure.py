@@ -15,6 +15,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class GroupOfcustomerPurchasePackageRefsRelStructure(
     OneToManyRelationshipStructure
 ):
+    """
+    Type for a collection of one or more references to a CUSTOMER PURCHASE
+    PACKAGE.
+    """
+
     class Meta:
         name = "groupOfcustomerPurchasePackageRefs_RelStructure"
 

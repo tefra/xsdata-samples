@@ -12,6 +12,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleTypeAtPointVersionStructure(NetworkRestrictionVersionStructure):
+    """
+    Type for a VEHICLE TYPE AT POINT.
+
+    Attributes:
+        for_vehicle_type_ref: Type of VEHICLE to which NETWORK
+            RESTRICTION applies.
+        capacity: Number of vehicles allowed at a point at a given time.
+    """
+
     class Meta:
         name = "VehicleTypeAtPoint_VersionStructure"
 

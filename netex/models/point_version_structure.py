@@ -16,6 +16,21 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PointVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a POINT.
+
+    Attributes:
+        name: Name of POINT.
+        location: The position of a POINT with a reference to a given
+            LOCATING SYSTEM (e. g. coordinates).
+        point_number: Arbitrary alternative identifier for the POINT.
+        types: Types of POINT. Used for arbitrary documentation -
+            Specific types of POINTs and LINKs such as ROUTE POINT,
+            TIMING POINT, etc are also proper subtypes of POINT.
+        projections: PROJECTIONs of POINT onto another ENTITY or layer.
+        group_memberships: GROUPs OF POINTs to which POINT belongs.
+    """
+
     class Meta:
         name = "Point_VersionStructure"
 

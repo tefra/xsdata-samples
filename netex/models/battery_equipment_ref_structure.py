@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BatteryEquipmentRefStructure(EquipmentRefStructure):
+    """
+    Type for a reference to an BATTERY EQUIPMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            BatteryEquipmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassBatteryEquipmentRefStructureType = field(
         default=NameOfClassBatteryEquipmentRefStructureType.BATTERY_EQUIPMENT,
         metadata={

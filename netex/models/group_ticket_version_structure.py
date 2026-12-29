@@ -16,6 +16,35 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupTicketVersionStructure(UsageParameterVersionStructure):
+    """
+    Type for GROUP TICKET.
+
+    Attributes:
+        type_of_concession_ref:
+        minimum_number_of_persons: Minimal number of persons overall
+            allowed on GROUP TICKET.
+        maximum_number_of_persons: Maximum number of persons overall
+            allowed on GROUP TICKET (card holders and companions).
+        minimum_number_of_card_holders: Minimum number of card holders
+            needed on GROUP TICKET, if any.
+        companion_profiles: Minimum and maximum numbers of users in each
+            category allowed on GROUP TICKET.
+        pricing_basis: Whether pricing is per person or for whole group.
+        maximum_persons_free: Minimum number of free people allowed on
+            ticket.
+        maximum_persons_discounted: Minimum number of discounted persons
+            allowed on GROUP TICKET.
+        discount_only_for_first_person: Whether there is only a discount
+            for the first person in the group.
+        one_for_npersons: Discount is given as one free place for n
+            people. Intermediate numbers are rounded down.
+        group_size_changes: Possibilities for changing the number of
+            people in the group.
+        ticketing: Nature of tickets issued for group
+        joint_check_in: Whether the group must check in together.
+        group_booking_facility:
+    """
+
     class Meta:
         name = "GroupTicket_VersionStructure"
 

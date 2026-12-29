@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ParkingTariffRefStructure(TariffRefStructure):
+    """
+    Type for a reference to a PARKING TARIFF.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ParkingTariffRefStructure
+    """
+
     name_of_ref_class: NameOfClassParkingTariffRefStructureType = field(
         default=NameOfClassParkingTariffRefStructureType.PARKING_TARIFF,
         metadata={

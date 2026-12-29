@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassengerBeaconEquipmentRefStructure(PassengerEquipmentRefStructure):
+    """
+    Type for a reference to an BEACON EQUIPMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            PassengerBeaconEquipmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassPassengerBeaconEquipmentRefStructureType = field(
         default=NameOfClassPassengerBeaconEquipmentRefStructureType.PASSENGER_BEACON_EQUIPMENT,
         metadata={

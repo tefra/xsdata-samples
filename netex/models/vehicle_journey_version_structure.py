@@ -61,6 +61,48 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleJourneyVersionStructure(JourneyVersionStructure):
+    """
+    Type for VEHICLE JOURNEY.
+
+    Attributes:
+        departure_time: Time of departure.
+        departure_day_offset: Day offset if day of departure time of
+            VEHICLE JOURNEY differs from the current OPERATING DAY.
+        frequency: Frequency of Journey.
+        journey_duration: Total length of Journey. Can be computed from
+            individual times. Add to Departure time to obtain JOURNEY
+            arrival time.
+        day_types: DAY TYPEs for Journey.
+        route_ref:
+        journey_pattern_ref:
+        time_demand_type_ref: Reference to a TIME DEMAND TYPE used at
+            start of JOURNEY.
+        timing_algorithm_type_ref:
+        journey_frequency_group_ref:
+        vehicle_type_ref_or_train_ref:
+        vehicle_equipment_profile_ref:
+        rolling_stock_item_ref_or_vehicle_ref:
+        operational_context_ref:
+        block_ref:
+        course_of_journeys_ref:
+        public_code: Public code for JOURNEY.
+        time_demand_types: Other TIME DEMAND TYPEs used in JOURNEY.
+        parts: JOURNEY PARTs of a JOURNEY - for a multi part JOURNEY
+            only.
+        train_component_label_assignments: Labelling of carriages for
+            Train associated with JOURNEY.
+        vehicle_journey_stop_assignments: Normal VEHICLE STOP
+            ASSIGNMENTs for VEHICLE JOURNEY, +v1.1
+        wait_times: WAIT TIMEs for VEHICLE JOURNEY at different TIMING
+            POINTs.
+        run_times: Run times for VEHICLE JOURNEY over different TIMING
+            LINKs.
+        layovers: LAYOVER times for VEHICLE JOURNEY.
+        passing_times: PASSING TIMEs for VEHICLE JOURNEY.
+        passenger_at_stop_times: Times for passenger to be at stop if
+            earlier than departure time. +v2.0
+    """
+
     class Meta:
         name = "VehicleJourney_VersionStructure"
 

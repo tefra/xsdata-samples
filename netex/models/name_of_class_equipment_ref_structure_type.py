@@ -6,6 +6,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassEquipmentRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    Equipment.
+    """
+
     ACCESS_VEHICLE_EQUIPMENT = "AccessVehicleEquipment"
     ACTIVATED_EQUIPMENT = "ActivatedEquipment"
     ACTUAL_VEHICLE_EQUIPMENT = "ActualVehicleEquipment"

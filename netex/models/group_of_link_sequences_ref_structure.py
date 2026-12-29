@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfLinkSequencesRefStructure(GroupOfEntitiesRefStructure):
+    """
+    Type for a reference to a GROUP OF LINK SEQUENCEs.
+
+    Attributes:
+        name_of_ref_class: Name of Class of the referenced entity.
+            Allows reflection. Fixed for each entity type.
+    """
+
     name_of_ref_class: NameOfClassGroupOfEntitiesRefStructureType = field(
         default=NameOfClassGroupOfEntitiesRefStructureType.GROUP_OF_LINK_SEQUENCES,
         metadata={

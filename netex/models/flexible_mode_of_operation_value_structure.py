@@ -16,6 +16,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class FlexibleModeOfOperationValueStructure(
     ConventionalModeOfOperationValueStructure
 ):
+    """
+    Type for a FLEXIBLE MODE OF OPERATION.
+
+    Attributes:
+        flexible_operation_type: Allowed values for FLEXIBLE MODE OF
+            OPERATION.
+    """
+
     class Meta:
         name = "FlexibleModeOfOperation_ValueStructure"
 

@@ -30,6 +30,25 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StandardFareTableVersionStructure(GroupOfEntitiesVersionStructure):
+    """
+    Type for a STANDARD FARE TABLE PRICE GROUP.
+
+    Attributes:
+        start_date: Start date for PRICE GROUP.
+        end_date: End date for PRICE GROUP.
+        rounding_ref:
+        type_of_fare_table_ref:
+        prices_for: Combination of Elements for which this table
+            provides PRICEs.
+        used_in: Elements that use FARE TABLE that are not PRICEABLE
+            OBJECTs.
+        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref:
+        first_class_single: Price for a first class single fare.
+        second_class_single: Price for a second class single fare.
+        first_class_return: Price for a first class return fare.
+        second_class_return: Price for a second class return fare.
+    """
+
     class Meta:
         name = "StandardFareTable_VersionStructure"
 

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TaxiParkingAreaRefStructure(ParkingAreaRefStructure):
+    """
+    Type for a reference to a TAXI PARKING AREA.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TaxiParkingAreaRefStructure
+    """
+
     name_of_ref_class: NameOfClassTaxiParkingAreaRefStructureType = field(
         default=NameOfClassTaxiParkingAreaRefStructureType.TAXI_PARKING_AREA,
         metadata={

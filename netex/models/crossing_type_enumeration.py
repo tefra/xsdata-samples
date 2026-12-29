@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class CrossingTypeEnumeration(StrEnum):
+    """
+    Allowed values for CROSSING EQUIPMENT.
+    """
+
     LEVEL_CROSSING = "levelCrossing"
     BARROW_CROSSING = "barrowCrossing"
     ROAD_CROSSING = "roadCrossing"

@@ -17,6 +17,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PathInstructionVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for a PATH INSTRUCTION.
+
+    Attributes:
+        generic_path_link_ref:
+        path_heading: Heading used in Instruction.
+        distance: Distance to use in instruction
+        transition: Transition used in instruction.
+        instruction: Instruction for using path as text.
+        order: order of instructions -v2.0
+    """
+
     class Meta:
         name = "PathInstruction_VersionedChildStructure"
 

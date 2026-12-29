@@ -85,6 +85,21 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EquipmentPositionStructure(DataManagedObjectStructure):
+    """
+    Type for EQUIPMENT POSITION.
+
+    Attributes:
+        choice:
+        description: Description of location of EQUIPMENT.
+        location: Absolute location of EQUIPMENT.
+        reference_point_ref: Location . If absent, use top left corner
+            of containing space. If present should be an entrance or
+            other specific point within the on the Space containing the
+            EQUIPMENT.
+        xoffset: Horizontal offset from reference point.
+        yoffset: Vertical offset from reference point.
+    """
+
     choice: (
         RetailDeviceRef
         | OnlineServiceRef

@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ControllableElementsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of CONTROLLABLE ELEMENT PRICEs.
+    """
+
     class Meta:
         name = "controllableElements_RelStructure"
 

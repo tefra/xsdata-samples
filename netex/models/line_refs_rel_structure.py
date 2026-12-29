@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LineRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of references to a LINE.
+    """
+
     class Meta:
         name = "lineRefs_RelStructure"
 

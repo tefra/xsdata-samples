@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TopographicPlaceRefStructure(PlaceRefStructure):
+    """
+    Type for a reference to a TOPOGRAPHIC PLACE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TopographicPlaceRefStructure
+    """
+
     name_of_ref_class: NameOfClassTopographicPlaceRefStructureType = field(
         default=NameOfClassTopographicPlaceRefStructureType.TOPOGRAPHIC_PLACE,
         metadata={

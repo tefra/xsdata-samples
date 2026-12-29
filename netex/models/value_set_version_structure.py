@@ -12,6 +12,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ValueSetVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a VALUE SET.
+
+    Abstract supertype used to define open classifications of value types.
+
+    Attributes:
+        name: Name of Value.
+        values: Values in Set.
+        class_of_values: Name of Class of Values in Set.
+    """
+
     class Meta:
         name = "ValueSet_VersionStructure"
 

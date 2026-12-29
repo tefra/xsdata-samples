@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PassengerInformationEquipmentRefStructure(
     InstalledEquipmentRefStructure
 ):
+    """
+    Type for a reference to a PASSENGER INFORMATION EQUIPMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            PassengerInformationEquipmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassPassengerInformationEquipmentRefStructureType = field(
         default=NameOfClassPassengerInformationEquipmentRefStructureType.PASSENGER_INFORMATION_EQUIPMENT,
         metadata={

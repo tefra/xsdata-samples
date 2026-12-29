@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TicketValidatorEquipmentRef(TicketValidatorEquipmentRefStructure):
+    """
+    Identifier of a TICKET VALIDATOR.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

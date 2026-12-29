@@ -17,6 +17,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PlaceInSequenceVersionedChildStructure(
     PointInLinkSequenceVersionedChildStructure
 ):
+    """
+    Type for a PLACE in SEQUENCE.
+
+    Attributes:
+        place_ref: Reference to a Place or Site Component , that is
+            QUAY, ACCESS SPACE or BOARDING POSITION or PATH JUNCTION.
+        branch_level: Branching level of place.
+        onward_links: Onward links from this point.
+    """
+
     class Meta:
         name = "PlaceInSequence_VersionedChildStructure"
 

@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypesOfTravelDocumentInFrameRelStructure(FrameContainmentStructure):
+    """
+    Type for containment in frame of TYPE OF TRAVEL DOCUMENT.
+    """
+
     class Meta:
         name = "typesOfTravelDocumentInFrame_RelStructure"
 

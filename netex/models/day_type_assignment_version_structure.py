@@ -19,6 +19,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DayTypeAssignmentVersionStructure(AssignmentVersionStructure):
+    """
+    Type for a DAY TYPE ASSIGNMENT.
+
+    Attributes:
+        service_calendar_ref: Reference to parent Calendar. If given by
+            context does not need to be given.
+        choice:
+        day_type_ref:
+        timeband_ref:
+        is_available: Whether available on assigned day
+    """
+
     class Meta:
         name = "DayTypeAssignment_VersionStructure"
 

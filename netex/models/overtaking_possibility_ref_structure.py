@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OvertakingPossibilityRefStructure(NetworkRestrictionRefStructure):
+    """
+    Type for Reference to an OVERTAKING POSSIBILITY.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            OvertakingPossibilityRefStructure
+    """
+
     name_of_ref_class: NameOfClassOvertakingPossibilityRefStructureType = field(
         default=NameOfClassOvertakingPossibilityRefStructureType.OVERTAKING_POSSIBILITY,
         metadata={

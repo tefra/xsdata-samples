@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CommunicationServiceVersionStructure(LocalServiceVersionStructure):
+    """
+    Type for Communication Service.
+
+    Attributes:
+        service_list: COMMUNICATION SERVICEs available.
+    """
+
     class Meta:
         name = "CommunicationService_VersionStructure"
 

@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimeUnitPriceVersionedChildStructure(FarePriceVersionedChildStructure):
+    """
+    Type for a TIME UNIT PRICEs.
+    """
+
     class Meta:
         name = "TimeUnitPrice_VersionedChildStructure"
 

@@ -16,6 +16,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DataObjectRequestStructure(AbstractFunctionalServiceRequestStructure):
+    """
+    Type for Service Request Type for one or more NeTEx Data Objects,.
+
+    Attributes:
+        topics: One or more filters applied to a Request, that specify
+            the data to be included in output. Multiple filters are
+            combined with AND.
+        policy: Policies to apply when fetching data specified by
+            Topics.
+        extensions:
+    """
+
     topics: DataObjectRequestStructure.Topics = field(
         metadata={
             "type": "Element",

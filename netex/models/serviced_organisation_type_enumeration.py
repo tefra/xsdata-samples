@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class ServicedOrganisationTypeEnumeration(StrEnum):
+    """
+    Allowed values for SERVICED ORGANISATION type.
+    """
+
     SCHOOL = "school"
     COLLEGE = "college"
     UNIVERSITY = "university"

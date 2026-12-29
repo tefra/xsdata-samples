@@ -10,6 +10,16 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class CapabilityRequestPolicyStructure:
+    """
+    Type for Common Request Policy capabilities.
+
+    Attributes:
+        national_language: National languages supported by service.
+        translations: Whether producer can provide multiple translations
+            of NL text elements +SIRI 2.0
+        gml_coordinate_format_or_wgs_decimal_degrees:
+    """
+
     national_language: Sequence[str] = field(
         default_factory=list,
         metadata={

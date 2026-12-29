@@ -18,6 +18,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassengerStopAssignmentDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for a PASSENGER STOP POINT ASSIGNMENT VIEW.
+
+    Attributes:
+        vehicle_journey_stop_assignment_ref_or_passenger_stop_assignment_ref:
+        stop_place_ref:
+        quay_ref: QUAY to which SCHEDULED STOP POINT is to be assigned.
+        quay_name: Name of QUAY or platform to which the SCHEDULED STOP
+            POINT is assigned.
+        label:
+        order: Order of Assignment. -v2.0
+    """
+
     class Meta:
         name = "PassengerStopAssignment_DerivedViewStructure"
 

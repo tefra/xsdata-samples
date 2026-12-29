@@ -9,6 +9,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleEntranceVersionStructure(SiteEntranceVersionStructure):
+    """
+    Type for a VEHICLE ENTRANCE.
+
+    Attributes:
+        public: Whether private vehicles can use this entrance.
+    """
+
     class Meta:
         name = "VehicleEntrance_VersionStructure"
 

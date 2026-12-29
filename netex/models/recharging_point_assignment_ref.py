@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RechargingPointAssignmentRef(RechargingPointAssignmentRefStructure):
+    """
+    Reference to a RECHARGING POINT ASSIGNMENT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

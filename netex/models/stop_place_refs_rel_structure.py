@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StopPlaceRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a collection of one or more references to a STOP PLACE.
+    """
+
     class Meta:
         name = "stopPlaceRefs_RelStructure"
 

@@ -18,6 +18,23 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareZoneVersionStructure(TariffZoneVersionStructure):
+    """
+    Type for a FARE ZONE.
+
+    Attributes:
+        parent_fare_zone_ref: Parent FARE ZONE that contains this ZONE.
+        zone_topology: Classification of zone topology.
+        scoping_method: Indication of how member stops of a FARE ZONE
+            are specified (ExplicitStops, ImplicitSpatialProjection etc)
+            . Default is ExplicitStops
+        transport_organisation_ref:
+        group_of_operators_ref:
+        fare_sections: FARE SECTIONS in FARE ZONE.
+        contains: Other fare zone that are wholly included in the FARE
+            ZONE.
+        neighbours: Adjacent FARE ZONEs.
+    """
+
     class Meta:
         name = "FareZone_VersionStructure"
 

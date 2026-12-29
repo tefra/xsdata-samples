@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ModeRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of TRANSPORT MODEs.
+    """
+
     class Meta:
         name = "modeRefs_RelStructure"
 

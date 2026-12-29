@@ -12,6 +12,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SeatingEquipmentVersionStructure(WaitingEquipmentVersionStructure):
+    """
+    Type for a SEATING EQUIPMENT.
+
+    Attributes:
+        arm_rest: Whether there is an armrest. +v1.1
+        back_rest: Whether the seat has a backrest to rest your back
+            (default is true). +v2.0
+        seat_height: Height of the seating. +v1.1
+    """
+
     class Meta:
         name = "SeatingEquipment_VersionStructure"
 

@@ -46,6 +46,51 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CellPriceStructure:
+    """
+    Price in a CELL.
+
+    Attributes:
+        name: Name of FARE PRICE.
+        description: Description of FARE PRICE.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        start_date: Start date for selling product or service at the
+            PRICE.
+        end_date: End date for selling product or services at the PRICE.
+        amount: PRICE amount. in specified currency.
+        currency: Currency of Price ISO 4217.
+        price_unit_ref:
+        units: Other units for PRICE (If not in a currency).
+        rule_step_results: Interim amounts for any pricing rules applied
+            to derive price , for example VAT amount charged. +v1.1
+        is_allowed: Whether the PRICE is allowed.
+        pricing_service_ref:
+        fare_price_ref:
+        discounting_rule_ref_or_pricing_rule_ref_or_pricing_rule_dummy:
+        can_be_cumulative: Whether this discount can be used
+            cumulatively with other discounts.
+        rounding_ref:
+        ranking: Ranking to give this discount relative to other
+            applicable discounts.
+        minimum_price: Maximum price at which to cap discounted fare.
+        minimum_price_as_percentage: Minimum price as percentage of
+            whole price.
+        minimum_price_as_multiple: Minimum price as a number of single
+            flat fares.
+        maximum_price: Minimum amount at which to cap discounted fare.
+        maximum_price_as_percentage: Maximum price as percentage of
+            whole price.
+        maximum_price_as_multiple: Maximum price as a number of single
+            flat fares.
+        minimum_limit_price_as_percentage: Minimum Limit as percentage
+            of whole price.
+        minimum_limit_price: Limiting amount below which resulting fare
+            may not be sold.
+        maximum_limit_price_as_percentage: Maximum Limit as percentage
+            of whole price.
+        maximum_limit_price: Limiting amount above which resulting fare
+            may not be sold.
+    """
+
     name: MultilingualString | None = field(
         default=None,
         metadata={

@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class UsageParameterPriceRefsRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of USAGE PARAMETER PRICEs.
+    """
+
     class Meta:
         name = "usageParameterPriceRefs_RelStructure"
 

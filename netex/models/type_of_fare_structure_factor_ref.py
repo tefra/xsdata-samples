@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfFareStructureFactorRef(TypeOfFareStructureFactorRefStructure):
+    """
+    Reference to a TYPE OF FARE STRUCTURE FACTOR.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

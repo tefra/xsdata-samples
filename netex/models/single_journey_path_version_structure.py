@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SingleJourneyPathVersionStructure(LinkSequenceVersionStructure):
+    """
+    Type for SINGLE JOURNEY PATH. +v1.2.2.
+    """
+
     class Meta:
         name = "SingleJourneyPath_VersionStructure"
 

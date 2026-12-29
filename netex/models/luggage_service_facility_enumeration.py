@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class LuggageServiceFacilityEnumeration(StrEnum):
+    """
+    Allowed values for Luggage Service Facility.
+    """
+
     OTHER = "other"
     LEFT_LUGGAGE = "leftLuggage"
     PORTERAGE = "porterage"

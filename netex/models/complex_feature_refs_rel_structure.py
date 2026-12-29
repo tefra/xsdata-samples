@@ -10,6 +10,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ComplexFeatureRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of references to COMPLEX FEATUREs.
+    """
+
     class Meta:
         name = "complexFeatureRefs_RelStructure"
 

@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LineView(LineDerivedViewStructure):
+    """
+    Simplified view of a LINE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

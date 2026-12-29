@@ -10,6 +10,13 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class LineShapeStructure1:
+    """
+    Defines a line shape +SIRI v2.0.
+
+    Attributes:
+        point: A geospatial point. +SIRI v2.0 .
+    """
+
     class Meta:
         name = "LineShapeStructure"
 

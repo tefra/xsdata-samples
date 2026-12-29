@@ -13,6 +13,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyPartPositionVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for JOURNEY PART POSITION.
+
+    Attributes:
+        parent_journey_part_ref: Reference to parent of which this is
+            part. If given by context does not need to be stated.
+        scheduled_stop_point_ref:
+        position_in_train: Position of JOURNEY PART in TRAIN - from
+            specified SCHEDULED STOP POINT until otherwise stated.
+        order: Order of JOURNEY PART POSITION within JOURNEY PART. -v2.0
+    """
+
     class Meta:
         name = "JourneyPartPosition_VersionedChildStructure"
 

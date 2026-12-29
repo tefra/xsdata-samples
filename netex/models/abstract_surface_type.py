@@ -9,4 +9,9 @@ __NAMESPACE__ = "http://www.opengis.net/gml/3.2"
 
 @dataclass(kw_only=True)
 class AbstractSurfaceType(AbstractGeometricPrimitiveType):
-    pass
+    """
+    gml:AbstractSurfaceType is an abstraction of a surface to support the
+    different levels of complexity.
+
+    A surface is always a continuous region of a plane.
+    """

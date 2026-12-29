@@ -11,4 +11,6 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 class AbstractFunctionalServiceRequestStructure(
     AbstractServiceRequestStructure
 ):
-    pass
+    """
+    Abstract Service Request for SIRI Service request.
+    """

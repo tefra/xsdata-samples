@@ -18,6 +18,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SiteStructureVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a SITE STRUCTURE.
+
+    Attributes:
+        name: Name of GROUP OF ENTITies.
+        description: Further Description of a GROUP OF ENTITies.
+        parking_ref_or_site_ref_or_stop_place_ref:
+        levels_in_structure: LEVELs found within a SITE.
+    """
+
     class Meta:
         name = "SiteStructure_VersionStructure"
 

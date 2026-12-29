@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfUsageParametersRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of TYPE OF USAGE PARAMETERs.
+    """
+
     class Meta:
         name = "typeOfUsageParameters_RelStructure"
 

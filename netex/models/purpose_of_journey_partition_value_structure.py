@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PurposeOfJourneyPartitionValueStructure(TypeOfValueVersionStructure):
+    """
+    Type for a PURPOSE OF JOURNEY PARTITION.
+    """
+
     class Meta:
         name = "PurposeOfJourneyPartition_ValueStructure"

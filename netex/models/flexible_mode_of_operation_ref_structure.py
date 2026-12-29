@@ -13,4 +13,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class FlexibleModeOfOperationRefStructure(
     ConventionalModeOfOperationRefStructure
 ):
-    pass
+    """
+    Type for a reference to a FLEXIBLE MODE OF OPERATION.
+    """

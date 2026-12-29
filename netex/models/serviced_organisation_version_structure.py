@@ -15,6 +15,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServicedOrganisationVersionStructure(OtherOrganisationVersionStructure):
+    """
+    Type for an OTHER ORGANISATION.
+
+    Attributes:
+        service_calendar_ref:
+        serviced_organisation_type: Type of serviced ORGANISATION.
+    """
+
     class Meta:
         name = "ServicedOrganisation_VersionStructure"
 

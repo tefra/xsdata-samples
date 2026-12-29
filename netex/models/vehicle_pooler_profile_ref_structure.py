@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehiclePoolerProfileRefStructure(UserProfileRefStructure):
+    """
+    Type for Reference to a VEHICLE POOLER PROFILE usage parameter.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            VehiclePoolerProfileRefStructure
+    """
+
     name_of_ref_class: NameOfClassVehiclePoolerProfileRefStructureType = field(
         default=NameOfClassVehiclePoolerProfileRefStructureType.VEHICLE_POOLER_PROFILE,
         metadata={

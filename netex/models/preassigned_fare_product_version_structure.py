@@ -12,6 +12,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PreassignedFareProductVersionStructure(FareProductVersionStructure):
+    """
+    Type for PREASSIGNED FARE PRODUCT.
+
+    Attributes:
+        product_type: Classification of PREASSIGNED FARE PRODUCT. +v1.1
+    """
+
     class Meta:
         name = "PreassignedFareProduct_VersionStructure"
 

@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SensorsInSpotRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of SENSORs in SPOT.
+    """
+
     class Meta:
         name = "sensorsInSpot_RelStructure"
 

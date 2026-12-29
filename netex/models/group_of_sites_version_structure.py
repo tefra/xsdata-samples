@@ -17,6 +17,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfSitesVersionStructure(GroupOfEntitiesVersionStructure):
+    """
+    Type for GROUP OF SITES.
+
+    Attributes:
+        centroid: Centre Coordinates of ZONE.
+        polygon:
+        projections: Projections of SITE onto another layer.
+        alternative_names: Alternative names.
+        public_code: Public code for GROUP OF SITES.
+        members: SITEs in a GROUP OF SITEs
+    """
+
     class Meta:
         name = "GroupOfSites_VersionStructure"
 

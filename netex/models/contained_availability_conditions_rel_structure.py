@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ContainedAvailabilityConditionsRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    A collection of one or more AVAILABILITY CONDITIONs.
+    """
+
     class Meta:
         name = "containedAvailabilityConditions_RelStructure"
 

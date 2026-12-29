@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ControllableElementPriceRef(ControllableElementPriceRefStructure):
+    """
+    Reference to a CONTROLLABLE ELEMENT PRICE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

@@ -15,6 +15,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LineNetworkVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a LINE NETWORK restricts id.
+
+    Attributes:
+        name: Name of LINE NETWORK.
+        description: Description of LINE NETWORK.
+        group_of_lines_ref:
+        line_ref:
+        sections: LINE SECTIONS within the LINE NETWORK.
+    """
+
     class Meta:
         name = "LineNetwork_VersionStructure"
 

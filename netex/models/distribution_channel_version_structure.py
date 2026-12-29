@@ -38,6 +38,25 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DistributionChannelVersionStructure(TypeOfValueVersionStructure):
+    """
+    Type for DISTRIBUTION CHANNEL.
+
+    Attributes:
+        alternative_names: SALES TRANSACTIONs in DISTRIBUTION CHANNEL.
+        distribution_channel_type: Classification of DISTRIBUTION
+            CHANNEL.
+        is_obligatory: Whether use of the channel is obligatory.
+        requires_email_address: Whether use of the channel requires the
+            purchaser to have an e-mail address.
+        contact_details: Contact details for distribution channel
+        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref:
+        payment_methods: Payment methods allowed.
+        types_of_payment_method: Additional methods for payment + v1.1
+        distribution_rights: Default distribution rights allowed by
+            DISTRIBUTION CHANNEL.
+        distribution_points_or_distribution_group_ref:
+    """
+
     class Meta:
         name = "DistributionChannel_VersionStructure"
 
@@ -208,6 +227,12 @@ class DistributionChannelVersionStructure(TypeOfValueVersionStructure):
 
     @dataclass(kw_only=True)
     class DistributionGroupRef(GeneralGroupOfEntitiesRefStructure):
+        """
+        Attributes:
+            name_of_ref_class: Name of Class of the referenced entity.
+                Allows reflection. Fixed for each entity type.
+        """
+
         name_of_ref_class: (
             NameOfClassGeneralGroupOfEntitiesRefStructureType | None
         ) = field(

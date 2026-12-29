@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class AccessibilityToolEnumeration(StrEnum):
+    """
+    Allowed values for Accessibility Tools.
+    """
+
     WHEELCHAIR = "wheelchair"
     WALKINGSTICK = "walkingstick"
     AUDIO_NAVIGATOR = "audioNavigator"

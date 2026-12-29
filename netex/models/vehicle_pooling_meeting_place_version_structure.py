@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehiclePoolingMeetingPlaceVersionStructure(
     VehicleMeetingPlaceVersionStructure
 ):
+    """
+    Type for VEHICLE POOLING MEETING PLACE.
+    """
+
     class Meta:
         name = "VehiclePoolingMeetingPlace_VersionStructure"

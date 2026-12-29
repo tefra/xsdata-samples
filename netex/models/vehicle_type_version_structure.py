@@ -25,6 +25,42 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleTypeVersionStructure(TransportTypeVersionStructure):
+    """
+    Type for a VEHICLE TYPE.
+
+    Attributes:
+        capacities: Break down of Capacities by FARE CLASS.
+        low_floor: Whether Vehicle is low floor to facilitate access by
+            the mobility impaired.
+        has_lift_or_ramp: Whether vehicle has lift or ramp to facilitate
+            wheelchair access.
+        has_hoist: Whether vehicle has hoist for wheelchair access.
+        hoist_operating_radius: Distance from VEHICLE needed to operate
+            hoist.
+        boarding_height: Maximum step height to board. +v1.1
+        gap_to_platform: Expected maximal gap between VEHICLE and
+            platform. +v1.1
+        length: The length of a VEHICLE of the type.
+        width: The width of a VEHICLE of the type. +v1.1
+        height: The height of a VEHICLE of the type. +v1.1
+        weight: The weight of a VEHICLE of the type. +v1.1
+        first_axle_height: The height of the first axle of a VEHICLE of
+            the type.
+        monitored: Whether real-time data is normally available for the
+            VEHICLE TYPE (this can be the vehicle position, but also the
+            speed, charging level, passenger counting, etc.).
+        included_in: Included in definition of VEHICLE.
+        classified_as_ref: Classification of type as being of a
+            particular VEHICLE MODEL.
+        facilities: Facilities of VEHICLE TYPE.
+        can_carry: Capacity that VEHICLE TYPE should meet - indicates
+            minimum number of seats of each type.
+        can_manoeuvre: Manoeuvring capabilities that VEHICLE TYPE should
+            meet.
+        satisfies_facility_requirements: FACILITIES requirements that
+            VEHICLE TYPE should meet.
+    """
+
     class Meta:
         name = "VehicleType_VersionStructure"
 

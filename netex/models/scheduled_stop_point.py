@@ -11,6 +11,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ScheduledStopPoint(ScheduledStopPointVersionStructure):
+    """
+    A POINT where passengers can board or alight from vehicles.
+
+    It is open, which hierarchical level such a point has. It can represent
+    a single door (BoardingPosition) or a whole ZONE. The association to
+    the physical model is done with STOP ASSIGNMENTs.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

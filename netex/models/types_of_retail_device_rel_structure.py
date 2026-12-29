@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypesOfRetailDeviceRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of TYPE OF RETAIL DEVICEs.
+    """
+
     class Meta:
         name = "typesOfRetailDevice_RelStructure"
 

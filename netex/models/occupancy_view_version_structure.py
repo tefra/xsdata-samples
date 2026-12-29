@@ -28,6 +28,55 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OccupancyViewVersionStructure(DataManagedObjectStructure):
+    """
+    Type for an Occupancy.
+
+    Attributes:
+        day_type_refs: DAY TYPEs for BLOCK.
+        day_types: Reusable DAY TYPE in SERVICE CALENDAR FRAME.
+        label: Label for TRAIN COMPONENT.
+        description: Description of TRAIN COMPONENT.
+        train_ref:
+        choice:
+        operational_orientation: Orientation of the TRAIN ELEMENT within
+            the TRAIN. +v1.1.
+        forward_coupling: The nature of the coupling between the TRAIN
+            COMPONENT and the TRAIN COMPONENT ahead of it within the
+            TRAIN. +v2.0
+        fare_class: Fare class in VEHICLE for which occupancy or
+            capacities are specified.
+        passenger_category: Adult, child, wheelchair etc.
+        occupancy_level: An approximate figure of how occupied or full a
+            VEHICLE and its parts are, e.g. 'manySeatsAvailable' or
+            'standingRoomOnly'. More accurate data can be provided by
+            the individual occupancies or capacities below.
+        occupancy_percentage: Utilised percentage of maximum payload
+            after departing the STOP POINT. 100 means that no further
+            passengers can be added.
+        alighting_count: Total number of alighting passengers for this
+            vehicle journey at this STOP POINT.
+        boarding_count: Total number of boarding passengers for this
+            vehicle journey at this STOP POINT.
+        onboard_count: Total number of passengers on-board after
+            departing the STOP POINT.
+        special_places_occupied: Total number of special places, e.g.
+            seats for the disabled or lounge seats, that are occupied
+            after departing the STOP POINT.
+        pushchairs_onboard_count: Total number of pushchairs on-board
+            after departing the STOP POINT.
+        wheelchairs_onboard_count: Total number of wheelchairs on-board
+            after departing the STOP POINT.
+        prams_onboard_count: Total number of prams on-board after
+            departing the STOP POINT.
+        bicycle_onboard_count: Total number of bicycles on-board, i.e.,
+            number of bicycle racks that are occupied after departing
+            the STOP POINT.
+        total_number_of_reserved_seats: Total number of booked seats
+            from individual and group reservations.
+        group_reservation: Reservations of travel groups, i.e., name of
+            group and number of seats booked.
+    """
+
     class Meta:
         name = "OccupancyView_VersionStructure"
 

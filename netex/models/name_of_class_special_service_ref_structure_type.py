@@ -6,5 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassSpecialServiceRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    SpecialService.
+    """
+
     DATED_SPECIAL_SERVICE = "DatedSpecialService"
     SPECIAL_SERVICE = "SpecialService"

@@ -10,6 +10,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ContactStructure(ContactDetailsStructure):
+    """
+    Contact details with reference to CONTACT.
+    """
+
     contact_ref: ContactRef | None = field(
         default=None,
         metadata={

@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TimeDemandTypeAssignmentsInFrameRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    Type for containment in frame of TIME DEMAND TYPE ASSIGNMENTs.
+    """
+
     class Meta:
         name = "timeDemandTypeAssignmentsInFrame_RelStructure"
 

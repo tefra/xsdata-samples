@@ -18,6 +18,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ModeRestrictionAssessmentVersionStructure(
     DataManagedObjectViewStructure
 ):
+    """
+    Type for MODE RESTRICTION ASSESSMENT.
+
+    Attributes:
+        exclude: Whether modes is to be excluded. Default is true.
+        transport_modes: Transport MODES to which restriction applies
+        mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref:
+        minimum_number_of_passengers: Minimum number of passengers to be
+            able to use.
+    """
+
     class Meta:
         name = "ModeRestrictionAssessment_VersionStructure"
 

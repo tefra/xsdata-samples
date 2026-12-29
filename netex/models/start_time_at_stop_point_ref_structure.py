@@ -10,6 +10,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StartTimeAtStopPointRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for Reference to a START TIME AT STOP POINT.
+
+    Attributes:
+        name_of_ref_class: Name of Class of the referenced entity.
+            Allows reflection. Fixed for each entity type.
+    """
+
     name_of_ref_class: NameOfClass = field(
         default=NameOfClass.START_TIME_AT_STOP_POINT,
         metadata={

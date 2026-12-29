@@ -14,6 +14,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleManoeuvringRequirementVersionStructure(
     VehicleRequirementVersionStructure
 ):
+    """
+    Type for a VEHICLE Manoeuvring REQUIREMENT.
+
+    Attributes:
+        reversible: Whether vehicle must be reversible.
+        minimum_turning_circle: Minimum distance needed to turn vehicle.
+        minimum_overtaking_width: Minimum distance needed to overtake.
+        minimum_length: Minimum distance needed to accommodate vehicle.
+    """
+
     class Meta:
         name = "VehicleManoeuvringRequirement_VersionStructure"
 

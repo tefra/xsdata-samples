@@ -35,6 +35,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LinkRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of references to a LINK.
+    """
+
     class Meta:
         name = "linkRefs_RelStructure"
 

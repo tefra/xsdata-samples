@@ -26,6 +26,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PoolOfVehiclesVersionStructure(GroupOfEntitiesVersionStructure):
+    """
+    Type for POOL OF VEHICLEs restricts id.
+
+    Attributes:
+        mobility_service_ref_or_common_vehicle_service_ref_or_vehicle_pooling_service_ref:
+        mobility_service_constraint_zone_ref:
+        parking_ref:
+        parking_components: Vehicle restrictions in Zone
+        must_return_to_same_bay: Whether a VEHICLE must be returned to
+            same bay as it was was taken from.
+        vehicles: VEHICLEs in POOL OF VEHICLEs.
+    """
+
     class Meta:
         name = "PoolOfVehicles_VersionStructure"
 

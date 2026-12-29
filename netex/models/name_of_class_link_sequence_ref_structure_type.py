@@ -6,6 +6,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassLinkSequenceRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    LinkSequence.
+    """
+
     COMMON_SECTION = "CommonSection"
     DATED_SERVICE_JOURNEY = "DatedServiceJourney"
     DATED_SPECIAL_SERVICE = "DatedSpecialService"

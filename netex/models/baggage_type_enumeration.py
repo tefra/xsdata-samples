@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class BaggageTypeEnumeration(StrEnum):
+    """
+    Allowed values for BAGGAGE TYPE.
+    """
+
     HANDBAG = "handbag"
     HAND_LUGGAGE = "handLuggage"
     SMALL_SUITCASE = "smallSuitcase"

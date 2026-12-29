@@ -13,6 +13,33 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class ContextualisedRequestStructure:
+    """
+    Type for General SIRI Request.
+
+    Attributes:
+        service_request_context: General request properties - typically
+            configured rather than repeated on request.
+        request_timestamp:
+        account_id: Account Identifier. May be used to attribute
+            requests to a particular application provider and
+            authentication key. The account may be common to all users
+            of an application, or to an individual user. Note that to
+            identify an individual user the RequestorRef can be used
+            with an anonymised token. . +SIRI v2.0
+        account_key: Authentication key for request. May be used to
+            authenticate requests from a particular account. +SIRI v2.0
+        address: Address to which response is to be sent. This may also
+            be determined from RequestorRef and preconfigured data.
+        requestor_ref:
+        message_identifier: Arbitrary unique identifier that can be used
+            to reference this message in subsequent interactions.
+        delegator_address: Address of original Consumer, i.e. requesting
+            system to which delegating response is to be returned. +SIRI
+            2.0
+        delegator_ref: Identifier of delegating system that originated
+            message. +SIRI 2.0
+    """
+
     service_request_context: ServiceRequestContextStructure | None = field(
         default=None,
         metadata={

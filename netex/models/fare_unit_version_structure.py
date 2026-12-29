@@ -10,6 +10,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareUnitVersionStructure(PriceableObjectVersionStructure):
+    """
+    Type for FARE UNIT.
+
+    Attributes:
+        name_of_class_of_unit: Name of class associated with UNIT.
+    """
+
     class Meta:
         name = "FareUnit_VersionStructure"
 

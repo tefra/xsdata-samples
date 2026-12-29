@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassengerVehicleSpotRefStructure(LocatableSpotRefStructure):
+    """
+    Type for a reference to a PASSENGER VEHICLE SPOT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            PassengerVehicleSpotRefStructure
+    """
+
     name_of_ref_class: NameOfClassPassengerVehicleSpotRefStructureType = field(
         default=NameOfClassPassengerVehicleSpotRefStructureType.PASSENGER_VEHICLE_SPOT,
         metadata={

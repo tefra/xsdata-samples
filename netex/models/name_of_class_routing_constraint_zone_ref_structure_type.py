@@ -6,5 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassRoutingConstraintZoneRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    RoutingConstraintZone.
+    """
+
     ROUTING_CONSTRAINT_ZONE = "RoutingConstraintZone"
     ZONE = "Zone"

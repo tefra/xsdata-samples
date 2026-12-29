@@ -11,6 +11,12 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ZoneInSeries(ZoneInSeriesVersionedChildStructure):
+    """
+    Use of a ZONE in sequence within a SERIES CONSTRAINT, for example to
+    indicate that a series must route through a given sequence of TARIFF
+    ZONEs, +v2.0.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

@@ -12,6 +12,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimetabledPassingTimeViewStructure(PassingTimeViewStructure):
+    """
+    Type for Simplified TIMETABLED PASSING TIME.
+
+    Attributes:
+        arrival_time: Timetabled Arrival time.
+        arrival_day_offset: Arrival Day Offset from Start of Journey.
+        departure_time: Timetabled departure time.
+        departure_day_offset: Number of days after the starting
+            departure time of the journey if not same calendar day.
+            Default is 0 for same day.
+        waiting_time: Timetabled waiting interval.
+        headway: Frequency of service.
+    """
+
     class Meta:
         name = "TimetabledPassingTime_ViewStructure"
 

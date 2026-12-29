@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceCalendarFrameRefStructure(VersionFrameRefStructure):
+    """
+    Type for a reference to a SERVICE CALENDAR FRAME.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ServiceCalendarFrameRefStructure
+    """
+
     name_of_ref_class: NameOfClassServiceCalendarFrameRefStructureType = field(
         default=NameOfClassServiceCalendarFrameRefStructureType.SERVICE_CALENDAR_FRAME,
         metadata={

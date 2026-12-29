@@ -17,6 +17,21 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareDebitVersionStructure(LogEntryVersionStructure):
+    """
+    Type for FARE DEBIT.
+
+    Attributes:
+        amount: PRICE amount. in specified currency.
+        currency: Currency of Price ISO 4217.
+        price_unit_ref:
+        units: Other units for PRICE (If not in a currency).
+        rule_step_results: Interim amounts for any pricing rules applied
+            to derive price , for example VAT amount charged. +v1.1
+        payment_method: Method of payment used.
+        type_of_payment_method_ref:
+        card_number: Card number used,
+    """
+
     class Meta:
         name = "FareDebit_VersionStructure"
 

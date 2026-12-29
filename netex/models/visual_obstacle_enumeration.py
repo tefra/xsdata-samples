@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class VisualObstacleEnumeration(StrEnum):
+    """
+    Allowed values for the visual obstacles on crossings.
+    """
+
     NONE = "none"
     CAR_PARKING = "carParking"
     VEGETATION = "vegetation"

@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ParkingChargeBandsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of PARKING TARIFF CHARGE BANDs.
+    """
+
     class Meta:
         name = "parkingChargeBands_RelStructure"
 

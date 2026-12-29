@@ -12,11 +12,6 @@ class DataRefType:
     """
     A reference to the specific field or component within the GBO that
     generated the failure.
-
-    :ivar path_name_text: The pseudo-XPath reference to the specific
-        field or component within the GBO.
-    :ivar path_value_text: The value of the field referenced by the Path
-        Name.
     """
 
     path_name_text: str = field(
@@ -24,6 +19,10 @@ class DataRefType:
             "name": "PathNameText",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/faults/v1",
+            "doc": (
+                "The pseudo-XPath reference to the specific field or component"
+                " within the GBO."
+            ),
         }
     )
     path_value_text: str | None = field(
@@ -32,5 +31,6 @@ class DataRefType:
             "name": "PathValueText",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/faults/v1",
+            "doc": "The value of the field referenced by the Path Name.",
         },
     )

@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfRetailDeviceRef(TypeOfRetailDeviceRefStructure):
+    """
+    Reference to a TYPE OF RETAIL DEVICE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

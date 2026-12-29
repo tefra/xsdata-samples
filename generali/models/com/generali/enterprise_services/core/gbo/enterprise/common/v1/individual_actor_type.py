@@ -31,25 +31,13 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class IndividualActorType(BaseComponentType):
-    """
-    :ivar name: The name of the individual.
-    :ivar birth_date: Date on which the Individual was born.
-    :ivar death_date: Date on which the Individual died.
-    :ivar death_indicator: Flag indicating whether the Individual has
-        died
-    :ivar nationality_code: Nationality of the Individual
-    :ivar language_code: Language of the Individual
-    :ivar gender_code: Gender of the Individual
-    :ivar marital_status_code: Martial status of the Individual
-    :ivar employee_code:
-    """
-
     name: IndividualActorNameType | None = field(
         default=None,
         metadata={
             "name": "Name",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "The name of the individual.",
         },
     )
     birth_date: DateType | None = field(
@@ -58,6 +46,7 @@ class IndividualActorType(BaseComponentType):
             "name": "BirthDate",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "Date on which the Individual was born.",
         },
     )
     death_date: DateType | None = field(
@@ -66,6 +55,7 @@ class IndividualActorType(BaseComponentType):
             "name": "DeathDate",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "Date on which the Individual died.",
         },
     )
     death_indicator: IndicatorType | None = field(
@@ -74,6 +64,7 @@ class IndividualActorType(BaseComponentType):
             "name": "DeathIndicator",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "Flag indicating whether the Individual has died",
         },
     )
     nationality_code: CodeType | None = field(
@@ -82,6 +73,7 @@ class IndividualActorType(BaseComponentType):
             "name": "NationalityCode",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "Nationality of the Individual",
         },
     )
     language_code: str | None = field(
@@ -90,6 +82,7 @@ class IndividualActorType(BaseComponentType):
             "name": "LanguageCode",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "Language of the Individual",
         },
     )
     gender_code: GenderCodeType | None = field(
@@ -98,6 +91,7 @@ class IndividualActorType(BaseComponentType):
             "name": "GenderCode",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "Gender of the Individual",
         },
     )
     marital_status_code: MaritalStatusCodeType | None = field(
@@ -106,6 +100,7 @@ class IndividualActorType(BaseComponentType):
             "name": "MaritalStatusCode",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "Martial status of the Individual",
         },
     )
     employee_code: CodeType | None = field(

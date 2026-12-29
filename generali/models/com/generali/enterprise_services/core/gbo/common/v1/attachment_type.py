@@ -23,14 +23,6 @@ class AttachmentType(BaseIdentifiedComponentType):
     """
     A type that specifies an attachment to a business object either as an
     embedded object or as a reference to an external document.
-
-    :ivar size_measure: The size in Bytes of the of the document or
-        attachment. If this component contains the embedded data then
-        the size is the size of the embedded data, if it is a reference
-        without the data then it is the size of the referenced document.
-    :ivar binary_object: Stores embedded base64 encoded data. Used to
-        carry documents, images, etc. within the parent business object.
-    :ivar reference_uri: A URI reference to an external document.
     """
 
     size_measure: AttachmentTypeSizeMeasure | None = field(
@@ -39,6 +31,12 @@ class AttachmentType(BaseIdentifiedComponentType):
             "name": "SizeMeasure",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "The size in Bytes of the of the document or attachment. If "
+                "this component contains the embedded data then the size is "
+                "the size of the embedded data, if it is a reference without "
+                "the data then it is the size of the referenced document."
+            ),
         },
     )
     binary_object: BinaryObjectType | None = field(
@@ -47,6 +45,10 @@ class AttachmentType(BaseIdentifiedComponentType):
             "name": "BinaryObject",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "Stores embedded base64 encoded data. Used to carry documents,"
+                " images, etc. within the parent business object."
+            ),
         },
     )
     reference_uri: Uritype | None = field(
@@ -55,5 +57,6 @@ class AttachmentType(BaseIdentifiedComponentType):
             "name": "ReferenceURI",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": "A URI reference to an external document.",
         },
     )

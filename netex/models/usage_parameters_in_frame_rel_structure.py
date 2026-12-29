@@ -47,6 +47,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class UsageParametersInFrameRelStructure(FrameContainmentStructure):
+    """
+    Type for containment in frame of USAGE PARAMETER.
+    """
+
     class Meta:
         name = "usageParametersInFrame_RelStructure"
 

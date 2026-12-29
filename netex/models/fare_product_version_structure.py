@@ -47,6 +47,26 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareProductVersionStructure(ServiceAccessRightVersionStructure):
+    """
+    Type for FARE PRODUCT.
+
+    Attributes:
+        charging_moment_ref:
+        charging_moment_type: Enumeration of standardised Charging
+            moment values _v1.1
+        type_of_fare_product_ref_or_types_of_fare_product:
+        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref:
+        condition_summary:
+        preassigned_fare_product_ref_or_fare_product_ref_or_sale_discount_right_ref:
+        validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context:
+        validable_elements: VALIDABLE ELEMENTs making up FARE SERVICE
+            ACCESS RIGHT.
+        access_rights_in_product: Access rights given by product.
+        tariffs: TARIFFs used by FARE PRODUCT. These may be derived from
+            lower level references.
+        prices: PRICEs making up FARE PRODUCT.
+    """
+
     class Meta:
         name = "FareProduct_VersionStructure"
 

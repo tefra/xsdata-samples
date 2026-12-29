@@ -17,8 +17,6 @@ class NotifyOrganisationGbmrequestType(BaseGbmheaderType):
     """
     The definition of the request message that supports notifying on an
     Organisation.
-
-    :ivar organisation_gbo: The business object to notify on
     """
 
     class Meta:
@@ -29,5 +27,6 @@ class NotifyOrganisationGbmrequestType(BaseGbmheaderType):
             "name": "OrganisationGBO",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbm/enterprise/organisation/v2",
+            "doc": "The business object to notify on",
         }
     )

@@ -12,6 +12,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SensorEquipmentVersionStructure(InstalledEquipmentVersionStructure):
+    """
+    Type for a SENSOR EQUIPMENT.
+
+    Attributes:
+        communication_method: How sensor communicates with onboard hub.
+    """
+
     class Meta:
         name = "SensorEquipment_VersionStructure"
 

@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class ParkingFacilityEnumeration(StrEnum):
+    """
+    Allowed values for Parking Facility.
+    """
+
     UNKNOWN = "unknown"
     CAR_PARK = "carPark"
     PARK_AND_RIDE_PARK = "parkAndRidePark"

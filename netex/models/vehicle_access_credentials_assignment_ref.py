@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleAccessCredentialsAssignmentRef(
     VehicleAccessCredentialsAssignmentRefStructure
 ):
+    """
+    Reference to a VEHICLE ACCESS CREDENTIALS ASSIGNMENT. +v1.2.2.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

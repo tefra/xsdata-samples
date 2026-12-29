@@ -12,19 +12,6 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/enterprise/org
 
 @dataclass(kw_only=True)
 class TreeBelowType:
-    """
-    :ivar assigned_turnover_tree_below: Turnover value assigned by D&B
-        to this legal entity and all entities below in the in the
-        corporate tree. Only available for legal entities that are part
-        of a corporate family, blank for all standalone or unlinked
-        entities
-    :ivar assigned_number_of_employees_tree_below: Number of employees
-        assigned by D&B to this legal entity and all entities below in
-        the corporate tree.
-    :ivar tree_below_sites:
-    :ivar tree_below_sites_excluding_branch:
-    """
-
     assigned_turnover_tree_below: AmountType | None = field(
         default=None,
         metadata={
@@ -32,6 +19,12 @@ class TreeBelowType:
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
             "nillable": True,
+            "doc": (
+                "Turnover value assigned by D&B to this legal entity and all "
+                "entities below in the in the corporate tree. Only available "
+                "for legal entities that are part of a corporate family, blank"
+                " for all standalone or unlinked entities"
+            ),
         },
     )
     assigned_number_of_employees_tree_below: Decimal | None = field(
@@ -40,6 +33,10 @@ class TreeBelowType:
             "name": "AssignedNumberOfEmployeesTreeBelow",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
+            "doc": (
+                "Number of employees assigned by D&B to this legal entity and "
+                "all entities below in the corporate tree."
+            ),
         },
     )
     tree_below_sites: Decimal | None = field(

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckLevelRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a DECK LEVEL.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            DeckLevelRefStructure
+    """
+
     name_of_ref_class: NameOfClassDeckLevelRefStructureType = field(
         default=NameOfClassDeckLevelRefStructureType.DECK_LEVEL,
         metadata={

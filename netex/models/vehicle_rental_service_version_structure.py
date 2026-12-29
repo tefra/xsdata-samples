@@ -17,6 +17,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleRentalServiceVersionStructure(
     CommonVehicleServiceVersionStructure
 ):
+    """
+    Type for VEHICLE RENTAL SERVICE.
+
+    Attributes:
+        vehicle_rental_ref:
+        maximum_rental_period: Maximum time period for rental;
+        minimum_rental_period: Minimum time period for rental;
+        rental_policy_url: Rental policy URL.
+        fleets: fleets used by service
+    """
+
     class Meta:
         name = "VehicleRentalService_VersionStructure"
 

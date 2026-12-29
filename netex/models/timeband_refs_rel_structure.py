@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimebandRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of TIMEBAND.
+    """
+
     class Meta:
         name = "timebandRefs_RelStructure"
 

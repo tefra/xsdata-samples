@@ -10,6 +10,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PointInSingleJourneyPathRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of POINT IN SINGLE JOURNEY PATHs.
+    """
+
     class Meta:
         name = "PointInSingleJourneyPathRefs_RelStructure"
 

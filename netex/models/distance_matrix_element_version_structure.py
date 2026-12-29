@@ -29,6 +29,29 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DistanceMatrixElementVersionStructure(PriceableObjectVersionStructure):
+    """
+    Type for DISTANCE MATRIX ELEMENT.
+
+    Attributes:
+        distance: DISTANCE MATRIX ELEMENT to use when advertising Train
+            -If different from Id.
+        relative_ranking: Relative preference assigned to this element
+            if there are multiple entries between two points.
+        is_direct: Whether considered as direct fare.
+        inverse_allowed: Whether an inverse element in the opposite
+            direction can be assumed with the same prices. (Optimisation
+            to reduce data exchanged)
+        choice:
+        choice_1:
+        series_constraints: SERIES CONSTRAINTs constraining DISTANCE
+            MATRIX ELEMENT.
+        structure_factors: Use of FARE STRUCTURE ELEMENTs in a
+            particular sequence.
+        tariffs: TARIFFs applying to element.
+        fare_table_ref:
+        prices: prices associated with DISTANCE MATRIX ELEMENT.
+    """
+
     class Meta:
         name = "DistanceMatrixElement_VersionStructure"
 

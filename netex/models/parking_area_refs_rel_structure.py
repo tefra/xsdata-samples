@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ParkingAreaRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a collection of one or more references to a PARKING AREA.
+    """
+
     class Meta:
         name = "parkingAreaRefs_RelStructure"
 

@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccessibilityAssessmentRef(AccessibilityAssessmentRefStructure):
+    """
+    Reference to an ACCESSIBILITY ASSESSMENT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

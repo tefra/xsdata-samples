@@ -28,6 +28,25 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ValidableElementVersionStructure(PriceableObjectVersionStructure):
+    """
+    Type for VALIDABLE ELEMENT.
+
+    Attributes:
+        fare_structure_elements: FARE STRUCTURE ELEMENTs associated with
+            VALIDABLE ELEMENT.
+        fare_elements_in_sequence: FARE STRUCTURE ELEMENTs associated
+            with VALIDABLE ELEMENT.
+        discount_rights: USAGE DISCOUNT RIGHTs associated with VALIDABLE
+            ELEMENT.
+        amount_of_price_units: AMOUNT OF PRICE units associated with
+            VALIDABLE ELEMENT.
+        third_party_products: THIRD PARTY PRODUCTS associated with
+            VALIDABLE ELEMENT.
+        validity_parameter_assignments: VALIDITY PARAMETER ASSIGNMENTs
+            associated with VALIDABLE. ELEMENT.
+        prices: PRICEs for VALIDABLE ELEMENT.
+    """
+
     class Meta:
         name = "ValidableElement_VersionStructure"
 

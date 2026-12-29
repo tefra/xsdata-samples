@@ -13,6 +13,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfEntitiesVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a GROUP OF ENTITies.
+
+    Attributes:
+        name: Name of GROUP OF ENTITies.
+        short_name: Short Name of GROUP OF ENTITies.
+        description: Further Description of a GROUP OF ENTITies.
+        purpose_of_grouping_ref: Reference to a PURPOSE OF GROUPING.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        info_links: Hyperlinks associated with GROUP OF ENTITIES.
+    """
+
     class Meta:
         name = "GroupOfEntities_VersionStructure"
 

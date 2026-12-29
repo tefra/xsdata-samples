@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RentalOptionVersionStructure(UsageParameterVersionStructure):
+    """
+    Type for RENTAL OPTION.
+    """
+
     class Meta:
         name = "RentalOption_VersionStructure"

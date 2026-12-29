@@ -14,6 +14,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DutyVersionStructure(DataManagedObjectStructure):
+    """
+    Type for DUTY.
+
+    Attributes:
+        description: Description of DUTY.
+        finishing_duration: Time to complete DUTY.
+        preparation_duration: Time to prepare DUTY.
+        timetable_frame_ref:
+        duty_parts: Parts of a DUTY.
+    """
+
     class Meta:
         name = "Duty_VersionStructure"
 

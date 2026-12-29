@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ResidentialQualificationsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of RESIDENTIAL QUALIFICATIONs.
+    """
+
     class Meta:
         name = "residentialQualifications_RelStructure"
 

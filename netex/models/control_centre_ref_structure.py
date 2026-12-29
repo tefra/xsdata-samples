@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ControlCentreRefStructure(OrganisationPartRefStructure):
+    """
+    Type for a reference to a CONTROL CENTRE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ControlCentreRefStructure
+    """
+
     name_of_ref_class: NameOfClassControlCentreRefStructureType = field(
         default=NameOfClassControlCentreRefStructureType.CONTROL_CENTRE,
         metadata={

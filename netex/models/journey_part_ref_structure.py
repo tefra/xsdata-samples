@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyPartRefStructure(GroupOfEntitiesRefStructure):
+    """
+    Type for a reference to a JOURNEY PART.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            JourneyPartRefStructure
+    """
+
     name_of_ref_class: NameOfClassJourneyPartRefStructureType = field(
         default=NameOfClassJourneyPartRefStructureType.JOURNEY_PART,
         metadata={

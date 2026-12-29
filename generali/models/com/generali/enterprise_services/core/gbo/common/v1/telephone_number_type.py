@@ -22,15 +22,6 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 class TelephoneNumberType:
     """
     A definition of a land line telephone number or MSISDN.
-
-    :ivar full_number_text: The full telephone number, e.g. +44 0790 028
-        2454
-    :ivar country_code_text: The Country Code of the Telephone Number,
-        1-3 digits.
-    :ivar identification_code_text: The Identification Code or
-        Destination Code of the Telephone Number, 1-3 digits.
-    :ivar subscriber_number_text: The Subscriber Number of the Telephone
-        Number, 1-3 digits.
     """
 
     full_number_text: TextType = field(
@@ -38,6 +29,7 @@ class TelephoneNumberType:
             "name": "FullNumberText",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": "The full telephone number, e.g. +44 0790 028 2454",
         }
     )
     country_code_text: TelephoneNumberCountryCodeType | None = field(
@@ -46,6 +38,7 @@ class TelephoneNumberType:
             "name": "CountryCodeText",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": "The Country Code of the Telephone Number, 1-3 digits.",
         },
     )
     identification_code_text: TelephoneNumberIdentificationCodeType | None = (
@@ -55,6 +48,10 @@ class TelephoneNumberType:
                 "name": "IdentificationCodeText",
                 "type": "Element",
                 "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+                "doc": (
+                    "The Identification Code or Destination Code of the Telephone "
+                    "Number, 1-3 digits."
+                ),
             },
         )
     )
@@ -64,5 +61,8 @@ class TelephoneNumberType:
             "name": "SubscriberNumberText",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "The Subscriber Number of the Telephone Number, 1-3 digits."
+            ),
         },
     )

@@ -9,6 +9,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfZone(TypeOfZoneValueStructure):
+    """
+    Classification of a ZONE.
+
+    Attributes:
+        id: Reference to a TYPE OF ZONE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

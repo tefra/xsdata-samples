@@ -10,6 +10,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TravelatorEquipmentVersionStructure(AccessEquipmentVersionStructure):
+    """
+    Type for a TRAVELATOR EQUIPMENT.
+
+    Attributes:
+        tactile_actuators: Whether there are buttons to start the
+            TRAVELATOR if it is not moving, and whether these buttons
+            are intended and suited for the visually impaired.
+        energy_saving: Whether Travelator is Energy Saving.
+        speed: Speed of travelator.
+        length: Length (integer in meters).+v1.1
+        gradient: Maximum gradient in degrees for inclined moving
+            walks.+v1.1
+        integrates_an_escalator_part: Whether the moving walk has an
+            escalator part. +v1.1
+    """
+
     class Meta:
         name = "TravelatorEquipment_VersionStructure"
 

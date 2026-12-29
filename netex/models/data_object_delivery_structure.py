@@ -14,6 +14,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DataObjectDeliveryStructure(AbstractServiceDeliveryStructure):
+    """
+    Data type for Delivery for Service containing one or more NeTEx Data
+    Objects,.
+
+    Attributes:
+        data_object_request:
+        data_objects: NeTEx Entities of any type.
+        extensions:
+    """
+
     data_object_request: DataObjectRequest | None = field(
         default=None,
         metadata={

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OffenceDebitRefStructure(FareDebitRefStructure):
+    """
+    Type for Reference to a OFFENCE DEBIT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            OffenceDebitRefStructure
+    """
+
     name_of_ref_class: NameOfClassOffenceDebitRefStructureType = field(
         default=NameOfClassOffenceDebitRefStructureType.OFFENCE_DEBIT,
         metadata={

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class UnpoweredTrainRefStructure(TrainRefStructure):
+    """
+    Type for a reference to a UNPOWERED TRAIN.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            UnpoweredTrainRefStructure
+    """
+
     name_of_ref_class: NameOfClassUnpoweredTrainRefStructureType = field(
         default=NameOfClassUnpoweredTrainRefStructureType.UNPOWERED_TRAIN,
         metadata={

@@ -21,6 +21,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleScheduleVersionFrameStructure(CommonVersionFrameStructure):
+    """
+    Type for a VEHICLE SCHEDULE FRAME.
+
+    Attributes:
+        service_calendar_frame_ref:
+        blocks: BLOCKs in frame.
+        courses_of_journeys: COURSE OF JOURNEYs (Runs) in frame.
+        vehicle_services: VEHICLE SERVICES in frame.
+        relief_opportunities: VEHICLE SERVICES in frame.
+        recharging_plans: List of RECHARGING PLANs in frame.
+    """
+
     class Meta:
         name = "VehicleSchedule_VersionFrameStructure"
 

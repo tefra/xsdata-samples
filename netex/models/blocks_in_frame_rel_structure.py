@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BlocksInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of BLOCKS.
+    """
+
     class Meta:
         name = "blocksInFrame_RelStructure"
 

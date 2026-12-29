@@ -11,4 +11,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PointInSequenceRefStructure(OrderedVersionOfObjectRefStructure):
-    pass
+    """
+    Type for a reference to a POINT IN SEQUENCE.
+    """

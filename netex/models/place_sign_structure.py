@@ -11,6 +11,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PlaceSignStructure(SignEquipmentVersionStructure):
+    """
+    Type for a PLACE SIGN.
+
+    Attributes:
+        place_name: Name of Stop.
+        place_ref:
+    """
+
     place_name: MultilingualString = field(
         metadata={
             "name": "PlaceName",

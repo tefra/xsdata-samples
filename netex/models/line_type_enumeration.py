@@ -6,6 +6,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class LineTypeEnumeration(StrEnum):
+    """
+    Allowed values Classification of LINE, including flexible options.
+    +v2.0.
+    """
+
     LOCAL = "local"
     URBAN = "urban"
     LONG_DISTANCE = "longDistance"

@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class FlooringTypeEnumeration(StrEnum):
+    """
+    Allowed values for flooring.
+    """
+
     CARPET = "carpet"
     CONCRETE = "concrete"
     ASPHALT = "asphalt"

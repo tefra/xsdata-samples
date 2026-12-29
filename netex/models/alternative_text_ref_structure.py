@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AlternativeTextRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to an ALTERNATIVE TEXT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            AlternativeTextRefStructure
+    """
+
     name_of_ref_class: NameOfClassAlternativeTextRefStructureType = field(
         default=NameOfClassAlternativeTextRefStructureType.ALTERNATIVE_TEXT,
         metadata={

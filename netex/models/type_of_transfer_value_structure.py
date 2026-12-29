@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfTransferValueStructure(TypeOfEntityVersionStructure):
+    """
+    Type for a TYPE OF TRANSFER.
+    """
+
     class Meta:
         name = "TypeOfTransfer_ValueStructure"

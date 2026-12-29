@@ -12,6 +12,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class MonthValidityOffsetVersionedStructure(DataManagedObjectStructure):
+    """
+    Type for MONTH VALIDITY OFFSET.
+
+    Attributes:
+        month: Month for which offset applies.
+        name: Name of MONTH VALIDITY OFFSET.
+        day_offset: Number of days relative to start of month.
+    """
+
     class Meta:
         name = "MonthValidityOffset_VersionedStructure"
 

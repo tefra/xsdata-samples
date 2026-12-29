@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RouteDummy(LinkSequenceVersionStructure):
+    """
+    Dummy supertype for Route.
+    """
+
     class Meta:
         name = "Route_Dummy"
         namespace = "http://www.netex.org.uk/netex"

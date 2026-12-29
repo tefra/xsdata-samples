@@ -14,6 +14,25 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckEntranceVersionStructure(DeckComponentVersionStructure):
+    """
+    Type for a DECK ENTRANCE.
+
+    Attributes:
+        vehicle_side: Side of ENTRANCE relative to forward orientation
+            of VEHICLE.
+        distance_from_front: Distance of forward edge of door from front
+            of Vehicle..
+        sequence_from_front: Positional sequence of door from front (or
+            left side end) of VEHICLE. 1 - forward,
+        height_from_ground: Height of ENTRANCE from ground.
+        deck_entrance_type: Type of DECK ENTRANCE.
+        type_of_deck_entrance_usage_ref:
+        is_emergency_exit: Whether the door is an emergency Exit.
+        has_door: Whether the door is automatic.
+        is_automatic: Whether the door is automatic.
+        sensors_in_entrance: ENTRANCE SENSORS in the DECK ENTRANCE.
+    """
+
     class Meta:
         name = "DeckEntrance_VersionStructure"
 

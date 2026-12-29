@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassDisplayAssignmentRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    DisplayAssignment.
+    """
+
     DISPLAY_ASSIGNMENT = "DisplayAssignment"

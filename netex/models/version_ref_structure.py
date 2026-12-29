@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VersionRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a VERSION reference.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            VersionRefStructure
+    """
+
     name_of_ref_class: NameOfClassVersionRefStructureType = field(
         default=NameOfClassVersionRefStructureType.VERSION,
         metadata={

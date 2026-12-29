@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class SalesOfferPackageSubstitution(
     SalesOfferPackageSubstitutionVersionStructure
 ):
+    """
+    A particular tariff, described by a combination of parameters.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

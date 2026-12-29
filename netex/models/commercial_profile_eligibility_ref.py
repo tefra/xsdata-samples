@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class CommercialProfileEligibilityRef(
     CommercialProfileEligibilityRefStructure
 ):
+    """
+    Reference to a COMMERCIAL PROFILE ELIGIBILITY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

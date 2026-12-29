@@ -12,6 +12,21 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckWindowVersionStructure(DeckComponentVersionStructure):
+    """
+    Type for a DECK WINDOW.
+
+    Attributes:
+        sequence_from_front: Sequence of window from the front of the
+            DECK.
+        distance_from_front: Distance of Window from front of DECK
+        height_from_floor: Height of Window from floor of of DECK
+        vehicle_side: Side of WINDOW relative to forward orientation of
+            VEHICLE.
+        deck_window_type: Classification of DECK WINDOW.
+        has_blind: Whether window has blind.
+        can_be_opened: Whether window can be opened.
+    """
+
     class Meta:
         name = "DeckWindow_VersionStructure"
 

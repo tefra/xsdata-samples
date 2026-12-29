@@ -38,6 +38,282 @@ __NAMESPACE__ = "urn:oasis:names:specification:ubl:schema:xsd:DeliveryNote-2"
 
 @dataclass(frozen=True, kw_only=True)
 class DeliveryNoteType:
+    """
+    - ComponentType: ABIE
+    - DictionaryEntryName: Delivery Note. Details
+    - Definition: A document confirming the actual delivery of goods or
+      services, detailing delivered items, quantities, and shipment
+      information.
+    - ObjectClass: Delivery Note
+
+    Parameters
+    ----------
+    ublextensions
+        A container for extensions foreign to the document.
+    ublversion_id
+        - ComponentType: BBIE
+        - DictionaryEntryName: Delivery Note. UBL Version Identifier.
+          Identifier
+        - Definition: Identifies the earliest version of the UBL 2 schema
+          for this document type that defines all of the elements that might
+          be encountered in the current instance.
+        - Cardinality: 0..1
+        - ObjectClass: Delivery Note
+        - PropertyTerm: UBL Version Identifier
+        - RepresentationTerm: Identifier
+        - DataType: Identifier. Type
+    customization_id
+        - ComponentType: BBIE
+        - DictionaryEntryName: Delivery Note. Customization Identifier.
+          Identifier
+        - Definition: Identifies a user-defined customization of UBL for a
+          specific use.
+        - Cardinality: 0..1
+        - ObjectClass: Delivery Note
+        - PropertyTerm: Customization Identifier
+        - RepresentationTerm: Identifier
+        - DataType: Identifier. Type
+    profile_id
+        - ComponentType: BBIE
+        - DictionaryEntryName: Delivery Note. Profile Identifier. Identifier
+        - Definition: Identifies a user-defined profile of the customization
+          of UBL being used.
+        - Cardinality: 0..1
+        - ObjectClass: Delivery Note
+        - PropertyTerm: Profile Identifier
+        - RepresentationTerm: Identifier
+        - DataType: Identifier. Type
+    profile_execution_id
+        - ComponentType: BBIE
+        - DictionaryEntryName: Delivery Note. Profile Execution Identifier.
+          Identifier
+        - Definition: Identifies an instance of executing a profile, to
+          associate all transactions in a collaboration.
+        - Cardinality: 0..1
+        - ObjectClass: Delivery Note
+        - PropertyTerm: Profile Execution Identifier
+        - RepresentationTerm: Identifier
+        - DataType: Identifier. Type
+    id
+        - ComponentType: BBIE
+        - DictionaryEntryName: Delivery Note. Identifier
+        - Definition: An identifier for this document, assigned by the
+          sender.
+        - Cardinality: 1
+        - ObjectClass: Delivery Note
+        - PropertyTerm: Identifier
+        - RepresentationTerm: Identifier
+        - DataType: Identifier. Type
+    uuid
+        - ComponentType: BBIE
+        - DictionaryEntryName: Delivery Note. UUID. Identifier
+        - Definition: A universally unique identifier for an instance of
+          this document.
+        - Cardinality: 0..1
+        - ObjectClass: Delivery Note
+        - PropertyTerm: UUID
+        - RepresentationTerm: Identifier
+        - DataType: Identifier. Type
+    issue_date
+        - ComponentType: BBIE
+        - DictionaryEntryName: Delivery Note. Issue Date. Date
+        - Definition: The date, assigned by the sender, on which this
+          document was issued.
+        - Cardinality: 1
+        - ObjectClass: Delivery Note
+        - PropertyTerm: Issue Date
+        - RepresentationTerm: Date
+        - DataType: Date. Type
+    issue_time
+        - ComponentType: BBIE
+        - DictionaryEntryName: Delivery Note. Issue Time. Time
+        - Definition: The time, assigned by the sender, at which this
+          document was issued.
+        - Cardinality: 0..1
+        - ObjectClass: Delivery Note
+        - PropertyTerm: Issue Time
+        - RepresentationTerm: Time
+        - DataType: Time. Type
+    document_status_code
+        - ComponentType: BBIE
+        - DictionaryEntryName: Delivery Note. Document Status Code. Code
+        - Definition: A code signifying the status of the Delivery Note with
+          respect to its original state, e.g., original, revised, or
+          cancelled.
+        - Cardinality: 0..1
+        - ObjectClass: Delivery Note
+        - PropertyTerm: Document Status Code
+        - RepresentationTerm: Code
+        - DataTypeQualifier: Document Status
+        - DataType: Document Status_ Code. Type
+    note
+        - ComponentType: BBIE
+        - DictionaryEntryName: Delivery Note. Note. Text
+        - Definition: Free-form text pertinent to this document, conveying
+          information that is not contained explicitly in other structures.
+        - Cardinality: 0..n
+        - ObjectClass: Delivery Note
+        - PropertyTerm: Note
+        - RepresentationTerm: Text
+        - DataType: Text. Type
+    accounting_cost_code
+        - ComponentType: BBIE
+        - DictionaryEntryName: Delivery Note. Accounting Cost Code. Code
+        - Definition: The accounting cost centre, applied to the Delivery
+          Note as a whole, expressed as a code.
+        - Cardinality: 0..1
+        - ObjectClass: Delivery Note
+        - PropertyTerm: Accounting Cost Code
+        - RepresentationTerm: Code
+        - DataType: Code. Type
+    accounting_cost
+        - ComponentType: BBIE
+        - DictionaryEntryName: Delivery Note. Accounting Cost. Text
+        - Definition: The accounting cost centre, applied to the Delivery
+          Note as a whole, expressed as text.
+        - Cardinality: 0..1
+        - ObjectClass: Delivery Note
+        - PropertyTerm: Accounting Cost
+        - RepresentationTerm: Text
+        - DataType: Text. Type
+    line_count_numeric
+        - ComponentType: BBIE
+        - DictionaryEntryName: Delivery Note. Line Count. Numeric
+        - Definition: The number of lines in this Delivery Note.
+        - Cardinality: 0..1
+        - ObjectClass: Delivery Note
+        - PropertyTerm: Line Count
+        - RepresentationTerm: Numeric
+        - DataType: Numeric. Type
+    order_reference
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Delivery Note. Order Reference
+        - Definition: A reference to an Order with which this Delivery Note
+          is associated.
+        - Cardinality: 0..n
+        - ObjectClass: Delivery Note
+        - PropertyTerm: Order Reference
+        - AssociatedObjectClass: Order Reference
+        - RepresentationTerm: Order Reference
+    project_reference
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Delivery Note. Project Reference
+        - Definition: A reference to a project with which this Delivery Note
+          is associated.
+        - Cardinality: 0..n
+        - ObjectClass: Delivery Note
+        - PropertyTerm: Project Reference
+        - AssociatedObjectClass: Project Reference
+        - RepresentationTerm: Project Reference
+    additional_document_reference
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Delivery Note. Additional_ Document
+          Reference. Document Reference
+        - Definition: A reference to an additional document associated with
+          this document.
+        - Cardinality: 0..n
+        - ObjectClass: Delivery Note
+        - PropertyTermQualifier: Additional
+        - PropertyTerm: Document Reference
+        - AssociatedObjectClass: Document Reference
+        - RepresentationTerm: Document Reference
+    signature
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Delivery Note. Signature
+        - Definition: A signature applied to this document.
+        - Cardinality: 0..n
+        - ObjectClass: Delivery Note
+        - PropertyTerm: Signature
+        - AssociatedObjectClass: Signature
+        - RepresentationTerm: Signature
+    despatch_supplier_party
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Delivery Note. Despatch_ Supplier Party.
+          Supplier Party
+        - Definition: The Party that executed the delivery.
+        - Cardinality: 1
+        - ObjectClass: Delivery Note
+        - PropertyTermQualifier: Despatch
+        - PropertyTerm: Supplier Party
+        - AssociatedObjectClass: Supplier Party
+        - RepresentationTerm: Supplier Party
+    delivery_customer_party
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Delivery Note. Delivery_ Customer Party.
+          Customer Party
+        - Definition: The Party to whom the goods or services were
+          delivered.
+        - Cardinality: 1
+        - ObjectClass: Delivery Note
+        - PropertyTermQualifier: Delivery
+        - PropertyTerm: Customer Party
+        - AssociatedObjectClass: Customer Party
+        - RepresentationTerm: Customer Party
+    buyer_customer_party
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Delivery Note. Buyer_ Customer Party.
+          Customer Party
+        - Definition: The buyer.
+        - Cardinality: 0..1
+        - ObjectClass: Delivery Note
+        - PropertyTermQualifier: Buyer
+        - PropertyTerm: Customer Party
+        - AssociatedObjectClass: Customer Party
+        - RepresentationTerm: Customer Party
+    seller_supplier_party
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Delivery Note. Seller_ Supplier Party.
+          Supplier Party
+        - Definition: The seller.
+        - Cardinality: 0..1
+        - ObjectClass: Delivery Note
+        - PropertyTermQualifier: Seller
+        - PropertyTerm: Supplier Party
+        - AssociatedObjectClass: Supplier Party
+        - RepresentationTerm: Supplier Party
+    originator_customer_party
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Delivery Note. Originator_ Customer Party.
+          Customer Party
+        - Definition: A customer party as originator.
+        - Cardinality: 0..1
+        - ObjectClass: Delivery Note
+        - PropertyTermQualifier: Originator
+        - PropertyTerm: Customer Party
+        - AssociatedObjectClass: Customer Party
+        - RepresentationTerm: Customer Party
+    beneficiary_party
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Delivery Note. Beneficiary_ Party. Party
+        - Definition: A Party for whom the associated transaction is
+          ultimately intended or who derives benefit from it.
+        - Cardinality: 0..n
+        - ObjectClass: Delivery Note
+        - PropertyTermQualifier: Beneficiary
+        - PropertyTerm: Party
+        - AssociatedObjectClass: Party
+        - RepresentationTerm: Party
+    shipment
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Delivery Note. Shipment
+        - Definition: The shipment.
+        - Cardinality: 0..1
+        - ObjectClass: Delivery Note
+        - PropertyTerm: Shipment
+        - AssociatedObjectClass: Shipment
+        - RepresentationTerm: Shipment
+    despatch_line
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Delivery Note. Despatch Line
+        - Definition: A Despatch Line associated with a kind of item
+          delivered.
+        - Cardinality: 1..n
+        - ObjectClass: Delivery Note
+        - PropertyTerm: Despatch Line
+        - AssociatedObjectClass: Despatch Line
+        - RepresentationTerm: Despatch Line
+    """
+
     ublextensions: Ublextensions | None = field(
         default=None,
         metadata={
@@ -249,6 +525,11 @@ class DeliveryNoteType:
 
 @dataclass(frozen=True, kw_only=True)
 class DeliveryNote(DeliveryNoteType):
+    """
+    A document confirming the actual delivery of goods or services,
+    detailing delivered items, quantities, and shipment information.
+    """
+
     class Meta:
         namespace = (
             "urn:oasis:names:specification:ubl:schema:xsd:DeliveryNote-2"

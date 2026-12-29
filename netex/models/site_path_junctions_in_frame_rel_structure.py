@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SitePathJunctionsInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of SITE PATH JUNCTIONs.
+    """
+
     class Meta:
         name = "sitePathJunctionsInFrame_RelStructure"
 

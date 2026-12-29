@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class EntranceEnumeration(StrEnum):
+    """
+    Allowed values for ENTRANCE type.
+    """
+
     OPENING = "opening"
     OPEN_DOOR = "openDoor"
     DOOR = "door"

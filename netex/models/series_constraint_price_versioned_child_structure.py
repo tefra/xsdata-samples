@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class SeriesConstraintPriceVersionedChildStructure(
     FarePriceVersionedChildStructure
 ):
+    """
+    Type for a SERIES CONSTRAINT PRICE.
+    """
+
     class Meta:
         name = "SeriesConstraintPrice_VersionedChildStructure"
 

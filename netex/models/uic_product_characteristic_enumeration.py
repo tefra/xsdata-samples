@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class UicProductCharacteristicEnumeration(StrEnum):
+    """
+    UIC Product Characteristic UIC 7139 Code list.
+    """
+
     TARIFF_COMMUN_VOYAGEURS = "tariffCommunVoyageurs"
     ALL_INCLUSIVE_PRICE = "allInclusivePrice"
     EAST_WEST_TARIFF = "eastWestTariff"

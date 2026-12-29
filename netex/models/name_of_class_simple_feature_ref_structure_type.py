@@ -6,5 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassSimpleFeatureRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    SimpleFeature.
+    """
+
     SIMPLE_FEATURE = "SimpleFeature"
     SPATIAL_FEATURE = "SpatialFeature"

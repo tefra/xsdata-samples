@@ -11,6 +11,24 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PostalAddressVersionStructure(AddressVersionStructure):
+    """
+    Type for a POSTAL ADDRESS.
+
+    Attributes:
+        house_number: Number of house on street.
+        building_name: Name of Building.
+        address_line1: First line of Address.
+        address_line2:
+        street: Street on which building is found.
+        town: Town, City, Village or other named settlement.
+        suburb: Subarea of Town.
+        post_code: Postcode or Zip code of address.
+        post_code_extension: Post code extension.
+        postal_region: Postal Region.
+        province: Province or State of Country.
+        road_address_ref: Road on which address lies.
+    """
+
     class Meta:
         name = "PostalAddress_VersionStructure"
 

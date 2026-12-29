@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OperatingDepartment(OperatingDepartmentVersionStructure):
+    """
+    A specific DEPARTMENT which administers certain LINEs.
+
+    Attributes:
+        id: Identifier of OPERATING DEPARTMENT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfValidityRefStructure(TypeOfValueRefStructure):
+    """
+    Type for a reference to a TYPE OF VALIDITY.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfValidityRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfValidityRefStructureType = field(
         default=NameOfClassTypeOfValidityRefStructureType.TYPE_OF_VALIDITY,
         metadata={

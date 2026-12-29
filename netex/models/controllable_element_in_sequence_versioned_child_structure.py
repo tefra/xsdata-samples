@@ -18,6 +18,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ControllableElementInSequenceVersionedChildStructure(
     FareElementInSequenceVersionedChildStructure
 ):
+    """
+    Type for CONTROLLABLE ELEMENT IN SEQUENCE.
+
+    Attributes:
+        controllable_element_ref:
+        fare_structure_element_ref:
+        access_right_parameter_assignments: ACCESS RIGHT PARAMETER
+            ASSIGNMENTs that apply to the VALIDABLE ELEMENT.
+    """
+
     class Meta:
         name = "ControllableElementInSequence_VersionedChildStructure"
 

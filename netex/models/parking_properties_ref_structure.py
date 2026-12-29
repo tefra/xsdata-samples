@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ParkingPropertiesRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a PARKING PROPERTIES.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ParkingPropertiesRefStructure
+    """
+
     name_of_ref_class: NameOfClassParkingPropertiesRefStructureType = field(
         default=NameOfClassParkingPropertiesRefStructureType.PARKING_PROPERTIES,
         metadata={

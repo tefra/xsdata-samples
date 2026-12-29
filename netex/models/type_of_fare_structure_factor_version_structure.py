@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfFareStructureFactorVersionStructure(TypeOfEntityVersionStructure):
+    """
+    Type for TYPE OF FARE STRUCTURE FACTOR.
+    """
+
     class Meta:
         name = "TypeOfFareStructureFactor_VersionStructure"

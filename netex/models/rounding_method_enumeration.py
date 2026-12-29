@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class RoundingMethodEnumeration(StrEnum):
+    """
+    Allowed values for ROUNDING METHOD.
+    """
+
     NONE = "none"
     DOWN = "down"
     UP = "up"

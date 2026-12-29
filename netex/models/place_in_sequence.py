@@ -11,6 +11,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PlaceInSequence(PlaceInSequenceVersionedChildStructure):
+    """
+    Point traversed by a NAVIGATION PATH in sequence.
+
+    May be a PLACE PATH JUNCTION or POINT.
+
+    Attributes:
+        id: Identifier of ENTITY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

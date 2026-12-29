@@ -12,6 +12,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CycleModelProfileVersionStructure(VehicleModelProfileVersionStructure):
+    """
+    Type for a CYCLE MODEL PROFILE.
+
+    Attributes:
+        gear_type_descriotion: Description of gearing.
+        battery: Whether there is a Battery
+        lamps: Whether there are lights.
+        helmet: Whether there is a helmet.
+        pump: Whether there is a pump.
+        locker: Whether there is a lockable luggage container.
+        basket: Whether there is a basket.
+        lock: Whether there is a lock,
+    """
+
     class Meta:
         name = "CycleModelProfile_VersionStructure"
 

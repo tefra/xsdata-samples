@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AdditionalDriverOptionRefStructure(RentalOptionRefStructure):
+    """
+    Type for Reference to a ADDITIONAL DRIVER OPTION usage parameter.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            AdditionalDriverOptionRefStructure
+    """
+
     name_of_ref_class: NameOfClassAdditionalDriverOptionRefStructureType = field(
         default=NameOfClassAdditionalDriverOptionRefStructureType.ADDITIONAL_DRIVER_OPTION,
         metadata={

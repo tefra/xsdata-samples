@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OrganisationRefDummy(OrganisationRefStructure):
+    """
+    Reference to an ORGANISATION.
+    """
+
     class Meta:
         name = "OrganisationRef_Dummy"
         namespace = "http://www.netex.org.uk/netex"

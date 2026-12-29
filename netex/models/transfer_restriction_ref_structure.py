@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TransferRestrictionRefStructure(AssignmentRefStructure):
+    """
+    Type for a reference to a TRANSFER RESTRICTION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TransferRestrictionRefStructure
+    """
+
     name_of_ref_class: NameOfClassTransferRestrictionRefStructureType = field(
         default=NameOfClassTransferRestrictionRefStructureType.TRANSFER_RESTRICTION,
         metadata={

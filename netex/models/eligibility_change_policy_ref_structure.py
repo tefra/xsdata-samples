@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EligibilityChangePolicyRefStructure(UsageParameterRefStructure):
+    """
+    Type for Reference to an ELIGIBILITY CHANGE POLICY usage parameter.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            EligibilityChangePolicyRefStructure
+    """
+
     name_of_ref_class: NameOfClassEligibilityChangePolicyRefStructureType = field(
         default=NameOfClassEligibilityChangePolicyRefStructureType.ELIGIBILITY_CHANGE_POLICY,
         metadata={

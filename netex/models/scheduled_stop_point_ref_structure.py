@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ScheduledStopPointRefStructure(TimingPointRefStructure):
+    """
+    Type for a reference to a SCHEDULED STOP POINT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ScheduledStopPointRefStructure
+    """
+
     name_of_ref_class: NameOfClassScheduledStopPointRefStructureType = field(
         default=NameOfClassScheduledStopPointRefStructureType.SCHEDULED_STOP_POINT,
         metadata={

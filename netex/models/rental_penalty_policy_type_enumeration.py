@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class RentalPenaltyPolicyTypeEnumeration(StrEnum):
+    """
+    Allowed values for RENTAL PENALTY POLICY Type.
+    """
+
     REFUELLING = "refuelling"
     VEHICLE_TRANSFER = "vehicleTransfer"
     LATE_VEHICLE_RETURN = "lateVehicleReturn"

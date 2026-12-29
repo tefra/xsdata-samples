@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PoolOfVehiclesRefStructure(GroupOfEntitiesRefStructure):
+    """
+    Type for Reference to an POOL OF VEHICLEs ZONE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            PoolOfVehiclesRefStructure
+    """
+
     name_of_ref_class: NameOfClassPoolOfVehiclesRefStructureType = field(
         default=NameOfClassPoolOfVehiclesRefStructureType.POOL_OF_VEHICLES,
         metadata={

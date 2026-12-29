@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LuggageSpotEquipmentRefStructure(SpotEquipmentRefStructure):
+    """
+    Type for a reference to a LUGGAGE SPOT EQUIPMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            LuggageSpotEquipmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassLuggageSpotEquipmentRefStructureType = field(
         default=NameOfClassLuggageSpotEquipmentRefStructureType.LUGGAGE_SPOT_EQUIPMENT,
         metadata={

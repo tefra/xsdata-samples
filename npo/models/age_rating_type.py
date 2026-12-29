@@ -24,5 +24,5 @@ AgeRatingType.VALUE_16.__doc__ = "Suitable for people of age 16 and up."
 AgeRatingType.VALUE_18.__doc__ = "Suitable for people of age 18 and up."
 AgeRatingType.ALL.__doc__ = "Suitable for people of all ages."
 AgeRatingType.NOT_YET_RATED.__doc__ = (
-    "Not yet rated.\nExperimental. Not currently accepted."
+    "Not yet rated. Experimental. Not currently accepted."
 )

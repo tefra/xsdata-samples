@@ -16,6 +16,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassengerSpaceVersionStructure(DeckSpaceVersionStructure):
+    """
+    Type for a PASSENGER SPACE.
+
+    Attributes:
+        passenger_space_type: Classification of PASSENGER SPACE.
+        standing_allowed: Whether standing is allowed in DECK SPACE.
+        passenger_spots: PASSENGER SPOTs, i.e. seats in PASSENGER SPACE.
+        luggage_spots: LUGGAGE SPOTS in PASSENGER SPACE.
+        passenger_vehicle_spots: PASSENGER VEHICLE SPOTs in PASSENGER
+            SPACE.
+        spot_affinities: SPOT AFFINITies in PASSENGER SPACE.
+    """
+
     class Meta:
         name = "PassengerSpace_VersionStructure"
 

@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class PassageTypeEnumeration(StrEnum):
+    """
+    Allowed values for Passage Types.
+    """
+
     NONE = "none"
     PATHWAY = "pathway"
     CORRIDOR = "corridor"

@@ -51,6 +51,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SitePathLinkEndStructure:
+    """
+    Type for an OFF SITE PATH LINK END.
+
+    Attributes:
+        choice:
+        level_ref: Reference to a LEVEL on which SITE COMPONENT is
+            found.
+        entrance_ref: Reference to an ENTRANCE of a PLACE.
+    """
+
     choice: (
         SiteComponentRef
         | RechargingStationRef

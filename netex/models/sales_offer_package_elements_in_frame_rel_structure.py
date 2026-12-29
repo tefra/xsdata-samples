@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SalesOfferPackageElementsInFrameRelStructure(FrameContainmentStructure):
+    """
+    Type for containment in frame of SALES OFFER PACKAGE Element.
+    """
+
     class Meta:
         name = "salesOfferPackageElementsInFrame_RelStructure"
 

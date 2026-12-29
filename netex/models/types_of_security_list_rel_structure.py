@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypesOfSecurityListRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of TYPE OF SECURITY LISTs. +v1.1.
+    """
+
     class Meta:
         name = "typesOfSecurityList_RelStructure"
 

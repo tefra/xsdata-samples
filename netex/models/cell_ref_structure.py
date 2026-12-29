@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CellRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for Reference to a CELL.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            CellRefStructure
+    """
+
     name_of_ref_class: NameOfClassCellRefStructureType = field(
         default=NameOfClassCellRefStructureType.CELL,
         metadata={

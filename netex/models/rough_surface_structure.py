@@ -10,6 +10,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RoughSurfaceStructure(AccessEquipmentVersionStructure):
+    """
+    Type for a ROUGH SURFACE.
+
+    Attributes:
+        surface_type: Type of Surface.
+        visual_contrast: Whether there is visual contrast compared to
+            the immediate surroundings.
+        suitable_for_cycles: Whether equipment is suitable for cycles.
+    """
+
     surface_type: SurfaceTypeEnumeration = field(
         metadata={
             "name": "SurfaceType",

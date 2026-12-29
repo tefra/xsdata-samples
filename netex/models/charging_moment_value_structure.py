@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ChargingMomentValueStructure(TypeOfValueVersionStructure):
+    """
+    Type for a CHARGING MOMENT.
+    """
+
     class Meta:
         name = "ChargingMoment_ValueStructure"

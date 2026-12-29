@@ -13,6 +13,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PointOfInterestClassificationHierarchy(
     PointOfInterestClassificationHierarchyVersionStructure
 ):
+    """
+    A logical hierarchy for organizing POINT OF INTEREST CLASSIFICATIONs.
+
+    A POINT OF INTEREST CLASSIFICATION can belong to more than one
+    hierarchy.
+
+    Attributes:
+        id: Identifier of POINT OF INTEREST HIERARCHY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

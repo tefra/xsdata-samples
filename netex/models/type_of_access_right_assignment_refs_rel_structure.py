@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TypeOfAccessRightAssignmentRefsRelStructure(
     OneToManyRelationshipStructure
 ):
+    """
+    Type for a list of TYPEs OF ACCESS RIGHT ASSIGNMENT.
+    """
+
     class Meta:
         name = "TypeOfAccessRightAssignmentRefs_RelStructure"
 

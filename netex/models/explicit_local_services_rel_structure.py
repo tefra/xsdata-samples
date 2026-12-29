@@ -38,6 +38,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ExplicitLocalServicesRelStructure(ContainmentAggregationStructure):
+    """
+    Items of LOCAL SERVICE EQUIPMENT that may be located in PLACEs within
+    the SITE.
+    """
+
     class Meta:
         name = "explicitLocalServices_RelStructure"
 

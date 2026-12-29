@@ -21,6 +21,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OnboardSpaceVersionStructure(ZoneVersionStructure):
+    """
+    Type for a ONBOARD SPACE.
+
+    Attributes:
+        label: Label of ONBOARD SPACE. e.g. seat number.
+        orientation: Orientation of ONBOARD SPACE . Default is forwards.
+        width: Width of ONBOARD SPACE.
+        length: Length of ONBOARD SPACE.
+        height: Height of ONBOARD SPACE.
+        service_facility_set_ref_or_facility_set_ref:
+        actual_vehicle_equipments: ACTUAL VEHICLE EQUIPMENT for element.
+    """
+
     class Meta:
         name = "OnboardSpace_VersionStructure"
 

@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassMediumApplicationInstanceRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    MediumApplicationInstance.
+    """
+
     MEDIUM_APPLICATION_INSTANCE = "MediumApplicationInstance"

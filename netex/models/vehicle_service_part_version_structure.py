@@ -12,6 +12,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleServicePartVersionStructure(DataManagedObjectStructure):
+    """
+    Type for VEHICLE SERVICE PART.
+
+    Attributes:
+        name: Name of VEHICLE SERVICE PART.
+        description: Description of VEHICLE SERVICE PART.
+        vehicle_service_ref:
+        start_point_ref:
+        end_point_ref:
+    """
+
     class Meta:
         name = "VehicleServicePart_VersionStructure"
 

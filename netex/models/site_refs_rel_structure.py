@@ -17,6 +17,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SiteRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a collection of one or more SITEs.
+    """
+
     class Meta:
         name = "siteRefs_RelStructure"
 

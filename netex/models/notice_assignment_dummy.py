@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class NoticeAssignmentDummy(DataManagedObjectStructure):
+    """
+    Dummy abstract NOTICE ASSIGNMENT.
+    """
+
     class Meta:
         name = "NoticeAssignment_Dummy"
         namespace = "http://www.netex.org.uk/netex"

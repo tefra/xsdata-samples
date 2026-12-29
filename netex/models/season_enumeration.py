@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class SeasonEnumeration(StrEnum):
+    """
+    Allowed values for Season.
+    """
+
     SPRING = "Spring"
     SUMMER = "Summer"
     AUTUMN = "Autumn"

@@ -21,6 +21,25 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SubscribingVersionStructure(UsageParameterVersionStructure):
+    """
+    Type for SUBSCRIBING.
+
+    Attributes:
+        subscription_term_type: Type of subscription term, e.g. fixed,
+            variable, etc.
+        minimum_subscription_period: Minimum duration allowed for a
+            subscription.
+        maximum_subscription_period: Maximum duration allowed for a
+            subscription.
+        subscription_renewal_policy: Subscription renewal policy.
+        possible_installmentt_intervals: Allowed billing Intervals for
+            payment in installment.
+        installment_payment_methods: Allowed means of payment of
+            installations as standard value.
+        installment_types_of_payment_method: Allowed means of payment of
+            installations as TYPE OF PAYMENT METHOD.
+    """
+
     class Meta:
         name = "Subscribing_VersionStructure"
 

@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ContactRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of REUSABLE CONTACT. +v1.2.2.
+    """
+
     class Meta:
         name = "contactRefs_RelStructure"
 

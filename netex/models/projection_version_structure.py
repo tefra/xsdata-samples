@@ -14,6 +14,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ProjectionVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a PROJECTION.
+
+    Attributes:
+        type_of_projection_ref: Type of PROJECTION.
+        name: Description of PROJECTION.
+        spatial_feature_ref:
+        order: Order of Order in which to process PROJECTION. -v2.0
+    """
+
     class Meta:
         name = "Projection_VersionStructure"
 

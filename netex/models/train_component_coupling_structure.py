@@ -9,6 +9,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrainComponentCouplingStructure:
+    """
+    Type for a TRAIN COMPONENT COUPLING.
+
+    Attributes:
+        splittable: Whether the component can be split in normal usage.
+        through_access: Whether passenger can walk through coupling to
+            next carriage.
+    """
+
     splittable: bool | None = field(
         default=None,
         metadata={

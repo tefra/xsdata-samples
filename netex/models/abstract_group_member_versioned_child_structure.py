@@ -10,6 +10,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AbstractGroupMemberVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for a GROUP OF ENTITY MEMBERs.
+
+    Subclass this for specific member types.
+
+    Attributes:
+        description:
+        order: Order of member within parent group. -v2.0
+    """
+
     class Meta:
         name = "AbstractGroupMember_VersionedChildStructure"
 

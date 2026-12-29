@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfResponsibilityRoleRef(TypeOfResponsibilityRoleRefStructure):
+    """
+    Reference to an TYPE OF RESPONSIBILITY ROLE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

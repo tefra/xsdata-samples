@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PointOfInterestVehicleEntrance(
     PointOfInterestVehicleEntranceVersionStructure
 ):
+    """
+    A VEHICLE ENTRANCE to a POINT OF INTEREST.
+
+    Attributes:
+        members: POINTs in GROUP OF POINTs.
+        id:
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

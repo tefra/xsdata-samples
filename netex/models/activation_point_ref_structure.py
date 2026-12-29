@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ActivationPointRefStructure(PointRefStructure):
+    """
+    Type for a reference to an ACTIVATION POINT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ActivationPointRefStructure
+    """
+
     name_of_ref_class: NameOfClassActivationPointRefStructureType = field(
         default=NameOfClassActivationPointRefStructureType.ACTIVATION_POINT,
         metadata={

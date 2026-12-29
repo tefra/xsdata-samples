@@ -10,6 +10,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StaircaseEquipmentVersionStructure(StairEquipmentVersionStructure):
+    """
+    Type for a STAIRCASE EQUIPMENT.
+
+    Attributes:
+        continuous_handrail: Whether Handrail is continuous across
+            staircase.
+        without_riser: Whether openwork stairs (no riser). +v1.1
+        spiral_stair: Whether Stairs are spiral.
+        number_of_flights: Number of flights of Stairs.
+        flights: Flight of stairs.
+    """
+
     class Meta:
         name = "StaircaseEquipment_VersionStructure"
 

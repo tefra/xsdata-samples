@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckWindowRefStructure(DeckComponentRefStructure):
+    """
+    Type for a reference to a DECK WINDOW.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            DeckWindowRefStructure
+    """
+
     name_of_ref_class: NameOfClassDeckWindowRefStructureType = field(
         default=NameOfClassDeckWindowRefStructureType.DECK_WINDOW,
         metadata={

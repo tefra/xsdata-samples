@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class RefundPolicyEnumeration(StrEnum):
+    """
+    Allowed values for Refund Policy.
+    """
+
     ANY = "any"
     ILLNESS = "illness"
     DEATH = "death"

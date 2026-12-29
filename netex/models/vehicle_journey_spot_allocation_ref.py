@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleJourneySpotAllocationRef(
     VehicleJourneySpotAllocationRefStructure
 ):
+    """
+    Reference to a VEHICLE JOURNEY SPOT ALLOCATION.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

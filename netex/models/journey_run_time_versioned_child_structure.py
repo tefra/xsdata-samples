@@ -16,6 +16,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class JourneyRunTimeVersionedChildStructure(
     JourneyTimingVersionedChildStructure
 ):
+    """
+    Type for JOURNEY RUN TIME.
+
+    Attributes:
+        timing_link_ref:
+        run_time: RUN TIME as an interval.
+    """
+
     class Meta:
         name = "JourneyRunTime_VersionedChildStructure"
 

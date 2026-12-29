@@ -6,6 +6,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassGroupOfPointsRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    GroupOfPoints.
+    """
+
     ACCESS_SPACE = "AccessSpace"
     ACCESS_ZONE = "AccessZone"
     ADDRESSABLE_PLACE = "AddressablePlace"

@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccessRightInProductRef(AccessRightInProductRefStructure):
+    """
+    Reference to an ACCESS RIGHT IN PRODUCT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

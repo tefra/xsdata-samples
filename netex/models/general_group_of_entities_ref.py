@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GeneralGroupOfEntitiesRef(GeneralGroupOfEntitiesRefStructure):
+    """
+    Reference to a GENERAL GROUP OF ENTITies.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

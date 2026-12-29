@@ -14,6 +14,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ChargingPolicyVersionStructure(UsageParameterVersionStructure):
+    """
+    Type for CHARGING POLICY.
+
+    Attributes:
+        credit_policy: Policy for traveling on credit.
+        expire_after_period: Any expiry period on the right to collect a
+            rebate or adjustment.
+        payment_grace_period: Period after purchase by which time
+            payment must be settled. +v1.1
+        billing_policy: Policy for billing frequency.
+        deposit_policy: Policy for deposits. +v1.2.2
+    """
+
     class Meta:
         name = "ChargingPolicy_VersionStructure"
 

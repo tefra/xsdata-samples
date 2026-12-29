@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LeftLuggageServiceRefStructure(LocalServiceRefStructure):
+    """
+    Type for a reference to an LEFT LUGGAGE SERVICE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            LeftLuggageServiceRefStructure
+    """
+
     name_of_ref_class: NameOfClassLeftLuggageServiceRefStructureType = field(
         default=NameOfClassLeftLuggageServiceRefStructureType.LEFT_LUGGAGE_SERVICE,
         metadata={

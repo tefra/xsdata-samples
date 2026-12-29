@@ -10,6 +10,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeadRunWithCallsVersionStructure(DeadRunVersionStructure):
+    """
+    Type for DEAD RUN.
+
+    Attributes:
+        calls: Complete sequence of stops along the route path, in
+            calling order.
+    """
+
     class Meta:
         name = "DeadRunWithCalls_VersionStructure"
 

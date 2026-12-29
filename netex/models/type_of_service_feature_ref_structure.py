@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfServiceFeatureRefStructure(TypeOfValueRefStructure):
+    """
+    Type for a reference to a TYPE OF SERVICE FEATURE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfServiceFeatureRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfServiceFeatureRefStructureType = field(
         default=NameOfClassTypeOfServiceFeatureRefStructureType.TYPE_OF_SERVICE_FEATURE,
         metadata={

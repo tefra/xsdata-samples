@@ -17,9 +17,6 @@ __NAMESPACE__ = (
 class SourceType(BaseSystemTraceabilityType):
     """
     The specification of the source country, locale, system of the message.
-
-    :ivar sent_date_time: The date and time on which the message was
-        sent.
     """
 
     sent_date_time: XmlDateTime | None = field(
@@ -28,5 +25,6 @@ class SourceType(BaseSystemTraceabilityType):
             "name": "SentDateTime",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/headers/v1",
+            "doc": "The date and time on which the message was sent.",
         },
     )

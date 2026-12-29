@@ -6,6 +6,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassUsageParameterRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    UsageParameter.
+    """
+
     ADDITIONAL_DRIVER_OPTION = "AdditionalDriverOption"
     CANCELLING = "Cancelling"
     CHARGING_POLICY = "ChargingPolicy"

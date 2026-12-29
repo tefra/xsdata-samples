@@ -22,6 +22,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleTypeStopAssignmentVersionStructure(
     StopAssignmentVersionStructure
 ):
+    """
+    Type for VEHICLE TYPE STOP ASSIGNMENT.
+
+    Attributes:
+        vehicle_orientation: Relative orientation of vehicle - Default
+            is forwards.
+        vehicle_stopping_position_ref:
+        vehicle_journey_ref:
+        transport_type_ref_or_vehicle_type_ref_or_train_ref:
+    """
+
     class Meta:
         name = "VehicleTypeStopAssignment_VersionStructure"
 

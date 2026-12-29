@@ -18,6 +18,25 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CourseOfJourneysVersionStructure(DataManagedObjectStructure):
+    """
+    Type for COURSE OF JOURNEYs.
+
+    Attributes:
+        name: Name of COURSE OF JOURNEYs.
+        description: Description of COURSE OF JOURNEYs.
+        course_of_journeys_number: Numeric identifier of COURSE of
+            JOURNEYS.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        preparation_duration: How long the run takes to prepare.
+        start_time_in_block: Time at which run starts.
+        start_time_day_offset: Day offset of Start time from current
+            OPERATING DAY.
+        finishing_duration: How long the run takes.
+        block_ref:
+        line_ref:
+        journeys: JOURNEYS making up COURSE OF JOURNEYs.
+    """
+
     class Meta:
         name = "CourseOfJourneys_VersionStructure"
 

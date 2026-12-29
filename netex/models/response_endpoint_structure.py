@@ -11,6 +11,25 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class ResponseEndpointStructure(ResponseStructure):
+    """
+    Type for Unique reference to reponse.
+
+    May be used to reference request in subsequent interactions. Used for
+    WSDL .
+
+    Attributes:
+        address: Address for further interaction.
+        responder_ref: Participant reference that identifies responder.
+        request_message_ref: Reference to an arbitrary unique reference
+            associated with the request which gave rise to this
+            response.
+        delegator_address: Address of original Consumer, i.e. requesting
+            system to which delegating response is to be returned. +SIRI
+            2.0
+        delegator_ref: Identifier of delegating system that originated
+            message. +SIRI 2.0
+    """
+
     address: str | None = field(
         default=None,
         metadata={

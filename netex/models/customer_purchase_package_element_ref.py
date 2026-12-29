@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class CustomerPurchasePackageElementRef(
     CustomerPurchasePackageElementRefStructure
 ):
+    """
+    Reference to a CUSTOMER PURCHASE PACKAGE ELEMENT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

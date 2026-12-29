@@ -59,6 +59,34 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PassengerInformationEquipmentVersionStructure(
     PassengerEquipmentVersionStructure
 ):
+    """
+    Type for a PASSENGER INFORMATION EQUIPMENT.
+
+    Attributes:
+        logical_display_ref:
+        stop_place_ref:
+        choice:
+        passenger_information_equipment_list: List of PASSENGER
+            INFORMATION Equipments. +2.0
+        type_of_passenger_information_equipment_ref:
+        low_counter_access: Whether there is a low counter for
+            accessibility.
+        height_of_low_counter: Height of counter for accessibility.
+        induction_loops: Whether there are induction loops.
+        tactile_interface_available: Indicates whether there is a
+            tactile interface +v1.1.
+        audio_interface_available: Indicates whether there is an
+            accessible audio interface (allowing a use closed eyes).
+            +v1.1
+        disabled_priority: Indicates a priority access for disabled
+            (no-queue). +v1.1
+        wheelchair_suitable: Indicates whether equipment may be used
+            while seated in a wheelchair. +v1.1
+        passenger_information_facility_list: List of predefined
+            Passenger Info EQUIPMENT.
+        accessibility_info_facility_list:
+    """
+
     class Meta:
         name = "PassengerInformationEquipment_VersionStructure"
 

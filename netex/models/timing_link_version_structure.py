@@ -12,6 +12,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimingLinkVersionStructure(LinkVersionStructure):
+    """
+    Type for TIMING LINK.
+
+    Attributes:
+        from_point_ref: Identifier of TIMING POINT from which LINK
+            starts.
+        to_point_ref: Identifier of TIMING POINT at which LINK ends.
+        vehicle_mode:
+        operational_context_ref:
+    """
+
     class Meta:
         name = "TimingLink_VersionStructure"
 

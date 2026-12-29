@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ReplacingRefStructure(ResellingRefStructure):
+    """
+    Type for Reference to a REPLACING USAGE PARAMETER.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ReplacingRefStructure
+    """
+
     name_of_ref_class: NameOfClassReplacingRefStructureType = field(
         default=NameOfClassReplacingRefStructureType.REPLACING,
         metadata={

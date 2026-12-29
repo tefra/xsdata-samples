@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SchematicMapsInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of T SCHEMATIC MAPs.
+    """
+
     class Meta:
         name = "schematicMapsInFrame_RelStructure"
 

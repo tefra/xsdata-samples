@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SalesTransactionRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a collection of one or more references to a SALES TRANSACTION.
+    """
+
     class Meta:
         name = "salesTransactionRefs_RelStructure"
 

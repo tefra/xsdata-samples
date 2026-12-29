@@ -13,6 +13,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class GeographicalIntervalPrice(
     GeographicalIntervalPriceVersionedChildStructure
 ):
+    """
+    A set of all possible price features of a GEOGRAPHICAL INTERVAL:
+    default total price etc.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassRoughSurfaceRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    RoughSurface.
+    """
+
     ROUGH_SURFACE = "RoughSurface"

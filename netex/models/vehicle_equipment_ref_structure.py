@@ -9,4 +9,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleEquipmentRefStructure(PassengerEquipmentRefStructure):
-    pass
+    """
+    Type for a reference to a WHEELCHAIR VEHICLE EQUIPMENT.
+    """

@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfTimebandsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of GROUP OF TIMEBANDS.
+    """
+
     class Meta:
         name = "groupOfTimebands_RelStructure"
 

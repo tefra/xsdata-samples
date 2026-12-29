@@ -10,6 +10,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccommodationAccessList:
+    """
+    List of ACCOMMODATION ACCESS.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

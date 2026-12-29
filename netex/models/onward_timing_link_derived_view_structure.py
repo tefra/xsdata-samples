@@ -15,6 +15,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OnwardTimingLinkDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for Information about onwards TIMING LINK.
+
+    Attributes:
+        timing_link_in_journey_pattern_ref:
+        timing_link_ref:
+        to_point_ref: Identifier of POINT at which LINK ends.
+        distance: Distance for TIMING LINK.
+        run_time: Run time for TIMING LINK - TIME BAND given by context.
+    """
+
     class Meta:
         name = "OnwardTimingLink_DerivedViewStructure"
 

@@ -9,6 +9,13 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class UnapprovedKeyAccessStructure(ErrorCodeStructure):
+    """
+    Type for Error: UnapprovedKey +SIRI v2.0.
+
+    Attributes:
+        key: User key.
+    """
+
     key: str | None = field(
         default=None,
         metadata={

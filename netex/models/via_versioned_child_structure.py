@@ -21,6 +21,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ViaVersionedChildStructure(VersionedChildStructure):
+    """
+    A secondary heading (e.g. ROUTE POINT or other place) showing
+    intermediate places on the way to a destination.
+
+    Attributes:
+        destination_display_ref_or_destination_display_view_or_name:
+        choice:
+        via_type: Classification of meaning of via:
+        order: Relative order of ASSIGNMENT. -v2.0
+    """
+
     class Meta:
         name = "Via_VersionedChildStructure"
 

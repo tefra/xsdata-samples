@@ -23,6 +23,23 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DisplayAssignmentVersionStructure(AssignmentVersionStructure):
+    """
+    Type for a DISPLAY ASSIGNMENT.
+
+    Attributes:
+        logical_display_ref:
+        scheduled_stop_point_ref:
+        vehicle_mode:
+        line_ref:
+        direction_ref:
+        journey_pattern_ref:
+        display_assignment_type: Type of data to display.
+        number_of_journeys_to_show: Number of journeys to show, default
+            is all.
+        display_priority: Relative priority of display assignment, vis a
+            vis other assignments
+    """
+
     class Meta:
         name = "DisplayAssignment_VersionStructure"
 

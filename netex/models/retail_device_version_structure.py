@@ -22,6 +22,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RetailDeviceVersionStructure(InstalledEquipmentVersionStructure):
+    """
+    Type for RETAIL DEVICE.
+
+    Attributes:
+        status: Status of Retail device.
+        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref:
+        type_of_retail_device_ref:
+    """
+
     class Meta:
         name = "RetailDevice_VersionStructure"
 

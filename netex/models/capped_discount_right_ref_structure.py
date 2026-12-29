@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CappedDiscountRightRefStructure(SaleDiscountRightRefStructure):
+    """
+    Type for Reference to a CAPPED DISCOUNT RIGHT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            CappedDiscountRightRefStructure
+    """
+
     name_of_ref_class: NameOfClassCappedDiscountRightRefStructureType = field(
         default=NameOfClassCappedDiscountRightRefStructureType.CAPPED_DISCOUNT_RIGHT,
         metadata={

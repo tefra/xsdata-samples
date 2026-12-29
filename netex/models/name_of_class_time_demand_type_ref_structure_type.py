@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassTimeDemandTypeRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    TimeDemandType.
+    """
+
     TIME_DEMAND_TYPE = "TimeDemandType"

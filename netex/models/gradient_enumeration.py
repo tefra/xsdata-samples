@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class GradientEnumeration(StrEnum):
+    """
+    Allowed values for Gradient steepness.
+    """
+
     VERY_STEEP = "verySteep"
     STEEP = "steep"
     MEDIUM = "medium"

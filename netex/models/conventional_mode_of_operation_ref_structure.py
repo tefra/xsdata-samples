@@ -9,4 +9,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ConventionalModeOfOperationRefStructure(ModeOfOperationRefStructure):
-    pass
+    """
+    Type for a reference to a CONVENTIONAL MODE OF OPERATION.
+    """

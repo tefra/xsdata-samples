@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FarePointsInPatternRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of FARE POINT IN JOURNEY PATTERNs.
+    """
+
     class Meta:
         name = "farePointsInPattern_RelStructure"
 

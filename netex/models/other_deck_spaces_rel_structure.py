@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OtherDeckSpacesRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of OTHER DECK SPACEs.
+    """
+
     class Meta:
         name = "otherDeckSpaces_RelStructure"
 

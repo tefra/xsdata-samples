@@ -13,6 +13,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class MobilityServiceConstraintZonesInFrameRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    Type for a list of references to a MOBILITY SERVICE CONSTRAINT ZONEs.
+    in Frame.
+    """
+
     class Meta:
         name = "mobilityServiceConstraintZonesInFrame_RelStructure"
 

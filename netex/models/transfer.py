@@ -9,5 +9,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class Transfer(TransferVersionStructure):
+    """
+    The possibility of a passenger to transfer between two PLACEs.
+
+    May have times associated for the transfer.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

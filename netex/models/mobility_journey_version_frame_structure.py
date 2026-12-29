@@ -23,6 +23,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class MobilityJourneyVersionFrameStructure(CommonVersionFrameStructure):
+    """
+    Type for a MOBILITY JOURNEY FRAME.
+
+    Attributes:
+        single_journey_paths: SINGLE JOURNEY PATHs in frame.
+        groups_of_single_journeys: GROUPS OF SINGLE JOURNEYs in frame.
+        single_journeys: SINGLE JOURNEYs in frame.
+        individual_travellers: INDIVIDUAL TRAVELLERs in Frame.
+        vehicle_access_credentials: VEHICLE ACCESS CREDENTIALs in frame.
+        parking_log_entries: PARKING LOG ENTRies in frame.
+    """
+
     class Meta:
         name = "MobilityJourney_VersionFrameStructure"
 

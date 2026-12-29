@@ -11,6 +11,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccessSummaryVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for ACCESS SUMMARY.
+
+    Attributes:
+        access_feature_type: Type of access feature, e.g. lift, stairs,
+        count: Count of feature, e.g. number of lifts, stairs.
+        transition: Nature of access feature transition e.g. up or down.
+    """
+
     class Meta:
         name = "AccessSummary_VersionedChildStructure"
 

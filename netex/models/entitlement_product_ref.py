@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EntitlementProductRef(EntitlementProductRefStructure):
+    """
+    Reference to a ENTITLEMENT PRODUCT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

@@ -26,6 +26,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleSharingPlaceAssignmentVersionStructure(
     VehicleServicePlaceAssignmentVersionStructure
 ):
+    """
+    Type for VEHICLE SHARING PLACE ASSIGNMENT restricts id.
+    """
+
     class Meta:
         name = "VehicleSharingPlaceAssignment_VersionStructure"
 

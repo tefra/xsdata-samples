@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class MediumAccessDeviceSecurityListingRefStructure(
     SecurityListingRefStructure
 ):
+    """
+    Type for Reference to a MEDIUM ACCESS DEVICE SECURITY LISTING.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            MediumAccessDeviceSecurityListingRefStructure
+    """
+
     name_of_ref_class: NameOfClassMediumAccessDeviceSecurityListingRefStructureType = field(
         default=NameOfClassMediumAccessDeviceSecurityListingRefStructureType.MEDIUM_ACCESS_DEVICE_SECURITY_LISTING,
         metadata={

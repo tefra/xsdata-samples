@@ -9,4 +9,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SiteRefStructure(SiteElementRefStructure):
-    pass
+    """
+    Type for identifier of a SITE.
+    """

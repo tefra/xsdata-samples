@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class NoticesInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of NOTICEs.
+    """
+
     class Meta:
         name = "noticesInFrame_RelStructure"
 

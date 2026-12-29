@@ -26,6 +26,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DataObjectsRelStructure:
+    """
+    Type for a list of objects.
+    """
+
     class Meta:
         name = "dataObjects_RelStructure"
 

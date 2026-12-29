@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ChargingPolicyRef(ChargingPolicyRefStructure):
+    """
+    Reference to a CHARGING POLICY usage parameter.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

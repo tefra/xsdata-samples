@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfLinkSequencesRef(GroupOfEntitiesRefStructure):
+    """
+    Reference to a GROUP OF LINK SEQUENCEs.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

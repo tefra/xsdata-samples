@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RoutingRefStructure(UsageParameterRefStructure):
+    """
+    Type for Reference to a ROUTING PARAMETER.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            RoutingRefStructure
+    """
+
     name_of_ref_class: NameOfClassRoutingRefStructureType = field(
         default=NameOfClassRoutingRefStructureType.ROUTING,
         metadata={

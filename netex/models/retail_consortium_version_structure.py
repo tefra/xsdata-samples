@@ -14,6 +14,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RetailConsortiumVersionStructure(OrganisationVersionStructure):
+    """
+    Type for RETAIL CONSORTIUM.
+
+    Attributes:
+        postal_address:
+        members: RETAIL DEVICEs used by to RETAIL CONSORTIUM.
+        blacklist_refs: BLACKLISTs used by RETAIL CONSORTIUM.
+        whitelist_refs: WHITELISTs used by RETAIL CONSORTIUM.
+        retail_devices: RETAIL DEVICEs used by RETAIL CONSORTIUM.
+    """
+
     class Meta:
         name = "RetailConsortium_VersionStructure"
 

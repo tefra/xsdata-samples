@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class MediumApplicationInstanceRefsRelStructure(
     OneToManyRelationshipStructure
 ):
+    """
+    Type for a list of MEDIUM APPLICATION INSTANCEs.
+    """
+
     class Meta:
         name = "mediumApplicationInstanceRefs_RelStructure"
 

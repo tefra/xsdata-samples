@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FrequencyOfUseRefStructure(UsageParameterRefStructure):
+    """
+    Type for Reference to a FREQUENCY OF USE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            FrequencyOfUseRefStructure
+    """
+
     name_of_ref_class: NameOfClassFrequencyOfUseRefStructureType = field(
         default=NameOfClassFrequencyOfUseRefStructureType.FREQUENCY_OF_USE,
         metadata={

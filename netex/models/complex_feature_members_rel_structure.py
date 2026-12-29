@@ -13,6 +13,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ComplexFeatureMembersRelStructure(ContainmentAggregationStructure):
+    """
+    A collection of one or more VALIDITY TRIGGERs.
+
+    Attributes:
+        complex_feature_member: Member of a COMPLEX FEATURE.
+    """
+
     class Meta:
         name = "complexFeatureMembers_RelStructure"
 

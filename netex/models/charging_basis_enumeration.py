@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class ChargingBasisEnumeration(StrEnum):
+    """
+    Allowed values for TariffBasis.
+    """
+
     NORMAL_FARE = "normalFare"
     DISCOUNTED = "discounted"
     FREE = "free"

@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class MoneyServiceEnumeration(StrEnum):
+    """
+    Allowed values for MONEY SERVICE.
+    """
+
     CASH_MACHINE = "cashMachine"
     BANK = "bank"
     INSURANCE = "insurance"

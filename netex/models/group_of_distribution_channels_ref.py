@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfDistributionChannelsRef(GroupOfDistributionChannelsRefStructure):
+    """
+    Reference to a GROUP OF DISTRIBUTION CHANNELs.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

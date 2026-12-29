@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrainBlockPartRef(TrainBlockPartRefStructure):
+    """
+    Reference to a TRAIN BLOCK PART.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

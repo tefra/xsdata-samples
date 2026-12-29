@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CappingRulePricesRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of CAPPING RULE PRICEs.
+    """
+
     class Meta:
         name = "cappingRulePrices_RelStructure"
 

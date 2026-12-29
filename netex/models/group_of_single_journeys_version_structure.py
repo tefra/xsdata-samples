@@ -13,6 +13,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfSingleJourneysVersionStructure(GroupOfEntitiesVersionStructure):
+    """
+    Type for a GROUP OF SINGLE JOURNEYs.
+
+    Attributes:
+        members: Services in GROUP.
+        notice_assignments: NOTICEs relevant for the whole GROUP OF
+            SINGLE JOURNEYs.
+    """
+
     class Meta:
         name = "GroupOfSingleJourneys_VersionStructure"
 

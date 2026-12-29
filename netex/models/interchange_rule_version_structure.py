@@ -17,6 +17,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class InterchangeRuleVersionStructure(InterchangeVersionStructure):
+    """
+    Type for INTERCHANGE RULE.
+
+    Attributes:
+        connection_zone_ref: Reference to a CONNECTION ZONE area.
+        control_centre_ref:
+        exclude: Whether rule is to exclude any connections that satisfy
+            the criteria. Default is false.
+        timings: Additional timings for the INTERCHANGE RULE for
+            specific TIME DEMAND TYPEs.
+        feeder_filter: Feeder end of INTERCHANGE RULE.
+        distributor_filter: Distributor end of INTERCHANGE RULE.
+    """
+
     class Meta:
         name = "InterchangeRule_VersionStructure"
 

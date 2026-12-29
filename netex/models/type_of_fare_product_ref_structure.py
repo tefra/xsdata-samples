@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfFareProductRefStructure(TypeOfValueRefStructure):
+    """
+    Type for Reference to a TYPE OF FARE PRODUCT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfFareProductRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfFareProductRefStructureType = field(
         default=NameOfClassTypeOfFareProductRefStructureType.TYPE_OF_FARE_PRODUCT,
         metadata={

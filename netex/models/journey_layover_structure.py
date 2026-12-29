@@ -29,6 +29,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyLayoverStructure(JourneyTimingVersionedChildStructure):
+    """
+    Type for JOURNEY LAYOVER.
+
+    Attributes:
+        layover: Layover time as interval.
+        choice:
+    """
+
     layover: XmlDuration = field(
         metadata={
             "name": "Layover",

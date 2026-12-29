@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class CompassBearing8Enumeration(StrEnum):
+    """
+    8 point compass.
+    """
+
     SW = "SW"
     SE = "SE"
     NW = "NW"

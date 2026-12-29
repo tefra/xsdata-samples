@@ -15,6 +15,25 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class FarePointInPatternVersionedChildStructure(
     PointInJourneyPatternVersionedChildStructure
 ):
+    """
+    Type for FARE POINT IN JOURNEY PATTERN.
+
+    Attributes:
+        scheduled_stop_point_view:
+        abridgement_ranking: Relative ranking for omitting this FARE
+            POINT IN JOURNEY PATTERN when presenting an abridged version
+            of the series. 1=High - omit first.
+        presentation_position: Relative position to be given to name of
+            point when presenting it in a list of stops (Left, right
+            etc). Allows TAP itinerary to be constructed.
+        is_forbidden: Whether use of fare point is forbidden- can be
+            used to explicitly exclude certain routings Default is
+            false.
+        interchange_allowed: Whether interchange to another service is
+            allowed at this point. Default is true.
+        is_fare_stage: Whether stop is considered to be a fare stage
+    """
+
     class Meta:
         name = "FarePointInPattern_VersionedChildStructure"
 

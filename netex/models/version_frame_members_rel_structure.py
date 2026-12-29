@@ -627,6 +627,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VersionFrameMembersRelStructure(ContainmentAggregationStructure):
+    """
+    A collection of one or more VERSION FRAME MEMBERS.
+    """
+
     class Meta:
         name = "versionFrameMembers_RelStructure"
 

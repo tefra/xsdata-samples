@@ -12,6 +12,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SuitabilityVersionedChildStructure(UserNeedVersionedChildStructure):
+    """
+    Type for SUITABILITY.
+
+    Attributes:
+        suitable: Whether the facility is suitable.
+    """
+
     class Meta:
         name = "Suitability_VersionedChildStructure"
 

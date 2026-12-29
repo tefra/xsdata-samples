@@ -12,13 +12,14 @@ __NAMESPACE__ = "http://www.w3.org/1999/xlink"
 @dataclass(kw_only=True)
 class ArcType:
     """
-    :ivar type_value:
-    :ivar arcrole:
-    :ivar title:
-    :ivar show:
-    :ivar actuate:
-    :ivar from_value:
-    :ivar to: from and to have default behavior when values are missing
+    Attributes:
+        type_value:
+        arcrole:
+        title:
+        show:
+        actuate:
+        from_value:
+        to: from and to have default behavior when values are missing
     """
 
     class Meta:

@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EntitlementRequiredRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for references to a ENTITLEMENT REQUIRED PARAMETER.
+    """
+
     class Meta:
         name = "entitlementRequiredRefs_RelStructure"
 

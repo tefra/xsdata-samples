@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TransfersInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of CONNECTIONs.
+    """
+
     class Meta:
         name = "transfersInFrame_RelStructure"
 

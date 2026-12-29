@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FlexibleAreaRefStructure(FlexibleQuayRefStructure):
+    """
+    Type for reference to a FLEXIBLE AREA.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            FlexibleAreaRefStructure
+    """
+
     name_of_ref_class: NameOfClassFlexibleAreaRefStructureType = field(
         default=NameOfClassFlexibleAreaRefStructureType.FLEXIBLE_AREA,
         metadata={

@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CellRefsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of FARE CELLs.
+    """
+
     class Meta:
         name = "cellRefs_RelStructure"
 

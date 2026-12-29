@@ -10,6 +10,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ContainmentAggregationStructure(RelationshipStructure):
+    """
+    Type for an Implementation of an aggregate relationship by reference or
+    value, where the contained element or reference is included in the XML
+    as a child of the parent.
+
+    Attributes:
+        modification_set: Whether this is a list of all (revise) or just
+            changes.
+    """
+
     class Meta:
         name = "containmentAggregationStructure"
 

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfTravelDocumentRefStructure(TypeOfValueRefStructure):
+    """
+    Type for Reference to a TYPE OF TRAVEL DOCUMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfTravelDocumentRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfTravelDocumentRefStructureType = field(
         default=NameOfClassTypeOfTravelDocumentRefStructureType.TYPE_OF_TRAVEL_DOCUMENT,
         metadata={

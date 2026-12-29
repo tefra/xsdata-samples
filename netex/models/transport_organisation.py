@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TransportOrganisation(TransportOrganisationVersionStructure):
+    """
+    A company providing transport services.
+
+    Attributes:
+        id: Identifier of TRANSPORT ORGANISATION.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

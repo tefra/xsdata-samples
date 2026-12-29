@@ -10,6 +10,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareUnit(FareUnitVersionStructure):
+    """
+    A factor influencing access rights definition or calculation of prices.
+
+    Attributes:
+        name_of_class: Name of Class of the ENTITY. Allows reflection.
+            Fixed for each ENTITY type.
+        id:
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

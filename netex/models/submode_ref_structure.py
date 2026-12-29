@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SubmodeRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a SUBMODE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SubmodeRefStructure
+    """
+
     name_of_ref_class: NameOfClassSubmodeRefStructureType = field(
         default=NameOfClassSubmodeRefStructureType.SUBMODE,
         metadata={

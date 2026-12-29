@@ -16,14 +16,6 @@ class BaseSystemTraceabilityType(BaseHeaderType):
     """
     The base type for the source and destination system information in the
     header.
-
-    :ivar country_code: The ISO3166-2 country code.
-    :ivar country_name: The name of the country in which the system
-        resides.
-    :ivar language_code: The ISO639-1 language code.
-    :ivar operator_name: The organisation that operates the system.
-    :ivar system_id: The logical identifier of the system.
-    :ivar system_name: The logical name of the system.
     """
 
     country_code: str | None = field(
@@ -33,6 +25,7 @@ class BaseSystemTraceabilityType(BaseHeaderType):
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/headers/v1",
             "pattern": r"^(?:[A-Z][A-Z])$",
+            "doc": "The ISO3166-2 country code.",
         },
     )
     country_name: str | None = field(
@@ -41,6 +34,7 @@ class BaseSystemTraceabilityType(BaseHeaderType):
             "name": "CountryName",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/headers/v1",
+            "doc": "The name of the country in which the system resides.",
         },
     )
     language_code: str | None = field(
@@ -49,6 +43,7 @@ class BaseSystemTraceabilityType(BaseHeaderType):
             "name": "LanguageCode",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/headers/v1",
+            "doc": "The ISO639-1 language code.",
         },
     )
     operator_name: str | None = field(
@@ -57,6 +52,7 @@ class BaseSystemTraceabilityType(BaseHeaderType):
             "name": "OperatorName",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/headers/v1",
+            "doc": "The organisation that operates the system.",
         },
     )
     system_id: str | None = field(
@@ -65,6 +61,7 @@ class BaseSystemTraceabilityType(BaseHeaderType):
             "name": "SystemID",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/headers/v1",
+            "doc": "The logical identifier of the system.",
         },
     )
     system_name: str | None = field(
@@ -73,5 +70,6 @@ class BaseSystemTraceabilityType(BaseHeaderType):
             "name": "SystemName",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/headers/v1",
+            "doc": "The logical name of the system.",
         },
     )

@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RouteInstructionsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of ROUTE INSTRUCTIONs.
+    """
+
     class Meta:
         name = "routeInstructions_RelStructure"
 

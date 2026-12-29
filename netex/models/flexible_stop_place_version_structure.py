@@ -21,6 +21,21 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FlexibleStopPlaceVersionStructure(PlaceVersionStructure):
+    """
+    Type for a FLEXIBLE STOP PLACE.
+
+    Attributes:
+        name_suffix: Further suffix to name that may be used in some
+            contexts.
+        alternative_names: Alternative names.
+        transport_mode: Primary PT MODE.
+        public_code: Short public code for passengers to use when
+            uniquely identifying the stop by SMS and other self-service
+            channels.
+        areas: Areas in FLEXIBLE STOP PLACE.
+        lines: Lines for FLEXIBLE STOP PLACE.
+    """
+
     class Meta:
         name = "FlexibleStopPlace_VersionStructure"
 

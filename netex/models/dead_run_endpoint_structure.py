@@ -25,6 +25,12 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeadRunEndpointStructure:
+    """
+    Type for DEAD RUN ENDPOINT (Production Timetable Service).
+
+    Should not Contradict DEAD RUN JOURNEY PATTERN.
+    """
+
     choice: (
         VehicleMeetingPointRef
         | WirePointRef

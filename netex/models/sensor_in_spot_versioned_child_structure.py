@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SensorInSpotVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for a SENSOR IN SPOT.
+    """
+
     class Meta:
         name = "SensorInSpot_VersionedChildStructure"
 

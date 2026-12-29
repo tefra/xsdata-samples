@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class SalesOfferPackageSubstitutionRef(
     SalesOfferPackageSubstitutionRefStructure
 ):
+    """
+    Reference to a SALES OFFER PACKAGE SUBSTITUTION.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RetailDeviceSecurityListingRefStructure(SecurityListingRefStructure):
+    """
+    Type for Reference to a RETAIL DEVICE SECURITY LISTING..
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            RetailDeviceSecurityListingRefStructure
+    """
+
     name_of_ref_class: NameOfClassRetailDeviceSecurityListingRefStructureType = field(
         default=NameOfClassRetailDeviceSecurityListingRefStructureType.RETAIL_DEVICE_SECURITY_LISTING,
         metadata={

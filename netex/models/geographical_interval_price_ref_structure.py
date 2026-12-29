@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GeographicalIntervalPriceRefStructure(FarePriceRefStructure):
+    """
+    Type for Reference to a GEOGRAPHICAL INTERVAL PRICE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            GeographicalIntervalPriceRefStructure
+    """
+
     name_of_ref_class: NameOfClassGeographicalIntervalPriceRefStructureType = field(
         default=NameOfClassGeographicalIntervalPriceRefStructureType.GEOGRAPHICAL_INTERVAL_PRICE,
         metadata={

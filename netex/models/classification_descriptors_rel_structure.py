@@ -17,6 +17,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ClassificationDescriptorsRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of POINT OF INTEREST CLASSIFICATION DESCRIPTORs.
+
+    Attributes:
+        classification_descriptor: Alternative descriptor for a POINT OF
+            INTEREST Classification.
+    """
+
     class Meta:
         name = "classificationDescriptors_RelStructure"
 

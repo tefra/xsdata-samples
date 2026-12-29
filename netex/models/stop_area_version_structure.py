@@ -13,6 +13,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StopAreaVersionStructure(ZoneVersionStructure):
+    """
+    Type for a STOP AREA.
+
+    Attributes:
+        public_code: Alternative public facing Code that uniquely
+            identifies the STOP AREA.
+        parent_stop_area_ref: Reference to any parent STOP AREA of the
+            STOP AREA.
+        topographic_place_ref_or_topographic_place_view:
+    """
+
     class Meta:
         name = "StopArea_VersionStructure"
 

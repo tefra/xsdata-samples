@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ViasRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of VIA Names.
+    """
+
     class Meta:
         name = "vias_RelStructure"
 

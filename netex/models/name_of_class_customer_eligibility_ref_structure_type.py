@@ -6,6 +6,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassCustomerEligibilityRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    CustomerEligibility.
+    """
+
     COMMERCIAL_PROFILE_ELIGIBILITY = "CommercialProfileEligibility"
     RESIDENTIAL_QUALIFICATION_ELIGIBILITY = (
         "ResidentialQualificationEligibility"

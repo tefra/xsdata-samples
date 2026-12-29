@@ -15,6 +15,21 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class MeetingRestrictionVersionStructure(
     InfrastructureLinkRestrictionVersionStructure
 ):
+    """
+    Type for MEETING RESTRICTION.
+
+    Attributes:
+        for_vehicle_type_ref: Type of vehicle that may use forwards
+            direction of INFRASTRUCTURE LINK. For a meeting restriction
+            this is for the forward sense of the link. For overtaking
+            possibility this is for the overtaking vehicle.
+        against_vehicle_type_ref: Type of vehicle that may use backwards
+            direction of INFRASTRUCTURE LINK. For a meeting restriction
+            this is for the vehicle going in the reverse sense of the
+            link. For overtaking possibility this is for the vehicle
+            being overtaken.
+    """
+
     class Meta:
         name = "MeetingRestriction_VersionStructure"
 

@@ -19,6 +19,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SimpleFeatureVersionStructure(GroupOfPointsVersionStructure):
+    """
+    Type for SIMPLE FEATURE.
+    """
+
     class Meta:
         name = "SimpleFeature_VersionStructure"
 

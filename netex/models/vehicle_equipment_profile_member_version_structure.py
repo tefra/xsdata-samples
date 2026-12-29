@@ -83,6 +83,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleEquipmentProfileMemberVersionStructure(VersionedChildStructure):
+    """
+    Type for a VEHICLE EQUIPMENT PROFILE MEMBER.
+
+    Attributes:
+        name: Name of VEHICLE EQUIPMENT PROFILE MEMBER.
+        description: Description of VEHICLE EQUIPMENT PROFILE MEMBER.
+        choice:
+        minimum_units: Number of units of EQUIPMENT.
+        type_of_equipment_ref:
+    """
+
     class Meta:
         name = "VehicleEquipmentProfileMember_VersionStructure"
 

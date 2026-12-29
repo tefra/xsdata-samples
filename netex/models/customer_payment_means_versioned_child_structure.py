@@ -18,6 +18,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CustomerPaymentMeansVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for CUSTOMER PAYMENT MEANS restricts id.
+
+    Attributes:
+        name: Name of PAYMENT MEANS.
+        customer_account_ref:
+        medium_access_device_ref:
+        payment_method: Method of payment used,
+        type_of_payment_method_ref:
+        last_verified_date: Date that means was last verified by an
+            authentication process.
+    """
+
     class Meta:
         name = "CustomerPaymentMeans_VersionedChildStructure"
 

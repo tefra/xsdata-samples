@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PreviousCallsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for List of PREVIOUS CALLs.
+    """
+
     class Meta:
         name = "previousCalls_RelStructure"
 

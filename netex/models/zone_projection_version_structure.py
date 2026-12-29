@@ -12,6 +12,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ZoneProjectionVersionStructure(ProjectionVersionStructure):
+    """
+    Type for a ZONE PROJECTION.
+
+    Attributes:
+        projected_zone_ref: ZONE being projected.
+        project_to_zone_ref: Reference to ZONE onto to which ZONE
+            projects.
+        project_to_point_ref: Reference to POINT to which centre of ZONE
+            projects.
+        points: Sequence of points making up PROJECTION.
+    """
+
     class Meta:
         name = "ZoneProjection_VersionStructure"
 

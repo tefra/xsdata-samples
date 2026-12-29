@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CateringServiceVersionStructure(LocalServiceVersionStructure):
+    """
+    Type for CATERING SERVICE.
+
+    Attributes:
+        service_list: CATERING SERVICEs available.
+    """
+
     class Meta:
         name = "CateringService_VersionStructure"
 

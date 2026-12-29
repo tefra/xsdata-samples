@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehiclePoolingParkingBayRefStructure(ParkingBayRefStructure):
+    """
+    Type for a reference to a VEHICLE POOLING PARKING BAY.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            VehiclePoolingParkingBayRefStructure
+    """
+
     name_of_ref_class: NameOfClassVehiclePoolingParkingBayRefStructureType = field(
         default=NameOfClassVehiclePoolingParkingBayRefStructureType.VEHICLE_POOLING_PARKING_BAY,
         metadata={

@@ -10,6 +10,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrainNumberVersionStructure(DataManagedObjectStructure):
+    """
+    Type for TRAIN NUMBER.
+
+    Attributes:
+        description: Description of TRAIN NUMBER.
+        for_advertisement: TRAIN NUMBER to use when advertising Train
+            -If different from Id.
+        for_production: TRAIN NUMBER to use for production -If different
+            from Id.
+    """
+
     class Meta:
         name = "TrainNumber_VersionStructure"
 

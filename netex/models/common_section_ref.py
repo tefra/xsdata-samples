@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CommonSectionRef(CommonSectionRefStructure):
+    """
+    Reference to a COMMON SECTION.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

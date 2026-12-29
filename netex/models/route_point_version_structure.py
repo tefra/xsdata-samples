@@ -9,6 +9,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RoutePointVersionStructure(PointVersionStructure):
+    """
+    Type for ROUTE POINT.
+
+    Attributes:
+        via_flag: Whether point is a VIA point.
+        border_crossing: Whether ROUTE POINT is a border crossing, that
+            is a point at which an international boundary between two
+            countries may be crossed.
+    """
+
     class Meta:
         name = "RoutePoint_VersionStructure"
 

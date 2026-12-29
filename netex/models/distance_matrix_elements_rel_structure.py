@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DistanceMatrixElementsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of DISTANCE MATRIX ELEMENTs.
+    """
+
     class Meta:
         name = "distanceMatrixElements_RelStructure"
 

@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GeneralFrameMemberRef(GeneralFrameMemberRefStructure):
+    """
+    Reference to a GENERAL FRAME MEMBER.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

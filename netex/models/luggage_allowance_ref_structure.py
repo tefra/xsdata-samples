@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LuggageAllowanceRefStructure(UsageParameterRefStructure):
+    """
+    Type for Reference to a LUGGAGE ALLOWANCE PARAMETER.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            LuggageAllowanceRefStructure
+    """
+
     name_of_ref_class: NameOfClassLuggageAllowanceRefStructureType = field(
         default=NameOfClassLuggageAllowanceRefStructureType.LUGGAGE_ALLOWANCE,
         metadata={

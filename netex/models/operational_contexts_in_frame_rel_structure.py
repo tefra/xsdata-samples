@@ -11,6 +11,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OperationalContextsInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of OPERATIONAL CONTEXTs.
+
+    Attributes:
+        operational_context: Characterization of a set of operational
+            objects, such as timing or links determined either by a
+            DEPARTMENT or by an ORGANISATIONAL UNIT.
+    """
+
     class Meta:
         name = "operationalContextsInFrame_RelStructure"
 

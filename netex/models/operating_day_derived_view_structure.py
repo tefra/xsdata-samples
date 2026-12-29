@@ -14,6 +14,23 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OperatingDayDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for an OPERATING DAY VIEW.
+
+    Attributes:
+        calendar_date: Actual Date of OPERATING DAY. Unique within
+            SERVICE CALENDAR.
+        service_calendar_ref: Reference to parent SERVICE CALENDAR. If
+            given by context, does not need to be given.
+        name: Name of OPERATING DAY.
+        short_name: Short name of OPERATING DAY.
+        day_number: Day Number if different from Id.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        earliest_time: Earliest time that day starts.
+        day_length: Length of day. Used to work out Latest time that day
+            runs to.
+    """
+
     class Meta:
         name = "OperatingDay_DerivedViewStructure"
 

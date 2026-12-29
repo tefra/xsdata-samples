@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TractiveRollingStockItemRefStructure(RollingStockItemRefStructure):
+    """
+    Type for a reference to a TRACTIVE ROLLING STOCK ITEM.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TractiveRollingStockItemRefStructure
+    """
+
     name_of_ref_class: NameOfClassTractiveRollingStockItemRefStructureType = field(
         default=NameOfClassTractiveRollingStockItemRefStructureType.TRACTIVE_ROLLING_STOCK_ITEM,
         metadata={

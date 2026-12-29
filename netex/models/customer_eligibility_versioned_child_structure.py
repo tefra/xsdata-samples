@@ -11,6 +11,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CustomerEligibilityVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for CUSTOMER ELIGIBILITY.
+
+    Attributes:
+        name: Name of CUSTOMER ELIGIBILITY.
+        customer_ref:
+    """
+
     class Meta:
         name = "CustomerEligibility_VersionedChildStructure"
 

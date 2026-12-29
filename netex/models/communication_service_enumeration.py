@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class CommunicationServiceEnumeration(StrEnum):
+    """
+    Allowed values for Communication Service.
+    """
+
     FREE_WIFI = "freeWifi"
     PUBLIC_WIFI = "publicWifi"
     PHONE = "phone"

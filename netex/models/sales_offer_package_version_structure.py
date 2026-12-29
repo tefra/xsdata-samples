@@ -32,6 +32,25 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SalesOfferPackageVersionStructure(PriceableObjectVersionStructure):
+    """
+    Type for SALES OFFER PACKAGE.
+
+    Attributes:
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        type_of_sales_offer_package_ref:
+        condition_summary:
+        validity_parameter_assignments: NOTICE ASSIGNMENTs for SALES
+            OFFER PACKAGE.
+        distribution_assignments:
+        rounding_ref:
+        prices: PRICEs of SALES OFFER PACKAGE ELEMENT.
+        sales_offer_package_elements: SALES OFFER PACKAGE ELEMENTs in
+            SALES OFFER PACKAGE.
+        group_of_sales_offer_packages_ref_or_groups_of_sale_offer_packages:
+        sales_offer_package_substitutions: SALES TRANSACTIONs in SALES
+            OFFER PACKAGE.
+    """
+
     class Meta:
         name = "SalesOfferPackage_VersionStructure"
 

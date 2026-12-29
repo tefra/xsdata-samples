@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class SignContentEnumeration(StrEnum):
+    """
+    Allowed values for Sign content.
+    """
+
     ENTRANCE = "entrance"
     EXIT = "exit"
     EMERGENCY_EXIT = "emergencyExit"

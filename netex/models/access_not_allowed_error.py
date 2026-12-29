@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class AccessNotAllowedError(AccessNotAllowedErrorStructure):
+    """
+    Error: Requestor is not authorised to the service or data requested.
+    """
+
     class Meta:
         namespace = "http://www.siri.org.uk/siri"

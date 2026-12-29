@@ -16,6 +16,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class AccessRightInProductVersionedChildStructure(
     FareElementInSequenceVersionedChildStructure
 ):
+    """
+    Type for ACCESS RIGHT IN PRODUCT.
+    """
+
     class Meta:
         name = "AccessRightInProduct_VersionedChildStructure"
 

@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PointOfInterestComponentVersionStructure(SiteComponentVersionStructure):
+    """
+    Type for a POINT OF INTEREST COMPONENT.
+    """
+
     class Meta:
         name = "PointOfInterestComponent_VersionStructure"

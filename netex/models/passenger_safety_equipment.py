@@ -11,6 +11,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassengerSafetyEquipment(PassengerSafetyEquipmentVersionStructure):
+    """
+    Specialisation of PASSENGER EQUIPMENT for passenger safety features,
+    e.g. panic button, SOS phone.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

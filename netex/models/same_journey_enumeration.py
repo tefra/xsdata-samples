@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class SameJourneyEnumeration(StrEnum):
+    """
+    Allowed values for Journey ENTITLEMENT CONSTRAINT.
+    """
+
     ANY = "any"
     SAME = "same"
     SIMILAR = "similar"

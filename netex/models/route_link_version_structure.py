@@ -14,6 +14,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RouteLinkVersionStructure(LinkVersionStructure):
+    """
+    Type for ROUTE LINK.
+
+    Attributes:
+        from_point_ref: Identifier of ROUTE POINT from which Link
+            starts.
+        to_point_ref: Identifier of ROUTE POINT at which Link ends.
+        operational_context_ref:
+        mode_restriction_assessments: Mode restriction assessments for
+            ROUTE LINK +v1.2.2
+    """
+
     class Meta:
         name = "RouteLink_VersionStructure"
 

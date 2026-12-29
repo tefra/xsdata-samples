@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckEntranceCoupleRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a DECK ENTRANCE COUPLE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            DeckEntranceCoupleRefStructure
+    """
+
     name_of_ref_class: NameOfClassDeckEntranceCoupleRefStructureType = field(
         default=NameOfClassDeckEntranceCoupleRefStructureType.DECK_ENTRANCE_COUPLE,
         metadata={

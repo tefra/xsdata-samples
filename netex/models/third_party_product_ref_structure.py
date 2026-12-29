@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ThirdPartyProductRefStructure(FareProductRefStructure):
+    """
+    Type for Reference to a THIRD PARTY PRODUCT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ThirdPartyProductRefStructure
+    """
+
     name_of_ref_class: NameOfClassThirdPartyProductRefStructureType = field(
         default=NameOfClassThirdPartyProductRefStructureType.THIRD_PARTY_PRODUCT,
         metadata={

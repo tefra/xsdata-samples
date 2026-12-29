@@ -28,25 +28,6 @@ class OrganisationGbotype:
       elements below can be found at
       https://itservices.generali.co.uk/workspace/display/BPR/Organization+Data+Dictionary
       </xs:description>
-
-    :ivar gunsnumber:
-    :ivar full_name: The legal name of the Organisation
-    :ivar dunsnumber:
-    :ivar primary_address:
-    :ivar global_ultimate_guns:
-    :ivar global_ultimate_name:
-    :ivar national_ids:
-    :ivar sic:
-    :ivar is_out_of_business:
-    :ivar company_levels:
-    :ivar is_individual:
-    :ivar creation_date: The date and time the business object or
-        component was created. A date and time formatted in compliance
-        with the ISO8601 standard must be used.
-    :ivar date_last_update: The date and time the business object or
-        component was last modified. A date and time formatted in
-        compliance with the ISO8601 standard must be used.
-    :ivar extended_record:
     """
 
     class Meta:
@@ -68,6 +49,7 @@ class OrganisationGbotype:
             "name": "FullName",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
+            "doc": "The legal name of the Organisation",
         },
     )
     dunsnumber: str | None = field(
@@ -150,6 +132,11 @@ class OrganisationGbotype:
             "name": "CreationDate",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
+            "doc": (
+                "The date and time the business object or component was "
+                "created. A date and time formatted in compliance with the "
+                "ISO8601 standard must be used."
+            ),
         },
     )
     date_last_update: XmlDateTime | None = field(
@@ -158,6 +145,11 @@ class OrganisationGbotype:
             "name": "DateLastUpdate",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
+            "doc": (
+                "The date and time the business object or component was last "
+                "modified. A date and time formatted in compliance with the "
+                "ISO8601 standard must be used."
+            ),
         },
     )
     extended_record: ExtendedRecordType | None = field(

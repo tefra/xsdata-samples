@@ -16,6 +16,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PricingRuleVersionedStructure(DataManagedObjectStructure):
+    """
+    Type for PRICING RULE.
+
+    Attributes:
+        name: Name of PRICING RULE parameter set.
+        description: Name of PRICING RULE parameter set.
+        method_name: PricingRule method to use.
+        type_of_pricing_rule_ref:
+        discounting_rule_ref_or_pricing_rule_ref:
+        factor: Pricing factor to use.
+        currency: Currency unit for amount +v1.1
+        price_unit_ref:
+        url: URL for information about pricing rules / methods to be
+            applied.
+    """
+
     class Meta:
         name = "PricingRule_VersionedStructure"
 

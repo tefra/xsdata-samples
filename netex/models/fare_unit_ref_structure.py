@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareUnitRefStructure(PriceableObjectRefStructure):
+    """
+    Type for Reference to a FARE UNIT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            FareUnitRefStructure
+    """
+
     name_of_ref_class: NameOfClassFareUnitRefStructureType = field(
         default=NameOfClassFareUnitRefStructureType.FARE_UNIT,
         metadata={

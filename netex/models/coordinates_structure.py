@@ -8,6 +8,10 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class CoordinatesStructure:
+    """
+    Type for GM Coordinates.
+    """
+
     value: Sequence[str] = field(
         default_factory=list,
         metadata={

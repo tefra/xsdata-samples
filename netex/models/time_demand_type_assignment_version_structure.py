@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimeDemandTypeAssignmentVersionStructure(AssignmentVersionStructure):
+    """
+    Type for TIME DEMAND TYPE ASSIGNMENT.
+    """
+
     class Meta:
         name = "TimeDemandTypeAssignment_VersionStructure"
 

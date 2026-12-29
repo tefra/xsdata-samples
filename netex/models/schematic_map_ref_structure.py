@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SchematicMapRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a SCHEMATIC MAP.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SchematicMapRefStructure
+    """
+
     name_of_ref_class: NameOfClassSchematicMapRefStructureType = field(
         default=NameOfClassSchematicMapRefStructureType.SCHEMATIC_MAP,
         metadata={

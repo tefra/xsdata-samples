@@ -18,6 +18,21 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AssistanceServiceVersionStructure(LocalServiceVersionStructure):
+    """
+    Type for an ASSISTANCE SERVICE.
+
+    Attributes:
+        assistance_facility_list:
+        assistance_availability: Availability of assistance service.
+        staffing: Staffing service.
+        accessibility_tool_list:
+        languages: Languages spoken for assistance.
+        accessibility_trained_staff: Whether staff are accessibility
+            trained.
+        emergency_service_list: Emergency service assistance available.
+        safety_facility_list: Safety facilities.
+    """
+
     class Meta:
         name = "AssistanceService_VersionStructure"
 

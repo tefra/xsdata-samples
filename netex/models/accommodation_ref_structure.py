@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccommodationRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a ACCOMMODATION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            AccommodationRefStructure
+    """
+
     name_of_ref_class: NameOfClassAccommodationRefStructureType = field(
         default=NameOfClassAccommodationRefStructureType.ACCOMMODATION,
         metadata={

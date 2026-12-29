@@ -9,6 +9,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfLines(GroupOfLinesVersionStructure):
+    """
+    A grouping of LINEs which will be commonly referenced for a specific
+    purpose.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

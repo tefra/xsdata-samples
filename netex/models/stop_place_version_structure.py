@@ -48,6 +48,54 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StopPlaceVersionStructure(SiteVersionStructure):
+    """
+    Type for a Version of a STOP PLACE.
+
+    Attributes:
+        public_code: Short public code for passengers to use when
+            uniquely identifying the stop by SMS and other self-service
+            channels.
+        transport_mode: Primary PT MODE associated by this component.
+        choice_1:
+        mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref:
+        other_transport_modes: PUBLIC TRANSPORT MODES which may be
+            accessed through associated place.
+        tariff_zones: TARIFF ZONEs into which component falls.
+        stop_place_type: Type of STOP PLACE.
+        border_crossing: Whether STOP PLACE is a border crossing, that
+            is a point, at which an international boundary between two
+            countries may be crossed.
+        unlocalised_equipments: Items of EQUIPMENT associated with STOP
+            PLACE but not assigned to a point within it. More Localized
+            EQUIPMENT should be included in an EQUIPMENT place.
+        served_places: TOPOGRAPHICAL PLACEs that the STOP PLACE serves.
+        main_terminus_for_places: TOPOGRAPHICAL PLACEs for which the
+            STOP PLACE is a main terminus. Only certain stations will be
+            deemed the main STOP PLACEs points. For example London has
+            many rail stations but only some are main line termini.
+            Geographic containment is not necessarily implied For
+            example London Gatwick and, London Stansted airports are not
+            in London, but are designated airports for London. Norwich
+            station is not in Norwich, etc.
+        limited_use: Further categorisation of stop as having
+            topographic limitations.
+        weighting: Default rating of the STOP PLACE for making
+            interchanges.
+        stop_place_weight: Type of expected INTERCHANGE at a STOP PLACE
+            for use in journey planners and also for possible legal
+            classification. +v1.1
+        quays: QUAYs within the STOP PLACE.
+        access_spaces: ACCESS SPACEs within the STOP PLACE.
+        path_links: PATH LINKs for SITE.
+        path_junctions: PATH JUNCTIONs within the SITE and or between
+            the SITE elsewhere.
+        accesses: ACCESS links for SITE.
+        navigation_paths: NAVIGATION PATHs within the SITE and or
+            between the SITE elsewhere.
+        vehicle_stopping_places: VEHICLE STOPPING PLACEs within STOP
+            PLACE.
+    """
+
     class Meta:
         name = "StopPlace_VersionStructure"
 

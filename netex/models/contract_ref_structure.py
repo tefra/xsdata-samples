@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ContractRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a CONTRACT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ContractRefStructure
+    """
+
     name_of_ref_class: NameOfClassContractRefStructureType = field(
         default=NameOfClassContractRefStructureType.CONTRACT,
         metadata={

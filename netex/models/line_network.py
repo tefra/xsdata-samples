@@ -9,6 +9,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LineNetwork(LineNetworkVersionStructure):
+    """
+    A description of the topological connectivity of a LINE as a set of
+    LINE SECTIONs.
+
+    This is sufficient to draw a route map for the whole line including
+    branches and loops.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

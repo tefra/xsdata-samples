@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OperatingDayRef(OperatingDayRefStructure):
+    """
+    Reference to an OPERATING DAY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

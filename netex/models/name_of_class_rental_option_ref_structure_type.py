@@ -6,5 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassRentalOptionRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    RentalOption.
+    """
+
     ADDITIONAL_DRIVER_OPTION = "AdditionalDriverOption"
     RENTAL_OPTION = "RentalOption"

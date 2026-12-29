@@ -19,6 +19,24 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class TerminationResponseStatusStructure:
+    """
+    Type for Status of termination response.
+
+    Attributes:
+        response_timestamp:
+        request_message_ref: Arbitrary unique reference to the request
+            which gave rise to this message.
+        subscriber_ref: Unique identifier of Subscriber - reference to a
+            Participant.
+        subscription_filter_ref: Unique identifier of Subscription
+            filter to which this subscription is assigned. If there is
+            onlya single filter, then can be omitted.
+        subscription_ref: Reference to a service subscription: unique
+            within Service and Subscriber.
+        status:
+        error_condition: Description of any error or warning condition.
+    """
+
     response_timestamp: ResponseTimestamp | None = field(
         default=None,
         metadata={
@@ -79,6 +97,12 @@ class TerminationResponseStatusStructure:
 
     @dataclass(kw_only=True)
     class ErrorCondition:
+        """
+        Attributes:
+            choice:
+            description: Text description of error.
+        """
+
         choice: (
             CapabilityNotSupportedError
             | UnknownSubscriberError

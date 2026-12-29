@@ -28,6 +28,40 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SeriesConstraintVersionStructure(PriceableObjectVersionStructure):
+    """
+    Type for SERIES CONSTRAINT.
+
+    Attributes:
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        itinerary: String to use to represent Itinerary.
+        symbol_marking_usual_route: Symbol to use to mark normal route.
+        series_type: Classification of SERIES CONSTRAINT. Default is
+            station to station.
+        routing_type: Whether this is a direct i.e. no changes required
+            point to point or indirect.
+        fare_basis: Preferred basis for calculating fares for this
+            series.
+        first_class_distance: Distance r calculation of First Class
+            fares.
+        second_class_distance: Distance r calculation of Second Class
+            fares.
+        discrete: Whether SERIES CONSTRAINT can only be used by itself,
+            or whether it can be used in a chain of series.
+        from_connection_ref: Start CONNECTION link for SERIES
+            CONSTRAINT.
+        to_connection_ref: End CONNECTION link for SERIES CONSTRAINT.
+        fare_points_in_pattern: FARE POINTs IN PATTERN in the SERIES
+            CONSTRAINT.
+        zones_in_series: ZONES IN SERIES series limiting the SERIES
+            CONSTRAINT. +v2.0
+        journey_patterns: JourneyPatternsequivalent to the series.
+        prices: Prices for the SERIES CONSTRAINTs (Needed for TAP TSI)
+        replaces: Replaces the specified SERIES CONSTRAINTs (Needed for
+            TAP TSI)
+        order: relative number of series for same OD pair (TAP Route
+            number) -v2.0
+    """
+
     class Meta:
         name = "SeriesConstraint_VersionStructure"
 

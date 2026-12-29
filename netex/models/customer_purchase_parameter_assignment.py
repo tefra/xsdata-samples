@@ -13,5 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class CustomerPurchaseParameterAssignment(
     CustomerPurchaseParameterAssignmentVersionStructure
 ):
+    """
+    A VALIDITY PARAMETER ASSIGNMENT specifying practical parameters for use
+    in a CUSTOMER PURCHASE PACKAGE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

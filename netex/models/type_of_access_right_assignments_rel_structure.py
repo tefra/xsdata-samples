@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TypeOfAccessRightAssignmentsRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    Type for a list of TYPE OF ACCESS RIGHT ASSIGNMENTs.
+    """
+
     class Meta:
         name = "TypeOfAccessRightAssignments_RelStructure"
 

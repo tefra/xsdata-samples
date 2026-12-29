@@ -16,6 +16,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleSharingPlaceAssignmentRefStructure(
     VehicleServicePlaceAssignmentRefStructure
 ):
+    """
+    Type for a reference to a VEHICLE SHARING PLACE ASSIGNMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            VehicleSharingPlaceAssignmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassVehicleSharingPlaceAssignmentRefStructureType = field(
         default=NameOfClassVehicleSharingPlaceAssignmentRefStructureType.VEHICLE_SHARING_PLACE_ASSIGNMENT,
         metadata={

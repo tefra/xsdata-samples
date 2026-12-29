@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LinesInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of LINE.
+    """
+
     class Meta:
         name = "linesInFrame_RelStructure"
 

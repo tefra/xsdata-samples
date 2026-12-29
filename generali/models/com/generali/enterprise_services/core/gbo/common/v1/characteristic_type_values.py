@@ -11,10 +11,6 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 
 @dataclass(kw_only=True)
 class CharacteristicTypeValues:
-    """
-    :ivar value: A value of the characteristic.
-    """
-
     class Meta:
         global_type = False
 
@@ -25,5 +21,6 @@ class CharacteristicTypeValues:
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
             "min_occurs": 1,
+            "doc": "A value of the characteristic.",
         },
     )

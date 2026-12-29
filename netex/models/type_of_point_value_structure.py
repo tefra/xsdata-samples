@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfPointValueStructure(TypeOfEntityVersionStructure):
+    """
+    Type for a TYPE OF POINT.
+    """
+
     class Meta:
         name = "TypeOfPoint_ValueStructure"

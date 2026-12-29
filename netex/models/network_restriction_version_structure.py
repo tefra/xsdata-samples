@@ -9,6 +9,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class NetworkRestrictionVersionStructure(AssignmentVersionStructure):
+    """
+    Type for a NETWORK RESTRICTION.
+
+    Attributes:
+        restricted: Whether a NETWORK RESTRICTION is allowed or
+            forbidden. Default is true,, i.e. this is a restriction..
+    """
+
     class Meta:
         name = "NetworkRestriction_VersionStructure"
 

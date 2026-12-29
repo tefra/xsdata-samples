@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CarPoolingServiceVersionStructure(VehiclePoolingServiceVersionStructure):
+    """
+    Type for CAR POOLING SERVICE.
+    """
+
     class Meta:
         name = "CarPoolingService_VersionStructure"

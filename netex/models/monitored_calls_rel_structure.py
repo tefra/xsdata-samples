@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class MonitoredCallsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for List of MONITORED CALLs.
+    """
+
     class Meta:
         name = "monitoredCalls_RelStructure"
 

@@ -23,59 +23,6 @@ class CodeType:
     - UsageRule: Should not be used if the character string identifies an
       instance of an object class or an object in the real world, in which
       case the Identifier. Type should be used.
-
-    :ivar value:
-    :ivar list_id:
-
-        - Name: Code List. Identifier
-        - Definition: The identification of a list of codes.
-        - PrimitiveType: string
-    :ivar list_agency_id:
-
-        - Name: Code List. Agency. Identifier
-        - Definition: An agency that maintains one or more lists of
-          codes.
-        - PrimitiveType: string
-    :ivar list_agency_name:
-
-        - Name: Code List. Agency Name. Text
-        - Definition: The name of the agency that maintains the list of
-          codes.
-        - PrimitiveType: string
-    :ivar list_name:
-
-        - Name: Code List. Name. Text
-        - Definition: The name of a list of codes.
-        - PrimitiveType: string
-    :ivar list_version_id:
-
-        - Name: Code List. Version. Identifier
-        - Definition: The version of the list of codes.
-        - PrimitiveType: string
-    :ivar name:
-
-        - Name: Code. Name. Text
-        - Definition: The textual equivalent of the code content
-          component.
-        - PrimitiveType: string
-    :ivar language_id:
-
-        - Name: Language. Identifier
-        - Definition: The identifier of the language used in the code
-          name.
-        - PrimitiveType: string
-    :ivar list_uri:
-
-        - Name: Code List. Uniform Resource. Identifier
-        - Definition: The Uniform Resource Identifier that identifies
-          where the code list is located.
-        - PrimitiveType: string
-    :ivar list_scheme_uri:
-
-        - Name: Code List Scheme. Uniform Resource. Identifier
-        - Definition: The Uniform Resource Identifier that identifies
-          where the code list scheme is located.
-        - PrimitiveType: string
     """
 
     value: str = field()
@@ -84,6 +31,10 @@ class CodeType:
         metadata={
             "name": "listID",
             "type": "Attribute",
+            "doc": (
+                "- Name: Code List. Identifier\n- Definition: The "
+                "identification of a list of codes.\n- PrimitiveType: string"
+            ),
         },
     )
     list_agency_id: str | None = field(
@@ -91,6 +42,11 @@ class CodeType:
         metadata={
             "name": "listAgencyID",
             "type": "Attribute",
+            "doc": (
+                "- Name: Code List. Agency. Identifier\n- Definition: An "
+                "agency that maintains one or more lists of codes.\n- "
+                "PrimitiveType: string"
+            ),
         },
     )
     list_agency_name: str | None = field(
@@ -98,6 +54,11 @@ class CodeType:
         metadata={
             "name": "listAgencyName",
             "type": "Attribute",
+            "doc": (
+                "- Name: Code List. Agency Name. Text\n- Definition: The name "
+                "of the agency that maintains the list of codes.\n- "
+                "PrimitiveType: string"
+            ),
         },
     )
     list_name: str | None = field(
@@ -105,6 +66,10 @@ class CodeType:
         metadata={
             "name": "listName",
             "type": "Attribute",
+            "doc": (
+                "- Name: Code List. Name. Text\n- Definition: The name of a "
+                "list of codes.\n- PrimitiveType: string"
+            ),
         },
     )
     list_version_id: str | None = field(
@@ -112,12 +77,21 @@ class CodeType:
         metadata={
             "name": "listVersionID",
             "type": "Attribute",
+            "doc": (
+                "- Name: Code List. Version. Identifier\n- Definition: The "
+                "version of the list of codes.\n- PrimitiveType: string"
+            ),
         },
     )
     name: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
+            "doc": (
+                "- Name: Code. Name. Text\n- Definition: The textual "
+                "equivalent of the code content component.\n- PrimitiveType: "
+                "string"
+            ),
         },
     )
     language_id: str | None = field(
@@ -125,6 +99,10 @@ class CodeType:
         metadata={
             "name": "languageID",
             "type": "Attribute",
+            "doc": (
+                "- Name: Language. Identifier\n- Definition: The identifier of"
+                " the language used in the code name.\n- PrimitiveType: string"
+            ),
         },
     )
     list_uri: str | None = field(
@@ -132,6 +110,11 @@ class CodeType:
         metadata={
             "name": "listURI",
             "type": "Attribute",
+            "doc": (
+                "- Name: Code List. Uniform Resource. Identifier\n- "
+                "Definition: The Uniform Resource Identifier that identifies "
+                "where the code list is located.\n- PrimitiveType: string"
+            ),
         },
     )
     list_scheme_uri: str | None = field(
@@ -139,5 +122,11 @@ class CodeType:
         metadata={
             "name": "listSchemeURI",
             "type": "Attribute",
+            "doc": (
+                "- Name: Code List Scheme. Uniform Resource. Identifier\n- "
+                "Definition: The Uniform Resource Identifier that identifies "
+                "where the code list scheme is located.\n- PrimitiveType: "
+                "string"
+            ),
         },
     )

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class InterchangeRuleTimingRefStructure(JourneyTimingRefStructure):
+    """
+    Type for a reference to an INTERCHANGE RULE TIMING.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            InterchangeRuleTimingRefStructure
+    """
+
     name_of_ref_class: NameOfClassInterchangeRuleTimingRefStructureType = field(
         default=NameOfClassInterchangeRuleTimingRefStructureType.INTERCHANGE_RULE_TIMING,
         metadata={

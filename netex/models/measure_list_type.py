@@ -8,6 +8,10 @@ __NAMESPACE__ = "http://www.opengis.net/gml/3.2"
 
 @dataclass(kw_only=True)
 class MeasureListType:
+    """
+    gml:MeasureListType provides for a list of quantities.
+    """
+
     value: Sequence[float] = field(
         default_factory=list,
         metadata={

@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SanitaryEquipmentRef(SanitaryEquipmentRefStructure):
+    """
+    Identifier of an SANITARY FACILITY EQUIPMENT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

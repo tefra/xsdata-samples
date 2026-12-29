@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CompanionProfileRefStructure(UserProfileRefStructure):
+    """
+    Type for Reference to a COMPANION PROFILE usage parameter.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            CompanionProfileRefStructure
+    """
+
     name_of_ref_class: NameOfClassCompanionProfileRefStructureType = field(
         default=NameOfClassCompanionProfileRefStructureType.COMPANION_PROFILE,
         metadata={

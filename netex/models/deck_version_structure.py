@@ -21,6 +21,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckVersionStructure(ZoneVersionStructure):
+    """
+    Type for a DECK.
+
+    Attributes:
+        label: Name of DECK.
+        deck_level_ref:
+        deck_spaces: DECK SPACEs in DECK PLAN.
+        spot_rows: Rows on DECK.
+        spot_columns: COLUMNs on DECK.
+        deck_path_junctions: PATH JUNCTIONs for DECK
+        deck_path_links: PATH LINKs for DECK
+        deck_navigation_paths: NAVIGATION PATHs for DECK
+    """
+
     class Meta:
         name = "Deck_VersionStructure"
 

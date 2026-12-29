@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyEndpointStructure:
+    """
+    Data type for Planned VEHICLE JOURNEY (Production Timetable Service).
+    """
+
     name: MultilingualString | None = field(
         default=None,
         metadata={

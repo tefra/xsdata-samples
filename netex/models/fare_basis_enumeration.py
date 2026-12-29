@@ -6,5 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class FareBasisEnumeration(StrEnum):
+    """
+    Allowed values for Fare Basis.
+    """
+
     ROUTE = "route"
     DISTANCE = "distance"

@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SiteNavigationPathRef(SiteNavigationPathRefStructure):
+    """
+    Reference to a SITE NAVIGATION PATH.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

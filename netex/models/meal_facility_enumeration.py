@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class MealFacilityEnumeration(StrEnum):
+    """
+    Allowed values for Meal Facility.
+    """
+
     BREAKFAST = "breakfast"
     LUNCH = "lunch"
     DINNER = "dinner"

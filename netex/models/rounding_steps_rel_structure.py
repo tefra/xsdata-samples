@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RoundingStepsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of ROUNDING STEPs.
+    """
+
     class Meta:
         name = "roundingSteps_RelStructure"
 

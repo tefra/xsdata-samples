@@ -26,6 +26,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class DeckPlaceInSequenceVersionedChildStructure(
     PointInLinkSequenceVersionedChildStructure
 ):
+    """
+    Type for a DECK PLACE IN SEQUENCE.
+
+    Attributes:
+        choice_1:
+        deck_path_junction:
+        branch_level: Branching level of place.
+        onward_links: Onward links from this point.
+    """
+
     class Meta:
         name = "DeckPlaceInSequence_VersionedChildStructure"
 

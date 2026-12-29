@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DistanceMatrixElementDummy(PriceableObjectVersionStructure):
+    """
+    Dummy SERVICE JOURNEY supertype.
+    """
+
     class Meta:
         name = "DistanceMatrixElement_Dummy"
         namespace = "http://www.netex.org.uk/netex"

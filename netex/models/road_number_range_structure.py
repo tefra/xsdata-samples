@@ -7,6 +7,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RoadNumberRangeStructure:
+    """
+    Type for a range of numbers.
+    """
+
     from_number: int | None = field(
         default=None,
         metadata={

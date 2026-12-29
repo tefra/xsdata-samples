@@ -6,6 +6,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassEntranceRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    Entrance.
+    """
+
     ENTRANCE = "Entrance"
     PARKING_ENTRANCE_FOR_VEHICLES = "ParkingEntranceForVehicles"
     PARKING_PASSENGER_ENTRANCE = "ParkingPassengerEntrance"

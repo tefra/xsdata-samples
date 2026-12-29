@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ResidentialQualificationRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for Reference to a RESIDENTIAL QUALIFICATION usage parameter.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ResidentialQualificationRefStructure
+    """
+
     name_of_ref_class: NameOfClassResidentialQualificationRefStructureType = field(
         default=NameOfClassResidentialQualificationRefStructureType.RESIDENTIAL_QUALIFICATION,
         metadata={

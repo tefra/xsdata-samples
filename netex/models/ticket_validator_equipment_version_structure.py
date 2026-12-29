@@ -16,6 +16,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TicketValidatorEquipmentVersionStructure(
     PassengerEquipmentVersionStructure
 ):
+    """
+    Type for a TICKET VALIDATOR EQUIPMENT.
+
+    Attributes:
+        ticket_validator_type: Types of validation supported by
+            validator.
+        audio_validation_feedback: Whether there is audio validation
+            feedback.+v1.1.
+        visual_validation_feedback: Whether there is visual validation
+            feedback. +v1.1.
+        tactile_validation_feedback: Whether there is tactical
+            validation feedback.+v1.1.
+        validation_guidance: Free text describing use of validator (how
+            title may be presented, how to find validator, etc.). +v1.1.
+    """
+
     class Meta:
         name = "TicketValidatorEquipment_VersionStructure"
 

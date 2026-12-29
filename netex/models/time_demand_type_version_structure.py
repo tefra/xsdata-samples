@@ -20,6 +20,23 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimeDemandTypeVersionStructure(DataManagedObjectStructure):
+    """
+    Type for TIME DEMAND TYPE.
+
+    Attributes:
+        name: Name of TIME DEMAND TYPE.
+        description: Description of TIME DEMAND TYPE.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        type_of_time_demand_type_ref:
+        presentation: The presentation colours to use for this demand
+            type.
+        run_times: RUN TIMEs for TIME DEMAND TYPE.
+        wait_times: WAIT TIMEs for TIME DEMAND TYPE.
+        layovers: LAYOVERs for TIME DEMAND TYPE.
+        headways: HEADWAYs for TIME DEMAND TYPE.
+        vehicle_preferences: VEHICLE PREFERENCEs for TIME DEMAND TYPE.
+    """
+
     class Meta:
         name = "TimeDemandType_VersionStructure"
 

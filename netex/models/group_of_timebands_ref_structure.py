@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfTimebandsRefStructure(GroupOfEntitiesRefStructure):
+    """
+    Type for a reference to a GROUP OF TIMEBANDs.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            GroupOfTimebandsRefStructure
+    """
+
     name_of_ref_class: NameOfClassGroupOfTimebandsRefStructureType = field(
         default=NameOfClassGroupOfTimebandsRefStructureType.GROUP_OF_TIMEBANDS,
         metadata={

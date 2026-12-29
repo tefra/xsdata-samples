@@ -24,6 +24,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class AccessRightParameterAssignmentsRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    Type for a list of FARE ACCESS RIGHT PARAMETERs.
+    """
+
     class Meta:
         name = "accessRightParameterAssignments_RelStructure"
 

@@ -18,6 +18,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareProductRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for references to a FARE PRODUCT.
+    """
+
     class Meta:
         name = "fareProductRefs_RelStructure"
 

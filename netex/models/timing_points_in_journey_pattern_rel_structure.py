@@ -15,6 +15,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TimingPointsInJourneyPatternRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of TIMING POINTs.
+
+    Attributes:
+        timing_point_in_journey_pattern: TIMING POINT.
+    """
+
     class Meta:
         name = "timingPointsInJourneyPattern_RelStructure"
 

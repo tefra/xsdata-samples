@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ChauffeuredVehicleServiceRefStructure(VehiclePoolingServiceRefStructure):
+    """
+    Type for a reference to an CHAUFFEURED VEHICLE SERVICE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ChauffeuredVehicleServiceRefStructure
+    """
+
     name_of_ref_class: NameOfClassChauffeuredVehicleServiceRefStructureType = field(
         default=NameOfClassChauffeuredVehicleServiceRefStructureType.CHAUFFEURED_VEHICLE_SERVICE,
         metadata={

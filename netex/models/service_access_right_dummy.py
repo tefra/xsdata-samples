@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceAccessRightDummy(DataManagedObjectStructure):
+    """
+    An immaterial marketable element.
+    """
+
     class Meta:
         name = "ServiceAccessRight_Dummy"
         namespace = "http://www.netex.org.uk/netex"

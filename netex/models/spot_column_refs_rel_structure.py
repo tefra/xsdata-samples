@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SpotColumnRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of SPOT COLUMNs.
+    """
+
     class Meta:
         name = "spotColumnRefs_RelStructure"
 

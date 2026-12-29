@@ -9,6 +9,13 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class UnknownEndpointErrorStructure(ErrorCodeStructure):
+    """
+    Type for Error: Unknown Endpoint +SIRI v2.0.
+
+    Attributes:
+        endpoint: Endpoint that is not known. + SIRI v2.0
+    """
+
     endpoint: str | None = field(
         default=None,
         metadata={

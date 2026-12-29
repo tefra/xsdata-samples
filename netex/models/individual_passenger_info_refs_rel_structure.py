@@ -10,6 +10,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class IndividualPassengerInfoRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of INDIVIDUAL PASSENGER INFOs.
+    """
+
     class Meta:
         name = "IndividualPassengerInfoRefs_RelStructure"
 

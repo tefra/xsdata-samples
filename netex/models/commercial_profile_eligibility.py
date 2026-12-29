@@ -13,6 +13,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class CommercialProfileEligibility(
     CommercialProfileEligibilityVersionedChildStructure
 ):
+    """
+    Whether a specific TRANSPORT CUSTOMER is eligible for a FARE PRODUCT
+    with a specific COMMERCIAL PROFILE as a validity parameter.
+
+    Attributes:
+        id: Identifier of COMMERCIAL PROFILE ELIGIBILITY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

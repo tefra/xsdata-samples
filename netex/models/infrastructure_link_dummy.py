@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class InfrastructureLinkDummy(LinkVersionStructure):
+    """
+    A Dummy Supertype for Infrastructure Link Types.
+    """
+
     class Meta:
         name = "InfrastructureLink_Dummy"
         namespace = "http://www.netex.org.uk/netex"

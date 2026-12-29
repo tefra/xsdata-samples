@@ -21,6 +21,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimeDemandProfileVersionStructure(DataManagedObjectStructure):
+    """
+    Type for TIME DEMAND PROFILE.
+
+    Attributes:
+        name: Name of Profile.
+        time_demand_type_ref_or_timeband_ref:
+        journey_pattern_ref:
+        vehicle_journey_ref:
+        members:
+    """
+
     class Meta:
         name = "TimeDemandProfile_VersionStructure"
 

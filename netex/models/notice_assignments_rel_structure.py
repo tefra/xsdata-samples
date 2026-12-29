@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class NoticeAssignmentsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of NOTICE ASSIGNMENTs.
+    """
+
     class Meta:
         name = "noticeAssignments_RelStructure"
 

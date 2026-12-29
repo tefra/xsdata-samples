@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassVehicleJourneySpotAllocationRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    VehicleJourneySpotAllocation.
+    """
+
     VEHICLE_JOURNEY_SPOT_ALLOCATION = "VehicleJourneySpotAllocation"

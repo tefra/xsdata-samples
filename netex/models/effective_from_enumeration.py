@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class EffectiveFromEnumeration(StrEnum):
+    """
+    Allowed values for EffectiveFrom.
+    """
+
     NEVER = "never"
     NEXT_INTERVAL = "nextInterval"
     NEXT_INSTALLMENT = "nextInstallment"

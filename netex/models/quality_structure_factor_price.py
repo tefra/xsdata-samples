@@ -13,6 +13,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class QualityStructureFactorPrice(
     QualityStructureFactorPriceVersionedChildStructure
 ):
+    """
+    A set of all possible price features of a QUALITY STRUCTURE FACTOR:
+    default total price etc.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

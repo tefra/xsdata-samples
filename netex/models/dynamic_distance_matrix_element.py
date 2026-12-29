@@ -13,6 +13,12 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class DynamicDistanceMatrixElement(
     DynamicDistanceMatrixElementVersionStructure
 ):
+    """
+    A dynamic free-standing distance matrix element.
+
+    Used when a pre-computed distance matrix element is not feasible.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

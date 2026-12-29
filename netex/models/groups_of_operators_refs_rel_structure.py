@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupsOfOperatorsRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of references to list of GROUPs OF OPERATORS.
+    """
+
     class Meta:
         name = "groupsOfOperatorsRefs_RelStructure"
 

@@ -9,6 +9,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AllDistributionChannelsRefStructureElement(TypeOfValueRefStructure):
+    """
+    Type for Reference to a DISTRIBUTION CHANNEL.
+
+    Attributes:
+        ref: Identifier of a TYPE OF VALUE.
+    """
+
     ref: str = field(
         init=False,
         default="All",

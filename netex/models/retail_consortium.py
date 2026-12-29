@@ -11,6 +11,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RetailConsortium(RetailConsortiumVersionStructure):
+    """
+    A group of ORGANISATIONs formally incorporated as a retailer of fare
+    products.
+
+    Attributes:
+        id: Identifier of RETAIL CONSORTIUM.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

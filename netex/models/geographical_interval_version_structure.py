@@ -15,6 +15,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GeographicalIntervalVersionStructure(FareIntervalVersionStructure):
+    """
+    Type for GEOGRAPHICAL INTERVAL.
+
+    Attributes:
+        start_geographical_value: Start value for Geographic Interval.
+        end_geographical_value: End value for Geographic Interval.
+        number_of_units: Number of units in Interval.
+        interval_type: nature of Interval.
+        geographical_unit_ref:
+        prices: PRICEs of GEOGRAPHICAL INTERVAL.
+    """
+
     class Meta:
         name = "GeographicalInterval_VersionStructure"
 

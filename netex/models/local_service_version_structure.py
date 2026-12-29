@@ -12,6 +12,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LocalServiceVersionStructure(EquipmentVersionStructure):
+    """
+    Type for a LOCAL SERVICE.
+
+    Attributes:
+        types_of_service_feature: Classification of FEATUREs.
+    """
+
     class Meta:
         name = "LocalService_VersionStructure"
 

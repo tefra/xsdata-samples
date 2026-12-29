@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehiclePoolingPlaceAssignmentRefsRelStructure(
     OneToManyRelationshipStructure
 ):
+    """
+    Type for a list of VEHICLE POOLING PLACE ASSIGNMENTs. +v1.2.2.
+    """
+
     class Meta:
         name = "VehiclePoolingPlaceAssignmentRefs_RelStructure"
 

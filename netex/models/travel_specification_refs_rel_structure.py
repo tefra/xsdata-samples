@@ -13,6 +13,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TravelSpecificationRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a collection of one or more references to a TRAVEL
+    SPECIFICATION.
+    """
+
     class Meta:
         name = "travelSpecificationRefs_RelStructure"
 

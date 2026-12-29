@@ -16,6 +16,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class SalesOfferPackageEntitlementGivenVersionStructure(
     UsageParameterVersionStructure
 ):
+    """
+    Type for SALES OFFER PACKAGE ENTITLEMENT GIVEN.
+
+    Attributes:
+        sales_offer_package_ref:
+        minimum_qualification_period: Minimum duration that required
+            product must be held to be eligible.
+        entitlement_constraint: Limits on choices associated with
+            entitlement +v1.1
+        entitlement_type: Type of Entitlement given.
+    """
+
     class Meta:
         name = "SalesOfferPackageEntitlementGiven_VersionStructure"
 

@@ -9,6 +9,12 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DirectionType:
+    """
+    A Direction of a ROUTE.
+
+    One of a restricted set of values. Default is "Outbound".
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

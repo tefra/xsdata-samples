@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class NavigationPath(SiteNavigationPathVersionStructure):
+    """
+    DEPRECATED use SITE NAVIGATION instead.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

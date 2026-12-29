@@ -14,27 +14,15 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 
 @dataclass(kw_only=True)
 class QueryCriteriaType:
-    """
-    :ivar query_expression: A query expression that allows complex
-        queries to be formulated out of a series of value expressions
-        (criteria).
-    :ivar start_index: A field that supports the specification of
-        pagination by a requester. The start index indicates the number
-        of the instance matching the query criteria from which the page
-        to be returned starts.
-    :ivar index_per_page: A field that supports the specification of the
-        size of the page to be returned in a query.
-    :ivar matching_algorithm: An optional indicator of either the
-        strength of matching or the specific algorithm to use in
-        matching the records on the server. The default is Strict, i.e.
-        match strings exactly.
-    """
-
     query_expression: QueryCriteriaTypeQueryExpression = field(
         metadata={
             "name": "QueryExpression",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "A query expression that allows complex queries to be "
+                "formulated out of a series of value expressions (criteria)."
+            ),
         }
     )
     start_index: int | None = field(
@@ -42,6 +30,12 @@ class QueryCriteriaType:
         metadata={
             "name": "startIndex",
             "type": "Attribute",
+            "doc": (
+                "A field that supports the specification of pagination by a "
+                "requester. The start index indicates the number of the "
+                "instance matching the query criteria from which the page to "
+                "be returned starts."
+            ),
         },
     )
     index_per_page: int | None = field(
@@ -49,6 +43,10 @@ class QueryCriteriaType:
         metadata={
             "name": "indexPerPage",
             "type": "Attribute",
+            "doc": (
+                "A field that supports the specification of the size of the "
+                "page to be returned in a query."
+            ),
         },
     )
     matching_algorithm: QueryAlgorithmCodeType | None = field(
@@ -56,5 +54,10 @@ class QueryCriteriaType:
         metadata={
             "name": "matchingAlgorithm",
             "type": "Attribute",
+            "doc": (
+                "An optional indicator of either the strength of matching or "
+                "the specific algorithm to use in matching the records on the "
+                "server. The default is Strict, i.e. match strings exactly."
+            ),
         },
     )

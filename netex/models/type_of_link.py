@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfLink(TypeOfLinkValueStructure):
+    """
+    A classification of LINKs according to their functional purpose.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

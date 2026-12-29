@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class HeadingSignRefStructure(PlaceEquipmentRefStructure):
+    """
+    Type for a reference to an HEADING SIGN.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            HeadingSignRefStructure
+    """
+
     name_of_ref_class: NameOfClassHeadingSignRefStructureType = field(
         default=NameOfClassHeadingSignRefStructureType.HEADING_SIGN,
         metadata={

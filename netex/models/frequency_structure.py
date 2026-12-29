@@ -12,6 +12,23 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FrequencyStructure:
+    """
+    Type for a HEADWAY INTERVAL.
+
+    Attributes:
+        scheduled_headway_interval: Scheduled normal headway interval.
+        minimum_headway_interval: Minimum headway interval.
+        maximum_headway_interval: Maximum headway interval.
+        headway_display: Use to be made of Headway information when
+            displaying to public. Default is Display Instead of Passing
+            Times.
+        frequency_regulated: Whether service falls under regulations for
+            frequency service.
+        description: Descriptive phrase to use for frequency. e.g.
+            "Every x minus" If not specified generate from individual
+            elements.
+    """
+
     scheduled_headway_interval: XmlDuration | None = field(
         default=None,
         metadata={

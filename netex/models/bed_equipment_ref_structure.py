@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BedEquipmentRefStructure(SpotEquipmentRefStructure):
+    """
+    Type for a reference to a BED EQUIPMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            BedEquipmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassBedEquipmentRefStructureType = field(
         default=NameOfClassBedEquipmentRefStructureType.BED_EQUIPMENT,
         metadata={

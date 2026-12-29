@@ -16,6 +16,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class SupplementProductVersionStructure(
     PreassignedFareProductVersionStructure
 ):
+    """
+    Type for PREASSIGNED FARE PRODUCT.
+
+    Attributes:
+        supplement_product_type: Classification of SUPPLEMENT PRODUCT.
+            +v1.1
+        supplement_to_fare_product_ref_or_supplement_to:
+    """
+
     class Meta:
         name = "SupplementProduct_VersionStructure"
 

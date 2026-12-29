@@ -16,6 +16,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class CustomerPurchaseParameterAssignmentRefStructure(
     ValidityParameterAssignmentRefStructure
 ):
+    """
+    Type for Reference to a CUSTOMER PURCHASE PARAMETER.
+
+    Attributes:
+        name_of_ref_class: Name of Class of the referenced entity.
+            Allows reflection. Fixed for each entity type.
+    """
+
     name_of_ref_class: NameOfClassAssignmentRefStructureType = field(
         default=NameOfClassAssignmentRefStructureType.CUSTOMER_PURCHASE_PARAMETER_ASSIGNMENT,
         metadata={

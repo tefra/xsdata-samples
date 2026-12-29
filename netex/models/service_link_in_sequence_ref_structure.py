@@ -9,4 +9,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceLinkInSequenceRefStructure(LinkInSequenceRefStructure):
-    pass
+    """
+    Type for a reference to a SERVICE LINK IN SEQUENCE.
+    """

@@ -14,6 +14,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RefundingVersionStructure(ResellingVersionStructure):
+    """
+    Type for REFUNDING.
+
+    Attributes:
+        refund_type: Type of Refund.
+        refund_policy: Reasons for giving refunds. +v1.1
+        partial_refund_basis: Basis on which partial refunds of period
+            passes etc are calculated. +v1.1
+        payment_method: DEPRECATED - use PaymentMethods on RESELLING
+    """
+
     class Meta:
         name = "Refunding_VersionStructure"
 

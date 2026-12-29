@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class DefaultDeadRunRunTimesRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of properties of DEFAULT DEAD RUN / RUN TIME.
+    """
+
     class Meta:
         name = "defaultDeadRunRunTimes_RelStructure"
 

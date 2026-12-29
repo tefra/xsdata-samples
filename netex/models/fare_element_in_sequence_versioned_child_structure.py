@@ -10,6 +10,25 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareElementInSequenceVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for FARE ELEMENT IN SEQUENCE.
+
+    Attributes:
+        name: Name of FARE ELEMENT IN SEQUENCE.
+        description: Description of FARE ELEMENT IN SEQUENCE.
+        is_first_in_sequence: Whether element is first in sequence.
+            Default is false.
+        is_last_in_sequence: Whether element is last in sequence.
+            Default is false.
+        access_number_is_limited: Whether access is limited.
+        minimum_access: Minimum number of times use of this element must
+            occur in a given trip. =v1.1
+        maximum_access: Maximum number of times use of this element may
+            occur in a given trip. +v1.1
+        access_number: Number of access.
+        order: order of element in sequence. -v2.0
+    """
+
     class Meta:
         name = "FareElementInSequence_VersionedChildStructure"
 

@@ -12,6 +12,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceJourneyPatternVersionStructure(JourneyPatternVersionStructure):
+    """
+    Type for SERVICE JOURNEY PATTERN.
+
+    Attributes:
+        service_journey_pattern_type: Type of SERVICE JOURNEY PATTERN.
+    """
+
     class Meta:
         name = "ServiceJourneyPattern_VersionStructure"
 

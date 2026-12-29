@@ -13,6 +13,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfValidityValueStructure(TypeOfValueVersionStructure):
+    """
+    Type for a TYPE OF VALIDITY.
+
+    Attributes:
+        periodicity: Periodicity of data in frames of this type.
+        nature: Nature of presence of data in Frames of this type.
+        classes: Classes that should be present in FRAME.
+    """
+
     class Meta:
         name = "TypeOfValidity_ValueStructure"
 

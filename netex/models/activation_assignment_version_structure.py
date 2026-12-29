@@ -12,6 +12,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ActivationAssignmentVersionStructure(AssignmentVersionStructure):
+    """
+    Type for an ACTIVATION ASSIGNMENT.
+
+    Attributes:
+        equipment_ref: ACTIVATED EQUIPMENT for which this is the
+            assignment - may be omitted if given by context.
+        link_ref: ACTIVATION LINK for assignment.
+        point_ref: ACTIVATION POINT for assignment.
+    """
+
     class Meta:
         name = "ActivationAssignment_VersionStructure"
 

@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckPlansRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of DECK PLANs.
+    """
+
     class Meta:
         name = "deckPlans_RelStructure"
 

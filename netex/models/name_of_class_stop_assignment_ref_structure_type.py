@@ -6,6 +6,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassStopAssignmentRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    StopAssignment.
+    """
+
     DECK_ENTRANCE_ASSIGNMENT = "DeckEntranceAssignment"
     DYNAMIC_STOP_ASSIGNMENT = "DynamicStopAssignment"
     FLEXIBLE_STOP_ASSIGNMENT = "FlexibleStopAssignment"

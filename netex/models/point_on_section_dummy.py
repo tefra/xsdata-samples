@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PointOnSectionDummy(PointInLinkSequenceVersionedChildStructure):
+    """
+    Dummy Supertype for Point On SECTION. +v1.1.
+    """
+
     class Meta:
         name = "PointOnSection_Dummy"
         namespace = "http://www.netex.org.uk/netex"

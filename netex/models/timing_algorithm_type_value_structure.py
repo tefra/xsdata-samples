@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimingAlgorithmTypeValueStructure(TypeOfValueVersionStructure):
+    """
+    Type for a TIMING ALGORITHM TYPE.
+    """
+
     class Meta:
         name = "TimingAlgorithmType_ValueStructure"

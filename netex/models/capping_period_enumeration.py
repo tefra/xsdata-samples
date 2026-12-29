@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class CappingPeriodEnumeration(StrEnum):
+    """
+    Allowed values for CAPPING PERIOD.
+    """
+
     DAY = "day"
     WEEK = "week"
     MONTH = "month"

@@ -16,6 +16,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ServiceLinkInJourneyPatternVersionedChildStructure(
     LinkInLinkSequenceVersionedChildStructure
 ):
+    """
+    Type for a SERVICE LINK IN JOURNEY PATTERN.
+
+    Attributes:
+        timing_link_ref:
+        run_times: run times for this TIMING LINK.
+        service_link_ref:
+    """
+
     class Meta:
         name = "ServiceLinkInJourneyPattern_VersionedChildStructure"
 

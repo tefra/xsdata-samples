@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimeUnitRefStructure(FareUnitRefStructure):
+    """
+    Type for Reference to a TIME UNIT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TimeUnitRefStructure
+    """
+
     name_of_ref_class: NameOfClassTimeUnitRefStructureType = field(
         default=NameOfClassTimeUnitRefStructureType.TIME_UNIT,
         metadata={

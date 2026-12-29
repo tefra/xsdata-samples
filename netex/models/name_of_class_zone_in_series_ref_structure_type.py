@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassZoneInSeriesRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    ZoneInSeries.
+    """
+
     ZONE_IN_SERIES = "ZoneInSeries"

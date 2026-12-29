@@ -11,6 +11,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LevelInStructureVersionStructure(VersionedChildStructure):
+    """
+    Type for LEVEL IN STRUCTURE.
+
+    Attributes:
+        floor_label: Label associated with LEVEL within SITE STRUCTURE.
+        name: Name of Level in SITE STRUCTURE.
+        level_ref:
+        order: Order of LEVEL IN STRUCTURE within SITE STRUCTURE. -v2.0
+    """
+
     class Meta:
         name = "LevelInStructure_VersionStructure"
 

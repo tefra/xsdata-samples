@@ -19,6 +19,26 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class StatusResponseStructure(ResponseStructure):
+    """
+    Type for Response Status.
+
+    Attributes:
+        request_message_ref: Arbitrary unique reference to the request
+            which gave rise to this message.
+        subscriber_ref: Unique identifier of Subscriber - reference to a
+            Participant.
+        subscription_filter_ref: Unique identifier of Subscription
+            filter to which this subscription is assigned. If there is
+            onlya single filter, then can be omitted.
+        subscription_ref: Reference to a service subscription: unique
+            within Service and Subscriber.
+        status:
+        error_condition: Description of any error or warning condition.
+        valid_until: End of data horizon of the data producer.
+        shortest_possible_cycle: Minimum interval at which updates can
+            be sent.
+    """
+
     request_message_ref: MessageQualifierStructure | None = field(
         default=None,
         metadata={

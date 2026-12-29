@@ -4,7 +4,7 @@
     <Package>generali.models</Package>
     <Format repr="true" eq="true" order="false" unsafeHash="false" frozen="false" slots="false">dataclasses</Format>
     <Structure>namespace-clusters</Structure>
-    <DocstringStyle>reStructuredText</DocstringStyle>
+    <DocstringStyle>Accessible</DocstringStyle>
     <RelativeImports>false</RelativeImports>
     <CompoundFields defaultName="choice" useSubstitutionGroups="false" forceDefaultName="false" maxNameParts="3">false</CompoundFields>
     <WrapperFields>false</WrapperFields>

@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BlacklistRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of BLACKLISTs.
+    """
+
     class Meta:
         name = "blacklistRefs_RelStructure"
 

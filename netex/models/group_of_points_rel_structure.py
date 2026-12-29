@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfPointsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of GROUPs OF POINTs.
+    """
+
     class Meta:
         name = "groupOfPoints_RelStructure"
 

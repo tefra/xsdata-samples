@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class PlugTypeEnumeration(StrEnum):
+    """
+    Values for Plug Types +v1.2.2.
+    """
+
     UNDEFINED = "undefined"
     TYPE1 = "type1"
     TYPE2 = "type2"

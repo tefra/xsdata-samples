@@ -6,5 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassTypeOfCustomerAccountRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    TypeOfCustomerAccount.
+    """
+
     TYPE_OF_CUSTOMER_ACCOUNT = "TypeOfCustomerAccount"
     TYPE_OF_ENTITY = "TypeOfEntity"

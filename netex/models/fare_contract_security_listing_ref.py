@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareContractSecurityListingRef(FareContractSecurityListingRefStructure):
+    """
+    Reference to a FARE CONTRACT SECURITY LISTING..
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

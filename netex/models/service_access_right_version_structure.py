@@ -11,6 +11,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceAccessRightVersionStructure(PriceableObjectVersionStructure):
+    """
+    Type for SERVICE ACCESS RIGHT.
+
+    Attributes:
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        info_url: URL for further information.
+        document_links: Timetable documents associated with the Product
+            e.g pdf files
+    """
+
     class Meta:
         name = "ServiceAccessRight_VersionStructure"
 

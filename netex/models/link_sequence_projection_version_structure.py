@@ -13,6 +13,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LinkSequenceProjectionVersionStructure(ProjectionVersionStructure):
+    """
+    Type for a LINK SEQUENCE PROJECTION.
+
+    Attributes:
+        projected_link_sequence_ref: LINK SEQUENCE that is being
+            projected. Can be omitted if given by context.
+        distance: Distance Travelled.
+        points_or_line_string:
+    """
+
     class Meta:
         name = "LinkSequenceProjection_VersionStructure"
 

@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class AbstractDiscoveryDelivery(AbstractDiscoveryDeliveryStructure):
+    """
+    Abstract type for a discovery delivery.
+    """
+
     class Meta:
         namespace = "http://www.siri.org.uk/siri"

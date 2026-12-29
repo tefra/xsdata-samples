@@ -15,6 +15,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ZonesInSeriesRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of ZONEs IN SERIES.
+
+    Attributes:
+        zone_in_series: An ordered sequence of ZONEs IN SEQUENCE
+            constraining the permitted routing.
+    """
+
     class Meta:
         name = "zonesInSeries_RelStructure"
 

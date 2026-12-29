@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class Country(CountryVersionStructure):
+    """
+    A sovereign COUNTRY.where entities may be located or domiciled.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

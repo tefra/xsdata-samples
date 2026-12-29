@@ -13,6 +13,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class MonitoredVehicleSharingParkingBay(
     MonitoredVehicleSharingParkingBayVersionStructure
 ):
+    """
+    A spot in the PARKING AREA dedicated to MONITORED VEHICLE SHARING or
+    rental. +v1.2.2.
+
+    Attributes:
+        id: Identifier of MONITORED VEHICLE SHARING PARKING BAY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

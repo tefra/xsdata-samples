@@ -14,6 +14,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AuthorityVersionStructure(TransportOrganisationVersionStructure):
+    """
+    Type for an AUTHORITY.
+
+    Attributes:
+        authority_types: Classification of AUTHORITY.
+    """
+
     class Meta:
         name = "Authority_VersionStructure"
 

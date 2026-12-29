@@ -14,6 +14,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StartTimeAtStopPointVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for START TIME AT STOP POINT.
+
+    Attributes:
+        fare_demand_factor_ref:
+        scheduled_stop_point_ref:
+        start_time: Time at stop at which FARE DEMAND PERIOD starts.
+        end_time: Time at stop at which FARE DEMAND PERIOD ends.
+        day_offset: Day Offset for end time from start time. 0= same
+            day.
+    """
+
     class Meta:
         name = "StartTimeAtStopPoint_VersionedChildStructure"
 

@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceJourneyInterchangeRef(ServiceJourneyInterchangeRefStructure):
+    """
+    Reference to a SERVICE JOURNEY INTERCHANGE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

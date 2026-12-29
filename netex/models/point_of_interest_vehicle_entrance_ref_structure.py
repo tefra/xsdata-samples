@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PointOfInterestVehicleEntranceRefStructure(EntranceRefStructure):
+    """
+    Type for reference to a POINT OF INTEREST VEHICLE ENTRANCE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            PointOfInterestVehicleEntranceRefStructure
+    """
+
     name_of_ref_class: NameOfClassPointOfInterestVehicleEntranceRefStructureType = field(
         default=NameOfClassPointOfInterestVehicleEntranceRefStructureType.POINT_OF_INTEREST_VEHICLE_ENTRANCE,
         metadata={

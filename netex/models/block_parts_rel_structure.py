@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BlockPartsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of BLOCK PARTs.
+    """
+
     class Meta:
         name = "blockParts_RelStructure"
 

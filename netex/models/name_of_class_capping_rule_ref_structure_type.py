@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassCappingRuleRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    CappingRule.
+    """
+
     CAPPING_RULE = "CappingRule"

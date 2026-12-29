@@ -45,6 +45,36 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ParkingTariffVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a PARKING TARIFF.
+
+    Attributes:
+        name: Name of TARIFF.
+        alternative_names: ALTERNATIVE NAMEs for TARIFF.
+        description: Description of TARIFF.
+        notice_assignments: NOTICE explaining TARIFF.
+        document_links: Timetable documents associated with the Tariff
+            e.g pdf files +v1.1
+        choice:
+        time_unit_ref:
+        time_intervals: VALIDITY PARAMETER ASSIGNMENTs making up TARIFF.
+        time_structure_factors: TIME STRUCTURE FACTORs making up TARIFF.
+        quality_structure_factors: QUALITY STRUCTURE ELEMENTs making up
+            TARIFF.
+        parking_user_type: Type of users: disabled, all etc.
+        parking_stay_type: Nature of stay allowed in PARKING.
+        parking_vehicle_types: Type of Vehicle for which PARKING TARIFF
+            applies. Fixed values.
+        vehicle_types: Open specification of VEHICLE TYPEs +v1.1
+        applies_to: PARKINGs to which this tariff applies.
+        type_of_tariff_ref:
+        additional_tax: Whether additional tax is charged.
+        parking_charge_bands: Charge bands for parking.
+        price_unit_ref:
+        price_groups: QUALITY STRUCTURE ELEMENTs making up TARIFF.
+        fare_tables: QUALITY STRUCTURE ELEMENTs making up TARIFF.
+    """
+
     class Meta:
         name = "ParkingTariff_VersionStructure"
 

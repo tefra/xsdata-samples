@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SingleJourneysRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of references to a SINGLE JOURNEY.
+    """
+
     class Meta:
         name = "singleJourneys_RelStructure"
 

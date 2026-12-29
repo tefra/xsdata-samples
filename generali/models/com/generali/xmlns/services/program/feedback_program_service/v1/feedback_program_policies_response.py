@@ -9,13 +9,6 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class FeedbackProgramPoliciesResponse:
-    """
-    :ivar response_code:
-    :ivar response_text:
-    :ivar request_id: If the request was successfully queued, a
-        RequestID will be returned.
-    """
-
     class Meta:
         namespace = "http://xmlns.generali.com/services/program/FeedbackProgramService/v1"
 
@@ -37,5 +30,9 @@ class FeedbackProgramPoliciesResponse:
         metadata={
             "name": "RequestID",
             "type": "Element",
+            "doc": (
+                "If the request was successfully queued, a RequestID will be "
+                "returned."
+            ),
         },
     )

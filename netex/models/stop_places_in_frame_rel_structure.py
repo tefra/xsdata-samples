@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StopPlacesInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of STOP PLACE.
+
+    Attributes:
+        stop_place: A STOP PLACE.
+    """
+
     class Meta:
         name = "stopPlacesInFrame_RelStructure"
 

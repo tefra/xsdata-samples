@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ZoneInSeriesRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for Reference to a ZONE IN SERIES.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ZoneInSeriesRefStructure
+    """
+
     name_of_ref_class: NameOfClassZoneInSeriesRefStructureType = field(
         default=NameOfClassZoneInSeriesRefStructureType.ZONE_IN_SERIES,
         metadata={

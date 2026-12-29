@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleMeetingPointInPathVersionStructure(
     PointInJourneyPatternVersionedChildStructure
 ):
+    """
+    Type for VEHICLE MEETING POINT IN SINGLE JOURNEY PATH .
+    """
+
     class Meta:
         name = "VehicleMeetingPointInPath_VersionStructure"
 

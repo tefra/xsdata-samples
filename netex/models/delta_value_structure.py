@@ -9,6 +9,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeltaValueStructure:
+    """
+    Type for a DELTA VALUE.
+
+    Attributes:
+        delta_ref: Identifier of DELTA of which this is part.
+        modification: Nature of change made by DELTA.
+        value_name: Name of VALUE altered by DELTA.
+        old_value: Previous value for attribute.
+        new_value: New value for attribute set by DELTA.
+        id: Identifier of DELTA.
+    """
+
     delta_ref: str | None = field(
         default=None,
         metadata={

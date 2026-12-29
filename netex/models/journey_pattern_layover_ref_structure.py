@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyPatternLayoverRefStructure(JourneyTimingRefStructure):
+    """
+    Type for a reference to a JOURNEY PATTERN LAYOVER.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            JourneyPatternLayoverRefStructure
+    """
+
     name_of_ref_class: NameOfClassJourneyPatternLayoverRefStructureType = field(
         default=NameOfClassJourneyPatternLayoverRefStructureType.JOURNEY_PATTERN_LAYOVER,
         metadata={

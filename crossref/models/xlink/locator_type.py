@@ -10,12 +10,13 @@ __NAMESPACE__ = "http://www.w3.org/1999/xlink"
 @dataclass(kw_only=True)
 class LocatorType:
     """
-    :ivar type_value:
-    :ivar href:
-    :ivar role:
-    :ivar title:
-    :ivar label: label is not required, but locators have no particular
-        XLink function if they are not labeled.
+    Attributes:
+        type_value:
+        href:
+        role:
+        title:
+        label: label is not required, but locators have no particular
+            XLink function if they are not labeled.
     """
 
     class Meta:

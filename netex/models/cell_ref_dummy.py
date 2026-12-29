@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CellRefDummy(VersionOfObjectRefStructure):
+    """
+    Dummy Reference to a FARE TABLE CELL.
+    """
+
     class Meta:
         name = "CellRef_Dummy"
         namespace = "http://www.netex.org.uk/netex"

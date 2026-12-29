@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class HeadwayRefStructure(JourneyTimingRefStructure):
+    """
+    Type for a reference to a HEADWAY.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            HeadwayRefStructure
+    """
+
     name_of_ref_class: NameOfClassHeadwayRefStructureType = field(
         default=NameOfClassHeadwayRefStructureType.HEADWAY,
         metadata={

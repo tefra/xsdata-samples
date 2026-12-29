@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DriverTripsInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of DRIVER TRIPs.
+    """
+
     class Meta:
         name = "driverTripsInFrame_RelStructure"
 

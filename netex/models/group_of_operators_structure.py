@@ -14,6 +14,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfOperatorsStructure(GroupOfEntitiesVersionStructure):
+    """
+    Type for a GROUP OF OPERATORs.
+
+    Attributes:
+        use_to_exclude: Whether contents of Group should be used to
+            exclude (true) from a large list . The default is include
+            (i.e.false)
+        members: Operators in group.
+    """
+
     use_to_exclude: bool | None = field(
         default=None,
         metadata={

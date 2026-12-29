@@ -16,6 +16,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class RestrictedServiceFacilitySetsRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    SERVICE FACILITY SETs associated with entity.
+    """
+
     class Meta:
         name = "restrictedServiceFacilitySets_RelStructure"
 

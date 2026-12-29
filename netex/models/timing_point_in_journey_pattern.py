@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TimingPointInJourneyPattern(
     TimingPointInJourneyPatternVersionedChildStructure
 ):
+    """
+    A NODE in a JOURNEY PATTERN which is a TIMING POINT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

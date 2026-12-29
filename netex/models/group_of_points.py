@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfPoints(GroupOfPointsVersionStructure):
+    """
+    A grouping of POINTs.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

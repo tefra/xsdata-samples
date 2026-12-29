@@ -16,6 +16,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class HeadwayJourneyGroupVersionStructure(
     JourneyFrequencyGroupVersionStructure
 ):
+    """
+    Type for HEADWAY JOURNEY GROUP.
+
+    Attributes:
+        scheduled_headway_interval: Scheduled normal headway interval.
+        minimum_headway_interval: Minimum headway interval.
+        maximum_headway_interval: Maximum headway interval.
+        headway_display: How headway value should be displayed to
+            public.
+    """
+
     class Meta:
         name = "HeadwayJourneyGroup_VersionStructure"
 

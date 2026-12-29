@@ -57,8 +57,8 @@ class MemberRefType:
             "type": "Attribute",
             "doc": (
                 "Reference to the URN of the parent of this object. URN's are "
-                "no longer actively used, but the attribute is\nstill "
-                "available for backwards compatibility."
+                "no longer actively used, but the attribute is still available"
+                " for backwards compatibility."
             ),
         },
     )
@@ -69,7 +69,7 @@ class MemberRefType:
             "type": "Attribute",
             "doc": (
                 "Reference to a crid of the parent of this object. This is "
-                "only used for imports from systems that cannot\nsupply a MID "
+                "only used for imports from systems that cannot supply a MID "
                 "or URN. POMS does not export or publish parent crids."
             ),
         },

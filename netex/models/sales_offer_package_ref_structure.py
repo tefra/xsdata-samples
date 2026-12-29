@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SalesOfferPackageRefStructure(PriceableObjectRefStructure):
+    """
+    Type for Reference to a SALES OFFER PACKAGE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SalesOfferPackageRefStructure
+    """
+
     name_of_ref_class: NameOfClassSalesOfferPackageRefStructureType = field(
         default=NameOfClassSalesOfferPackageRefStructureType.SALES_OFFER_PACKAGE,
         metadata={

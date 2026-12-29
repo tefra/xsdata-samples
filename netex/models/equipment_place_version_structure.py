@@ -11,6 +11,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EquipmentPlaceVersionStructure(SiteElementVersionStructure):
+    """
+    Type for an EQUIPMENT PLACE.
+
+    Attributes:
+        equipment_positions: Positions of EQUIPMENT.
+        place_equipments: Items of EQUIPMENT that may be located in an
+            EQUIPMENT PLACE.
+    """
+
     class Meta:
         name = "EquipmentPlace_VersionStructure"
 

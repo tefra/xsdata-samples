@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CustomerPaymentMeansRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a CUSTOMER PAYMENT MEANS .
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            CustomerPaymentMeansRefStructure
+    """
+
     name_of_ref_class: NameOfClassCustomerPaymentMeansRefStructureType = field(
         default=NameOfClassCustomerPaymentMeansRefStructureType.CUSTOMER_PAYMENT_MEANS,
         metadata={

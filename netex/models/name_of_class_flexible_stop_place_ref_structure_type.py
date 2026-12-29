@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassFlexibleStopPlaceRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    FlexibleStopPlace.
+    """
+
     FLEXIBLE_STOP_PLACE = "FlexibleStopPlace"

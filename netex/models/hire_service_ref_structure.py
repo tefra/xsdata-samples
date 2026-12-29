@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class HireServiceRefStructure(LocalServiceRefStructure):
+    """
+    Type for a reference to an HIRE SERVICE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            HireServiceRefStructure
+    """
+
     name_of_ref_class: NameOfClassHireServiceRefStructureType = field(
         default=NameOfClassHireServiceRefStructureType.HIRE_SERVICE,
         metadata={

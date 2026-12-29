@@ -28,6 +28,24 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class GroupOfDistanceMatrixElementsVersionStructure(
     GroupOfEntitiesVersionStructure
 ):
+    """
+    Type for GROUP OF DISTANCE MATRIX ELEMENTs.
+
+    Attributes:
+        use_to_exclude: Whether contents of Group should be used to
+            exclude (true) from a large list . The default is include
+            (i.e.false)
+        price_groups: PRICE GROUPs making up FARE PRODUCT.
+        fare_tables: Other FARE TABLEs for DISTANCE MATRIX ELEMENT.
+        distance: GROUP OF DISTANCE MATRIX ELEMENTs to use when
+            advertising Train -If different from Id.
+        structure_factors: Use of GEOGRAPHICAL STRUCTURE FACTORs in a
+            particular sequence.
+        notice_assignments: NOTICEs applying to element.
+        members: TARIFFs applying to element.
+        prices: prices associated with DISTANCE MATRIX ELEMENT.
+    """
+
     class Meta:
         name = "GroupOfDistanceMatrixElements_VersionStructure"
 

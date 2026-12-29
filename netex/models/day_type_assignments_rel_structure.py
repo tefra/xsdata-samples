@@ -13,6 +13,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DayTypeAssignmentsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of DAY TYPE ASSIGNMENT.
+
+    Attributes:
+        day_type_assignment: An operating period.
+    """
+
     class Meta:
         name = "dayTypeAssignments_RelStructure"
 

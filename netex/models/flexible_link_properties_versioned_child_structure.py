@@ -24,6 +24,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FlexibleLinkPropertiesVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for FLEXIBLE LINK PROPERTies.
+
+    Attributes:
+        link_ref_or_infrastructure_link_ref_or_generic_path_link_ref:
+        may_be_skipped: Whether the LINK may be skipped.
+        on_main_route: Whether the LINK is on the main ROUTE of the
+            LINE.
+        unscheduled_path: Whether this link is on an unscheduled path
+            route.
+        flexible_link_type: Type of flexible link.
+    """
+
     class Meta:
         name = "FlexibleLinkProperties_VersionedChildStructure"
 

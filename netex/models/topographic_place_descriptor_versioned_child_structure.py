@@ -13,6 +13,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TopographicPlaceDescriptorVersionedChildStructure(
     VersionedChildStructure
 ):
+    """
+    Type for a TOPOGRAPHIC PLACE DESCRIPTOR.
+
+    Attributes:
+        name: Name of the TOPOGRAPHIC PLACE.
+        short_name: Short name for TOPOGRAPHIC PLACE to be used when
+            qualifying children.
+        qualify: Qualifier to use when presenting name to distinguish it
+            from other similarly named elements.
+    """
+
     class Meta:
         name = "TopographicPlaceDescriptor_VersionedChildStructure"
 
@@ -44,6 +55,13 @@ class TopographicPlaceDescriptorVersionedChildStructure(
 
     @dataclass(kw_only=True)
     class Qualify:
+        """
+        Attributes:
+            qualifier_name: Qualifying name. Place name characters only
+                allowed.
+            topographic_place_ref:
+        """
+
         qualifier_name: MultilingualString = field(
             metadata={
                 "name": "QualifierName",

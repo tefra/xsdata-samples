@@ -62,6 +62,37 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SiteVersionFrameStructure(CommonVersionFrameStructure):
+    """
+    Type for a SITE FRAME.
+
+    Attributes:
+        countries: COUNTRIES in Frame
+        topographic_places: PLACEs in frame.
+        addresses: ADDRESSes in frame.
+        accesses: ACCESS links in frame.
+        groups_of_sites: GROUPS of SITEs in frame. +v2.0
+        groups_of_stop_places: GROUPS of STOP PLACEs in frame.
+        stop_places: STOP PLACEs in frame.
+        flexible_stop_places: STOP PLACEs in frame.
+        taxi_ranks: TAXI RANKs in frame. +v2.0
+        points_of_interest: POINTS OF INTEREST in frame.
+        parkings: PARKINGs in frame.
+        navigation_paths: NAVIGATION PATHs in frame.
+        path_links: SITE PATH LINKs in frame.
+        path_junctions: SITE PATH JUNCTIONs in frame.
+        check_constraints: CHECK CONSTRAINTs in frame.
+        check_constraint_delays: CHECK CONSTRAINTs DELAYs in frame.
+        check_constraint_throughputs: CHECK CONSTRAINTs DELAYs in frame.
+        point_of_interest_classifications: POINT OF INTEREST
+            CLASSIFICATIONS in frame.
+        point_of_interest_classification_hierarchies: POINT OF INTEREST
+            CLASSIFICATION HIERARCHies in frame.
+        tariff_zones: TARIFF ZONEs in frame.
+        groups_of_tariff_zones: GROUPs of TARIFF ZONEs in frame.
+        site_facility_sets:
+        recharging_point_assignments: RECHARGING POINTs in frame. +v2.0
+    """
+
     class Meta:
         name = "Site_VersionFrameStructure"
 

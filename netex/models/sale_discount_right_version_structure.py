@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SaleDiscountRightVersionStructure(FareProductVersionStructure):
+    """
+    Type for SALES DISCOUNT RIGHT.
+
+    Attributes:
+        product_type: Classification of USAGE DISCOUNT RIGHT. +v1.1
+        general_group_of_entities_ref_or_general_group_of_entities:
+    """
+
     class Meta:
         name = "SaleDiscountRight_VersionStructure"
 

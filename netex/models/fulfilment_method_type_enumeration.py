@@ -6,6 +6,12 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class FulfilmentMethodTypeEnumeration(StrEnum):
+    """
+    Allowed values for FULFILMENT METHOD.
+
+    Type.
+    """
+
     TICKET_OFFICE = "ticketOffice"
     TICKET_MACHINE = "ticketMachine"
     CONDUCTOR = "conductor"

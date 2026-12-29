@@ -20,25 +20,26 @@ class Update:
     the work." That is, *editorially significant* changes. "Updates" should
     not include minor changes to spelling, punctuation, formatting, etc.
 
-    :ivar value:
-    :ivar type_value: This attribute should be used to list the update
-        type. Allowed update types are:
+    Attributes:
+        value:
+        type_value: This attribute should be used to list the update
+            type. Allowed update types are:
 
-        - addendum
-        - clarification
-        - correction
-        - corrigendum
-        - erratum
-        - expression_of_concern
-        - new_edition
-        - new_version
-        - partial_retraction
-        - removal
-        - retraction
-        - withdrawal
-    :ivar date: The date of the update will be displayed in the
-        CrossMark dialog and can help the researcher easily tell whether
-        they are likely to have seen the update.
+            - addendum
+            - clarification
+            - correction
+            - corrigendum
+            - erratum
+            - expression_of_concern
+            - new_edition
+            - new_version
+            - partial_retraction
+            - removal
+            - retraction
+            - withdrawal
+        date: The date of the update will be displayed in the CrossMark
+            dialog and can help the researcher easily tell whether they
+            are likely to have seen the update.
     """
 
     class Meta:

@@ -14,6 +14,65 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LiftEquipmentVersionStructure(AccessEquipmentVersionStructure):
+    """
+    Type for a LIFT EQUIPMENT.
+
+    Attributes:
+        depth: Depth of lift.
+        maximum_load: Maximum load in Kilos.
+        wheelchair_passable: Whether lift is judged wheelchair passable.
+        wheelchair_turning_circle: Turning circle within Lift for a
+            wheelchair.
+        internal_width: Internal width of lift.
+        internal_height: Internal height of lift.
+        handrail_type: Type of handrail.
+        handrail_height: Height of handrail from floor.
+        lower_handrail_height: Height of lower handrail from floor.
+        tactile_writing: Indicates the presence of signage that can be
+            read tactilely (in Braille for example) on the handrail.
+        call_button_height: Height of call button from ground (outside
+            the cabin).
+        direction_button_height: Height of direction call button from
+            ground (outside the cabin).
+        raised_buttons: Whether buttons are raised (inside and outside
+            the cabin).
+        braille_buttons: Whether buttons have braille (inside and
+            outside the cabin).
+        tactile_ground_floor_button: Indicates whether there is a
+            tactile marker on the go to ground floor button (inside the
+            cabin). +v1.1
+        ground_mark_aligned_with_button: Indicates a tactile marker on
+            the floor under, or aligned with, the buttons (outside the
+            cabin). +v1.1
+        through_loader: Whether lift is a through loader.
+        mirror_on_opposite_side: Whether Lift has a mirror on opposite
+            side.
+        attendant: Whether Lift has an attendant.
+        automatic: Whether lift is automatic.
+        external_floor_selection: Whether the floor selection is made
+            outside the lift.+v1.1
+        alarm_button: Whether lift has alarm button.
+        tactile_actuators: Whether all buttons have tactile markers
+            suited for the visually impaired.
+        audio_announcements: Whether Lift has AudioAnnouncements.
+        accoustic_announcements: DEPRECATED - Spelling correction
+            renamed to audio announcements. THIS value will be dropped
+            at - so
+        reached_floor_announcement: Whether the elevator car has a
+            visual, tactile or audible display to announce the floor
+            reached. This is different from AudioAnnouncements since
+            AudioAnnouncements can be about different topics than
+            reached floor (closing doors, up-down movement, etc.), and
+            the ReachedFloorAnnouncement can be visual or tactile, and
+            not only audio.
+        magnetic_induction_loop: Indicates existence of a Magnetic
+            Induction Loop. +v1.1
+        signage_to_lift: Whether Lift has good signage to find it.
+        suitable_for_cycles: Whether equipment is suitable for cycles.
+        buttons_height: Indicates buttons height (in metres, uppermost
+            button inside the cabin).
+    """
+
     class Meta:
         name = "LiftEquipment_VersionStructure"
 

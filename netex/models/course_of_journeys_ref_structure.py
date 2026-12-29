@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CourseOfJourneysRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for Reference to a COURSE OF JOURNEYS.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            CourseOfJourneysRefStructure
+    """
+
     name_of_ref_class: NameOfClassCourseOfJourneysRefStructureType = field(
         default=NameOfClassCourseOfJourneysRefStructureType.COURSE_OF_JOURNEYS,
         metadata={

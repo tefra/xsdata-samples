@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PreviousCallVersionedChildStructure(CallVersionedChildStructure):
+    """
+    Data type for Previous CALL.
+    """
+
     class Meta:
         name = "PreviousCall_VersionedChildStructure"
 

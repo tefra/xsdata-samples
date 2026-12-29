@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CallRef(CallRefStructure):
+    """
+    Reference to a CALL.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

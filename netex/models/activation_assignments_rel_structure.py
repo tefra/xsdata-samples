@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ActivationAssignmentsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of ACTIVATION ASSIGNMENTs.
+    """
+
     class Meta:
         name = "activationAssignments_RelStructure"
 

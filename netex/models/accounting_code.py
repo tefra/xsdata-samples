@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccountingCode(PrivateCodeStructure):
+    """
+    An Accounting code assigned to the Element (TAP TSI).
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

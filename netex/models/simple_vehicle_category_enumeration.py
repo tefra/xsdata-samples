@@ -6,6 +6,50 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class SimpleVehicleCategoryEnumeration(StrEnum):
+    """
+    All road vehicle types.
+
+    Attributes:
+        SCOOTER:
+        E_SCOOTER:
+        CYCLE: All bicycles.
+        PEDAL_CYCLE: Non-motorised (without any kind of pedalling aid)
+            cycle.
+        E_CYCLE: Electric cycle.
+        CARGO_CYCLE: Cycle for cargo transportation. +v2.0
+        TRICYCLE:
+        TANDEM:
+        MOPED:
+        MOTORCYCLE:
+        QUADBIKE:
+        CAR:
+        MICRO_CAR:
+        MINI_CAR:
+        SMALL_CAR:
+        MEDIUM_CAR:
+        LARGE_CAR:
+        MINIVAN:
+        TRANSPORTER:
+        VAN:
+        SNOWMOBILE:
+        MOTORCYCLE_WITH_SIDECAR:
+        MOTOR_SCOOTER:
+        TWO_WHEELED_VEHICLE:
+        THREE_WHEELED_VEHICLE:
+        PASSENGER_CAR:
+        FOUR_WHEEL_DRIVE:
+        TAXI:
+        CAMPER_CAR:
+        CARAVAN:
+        CAR_WITH_TRAILER:
+        CAR_WITH_CARAVAN:
+        MINIBUS:
+        UNDEFINED:
+        OTHER:
+        ALL_PASSENGER_VEHICLES:
+        ALL:
+    """
+
     SCOOTER = "scooter"
     E_SCOOTER = "eScooter"
     CYCLE = "cycle"

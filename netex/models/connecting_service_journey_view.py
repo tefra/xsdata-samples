@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ConnectingServiceJourneyView(
     ConnectingServiceJourneyDerivedViewStructure
 ):
+    """
+    Simplified view of CONNECTING SERVICE JOURNEY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

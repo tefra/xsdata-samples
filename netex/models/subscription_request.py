@@ -9,5 +9,11 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class SubscriptionRequest(SubscriptionRequestStructure):
+    """
+    Request from Subscriber to Producer for a subscription.
+
+    Answered with a SubscriptionResponse.
+    """
+
     class Meta:
         namespace = "http://www.siri.org.uk/siri"

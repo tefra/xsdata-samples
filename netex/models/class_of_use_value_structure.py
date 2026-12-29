@@ -10,6 +10,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ClassOfUseValueStructure(TypeOfValueVersionStructure):
+    """
+    Type for a TYPE OF CLASS OF USE.
+
+    Attributes:
+        fare_class: Fixed class associated with this CLASS OF USE.
+    """
+
     class Meta:
         name = "ClassOfUse_ValueStructure"
 

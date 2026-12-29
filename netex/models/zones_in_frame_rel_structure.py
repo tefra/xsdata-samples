@@ -77,6 +77,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ZonesInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of ZONEs.
+    """
+
     class Meta:
         name = "zonesInFrame_RelStructure"
 

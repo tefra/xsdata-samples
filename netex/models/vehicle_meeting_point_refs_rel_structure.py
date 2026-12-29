@@ -10,6 +10,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleMeetingPointRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of VEHICLE MEETING POINTs.
+    """
+
     class Meta:
         name = "vehicleMeetingPointRefs_RelStructure"
 

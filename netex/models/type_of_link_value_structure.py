@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfLinkValueStructure(TypeOfEntityVersionStructure):
+    """
+    Type for a TYPE OF LINK.
+    """
+
     class Meta:
         name = "TypeOfLink_ValueStructure"

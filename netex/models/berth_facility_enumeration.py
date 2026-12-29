@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class BerthFacilityEnumeration(StrEnum):
+    """
+    Allowed values for Berth Facility:
+    """
+
     LOWER = "lower"
     MIDDLE = "middle"
     UPPER = "upper"

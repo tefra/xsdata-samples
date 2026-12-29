@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LinkSequenceProjectionRefStructure(ProjectionRefStructure):
+    """
+    Type for a reference to a LINK SEQUENCE PROJECTION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            LinkSequenceProjectionRefStructure
+    """
+
     name_of_ref_class: NameOfClassLinkSequenceProjectionRefStructureType = field(
         default=NameOfClassLinkSequenceProjectionRefStructureType.LINK_SEQUENCE_PROJECTION,
         metadata={

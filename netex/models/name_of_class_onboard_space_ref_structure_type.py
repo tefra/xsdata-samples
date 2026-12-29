@@ -6,6 +6,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassOnboardSpaceRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    OnboardSpace.
+    """
+
     DECK_VEHICLE_ENTRANCE = "DeckVehicleEntrance"
     DECK_WINDOW = "DeckWindow"
     LUGGAGE_SPOT = "LuggageSpot"

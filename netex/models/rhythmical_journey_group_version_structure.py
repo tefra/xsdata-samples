@@ -14,6 +14,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class RhythmicalJourneyGroupVersionStructure(
     JourneyFrequencyGroupVersionStructure
 ):
+    """
+    Type for Rhythmical JOURNEY GROUP.
+
+    Attributes:
+        timebands: TIMEBANDS associated with JOURNEY FREQUENCY GROUP.
+    """
+
     class Meta:
         name = "RhythmicalJourneyGroup_VersionStructure"
 

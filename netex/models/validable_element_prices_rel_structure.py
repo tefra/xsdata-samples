@@ -17,6 +17,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ValidableElementPricesRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of VALIDABLE ELEMENT PRICEs.
+    """
+
     class Meta:
         name = "validableElementPrices_RelStructure"
 

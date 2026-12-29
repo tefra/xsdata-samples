@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OffSitePathLinkRefStructure(GenericPathLinkRefStructure):
+    """
+    Type for a reference to a OFF SITE PATH LINK.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            OffSitePathLinkRefStructure
+    """
+
     name_of_ref_class: NameOfClassOffSitePathLinkRefStructureType = field(
         default=NameOfClassOffSitePathLinkRefStructureType.OFF_SITE_PATH_LINK,
         metadata={

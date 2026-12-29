@@ -11,11 +11,12 @@ __NAMESPACE__ = "http://www.w3.org/1999/xlink"
 @dataclass(kw_only=True)
 class TitleEltType:
     """
-    :ivar type_value:
-    :ivar lang: xml:lang is not required, but provides much of the
-        motivation for title elements in addition to attributes, and so
-        is provided here for convenience.
-    :ivar content:
+    Attributes:
+        type_value:
+        lang: xml:lang is not required, but provides much of the
+            motivation for title elements in addition to attributes, and
+            so is provided here for convenience.
+        content:
     """
 
     class Meta:

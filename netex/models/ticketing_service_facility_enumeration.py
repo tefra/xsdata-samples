@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class TicketingServiceFacilityEnumeration(StrEnum):
+    """
+    Allowed value for Ticketing Service.
+    """
+
     PURCHASE = "purchase"
     COLLECTION = "collection"
     CARD_TOP_UP = "cardTopUp"

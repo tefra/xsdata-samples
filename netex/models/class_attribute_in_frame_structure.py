@@ -10,6 +10,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ClassAttributeInFrameStructure:
+    """
+    Type for Attribute of Class of Entity.
+
+    Attributes:
+        type_value: Class of attribute.
+        mandatory: Whether element is required, optional or not allowed.
+        name: Name of attribute in CLASS IN REPOSITORY.
+    """
+
     type_value: QName | None = field(
         default=None,
         metadata={

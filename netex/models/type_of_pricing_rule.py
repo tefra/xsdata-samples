@@ -11,6 +11,12 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfPricingRule(TypeOfPricingRuleVersionStructure):
+    """
+    Classification of pricing rule.
+
+    Can be used for VAT categories, etc. +v1.1.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

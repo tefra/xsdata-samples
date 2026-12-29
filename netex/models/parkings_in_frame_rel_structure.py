@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ParkingsInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of PARKING.
+    """
+
     class Meta:
         name = "parkingsInFrame_RelStructure"
 

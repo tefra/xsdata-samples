@@ -10,6 +10,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StepLimitVersionStructure(UsageParameterVersionStructure):
+    """
+    Type for STEP LIMIT.
+
+    Attributes:
+        restricted: Whether restricted to a number of stops.
+        adjustment_units: Units in which steps are counted.
+        minimum_number_of_steps: Minimum number of steps allowed.
+        maximum_number_of_steps: Maximum number of steps allowed.
+        maximum_number_of_trips: Maximum number of Overall trips
+            allowed.
+    """
+
     class Meta:
         name = "StepLimit_VersionStructure"
 

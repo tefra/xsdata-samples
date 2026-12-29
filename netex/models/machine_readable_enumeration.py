@@ -6,6 +6,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class MachineReadableEnumeration(StrEnum):
+    """
+    Allowed values for MachineReadable.
+
+    Attributes:
+        NONE:
+        MAGNETIC_STRIP:
+        CHIP:
+        OCR:
+        ANPR: Automatic Number Plate Recognition +v1.2.2
+        BAR_CODE:
+        QR_CODE:
+        SHOT_CODE:
+        NFC:
+        OTHER:
+    """
+
     NONE = "none"
     MAGNETIC_STRIP = "magneticStrip"
     CHIP = "chip"

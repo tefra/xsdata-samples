@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 
 class CommunicationsTransportMethodEnumeration(StrEnum):
+    """
+    Enumeration of communications transport method usage.
+    """
+
     HTTP_POST = "httpPost"
     OTHER = "other"
     WSDL_SOAP = "wsdlSoap"

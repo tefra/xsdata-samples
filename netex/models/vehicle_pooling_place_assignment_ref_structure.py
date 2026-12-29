@@ -16,6 +16,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehiclePoolingPlaceAssignmentRefStructure(
     VehicleServicePlaceAssignmentRefStructure
 ):
+    """
+    Type for a reference to a VEHICLE POOLING PLACE ASSIGNMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            VehiclePoolingPlaceAssignmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassVehiclePoolingPlaceAssignmentRefStructureType = field(
         default=NameOfClassVehiclePoolingPlaceAssignmentRefStructureType.VEHICLE_POOLING_PLACE_ASSIGNMENT,
         metadata={

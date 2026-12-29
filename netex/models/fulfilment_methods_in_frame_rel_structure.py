@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FulfilmentMethodsInFrameRelStructure(FrameContainmentStructure):
+    """
+    Type for containment in frame of FULFILMENT METHOD.
+    """
+
     class Meta:
         name = "fulfilmentMethodsInFrame_RelStructure"
 

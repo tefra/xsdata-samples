@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccountableElementRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for Reference to an ACCOUNTABLE ELEMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            AccountableElementRefStructure
+    """
+
     name_of_ref_class: NameOfClassAccountableElementRefStructureType = field(
         default=NameOfClassAccountableElementRefStructureType.ACCOUNTABLE_ELEMENT,
         metadata={

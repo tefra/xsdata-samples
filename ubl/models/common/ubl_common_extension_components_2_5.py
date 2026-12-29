@@ -112,6 +112,34 @@ class ExtensionVersionId(ExtensionVersionIdtype):
 
 @dataclass(frozen=True, kw_only=True)
 class UblextensionType:
+    """
+    A single extension for private use.
+
+    Parameters
+    ----------
+    id
+        An identifier for the Extension assigned by the creator of the
+        extension.
+    name
+        A name for the Extension assigned by the creator of the extension.
+    extension_agency_id
+        An agency that maintains one or more Extensions.
+    extension_agency_name
+        The name of the agency that maintains the Extension.
+    extension_version_id
+        The version of the Extension.
+    extension_agency_uri
+        A URI for the Agency that maintains the Extension.
+    extension_uri
+        A URI for the Extension.
+    extension_reason_code
+        A code for reason the Extension is being included.
+    extension_reason
+        A description of the reason for the Extension.
+    extension_content
+        The definition of the extension content.
+    """
+
     class Meta:
         name = "UBLExtensionType"
 
@@ -198,6 +226,10 @@ class UblextensionType:
 
 @dataclass(frozen=True, kw_only=True)
 class Ublextension(UblextensionType):
+    """
+    A single extension for private use.
+    """
+
     class Meta:
         name = "UBLExtension"
         namespace = "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2"
@@ -205,6 +237,15 @@ class Ublextension(UblextensionType):
 
 @dataclass(frozen=True, kw_only=True)
 class UblextensionsType:
+    """
+    A container for all extensions present in the document.
+
+    Parameters
+    ----------
+    ublextension
+        A single extension for private use.
+    """
+
     class Meta:
         name = "UBLExtensionsType"
 
@@ -221,6 +262,10 @@ class UblextensionsType:
 
 @dataclass(frozen=True, kw_only=True)
 class Ublextensions(UblextensionsType):
+    """
+    A container for all extensions present in the document.
+    """
+
     class Meta:
         name = "UBLExtensions"
         namespace = "urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2"

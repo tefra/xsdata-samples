@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DistanceMatrixElementPriceRef(DistanceMatrixElementPriceRefStructure):
+    """
+    Reference to a DISTANCE MATRIX ELEMENT PRICE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

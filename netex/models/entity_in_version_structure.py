@@ -41,6 +41,33 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EntityInVersionStructure(EntityStructure):
+    """
+    Type for ENTITY IN VERSION.
+
+    Attributes:
+        validity_conditions_or_valid_between:
+        alternative_texts: Additional Translations of text elements.
+        data_source_ref_attribute: Name of source of the data.
+        created: Date ENTITY was first created.
+        changed: Date ENTITY or version was last changed.
+        modification: Nature of last modification: new, revise, delete,
+            unchanged, delta. Default is "new".
+        version: Version number of entity. The value may be "any" or a
+            VERSION number adhering to agreed-upon formatting and
+            interpretation rules (representing, e.g., a number or a
+            date). Consecutive VERSION numbers should be strictly
+            increasing.
+        status_attribute: Whether ENTITY is currently in use. Default is
+            "active".
+        derived_from_version_ref_attribute: Version of this object from
+            which this version of ENTITY was derived.
+        compatible_with_version_frame_version_ref: Version of frame from
+            with which this version of ENTITY is compatible. Assumes
+            Frame of the same Id as current frame.
+        derived_from_object_ref: Identity of object from which this
+            object of ENTITY was derived. Normally the same.
+    """
+
     validity_conditions_or_valid_between: Sequence[
         ValidityConditionsRelStructure | ValidBetween
     ] = field(
@@ -132,6 +159,21 @@ class EntityInVersionStructure(EntityStructure):
 
 @dataclass(kw_only=True)
 class DataManagedObjectStructure(EntityInVersionStructure):
+    """
+    Abstract Type for a MANAGED OBJECT.
+
+    Attributes:
+        key_list: A list of alternative Key values for an element.
+        private_codes: A list of private codes that uniquely identify
+            the element. May be used for inter-operating with other
+            (legacy) systems. +v2.0
+        extensions:
+        branding_ref:
+        responsibility_set_ref_attribute: Reference to RESPONSIBILITY
+            SET for managing the object. If absent, then responsibility
+            is same as for containing context of this object.
+    """
+
     key_list: KeyList | None = field(
         default=None,
         metadata={
@@ -175,6 +217,10 @@ class DataManagedObjectStructure(EntityInVersionStructure):
 
 @dataclass(kw_only=True)
 class VersionedChildStructure(EntityInVersionStructure):
+    """
+    Type for VERSIONED CHILD.
+    """
+
     extensions: Extensions2 | None = field(
         default=None,
         metadata={
@@ -187,6 +233,20 @@ class VersionedChildStructure(EntityInVersionStructure):
 
 @dataclass(kw_only=True)
 class AlternativeTextVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for ALTERNATIVE TEXT.
+
+    Attributes:
+        data_managed_object_ref: Object for attribute for which
+            ALTERNATIVE TEXT provides an alias. May be omitted if given
+            by context.
+        text: Name of the entity.
+        attribute_name: Name of text attribute for which this is the
+            alternative text. Must be an existing attribute name.
+        use_for_language: Name of language for which this is to be used.
+        order: Order of name. -v2.0
+    """
+
     class Meta:
         name = "AlternativeText_VersionedChildStructure"
 
@@ -229,6 +289,23 @@ class AlternativeTextVersionedChildStructure(VersionedChildStructure):
 
 @dataclass(kw_only=True)
 class OperatingDayVersionStructure(DataManagedObjectStructure):
+    """
+    Type for an OPERATING DAY.
+
+    Attributes:
+        calendar_date: Actual Date of OPERATING DAY. Unique within
+            SERVICE CALENDAR.
+        service_calendar_ref: Reference to parent SERVICE CALENDAR. If
+            given by context, does not need to be given.
+        name: Name of OPERATING DAY.
+        short_name: Short name of OPERATING DAY.
+        day_number: Day Number if different from Id.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        earliest_time: Earliest time that day starts.
+        day_length: Length of day. Used to work out Latest time that day
+            runs to.
+    """
+
     class Meta:
         name = "OperatingDay_VersionStructure"
 
@@ -299,6 +376,15 @@ class OperatingDayVersionStructure(DataManagedObjectStructure):
 
 @dataclass(kw_only=True)
 class TimebandVersionedChildStructure(DataManagedObjectStructure):
+    """
+    Type for a TIMEBAND.
+
+    Attributes:
+        name: Name of TIMEBAND.
+        start_time_or_start_event:
+        choice:
+    """
+
     class Meta:
         name = "Timeband_VersionedChildStructure"
 
@@ -364,6 +450,18 @@ class TimebandVersionedChildStructure(DataManagedObjectStructure):
 
 @dataclass(kw_only=True)
 class ValidityConditionVersionStructure(DataManagedObjectStructure):
+    """
+    Types for a VALIDITY CONDITION.
+
+    Attributes:
+        name: Name of VALIDITY CONDITION.
+        description: Description of VALIDITY CONDITION.
+        conditioned_object_ref: Entity to which condition specifically
+            attaches.
+        with_condition_ref: CONDITION with which this rule is logically
+            ANDed.
+    """
+
     class Meta:
         name = "ValidityCondition_VersionStructure"
 
@@ -403,6 +501,15 @@ class ValidityConditionVersionStructure(DataManagedObjectStructure):
 
 @dataclass(kw_only=True)
 class AlternativeText(AlternativeTextVersionedChildStructure):
+    """
+    Alternative Text. +v1.1.
+
+    Attributes:
+        extensions:
+        validity_conditions_or_valid_between:
+        alternative_texts: Additional Translations of text elements.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -431,6 +538,12 @@ class AlternativeText(AlternativeTextVersionedChildStructure):
 
 @dataclass(kw_only=True)
 class OperatingDay(OperatingDayVersionStructure):
+    """
+    A day of public transport operation in a specific calendar.
+
+    An OPERATING DAY may last more than 24 hours.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -443,6 +556,14 @@ class OperatingDay(OperatingDayVersionStructure):
 
 @dataclass(kw_only=True)
 class ValidBetweenVersionStructure(ValidityConditionVersionStructure):
+    """
+    Type for a Simple VALIDITY CONDITION.
+
+    Attributes:
+        from_date: Start date of AVAILABILITY CONDITION.
+        to_date: End of AVAILABILITY CONDITION. Date is INCLUSIVE.
+    """
+
     class Meta:
         name = "ValidBetween_VersionStructure"
 
@@ -466,6 +587,19 @@ class ValidBetweenVersionStructure(ValidityConditionVersionStructure):
 
 @dataclass(kw_only=True)
 class ValidityCondition(ValidityConditionVersionStructure):
+    """
+    Condition used in order to characterise a given VERSION of a VERSION
+    FRAME.
+
+    A VALIDITY CONDITION consists of a parameter (e.g. date, triggering
+    event, etc) and its type of application (e.g. for, from, until, etc.).
+
+    Attributes:
+        validity_conditions_or_valid_between:
+        alternative_texts: Additional Translations of text elements.
+        id:
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -492,6 +626,15 @@ class ValidityCondition(ValidityConditionVersionStructure):
 
 @dataclass(kw_only=True)
 class ValidityRuleParameterVersionStructure(ValidityConditionVersionStructure):
+    """
+    Type for a VALIDITY PARAMETER.
+
+    Attributes:
+        rule_object_ref: Entity on which Rules based - Trigger value is
+            taken from it.
+        choice:
+    """
+
     class Meta:
         name = "ValidityRuleParameter_VersionStructure"
 
@@ -586,6 +729,15 @@ class ValidityRuleParameterVersionStructure(ValidityConditionVersionStructure):
 
 @dataclass(kw_only=True)
 class ValidityTriggerVersionStructure(ValidityConditionVersionStructure):
+    """
+    Type for a VALIDITY TRIGGER.
+
+    Attributes:
+        trigger_object_ref: Entity on which Trigger is based - Trigger
+            value is taken from it.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+    """
+
     class Meta:
         name = "ValidityTrigger_VersionStructure"
 
@@ -609,6 +761,10 @@ class ValidityTriggerVersionStructure(ValidityConditionVersionStructure):
 
 @dataclass(kw_only=True)
 class TimebandsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of TIMEBANDs.
+    """
+
     class Meta:
         name = "timebands_RelStructure"
 
@@ -637,6 +793,21 @@ class TimebandsRelStructure(ContainmentAggregationStructure):
 
 @dataclass(kw_only=True)
 class DayTypeVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a DAY TYPE.
+
+    Attributes:
+        name: Name of DAY TYPE.
+        short_name: Short name of DAY TYPE.
+        description: Description of DAY TYPE.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        earliest_time: Earliest time that day starts.
+        day_length: Length of day. Used to work out Latest time that day
+            runs to.
+        properties: Properties of the DAY TYPE.
+        timebands: TIMEBANDs for the DAY TYPE.
+    """
+
     class Meta:
         name = "DayType_VersionStructure"
 
@@ -706,6 +877,29 @@ class DayTypeVersionStructure(DataManagedObjectStructure):
 
 @dataclass(kw_only=True)
 class ValidBetween(ValidBetweenVersionStructure):
+    """
+    OPTIMISATION.
+
+    Simple version of a VALIDITY CONDITION. Comprises a simple period. NO
+    UNIQUENESS CONSTRAINT.
+
+    Attributes:
+        name: Name of VALIDITY CONDITION.
+        description: Description of VALIDITY CONDITION.
+        conditioned_object_ref: Entity to which condition specifically
+            attaches.
+        with_condition_ref: CONDITION with which this rule is logically
+            ANDed.
+        key_list: A list of alternative Key values for an element.
+        private_codes: A list of private codes that uniquely identify
+            the element. May be used for inter-operating with other
+            (legacy) systems. +v2.0
+        extensions:
+        branding_ref:
+        validity_conditions_or_valid_between:
+        alternative_texts: Additional Translations of text elements.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -783,6 +977,14 @@ class ValidBetween(ValidBetweenVersionStructure):
 
 @dataclass(kw_only=True)
 class ValidDuringVersionStructure(ValidBetweenVersionStructure):
+    """
+    Type for a SIMPLE TIMEBAND AVAILABILITY CONDITION.
+
+    Attributes:
+        choice:
+        timebands: TIME BANDs for AVAILABILITY CONDITION.
+    """
+
     class Meta:
         name = "ValidDuring_VersionStructure"
 
@@ -836,6 +1038,18 @@ class ValidDuringVersionStructure(ValidBetweenVersionStructure):
 
 @dataclass(kw_only=True)
 class ValidityRuleParameter(ValidityRuleParameterVersionStructure):
+    """
+    A user defined VALIDITY CONDITION used by a rule for selecting
+    versions.
+
+    E.g. river level > 1,5 m and bad weather.
+
+    Attributes:
+        validity_conditions_or_valid_between:
+        alternative_texts: Additional Translations of text elements.
+        id:
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -862,6 +1076,17 @@ class ValidityRuleParameter(ValidityRuleParameterVersionStructure):
 
 @dataclass(kw_only=True)
 class ValidityTrigger(ValidityTriggerVersionStructure):
+    """
+    External event defining a VALIDITY CONDITION.
+
+    E.g. exceptional flow of a river, bad weather, Road closure for works.
+
+    Attributes:
+        validity_conditions_or_valid_between:
+        alternative_texts: Additional Translations of text elements.
+        id:
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -888,6 +1113,14 @@ class ValidityTrigger(ValidityTriggerVersionStructure):
 
 @dataclass(kw_only=True)
 class AlternativeTextsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for list of ALTERNATIVE TEXTs.
+
+    Attributes:
+        alternative_text: ALTERNATIVE TEXT for a text attribute of
+            Element.
+    """
+
     class Meta:
         name = "alternativeTexts_RelStructure"
 
@@ -904,6 +1137,10 @@ class AlternativeTextsRelStructure(StrictContainmentAggregationStructure):
 
 @dataclass(kw_only=True)
 class OperatingDaysRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of OPERATING DAYs.
+    """
+
     class Meta:
         name = "operatingDays_RelStructure"
 
@@ -932,6 +1169,13 @@ class OperatingDaysRelStructure(ContainmentAggregationStructure):
 
 @dataclass(kw_only=True)
 class DayType(DayTypeVersionStructure):
+    """
+    A type of day characterized by one or more properties which affect
+    public transport operation.
+
+    For example: weekday in school holidays.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -944,12 +1188,22 @@ class DayType(DayTypeVersionStructure):
 
 @dataclass(kw_only=True)
 class FareDayTypeVersionedStructure(DayTypeVersionStructure):
+    """
+    Type for FARE DAY TYPE.
+    """
+
     class Meta:
         name = "FareDayType_VersionedStructure"
 
 
 @dataclass(kw_only=True)
 class OrganisationDayTypeVersionStructure(DayTypeVersionStructure):
+    """
+    Type for an ORGANISATION.
+
+    DAY TYPE.
+    """
+
     class Meta:
         name = "OrganisationDayType_VersionStructure"
 
@@ -973,12 +1227,35 @@ class OrganisationDayTypeVersionStructure(DayTypeVersionStructure):
 
 @dataclass(kw_only=True)
 class SimpleAvailabilityCondition(ValidDuringVersionStructure):
+    """
+    Simple version of an AVAILABILITY CONDITION used in order to
+    characterise a given VERSION of a VERSION FRAME.
+
+    Comprises a simple period and DAY TYPE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
 
 @dataclass(kw_only=True)
 class ValidDuring(ValidDuringVersionStructure):
+    """
+    OPTIMISATION: Version of an AVAILABILITY CONDITION Comprises a simple
+    period and DAY TYPE.
+
+    Attributes:
+        key_list: A list of alternative Key values for an element.
+        private_codes: A list of private codes that uniquely identify
+            the element. May be used for inter-operating with other
+            (legacy) systems. +v2.0
+        extensions:
+        branding_ref:
+        validity_conditions_or_valid_between:
+        alternative_texts: Additional Translations of text elements.
+        id: Identifier of ENTITY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -1033,6 +1310,15 @@ class ValidDuring(ValidDuringVersionStructure):
 
 @dataclass(kw_only=True)
 class FareDayType(FareDayTypeVersionedStructure):
+    """
+    A type of day used in the fare collection domain, characterized by one
+    or more properties which affect the definition of access rights and
+    prices in the fare system.
+
+    Attributes:
+        id: Identifier of ENTITY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -1045,6 +1331,14 @@ class FareDayType(FareDayTypeVersionedStructure):
 
 @dataclass(kw_only=True)
 class OrganisationDayType(OrganisationDayTypeVersionStructure):
+    """
+    DAY TYPE defined as being available on days when ORGANISATION is open
+    and requires service.
+
+    Attributes:
+        id: Identifier of ORGANISATION DAY TYPE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -1057,6 +1351,10 @@ class OrganisationDayType(OrganisationDayTypeVersionStructure):
 
 @dataclass(kw_only=True)
 class DayTypesRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of DAY TYPEs.
+    """
+
     class Meta:
         name = "dayTypes_RelStructure"
 
@@ -1104,6 +1402,22 @@ class DayTypesRelStructure(ContainmentAggregationStructure):
 
 @dataclass(kw_only=True)
 class AvailabilityConditionVersionStructure(ValidBetweenVersionStructure):
+    """
+    Type for an AVAILABILITY CONDITION.
+
+    Attributes:
+        is_available: Whether condition makes resource available or not
+            available. Default is available.
+        day_types: DAY TYPEs for AVAILABILITY CONDITION.
+        valid_day_bits: For UIC style encoding of day types String of
+            bits, one for each day in period: whether valid or not valid
+            on the day. Normally there will be a bit for every day
+            between start and end date. If bit is missing, assume
+            available.
+        timebands: TIME BANDs for AVAILABILITY CONDITION.
+        operating_days: OPERATING DAYs for AVAILABILITY CONDITION.
+    """
+
     class Meta:
         name = "AvailabilityCondition_VersionStructure"
 
@@ -1151,6 +1465,15 @@ class AvailabilityConditionVersionStructure(ValidBetweenVersionStructure):
 
 @dataclass(kw_only=True)
 class AvailabilityCondition(AvailabilityConditionVersionStructure):
+    """
+    VALIDITY CONDITION stated in terms of DAY TYPES and PROPERTIES OF DAYs.
+
+    Attributes:
+        validity_conditions_or_valid_between:
+        alternative_texts: Additional Translations of text elements.
+        id:
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -1177,6 +1500,10 @@ class AvailabilityCondition(AvailabilityConditionVersionStructure):
 
 @dataclass(kw_only=True)
 class ValidityConditionsRelStructure(ContainmentAggregationStructure):
+    """
+    A collection of one or more VALIDITY CONDITIONs.
+    """
+
     class Meta:
         name = "validityConditions_RelStructure"
 

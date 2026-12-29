@@ -21,6 +21,31 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TransportTypeVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a TRANSPORT TYPE.
+
+    Attributes:
+        name: Name of TRANSPORT TYPE.
+        short_name: Short Name of TRANSPORT TYPE.
+        description: Description of TRANSPORT TYPE.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        euro_class: Euroclass of the vehicle type.
+        reversing_direction: Whether vehicles of the type have a
+            reversing direction.
+        self_propelled: Whether vehicles of the type are self-propelled.
+        propulsion_types: List of types of power used +v2.0
+        propulsion_type: Type of power used. DEPRECATED -v2.0
+        fuel_types: The list of types of fuel used by a vehicle of the
+            type. +v2.0
+        fuel_type_or_type_of_fuel:
+        maximum_range: Maximum range between refuelling. +v1.2.2
+        maximum_velocity: Maximum velocity in m/s. +v2.0.0
+        transport_mode: PT MODE associated with VEHICLE TYPE. +v1.2.2
+        passenger_capacity: Total Number of passengers that VEHICLE TYPE
+            can carry.
+        deck_plan_ref:
+    """
+
     class Meta:
         name = "TransportType_VersionStructure"
 

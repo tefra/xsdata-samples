@@ -14,6 +14,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LocatableSpotVersionStructure(OnboardSpaceVersionStructure):
+    """
+    Type for a LOCATABLE SPOT.
+
+    Attributes:
+        locatable_spot_type: Type of Locatable Spot.
+        type_of_locatable_spot_ref:
+        spot_row_ref:
+        spot_column_ref:
+        sensors_in_spot: SPOT SENSORs in the LOCATABLE SPOT.
+    """
+
     class Meta:
         name = "LocatableSpot_VersionStructure"
 

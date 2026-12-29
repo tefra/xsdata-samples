@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OnlineServiceVersionStructure(MobilityServiceVersionStructure):
+    """
+    Type for ONLINE SERVICE.
+
+    Attributes:
+        log_in_required: Whether login is required to use service.
+        proposing_services:
+    """
+
     class Meta:
         name = "OnlineService_VersionStructure"
 

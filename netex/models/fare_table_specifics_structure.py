@@ -122,6 +122,37 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareTableSpecificsStructure:
+    """
+    Specific references for FARE TABLE.
+
+    Attributes:
+        transport_organisation_ref:
+        group_of_lines_ref:
+        line_ref:
+        parking_ref_or_site_ref_or_stop_place_ref:
+        vehicle_meeting_place_ref:
+        type_of_parking_ref: A TYPE of PARKING for which the CELL
+            provides a price. +v1.2.2
+        tariff_zone_ref:
+        fare_section_ref:
+        direction_type: For fares for DISTANCE MATRIX ELEMENTs,
+            DIRECTION to which price applies.
+        routing_type: Whether fare is for s a direct i.e. no changes
+            required point to point fare or indirect routing.
+        fare_class:
+        class_of_use_ref:
+        service_facility_set_ref_or_facility_set_ref:
+        type_of_product_category_ref:
+        type_of_service_ref:
+        choice:
+        choice_1:
+        type_of_fare_product_ref:
+        distribution_channel_ref_or_group_of_distribution_channels_ref:
+        payment_method: Preferred payment Method .
+        type_of_payment_method_ref:
+        type_of_travel_document_ref:
+    """
+
     transport_organisation_ref: AuthorityRef | OperatorRef | None = field(
         default=None,
         metadata={

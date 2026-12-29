@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DiscountRightRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for list of references to a DISCOUNT RIGHT.
+    """
+
     class Meta:
         name = "discountRightRefs_RelStructure"
 

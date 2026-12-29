@@ -12,6 +12,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ComplexFeatureVersionStructure(GroupOfPointsVersionStructure):
+    """
+    Type for a COMPLEX FEATURE.
+
+    Attributes:
+        feature_members: Simple features making up COMPLEX FEATURE.
+    """
+
     class Meta:
         name = "ComplexFeature_VersionStructure"
 

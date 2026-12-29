@@ -21,6 +21,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FarePriceFrameVersionFrameStructure(CommonVersionFrameStructure):
+    """
+    Type for a FARE PRICE FRAME.
+
+    Attributes:
+        mode: Default PUBLIC TRANSPORT MODE.
+        transport_organisation_ref:
+        pricing_parameter_set:
+        notices: NOTICEs in frame.
+        notice_assignments: NOTICE ASSIGNMENTs in frame.
+        price_groups: PRICE GROUPs in FRAME.
+        fare_tables: FARE TABLEs in FRAME.
+    """
+
     class Meta:
         name = "FarePriceFrame_VersionFrameStructure"
 

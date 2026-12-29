@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassTimeIntervalRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    TimeInterval.
+    """
+
     TIME_INTERVAL = "TimeInterval"

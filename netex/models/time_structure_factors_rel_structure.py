@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimeStructureFactorsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of TIME STRUCTURE FACTOR.
+    """
+
     class Meta:
         name = "timeStructureFactors_RelStructure"
 

@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CountriesInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of COUNTRies. +v1.1.
+    """
+
     class Meta:
         name = "countriesInFrame_RelStructure"
 

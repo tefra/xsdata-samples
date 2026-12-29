@@ -16,6 +16,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PointOfInterestClassificationHierarchyVersionStructure(
     GroupOfEntitiesVersionStructure
 ):
+    """
+    Type for POINT OF INTEREST CLASSIFICATION HIERARCHY.
+
+    Attributes:
+        members: Members of the POINT OF INTEREST HIERARCHY.
+    """
+
     class Meta:
         name = "PointOfInterestClassificationHierarchy_VersionStructure"
 

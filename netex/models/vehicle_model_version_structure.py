@@ -24,6 +24,24 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleModelVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a VEHICLE MODEL.
+
+    Attributes:
+        name: Name of VEHICLE MODEL.
+        description: Description of VEHICLE MODEL.
+        manufacturer: Manufacturer of VEHICLE MODEL.
+        transport_type_ref_or_vehicle_type_ref_or_train_ref:
+        range: Range when fully fuelled or charged. +v2.0
+        full_charge: Energy required for a full charge. +v2.0
+        equipment_profiles: Equipment profiles associated with model.
+            +v1.2.2
+        vehicle_model_profile_ref:
+        customer_service_contact_details: Especially very large vehicles
+            and also some ALTERNATIVE MODE OF OPERATION offers need the
+            possibility to contact the VEHICLE directly.
+    """
+
     class Meta:
         name = "VehicleModel_VersionStructure"
 

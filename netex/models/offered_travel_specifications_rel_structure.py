@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OfferedTravelSpecificationsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of TRAVEL SPECIFICATIONs.
+    """
+
     class Meta:
         name = "offeredTravelSpecifications_RelStructure"
 

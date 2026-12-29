@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckSpaceCapacityRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a DECK SPACE CAPACITY.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            DeckSpaceCapacityRefStructure
+    """
+
     name_of_ref_class: NameOfClassDeckSpaceCapacityRefStructureType = field(
         default=NameOfClassDeckSpaceCapacityRefStructureType.DECK_SPACE_CAPACITY,
         metadata={

@@ -9,5 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PropertyOfDay(PropertyOfDayStructure):
+    """
+    A property which a day may possess, such as school holiday, weekday,
+    summer, winter etc.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

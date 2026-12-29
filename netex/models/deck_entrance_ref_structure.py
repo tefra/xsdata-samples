@@ -9,4 +9,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckEntranceRefStructure(DeckComponentRefStructure):
-    pass
+    """
+    Type for a reference to a DECK ENTRANCE.
+    """

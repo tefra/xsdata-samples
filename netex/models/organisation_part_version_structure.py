@@ -28,6 +28,27 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OrganisationPartVersionStructure(DataManagedObjectStructure):
+    """
+    Type for an ORGANISATION PART.
+
+    Attributes:
+        name: NAME of ORGANISATION PART.
+        short_name: SHORT NAME of ORGANISATION PART.
+        description: Description of ORGANISATION PART.
+        public_code: Additional public code used for ORGANISATION PART.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        contact_details: Contact details for ORGANISATION PART for
+            public use.
+        location: Coordinates of ORGANISATION PART.
+        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref:
+        type_of_organisation_part_ref:
+        administrative_zones: Zones managed by ORGANISATION PART.
+        own_responsibility_sets: Own RESPONSIBILITY SETs V1.1
+        delegated_responsibility_sets: Delegated responsibility SETS.
+        delegated_from: Other ORGANISATIONs that delegate to this
+            ORGANISATION. (TAP TSI B1.)
+    """
+
     class Meta:
         name = "OrganisationPart_VersionStructure"
 

@@ -16,6 +16,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class GeographicalStructureFactorsRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of GEOGRAPHICAL STRUCTURE FACTOR.
+    """
+
     class Meta:
         name = "geographicalStructureFactors_RelStructure"
 

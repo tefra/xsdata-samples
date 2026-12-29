@@ -21,6 +21,33 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SitePathJunctionVersionStructure(GenericPathJunctionVersionStructure):
+    """
+    Type for a SITE PATH JUNCTION.
+
+    Attributes:
+        parent_zone_ref: Parent ZONE that contains this PATH JUNCTION.
+        public_use: Whether the component is available for public use or
+            is restricted.
+        covered: Whether the component is Indoors or outdoors. Default
+            is Indoors.
+        gated: Whether the component is within a gated area or freely
+            accessible without a pass or ticket.
+        lighting: Whether the component is lit or not. Default is well
+            Lit.
+        all_areas_wheelchair_accessible: Whether all areas of the
+            component are wheelchair accessible.
+        person_capacity: Total number of people that component can
+            contain.
+        presentation: Presentation defaults for SITE ELEMENT. +V1.2.2
+        facilities: Facilities available at SITE.
+        label: Additional Label of PATH JUNCTION.
+        site_component_ref: PATH JUNCTION is within the referenced SITE
+            COMPONENT.
+        place_equipments: Items of fixed EQUIPMENT that may be used at
+            the spot 0 in a particular SIGN EQUIPMENT and BEACON
+            EQUIPMENT. +v2.0
+    """
+
     class Meta:
         name = "SitePathJunction_VersionStructure"
 

@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleServicePlaceAssignmentDummy(AssignmentVersionStructure):
+    """
+    Dummy Type to work round SG restrictions.
+    """
+
     class Meta:
         name = "VehicleServicePlaceAssignment_Dummy"
         namespace = "http://www.netex.org.uk/netex"

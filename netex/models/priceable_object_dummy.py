@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PriceableObjectDummy(DataManagedObjectStructure):
+    """
+    Dummy Abstract price.
+    """
+
     class Meta:
         name = "PriceableObject_Dummy"
         namespace = "http://www.netex.org.uk/netex"

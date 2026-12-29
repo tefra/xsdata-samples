@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LinkInLinkSequence(LinkInLinkSequenceVersionedChildStructure):
+    """
+    An edge of an abstract LINK SEQUENCE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

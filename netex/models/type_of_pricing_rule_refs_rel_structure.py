@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfPricingRuleRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of TYPEs OF PRICING RULE.
+    """
+
     class Meta:
         name = "TypeOfPricingRuleRefs_RelStructure"
 

@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class BusSubmodeEnumeration(StrEnum):
+    """
+    Values for Bus MODEs of TRANSPORT: TPEG pti_table_05, col_table_10.
+    """
+
     UNKNOWN = "unknown"
     UNDEFINED = "undefined"
     LOCAL_BUS = "localBus"

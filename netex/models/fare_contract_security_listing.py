@@ -13,6 +13,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class FareContractSecurityListing(
     FareContractSecurityListingVersionedChildStructure
 ):
+    """
+    A listing of a FARE CONTRACT on a SECURITY LIST.
+
+    Attributes:
+        id: Identifier of ENTITY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

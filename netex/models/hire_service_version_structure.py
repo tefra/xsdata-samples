@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class HireServiceVersionStructure(LocalServiceVersionStructure):
+    """
+    Type for HIRE SERVICE.
+
+    Attributes:
+        service_list: HIRE SERVICEs available.
+    """
+
     class Meta:
         name = "HireService_VersionStructure"
 

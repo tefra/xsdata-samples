@@ -21,6 +21,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ZoneDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for SCHEDULED STOP POINT VIEW.
+
+    Attributes:
+        zone_ref_or_tariff_zone_ref_dummy:
+        name: Name of Stop Point.
+        type_of_zone_ref:
+    """
+
     class Meta:
         name = "Zone_DerivedViewStructure"
 

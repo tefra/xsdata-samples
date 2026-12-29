@@ -9,6 +9,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SelfDriveSubmode:
+    """
+    TPEG pti12 SelfDrive submodes. (NB Use SimpleVehicleType / Vehicle
+    Category to describe specific type).
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

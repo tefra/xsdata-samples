@@ -14,6 +14,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FacilityRequirementVersionStructure(VehicleRequirementVersionStructure):
+    """
+    Type for a FACILITY REQUIREMENT.
+
+    Attributes:
+        facility_sets: Facilities required for VEHICLE.
+    """
+
     class Meta:
         name = "FacilityRequirement_VersionStructure"
 

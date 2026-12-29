@@ -19,6 +19,59 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EntranceEquipmentVersionStructure(AccessEquipmentVersionStructure):
+    """
+    Type for an ENTRANCE EQUIPMENT.
+
+    Attributes:
+        door: Whether there is a door in the entrance. If false, opening
+            does not have door.
+        door_orientation: Pointing towards outside (or, for doors within
+            a StopPlace, to label the side as outside). +v1.3.1
+        door_handle_outside: Type of door handle. +v1.3.1
+        door_handle_inside:
+        kept_open: Whether the door is kept open. +v1.3.1
+        revolving_door: Whether door is revolving. Only applies if door
+            is specified.
+        door_type: Type of door; hinged, sliding, etc. +v2.0
+        barrier: Whether there is a physical barrier across the doorway.
+        number_of_gates: Number of gates in barrier or entrance.
+        staffing: Staffing of entrance or barrier.
+        entrance_requires_staffing: Whether entrance requires staff for
+            use.
+        entrance_requires_ticket: Whether passage requires ticket.
+        entrance_requires_passport: Whether passage requires passport.
+        drop_kerb_outside: Whether there is a drop Kerb outside door.
+        acoustic_sensor: Whether door has acoustic sensors.
+        automatic_door: Whether doors are automatic.
+        door_control_element_height: Indicates door control element
+            height. This could be e.g. a door handle or a door button.
+        glass_door: Whether door is made of glass.
+        airlock: Whether there is an airlock. +v1.1
+        wheelchair_passable: Door can be passed in a wheel chair.
+        wheelchair_unaided: Can be passed in a wheel chair unaided.
+        audio_or_video_intercom: Whether there is an audio or video
+            communication needed for access. +v1.1
+        entrance_attention: Nature of doorbell help point etc needed to
+            operate door.
+        doorstep_mark: Whether there is a tactile doorstep mark. +v1.1
+        necessary_force_to_open: Necessary force to open the door. +v1.1
+        suitable_for_cycles: Whether equipment is suitable for cycles.
+        audio_passthrough_indicator: Whether there is an audio signal
+            indicating passing through.
+        ramp_doorbell: When there is a removable ramp, whether the
+            entrance has a dedicated doorbell to ask for the ramp.
+        recognizable: Whether the entrance is easily identifiable in its
+            environment taking into account architecture, signage and
+            visual contrast.
+        turning_space_position: Position of the turning space: the
+            manoeuvring space for wheelchairs is a space left in the
+            immediate vicinity of the door to operate it correctly and
+            is (should be) materialised by a rectangle located at the
+            base of the door.
+        wheelchair_turning_circle: Turning circle within the turning
+            space for a wheelchair.
+    """
+
     class Meta:
         name = "EntranceEquipment_VersionStructure"
 

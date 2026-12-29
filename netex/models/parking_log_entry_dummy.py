@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ParkingLogEntryDummy(DataManagedObjectStructure):
+    """
+    Dummy type for Parking Log ENTRY.
+    """
+
     class Meta:
         name = "ParkingLogEntry_Dummy"
         namespace = "http://www.netex.org.uk/netex"

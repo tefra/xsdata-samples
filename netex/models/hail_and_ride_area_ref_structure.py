@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class HailAndRideAreaRefStructure(FlexibleQuayRefStructure):
+    """
+    Type for Unique Reference to a HAIL AND RIDE AREA.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            HailAndRideAreaRefStructure
+    """
+
     name_of_ref_class: NameOfClassHailAndRideAreaRefStructureType = field(
         default=NameOfClassHailAndRideAreaRefStructureType.HAIL_AND_RIDE_AREA,
         metadata={

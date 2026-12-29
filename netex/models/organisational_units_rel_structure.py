@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OrganisationalUnitsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of ORGANISATIONAL UNITs.
+    """
+
     class Meta:
         name = "organisationalUnits_RelStructure"
 

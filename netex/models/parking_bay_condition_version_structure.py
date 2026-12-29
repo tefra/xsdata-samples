@@ -18,6 +18,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ParkingBayConditionVersionStructure(LogEntryVersionStructure):
+    """
+    Type for a PARKING BAY CONDITION..
+
+    Attributes:
+        parking_bay_ref_or_vehicle_sharing_parking_bay_ref:
+        status: Current status
+        parking_bay_status_ref:
+    """
+
     class Meta:
         name = "ParkingBayCondition_VersionStructure"
 

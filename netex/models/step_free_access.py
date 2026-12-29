@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StepFreeAccess:
+    """
+    Whether a PLACE has step free access.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

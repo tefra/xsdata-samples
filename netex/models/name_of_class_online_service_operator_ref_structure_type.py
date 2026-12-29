@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassOnlineServiceOperatorRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    OnlineServiceOperator.
+    """
+
     ONLINE_SERVICE_OPERATOR = "OnlineServiceOperator"

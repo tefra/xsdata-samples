@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfSalesOfferPackageRef(TypeOfSalesOfferPackageRefStructure):
+    """
+    Reference to a TYPE OF SALES OFFER PACKAGE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

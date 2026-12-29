@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TrainComponentStopAssignmentRefsRelStructure(
     OneToManyRelationshipStructure
 ):
+    """
+    Type for a list of TRAIN COMPONENT STOP ASSIGNMENTs.
+    """
+
     class Meta:
         name = "trainComponentStopAssignmentRefs_RelStructure"
 

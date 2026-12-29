@@ -16,6 +16,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleManoeuvringRequirementsRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    Type for a list of PASSENGER CARRYING REQUIREMENTs.
+    """
+
     class Meta:
         name = "vehicleManoeuvringRequirements_RelStructure"
 

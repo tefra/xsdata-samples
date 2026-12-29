@@ -13,5 +13,10 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 class AllowedResourceUsageExceededError(
     AllowedResourceUsageExceededErrorStructure
 ):
+    """
+    Error: Valid request was made but request would exceed the permitted
+    resource usage of the client.
+    """
+
     class Meta:
         namespace = "http://www.siri.org.uk/siri"

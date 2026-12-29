@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TopographicProjectionRefStructure(ZoneProjectionRefStructure):
+    """
+    Type for a reference to a TOPOGRAPHIC PROJECTION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TopographicProjectionRefStructure
+    """
+
     name_of_ref_class: NameOfClassTopographicProjectionRefStructureType = field(
         default=NameOfClassTopographicProjectionRefStructureType.TOPOGRAPHIC_PROJECTION,
         metadata={

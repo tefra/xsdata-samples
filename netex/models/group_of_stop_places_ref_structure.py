@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfStopPlacesRefStructure(GroupOfEntitiesRefStructure):
+    """
+    Type for reference to a GROUP OF STOP PLACEs.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            GroupOfStopPlacesRefStructure
+    """
+
     name_of_ref_class: NameOfClassGroupOfStopPlacesRefStructureType = field(
         default=NameOfClassGroupOfStopPlacesRefStructureType.GROUP_OF_STOP_PLACES,
         metadata={

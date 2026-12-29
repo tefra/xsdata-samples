@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RollingStockItemsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of ROLLING STOCK ITEMs.
+    """
+
     class Meta:
         name = "rollingStockItems_RelStructure"
 

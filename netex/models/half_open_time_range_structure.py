@@ -9,6 +9,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class HalfOpenTimeRangeStructure:
+    """
+    Data Type for a range of times.
+
+    Start time must be specified, end time is optional.
+
+    Attributes:
+        start_time: The (inclusive) start time.
+        end_time: The (inclusive) end time. If omitted, the range end is
+            open-ended, that is, it should be interpreted as "forever".
+    """
+
     start_time: XmlTime = field(
         metadata={
             "name": "StartTime",

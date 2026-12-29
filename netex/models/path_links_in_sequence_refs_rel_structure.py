@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PathLinksInSequenceRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of references to a PATH LINK.
+    """
+
     class Meta:
         name = "pathLinksInSequenceRefs_RelStructure"
 

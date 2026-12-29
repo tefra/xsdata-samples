@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyRunTimesRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of JOURNEY RUN TIME.
+    """
+
     class Meta:
         name = "journeyRunTimes_RelStructure"
 

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ValidityRuleParameterRefStructure(ValidityConditionRefStructure):
+    """
+    Type for a reference to a VALIDITY RULE PARAMETER.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ValidityRuleParameterRefStructure
+    """
+
     name_of_ref_class: NameOfClassValidityRuleParameterRefStructureType = field(
         default=NameOfClassValidityRuleParameterRefStructureType.VALIDITY_RULE_PARAMETER,
         metadata={

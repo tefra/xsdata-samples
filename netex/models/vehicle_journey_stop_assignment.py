@@ -13,5 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleJourneyStopAssignment(
     VehicleJourneyStopAssignmentVersionStructure
 ):
+    """
+    Change to a PASSENGER STOP ASSIGNMENT for a specific VEHICLE JOURNEY
+    +v1.1.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

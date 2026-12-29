@@ -9,6 +9,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrainElementTypeDummy(DataManagedObjectStructure):
+    """
+    Dummy Type for Train Element substitution.
+
+    Attributes:
+        id: Identifier of ENTITY.
+    """
+
     class Meta:
         name = "TrainElementType_Dummy"
         namespace = "http://www.netex.org.uk/netex"

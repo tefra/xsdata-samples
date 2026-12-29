@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class CustomerAccountSecurityListingRef(
     CustomerAccountSecurityListingRefStructure
 ):
+    """
+    Reference to a CUSTOMER ACCOUNT SECURITY LISTING..
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

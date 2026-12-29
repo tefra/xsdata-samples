@@ -20,12 +20,6 @@ class TimePeriodType:
     effective.
 
     Again the ISO8601 standard must be used.
-
-    :ivar from_date_time: The timestamp from which the business object
-        or component is effective.
-    :ivar to_date_time: The timestamp to which the business object or
-        component is effective.
-    :ivar duration: The duration from the start date of the time period.
     """
 
     from_date_time: DateTimeType | None = field(
@@ -34,6 +28,10 @@ class TimePeriodType:
             "name": "FromDateTime",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "The timestamp from which the business object or component is "
+                "effective."
+            ),
         },
     )
     to_date_time: DateTimeType | None = field(
@@ -42,6 +40,10 @@ class TimePeriodType:
             "name": "ToDateTime",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "The timestamp to which the business object or component is "
+                "effective."
+            ),
         },
     )
     duration: DurationType | None = field(
@@ -50,5 +52,6 @@ class TimePeriodType:
             "name": "Duration",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": "The duration from the start date of the time period.",
         },
     )

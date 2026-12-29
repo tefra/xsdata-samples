@@ -13,6 +13,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RoundingVersionedStructure(DataManagedObjectStructure):
+    """
+    Type for ROUNDING.
+
+    Attributes:
+        name: Name of ROUNDING parameter set.
+        rounding_method: Rounding method to use. If "down", "up" or
+            "split". use modulus. If "step table" use ROUNDING STEPs.
+        rounding_modulus: Rounding modulus to use if method is "down",
+            "up" or "split".
+        rounding_steps: PRICE amount. in specified currency.
+    """
+
     class Meta:
         name = "Rounding_VersionedStructure"
 

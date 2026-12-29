@@ -62,6 +62,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PointOnSectionVersionedChildStructure(
     PointInLinkSequenceVersionedChildStructure
 ):
+    """
+    Type for a POINT on a SECTION.
+
+    Attributes:
+        choice_1:
+        link_ref_or_infrastructure_link_ref_or_generic_path_link_ref:
+        reverse: Whether link is navigated in to / from, i.e. reverse
+            direction . Default is false, i.e. from to.
+    """
+
     class Meta:
         name = "PointOnSection_VersionedChildStructure"
 

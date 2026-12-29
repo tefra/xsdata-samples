@@ -16,6 +16,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class RechargingEquipmentProfileRefStructure(
     VehicleEquipmentProfileRefStructure
 ):
+    """
+    Type for a reference to an RECHARGING EQUIPMENT PROFILE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            RechargingEquipmentProfileRefStructure
+    """
+
     name_of_ref_class: NameOfClassRechargingEquipmentProfileRefStructureType = field(
         default=NameOfClassRechargingEquipmentProfileRefStructureType.RECHARGING_EQUIPMENT_PROFILE,
         metadata={

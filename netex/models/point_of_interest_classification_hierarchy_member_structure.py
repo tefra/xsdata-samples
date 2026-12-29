@@ -15,6 +15,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PointOfInterestClassificationHierarchyMemberStructure(
     VersionedChildStructure
 ):
+    """
+    Type for POINT OF INTEREST CLASSIFICATION HIERARCHY MEMBER.
+
+    Attributes:
+        point_of_interest_hierarchy_ref:
+        parent_classification_ref: Parent POINT OF INTEREST
+            CLASSIFICATION for this CLASSIFICATION HIERARCHY member.
+        point_of_interest_classification_ref: POINT OF INTEREST
+            CLASSIFICATION that is in this classification Hierarchy.
+    """
+
     point_of_interest_hierarchy_ref: PointOfInterestHierarchyRef | None = (
         field(
             default=None,

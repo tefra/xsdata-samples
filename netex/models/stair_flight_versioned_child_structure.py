@@ -14,6 +14,33 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StairFlightVersionedChildStructure(VersionedChildStructure):
+    """
+    Flight of stairs.
+
+    Attributes:
+        depth: Depth of Stairs.
+        number_of_steps: Number of Steps on Stairs.
+        step_height: Depth of an individual step, in metres rounded to
+            the nearest cm.
+        step_length: The length of the step, in metres rounded to the
+            nearest cm.
+        step_colour_contrast: Whether there is a colour contrast on step
+            nosings.
+        step_condition: Indicates the regularity of the steps.
+        handrail_type: Type of handrail.
+        handrail_height: Height of handrail from step.
+        lower_handrail_height: Height of any additional lower handrail
+            from step.
+        tactile_writing: Indicates the presence of signage that can be
+            read tactilely (in Braille for example) on the handrail.
+        stair_ramp: Indicates the presence and type of a ramp included
+            within the staircase.
+        top_end: Properties of top of staircase.
+        bottom_end: Properties of bottom of staircase.
+        continuous_handrail: Whether Handrail is continuous from
+            previous stage.
+    """
+
     class Meta:
         name = "StairFlight_VersionedChildStructure"
 

@@ -11,6 +11,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PathLinkInSequence(PathLinkInSequenceVersionedChildStructure):
+    """
+    A step of a NAVIGATION PATH indicating traversal of a particular PATH
+    LINK as part of a recommended route.
+
+    The same PATH LINK may occur in different sequences in different
+    NAVIGATION PATHs.
+
+    Attributes:
+        id: Identifier of ENTITY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

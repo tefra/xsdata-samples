@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class InterchangingRefStructure(UsageParameterRefStructure):
+    """
+    Type for Reference to a INTERCHANGING.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            InterchangingRefStructure
+    """
+
     name_of_ref_class: NameOfClassInterchangingRefStructureType = field(
         default=NameOfClassInterchangingRefStructureType.INTERCHANGING,
         metadata={

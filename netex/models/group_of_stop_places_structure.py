@@ -29,6 +29,21 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfStopPlacesStructure(GroupOfEntitiesVersionStructure):
+    """
+    Type for GROUP of STOP PLACEs.
+
+    Attributes:
+        public_code:
+        members: Stations and stops in GROUP of STOP PLACEs.
+        alternative_names: Alternative names for the GROUP of STOP
+            PLACEs.
+        centroid: Centre Coordinates of GROUP of STOP PLACEs.
+        polygon:
+        transport_mode: Primary PT MODE associated by this component.
+            +v1.2
+        choice:
+    """
+
     public_code: PublicCodeStructure | None = field(
         default=None,
         metadata={

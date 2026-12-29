@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class RequestedTravelSpecificationRef(
     RequestedTravelSpecificationRefStructure
 ):
+    """
+    Reference to a REQUESTED TRAVEL SPECIFICATION.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

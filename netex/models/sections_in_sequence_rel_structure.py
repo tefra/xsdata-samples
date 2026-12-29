@@ -78,6 +78,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SectionsInSequenceRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of SECTIONS in sequence.
+
+    Attributes:
+        section_in_sequence: A SECTION in SEQUENCE.
+    """
+
     class Meta:
         name = "sectionsInSequence_RelStructure"
 
@@ -94,6 +101,25 @@ class SectionsInSequenceRelStructure(StrictContainmentAggregationStructure):
 
 @dataclass(kw_only=True)
 class LinkSequenceVersionStructure(DataManagedObjectStructure):
+    """
+    Type for an Abstract LINK SEQUENCE.
+
+    Attributes:
+        name: Name of LINK SEQUENCE.
+        short_name: Short Name of LINK SEQUENCE.
+        description: Further Description of a LINKSEQUENCE.
+        distance: Overall distance of LINK SEQUENCE. Can be derived from
+            component LINKs.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        projections: PROJECTIONs of LINK SEQUENCE onto another ENTITY or
+            layer.
+        info_links: Hyperlinks associated with JOURNEY.
+        sections_in_sequence: SECTIONS that make up route. Can be used
+            as an alternative to points in sequence. POINTS and LINKS
+            must be of same type as sequence, eg ROUTE, ROUTE POINT,
+            ROUTE LINK
+    """
+
     class Meta:
         name = "LinkSequence_VersionStructure"
 
@@ -164,6 +190,34 @@ class LinkSequenceVersionStructure(DataManagedObjectStructure):
 
 @dataclass(kw_only=True)
 class JourneyPatternVersionStructure(LinkSequenceVersionStructure):
+    """
+    Type for JOURNEY PATTERN.
+
+    Attributes:
+        route_ref_or_route_view:
+        direction_type: DIRECTION of JOURNEY PATTERN. Should be same as
+            for ROUTE on which PATTERN is based.
+        direction_ref_or_direction_view:
+        destination_display_ref_or_destination_display_view:
+        type_of_journey_pattern_ref:
+        operational_context_ref:
+        timing_pattern_ref: Reference to a TIMING PATTERN.
+        booking_arrangements: Booking Arrangements for JOURNEY PATTERN
+            Points
+        notice_assignments: Notices for JOURNEY PATTERN Points may be
+        run_times: Ordered run times for JOURNEY PATTERN, specific to a
+            TIME DEMAND TYPE.
+        wait_times: WAIT TIMEs for JOURNEY PATTERN, specific to a TIME
+            DEMAND TYPE.
+        headways: Wait times for TIMING POINT. There may be different
+            times for different time demands.
+        layovers: Layovers associated with JOURNEY PATTERN.
+        points_in_sequence: Sequence of points in JOURNEY PATTERN Points
+            may be SCHEDULED STOP POINTs or TIMING POINTs.
+        links_in_sequence: Sequence of points in JOURNEY PATTERN Points
+            may be SCHEDULED STOP POINTs or TIMING POINTs.
+    """
+
     class Meta:
         name = "JourneyPattern_VersionStructure"
 
@@ -323,6 +377,15 @@ class JourneyPatternVersionStructure(LinkSequenceVersionStructure):
 
 @dataclass(kw_only=True)
 class SectionVersionStructure(LinkSequenceVersionStructure):
+    """
+    Type for SECTION. +v1.1.
+
+    Attributes:
+        purpose_of_grouping_ref: Reference to a PURPOSE OF GROUPING.
+        used_in: LINK SEQUENCES using SECTION.
+        name_of_link_class: Name of Link Class of COMMON SECTION
+    """
+
     class Meta:
         name = "Section_VersionStructure"
 
@@ -353,6 +416,10 @@ class SectionVersionStructure(LinkSequenceVersionStructure):
 
 @dataclass(kw_only=True)
 class CommonSectionVersionStructure(SectionVersionStructure):
+    """
+    Type for COMMON SECTION.
+    """
+
     class Meta:
         name = "CommonSection_VersionStructure"
 
@@ -382,6 +449,16 @@ class CommonSectionVersionStructure(SectionVersionStructure):
 
 @dataclass(kw_only=True)
 class GeneralSectionVersionStructure(SectionVersionStructure):
+    """
+    Type for GENERAL SECTION. +v1.1.
+
+    Attributes:
+        points_on_section: Ordered collection of POINTS used in the
+            GENERAL SECTION.
+        links_on_section: Ordered collection of LINKs used in the
+            GENERAL SECTION.
+    """
+
     class Meta:
         name = "GeneralSection_VersionStructure"
 
@@ -405,6 +482,15 @@ class GeneralSectionVersionStructure(SectionVersionStructure):
 
 @dataclass(kw_only=True)
 class JourneyPattern(JourneyPatternVersionStructure):
+    """
+    An ordered list of SCHEDULED STOP POINTs and TIMING POINTs on a single
+    ROUTE, describing the pattern of working for public transport vehicles.
+
+    A JOURNEY PATTERN may pass through the same POINT more than once. The
+    first point of a JOURNEY PATTERN is the origin. The last point is the
+    destination.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -417,6 +503,17 @@ class JourneyPattern(JourneyPatternVersionStructure):
 
 @dataclass(kw_only=True)
 class LineSectionVersionStructure(SectionVersionStructure):
+    """
+    Type for a LINE SECTION.
+
+    Attributes:
+        points_on_section_or_members:
+        reverse_points_on_section_or_reverse_members:
+        section_type: Nature of LINE SECTION. Default is trunK.
+        line_ref:
+        transport_organisation_ref:
+    """
+
     class Meta:
         name = "LineSection_VersionStructure"
 
@@ -513,6 +610,19 @@ class LineSectionVersionStructure(SectionVersionStructure):
 
 @dataclass(kw_only=True)
 class CommonSection(CommonSectionVersionStructure):
+    """
+    A shared set of LINKS or POINTs.
+
+    A part of a public transport network where the ROUTEs of several
+    JOURNEY PATTERNs are going in parallel and where the synchronisation of
+    SERVICE JOURNEYs may be planned and controlled with respect to commonly
+    used LINKs and STOP POINTs. COMMON SECTIONs are defined arbitrarily and
+    need not cover the total lengths of topologically bundled sections.
+
+    Attributes:
+        id: Identifier of COMMON SECTION.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -525,6 +635,17 @@ class CommonSection(CommonSectionVersionStructure):
 
 @dataclass(kw_only=True)
 class FareSectionVersionStructure(GeneralSectionVersionStructure):
+    """
+    Type for FARE SECTION.
+
+    Attributes:
+        choice:
+        from_point_in_pattern_ref: FARE POINT IN JOURNEY PATTERN at
+            which FARE SECTION begins.
+        to_point_in_pattern_ref: FARE POINT IN JOURNEY PATTERN at which
+            FARE SECTION ends.
+    """
+
     class Meta:
         name = "FareSection_VersionStructure"
 
@@ -588,6 +709,13 @@ class FareSectionVersionStructure(GeneralSectionVersionStructure):
 
 @dataclass(kw_only=True)
 class GeneralSection(GeneralSectionVersionStructure):
+    """
+    A reusable sequence of LINKS or POINTs. +v1.1.
+
+    Attributes:
+        id: Identifier of GENERAL SECTION.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -600,6 +728,12 @@ class GeneralSection(GeneralSectionVersionStructure):
 
 @dataclass(kw_only=True)
 class LineSection(LineSectionVersionStructure):
+    """
+    A section of a LINE NETWORK comprising an edge between two nodes.
+
+    Not directional.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -612,6 +746,11 @@ class LineSection(LineSectionVersionStructure):
 
 @dataclass(kw_only=True)
 class FareSection(FareSectionVersionStructure):
+    """
+    A subdivision of a JOURNEY PATTERN consisting of consecutive POINTs IN
+    JOURNEY PATTERN, used to define an element of the fare structure.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -626,6 +765,10 @@ class FareSection(FareSectionVersionStructure):
 class SectionInSequenceVersionedChildStructure(
     LinkInLinkSequenceVersionedChildStructure
 ):
+    """
+    Type for a SECTION IN SEQUENCE.
+    """
+
     class Meta:
         name = "SectionInSequence_VersionedChildStructure"
 
@@ -701,5 +844,9 @@ class SectionInSequenceVersionedChildStructure(
 
 @dataclass(kw_only=True)
 class SectionInSequence(SectionInSequenceVersionedChildStructure):
+    """
+    A SECTION in Sequence.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

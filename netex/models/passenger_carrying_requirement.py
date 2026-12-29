@@ -13,6 +13,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PassengerCarryingRequirement(
     PassengerCarryingRequirementVersionStructure
 ):
+    """
+    Requirements for carrying passengers on a service.
+
+    Attributes:
+        id: Identifier of PASSENGER CARRYING REQUIREMENT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

@@ -11,5 +11,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimingPointInJourneyPatternRef(TimingPointInJourneyPatternRefStructure):
+    """
+    Reference to a TIMING POINT IN JOURNEY PATTERN.
+
+    If given by context does not need to be stated.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

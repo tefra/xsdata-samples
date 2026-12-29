@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class InterchangeRuleTimingsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of INTERCHANGE RULE TIMINGs.
+    """
+
     class Meta:
         name = "interchangeRuleTimings_RelStructure"
 

@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class RetailFacilityEnumeration(StrEnum):
+    """
+    Allowed values for Retail Facility.
+    """
+
     UNKNOWN = "unknown"
     FOOD = "food"
     NEWSPAPER_TOBACCO = "newspaperTobacco"

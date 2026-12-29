@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DefaultInterchangesInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of DEFAULT INTERCHANGEs.
+    """
+
     class Meta:
         name = "defaultInterchangesInFrame_RelStructure"
 

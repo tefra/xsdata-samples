@@ -11,6 +11,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ValidityRuleParametersRelStructure(ContainmentAggregationStructure):
+    """
+    A collection of one or more VALIDITY PARAMETERs.
+
+    Attributes:
+        validity_rule_parameter: Parameter for a rule of a user defined
+            VALIDITY CONDITION used by a rule for selecting versions.
+            E.g. river level > 1,5 m and bad weather.
+    """
+
     class Meta:
         name = "validityRuleParameters_RelStructure"
 

@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class PsychosensoryNeedEnumeration(StrEnum):
+    """
+    Allowed values for specific psychosensory needs.
+    """
+
     VISUAL_IMPAIRMENT = "visualImpairment"
     AUDITORY_IMPAIRMENT = "auditoryImpairment"
     COGNITIVE_INPUT_IMPAIRMENT = "cognitiveInputImpairment"

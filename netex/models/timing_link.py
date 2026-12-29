@@ -9,6 +9,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimingLink(TimingLinkVersionStructure):
+    """
+    An ordered pair of TIMING POINTs for which run times may be recorded.
+
+    Timing links are directional - there will be separate links for each
+    direction of a route.
+
+    Attributes:
+        id: Identifier of TIMING LINK.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

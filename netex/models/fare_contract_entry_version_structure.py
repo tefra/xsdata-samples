@@ -11,6 +11,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareContractEntryVersionStructure(LogEntryVersionStructure):
+    """
+    Type for FARE CONTRACT ENTRY.
+
+    Attributes:
+        is_valid: Whether FARE CONTRACT ENTRY is valid.
+        type_of_fare_contract_entry_ref: A classification of FARE
+            CONTRACT ENTRYs.
+        fare_contract_ref:
+    """
+
     class Meta:
         name = "FareContractEntry_VersionStructure"
 

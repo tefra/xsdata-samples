@@ -12,6 +12,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfTimingLinksRelStructure(GroupOfEntitiesVersionStructure):
+    """
+    Type for GROUP OF TIMING LINKs.
+
+    Attributes:
+        members: TIMING LINKs in group.
+    """
+
     class Meta:
         name = "GroupOfTimingLinks_RelStructure"
 

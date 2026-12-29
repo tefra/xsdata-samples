@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyPartCoupleRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a JOURNEY PART COUPLE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            JourneyPartCoupleRefStructure
+    """
+
     name_of_ref_class: NameOfClassJourneyPartCoupleRefStructureType = field(
         default=NameOfClassJourneyPartCoupleRefStructureType.JOURNEY_PART_COUPLE,
         metadata={

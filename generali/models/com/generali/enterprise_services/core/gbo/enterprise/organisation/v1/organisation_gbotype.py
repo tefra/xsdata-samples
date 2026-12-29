@@ -25,30 +25,6 @@ class OrganisationGbotype:
       elements below can be found at
       https://itservices.generali.co.uk/workspace/display/BPR/Organization+Data+Dictionary
       </xs:description>
-
-    :ivar dunsnumber:
-    :ivar gunsnumber:
-    :ivar full_name: The legal name of the Organisation
-    :ivar primary_address:
-    :ivar gen_global_ultimate_guns:
-    :ivar ultimate_gunsname:
-    :ivar ultimate_dunsnumber:
-    :ivar national_id:
-    :ivar national_idtype:
-    :ivar sic:
-    :ivar out_of_business:
-    :ivar party_roles:
-    :ivar duplicate:
-    :ivar is_linked:
-    :ivar active:
-    :ivar creation_date: The date and time the business object or
-        component was created. A date and time formatted in compliance
-        with the ISO8601 standard must be used.
-    :ivar date_last_update: The date and time the business object or
-        component was last modified. A date and time formatted in
-        compliance with the ISO8601 standard must be used.
-    :ivar user_last_change_by:
-    :ivar extended_record:
     """
 
     class Meta:
@@ -80,6 +56,7 @@ class OrganisationGbotype:
             "name": "FullName",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v1",
+            "doc": "The legal name of the Organisation",
         },
     )
     primary_address: AddressType = field(
@@ -187,6 +164,11 @@ class OrganisationGbotype:
             "name": "CreationDate",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v1",
+            "doc": (
+                "The date and time the business object or component was "
+                "created. A date and time formatted in compliance with the "
+                "ISO8601 standard must be used."
+            ),
         },
     )
     date_last_update: XmlDateTime | None = field(
@@ -195,6 +177,11 @@ class OrganisationGbotype:
             "name": "DateLastUpdate",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v1",
+            "doc": (
+                "The date and time the business object or component was last "
+                "modified. A date and time formatted in compliance with the "
+                "ISO8601 standard must be used."
+            ),
         },
     )
     user_last_change_by: str | None = field(

@@ -13,6 +13,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class SalesOfferPackageEntitlementRequired(
     SalesOfferPackageEntitlementRequiredVersionStructure
 ):
+    """
+    A requirement to a SALES OFFER PACKAGE in order to purchase or use
+    PRODUCT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

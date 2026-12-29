@@ -15,6 +15,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OnwardServiceLinkDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for information about onwards SERVICE LINK.
+
+    Attributes:
+        service_link_in_journey_pattern:
+        service_link_ref:
+        to_point_ref: Identifier of POINT at which LINK ends.
+        distance: Distance for SERVICE LINK.
+        run_time: RUN TIME for SERVICE LINK.
+    """
+
     class Meta:
         name = "OnwardServiceLink_DerivedViewStructure"
 

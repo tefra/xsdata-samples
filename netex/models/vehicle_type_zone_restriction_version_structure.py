@@ -18,6 +18,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleTypeZoneRestrictionVersionStructure(VersionedChildStructure):
+    """
+    Type for VEHICLE TYPE ZONE RESTRICTION restricts id.
+
+    Attributes:
+        zone_use: How ZONE may be used.
+        maximum_speed: Maximum speed in ZONE.
+        transport_type_ref_or_vehicle_type_ref_or_train_ref:
+        floating_vehicles: If false, a vehicle must be picked up /
+            dropped off at a station rather than anywhere in the ZONE.
+            +v2.0
+    """
+
     class Meta:
         name = "VehicleTypeZoneRestriction_VersionStructure"
 

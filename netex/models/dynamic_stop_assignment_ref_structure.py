@@ -16,6 +16,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class DynamicStopAssignmentRefStructure(
     VehicleJourneyStopAssignmentRefStructure
 ):
+    """
+    Type for a reference to a DYNAMIC STOP ASSIGNMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            DynamicStopAssignmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassDynamicStopAssignmentRefStructureType = field(
         default=NameOfClassDynamicStopAssignmentRefStructureType.DYNAMIC_STOP_ASSIGNMENT,
         metadata={

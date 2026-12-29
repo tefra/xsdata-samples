@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassTrainComponentRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    TrainComponent.
+    """
+
     TRAIN_COMPONENT = "TrainComponent"

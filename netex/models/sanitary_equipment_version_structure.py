@@ -19,6 +19,38 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SanitaryEquipmentVersionStructure(PassengerEquipmentVersionStructure):
+    """
+    Type for a SANITARY FACILITY EQUIPMENT.
+
+    Attributes:
+        accessibility_assessment:
+        gender: Gender required to use facility.
+        sanitary_facility_list:
+        number_of_toilets: Number of Toilets
+        free_to_use: Whether toilets are free to use.
+        charge: Charge for using the facility.
+        currency: Currency of Charge for using the facility.
+        payment_methods: Methods of payment allowed.
+        change_available: Whether change is available. +v1.1
+        wheelchair_turning_circle: Turning circle radius for a
+            wheelchair.
+        support_bar_height: Height of the support bar (when there is
+            one). +v1.1
+        call_button_available: Whether a call button is available. +v1.1
+        sharps_disposal: Whether there is a facility for the disposal of
+            sharps in toilet.
+        staffing: Staffing of facility.
+        locked_access: Whether toilet may be locked end thus a key is
+            needed (or an equivalent tool) to access.+v1.1
+        key_scheme: Key issuing scheme under which facility is
+            accessible.
+        hand_washing: Whether the toilets have a sink allowing hand
+            washing with soap.
+        drinking_water: Whether the tap inside the toilet supplies
+            drinking water.
+        toilets_type: Indicates the position of using the toilet.
+    """
+
     class Meta:
         name = "SanitaryEquipment_VersionStructure"
 

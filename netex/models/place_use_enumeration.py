@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class PlaceUseEnumeration(StrEnum):
+    """
+    Allowed values for PlaceUsage.
+    """
+
     START_AT = "startAt"
     END_AT = "endAt"
     VIA = "via"

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CycleStorageEquipmentRefStructure(InstalledEquipmentRefStructure):
+    """
+    Type for a reference to an CYCLE STORAGE EQUIPMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            CycleStorageEquipmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassCycleStorageEquipmentRefStructureType = field(
         default=NameOfClassCycleStorageEquipmentRefStructureType.CYCLE_STORAGE_EQUIPMENT,
         metadata={

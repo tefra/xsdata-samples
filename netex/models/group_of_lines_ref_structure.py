@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfLinesRefStructure(GroupOfEntitiesRefStructure):
+    """
+    Type for a GROUP OF LINEs.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            GroupOfLinesRefStructure
+    """
+
     name_of_ref_class: NameOfClassGroupOfLinesRefStructureType = field(
         default=NameOfClassGroupOfLinesRefStructureType.GROUP_OF_LINES,
         metadata={

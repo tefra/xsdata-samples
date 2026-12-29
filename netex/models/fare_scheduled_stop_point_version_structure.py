@@ -20,6 +20,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class FareScheduledStopPointVersionStructure(
     ScheduledStopPointVersionStructure
 ):
+    """
+    Type for FARE SCHEDULED STOP POINT restricts id.
+
+    Attributes:
+        site_facility_set_ref_or_site_facility_set:
+        name_on_routing: Name to use to indicate station on routings and
+            itineraries.
+        accounting_stop_point_ref: Station to use for accounting (TAP
+            TSI B1)
+        border_point_ref:
+    """
+
     class Meta:
         name = "FareScheduledStopPoint_VersionStructure"
 

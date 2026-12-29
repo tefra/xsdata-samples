@@ -13,6 +13,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckNavigationPathsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of DECK NAVIGATION PATHs.
+
+    Attributes:
+        deck_navigation_path: DECK NAVIGATION PATH for a DECK.
+    """
+
     class Meta:
         name = "deckNavigationPaths_RelStructure"
 

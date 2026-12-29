@@ -14,6 +14,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ModalLinkRefByValue2Structure:
+    """
+    Type for a reference to a LINK.
+
+    Attributes:
+        from_point_ref: Start POINT of LINK.
+        to_point_ref: End POINT of LINK.
+        type_of_link_ref:
+        vehicle_mode:
+        name_of_class: Type of LINK.
+        created: Date reference was first created.
+        changed: Date reference was last changed.
+        version: Version number of referenced entity.
+    """
+
     from_point_ref: PointRefStructure = field(
         metadata={
             "name": "FromPointRef",

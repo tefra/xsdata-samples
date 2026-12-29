@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LayerRefStructure(GroupOfEntitiesRefStructure):
+    """
+    Type for a versioned reference to a NeTEx Object.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            LayerRefStructure
+    """
+
     name_of_ref_class: NameOfClassLayerRefStructureType = field(
         default=NameOfClassLayerRefStructureType.LAYER,
         metadata={

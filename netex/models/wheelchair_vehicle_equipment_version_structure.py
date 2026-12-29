@@ -17,6 +17,25 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class WheelchairVehicleEquipmentVersionStructure(
     ActualVehicleEquipmentVersionStructure
 ):
+    """
+    Type for a WHEELCHAIR VEHICLE EQUIPMENT.
+
+    Attributes:
+        has_wheelchair_spaces: Whether there are any wheelchair spaces.
+            Should be true if Number of Wheelchair spaces is greater
+            than zero.
+        number_of_wheelchair_areas: Number of wheelchair places on
+            vehicle.
+        width_of_access_area: Width of Access Area.
+        length_of_access_area: Length of Access Area.
+        height_of_access_area: Height of Access Area.
+        wheelchair_turning_circle: Diameter of the turning circle
+            available for a wheelchair.
+        companion_seat: Whether there is a companion seat.
+        suitable_for: Wheelchair types for which EQUIPMENT is suitable.
+            v2.0
+    """
+
     class Meta:
         name = "WheelchairVehicleEquipment_VersionStructure"
 

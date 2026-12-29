@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DefaultDeadRunRunTimeRefStructure(JourneyTimingRefStructure):
+    """
+    Type for a reference to a DEFAULT DEAD RUN RUN TIME.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            DefaultDeadRunRunTimeRefStructure
+    """
+
     name_of_ref_class: NameOfClassDefaultDeadRunRunTimeRefStructureType = field(
         default=NameOfClassDefaultDeadRunRunTimeRefStructureType.DEFAULT_DEAD_RUN_RUN_TIME,
         metadata={

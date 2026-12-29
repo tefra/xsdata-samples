@@ -13,9 +13,6 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 class CharacteristicsType:
     """
     The set of characteristics for a business object.
-
-    :ivar characteristic: A characteristic, a name and value. An Example
-        might be Colour="Black" or Memory="32 GBytes".
     """
 
     characteristic: list[CharacteristicType] = field(
@@ -25,5 +22,9 @@ class CharacteristicsType:
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
             "min_occurs": 1,
+            "doc": (
+                "A characteristic, a name and value. An Example might be "
+                'Colour="Black" or Memory="32 GBytes".'
+            ),
         },
     )

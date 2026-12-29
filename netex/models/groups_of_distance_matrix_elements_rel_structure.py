@@ -16,6 +16,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class GroupsOfDistanceMatrixElementsRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    Type for a list of GROUP OF DISTANCE MATRIX ELEMENTs.
+    """
+
     class Meta:
         name = "groupsOfDistanceMatrixElements_RelStructure"
 

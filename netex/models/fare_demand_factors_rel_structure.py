@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareDemandFactorsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of FARE DEMAND FACTOR.
+    """
+
     class Meta:
         name = "fareDemandFactors_RelStructure"
 

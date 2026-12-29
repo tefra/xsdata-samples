@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FlexibleStopAssignmentVersionStructure(StopAssignmentVersionStructure):
+    """
+    Type for a FLEXIBLE STOP ASSIGNMENT.
+    """
+
     class Meta:
         name = "FlexibleStopAssignment_VersionStructure"
 

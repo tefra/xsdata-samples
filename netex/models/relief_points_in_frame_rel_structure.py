@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ReliefPointsInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of RELIEF POINTs.
+    """
+
     class Meta:
         name = "reliefPointsInFrame_RelStructure"
 

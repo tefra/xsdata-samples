@@ -19,18 +19,6 @@ class MeasureType:
       with the specified unit of measure.
     - PrimaryRepresentationTerm: Measure
     - PrimitiveType: decimal
-
-    :ivar value:
-    :ivar unit_code:
-
-        - Name: Measure. Unit. Code
-        - Definition: The type of unit of measure.
-        - PrimitiveType: string
-    :ivar unit_code_list_version_id:
-
-        - Name: Measure Unit. Code List Version. Identifier
-        - Definition: The version of the measure unit code list.
-        - PrimitiveType: string
     """
 
     value: Decimal = field()
@@ -39,6 +27,10 @@ class MeasureType:
         metadata={
             "name": "unitCode",
             "type": "Attribute",
+            "doc": (
+                "- Name: Measure. Unit. Code\n- Definition: The type of unit "
+                "of measure.\n- PrimitiveType: string"
+            ),
         },
     )
     unit_code_list_version_id: str | None = field(
@@ -46,5 +38,10 @@ class MeasureType:
         metadata={
             "name": "unitCodeListVersionID",
             "type": "Attribute",
+            "doc": (
+                "- Name: Measure Unit. Code List Version. Identifier\n- "
+                "Definition: The version of the measure unit code list.\n- "
+                "PrimitiveType: string"
+            ),
         },
     )

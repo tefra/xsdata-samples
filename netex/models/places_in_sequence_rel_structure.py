@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PlacesInSequenceRelStructure(StrictContainmentAggregationStructure):
+    """
+    A collection of one or more PLACEs in SEQUENCE.
+    """
+
     class Meta:
         name = "placesInSequence_RelStructure"
 

@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class UsageParameterPricesRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of FARE USAGE PARAMETER PRICEs.
+    """
+
     class Meta:
         name = "usageParameterPrices_RelStructure"
 

@@ -10,6 +10,14 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class CheckStatusRequestStructure(RequestStructure):
+    """
+    Type for check status request.
+
+    Attributes:
+        extensions:
+        version: Version number of request.
+    """
+
     extensions: Extensions1 | None = field(
         default=None,
         metadata={

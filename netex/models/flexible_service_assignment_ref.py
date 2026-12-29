@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FlexibleServiceAssignmentRef(FlexibleServiceAssignmentRefStructure):
+    """
+    Reference to a FLEXIBLE SERVICE ASSIGNMENT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

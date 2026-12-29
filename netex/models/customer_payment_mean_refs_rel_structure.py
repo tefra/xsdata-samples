@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CustomerPaymentMeanRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of CUSTOMER PAYMENT MEANS.
+    """
+
     class Meta:
         name = "customerPaymentMeanRefs_RelStructure"
 

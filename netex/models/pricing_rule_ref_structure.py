@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PricingRuleRefStructure(TypeOfValueRefStructure):
+    """
+    Type for Reference to a PRICING RULE.
+
+    Attributes:
+        name_of_ref_class: Name of Class of the referenced entity.
+            Allows reflection. Fixed for each entity type.
+    """
+
     name_of_ref_class: NameOfClassTypeOfValueRefStructureType = field(
         default=NameOfClassTypeOfValueRefStructureType.PRICING_RULE,
         metadata={

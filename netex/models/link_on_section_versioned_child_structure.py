@@ -39,6 +39,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class LinkOnSectionVersionedChildStructure(
     LinkInLinkSequenceVersionedChildStructure
 ):
+    """
+    Type for a LINK on a SECTION. +v1.1.
+
+    Attributes:
+        choice_1:
+        reverse: Whether link is navigated in to / from, i.e. reverse
+            direction . Default is false, i.e. from to.
+    """
+
     class Meta:
         name = "LinkOnSection_VersionedChildStructure"
 

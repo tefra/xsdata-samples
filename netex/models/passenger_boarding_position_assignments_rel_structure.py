@@ -19,6 +19,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PassengerBoardingPositionAssignmentsRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    Type for a list of references to a PASSENGER BOARDING POSITION
+    ASSIGNMENT.
+    """
+
     class Meta:
         name = "passengerBoardingPositionAssignments_RelStructure"
 

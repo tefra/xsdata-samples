@@ -9,6 +9,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ClosedTimeRangeStructure:
+    """
+    Data Type for a range of times.
+
+    Both start and end time are required.
+
+    Attributes:
+        start_time: The (inclusive) start time.
+        end_time: The (inclusive) end time.
+    """
+
     start_time: XmlTime = field(
         metadata={
             "name": "StartTime",

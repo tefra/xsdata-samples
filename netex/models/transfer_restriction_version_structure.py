@@ -14,6 +14,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TransferRestrictionVersionStructure(AssignmentVersionStructure):
+    """
+    Type for TRANSFER RESTRICTION.
+
+    Attributes:
+        type_of_transfer_ref:
+        both_ways: Whether timings and validity applies to both
+            directions (true) or just to the from-to direction of the
+            TRANSFER.
+        restriction_type: Nature of restriction.
+        from_point_ref: From POINT of TRANSFER RESTRICTION.
+        to_point_ref: TO POINT of TRANSFER RESTRICTION.
+    """
+
     class Meta:
         name = "TransferRestriction_VersionStructure"
 

@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ControllableElementPriceVersionedChildStructure(
     FarePriceVersionedChildStructure
 ):
+    """
+    Type for a CONTROLLABLE ELEMENT PRICE.
+    """
+
     class Meta:
         name = "ControllableElementPrice_VersionedChildStructure"
 

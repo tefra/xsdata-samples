@@ -20,6 +20,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PointOnLineSectionVersionedChildStructure(
     PointOnSectionVersionedChildStructure
 ):
+    """
+    Type for a POINT on LINE SECTION.
+
+    Attributes:
+        line_section_point_type: Classification of POINT member.
+        show_as_accessible: Whether POINT is to be shown as accessible.
+        connecting_vehicle_modes: Connecting PT MODEs to show for POINT
+            if different from POINT.
+    """
+
     class Meta:
         name = "PointOnLineSection_VersionedChildStructure"
 

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfOrganisationPartRefStructure(TypeOfValueRefStructure):
+    """
+    Type for Reference to an ORGANISATION PART.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfOrganisationPartRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfOrganisationPartRefStructureType = field(
         default=NameOfClassTypeOfOrganisationPartRefStructureType.TYPE_OF_ORGANISATION_PART,
         metadata={

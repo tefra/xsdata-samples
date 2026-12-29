@@ -26,6 +26,23 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyAccountingVersionStructure(AssignmentVersionStructure):
+    """
+    Type for ACCOUNTING.
+
+    Attributes:
+        accounted_object_ref: Object for which this accounts.
+        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref:
+        supply_contract_ref:
+        accounting_code: Accounting code to assign to Journey.
+        accounting_type: Nature of coverage contract, subsidy. Default
+            is contract.
+        partial: Whether all or part of the journey is covered.
+        distance: Distance for accounting purposes. If omitted use
+            Journey distance.
+        duration: Specifies the paid duration for this service journey.
+            Might differ from the run time.
+    """
+
     class Meta:
         name = "JourneyAccounting_VersionStructure"
 

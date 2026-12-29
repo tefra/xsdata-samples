@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FacilityRequirementRefStructure(VehicleRequirementRefStructure):
+    """
+    Type for a reference to a FACILITY REQUIREMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            FacilityRequirementRefStructure
+    """
+
     name_of_ref_class: NameOfClassFacilityRequirementRefStructureType = field(
         default=NameOfClassFacilityRequirementRefStructureType.FACILITY_REQUIREMENT,
         metadata={

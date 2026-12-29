@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ThirdPartyProductRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for list of references to a DISCOUNT RIGHT.
+    """
+
     class Meta:
         name = "thirdPartyProductRefs_RelStructure"
 

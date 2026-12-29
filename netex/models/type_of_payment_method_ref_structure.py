@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfPaymentMethodRefStructure(TypeOfValueRefStructure):
+    """
+    Type for a reference to a TYPE OF PAYMENT METHOD. +v1.2.2.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfPaymentMethodRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfPaymentMethodRefStructureType = field(
         default=NameOfClassTypeOfPaymentMethodRefStructureType.TYPE_OF_PAYMENT_METHOD,
         metadata={

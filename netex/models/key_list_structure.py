@@ -10,6 +10,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class KeyListStructure:
+    """
+    Type for a Key List.
+
+    Attributes:
+        key_value: Key value pair for Entity.
+    """
+
     key_value: Sequence[KeyValueStructure] = field(
         default_factory=list,
         metadata={

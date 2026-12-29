@@ -10,6 +10,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ScopeOfTicketList:
+    """
+    List of SCOPEs of TICKET.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

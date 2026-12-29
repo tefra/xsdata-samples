@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class CompanionRelationshipEnumeration(StrEnum):
+    """
+    Allowed values for COMPANION RELATIONSHIP TYPE Type.
+    """
+
     ANYONE = "anyone"
     PARENT = "parent"
     GRANDPARENT = "grandparent"

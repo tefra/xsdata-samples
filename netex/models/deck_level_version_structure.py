@@ -10,6 +10,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckLevelVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a DECK LEVEL.
+
+    Attributes:
+        label: Label of DECK LEVEL.
+        name: Name of DECK.
+        description: Description of DECK.
+        public_use: Whether DECK is for public use.
+    """
+
     class Meta:
         name = "DeckLevel_VersionStructure"
 

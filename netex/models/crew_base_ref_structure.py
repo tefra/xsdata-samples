@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CrewBaseRefStructure(GroupOfEntitiesRefStructure):
+    """
+    Type for a reference to a CREW BASE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            CrewBaseRefStructure
+    """
+
     name_of_ref_class: NameOfClassCrewBaseRefStructureType = field(
         default=NameOfClassCrewBaseRefStructureType.CREW_BASE,
         metadata={

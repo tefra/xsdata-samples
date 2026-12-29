@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckPlanAssignmentRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of DECK PLAN ASSIGNMENTs.
+    """
+
     class Meta:
         name = "deckPlanAssignmentRefs_RelStructure"
 

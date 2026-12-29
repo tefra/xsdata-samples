@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareFrameRefStructure(VersionFrameRefStructure):
+    """
+    Type for a reference to a FARE FRAME.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            FareFrameRefStructure
+    """
+
     name_of_ref_class: NameOfClassFareFrameRefStructureType = field(
         default=NameOfClassFareFrameRefStructureType.FARE_FRAME,
         metadata={

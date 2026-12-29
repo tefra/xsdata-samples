@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PenaltyPolicyRefStructure(UsageParameterRefStructure):
+    """
+    Type for Reference to a PENALTY POLICY usage parameter.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            PenaltyPolicyRefStructure
+    """
+
     name_of_ref_class: NameOfClassPenaltyPolicyRefStructureType = field(
         default=NameOfClassPenaltyPolicyRefStructureType.PENALTY_POLICY,
         metadata={

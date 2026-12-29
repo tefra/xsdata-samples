@@ -42,6 +42,78 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckPathLinkVersionStructure(GenericPathLinkVersionStructure):
+    """
+    Type for a DECK PATH LINK.
+
+    Attributes:
+        description: Description of PATH LINK.
+        accessibility_assessment_ref_or_accessibility_assessment:
+        public_use: Whether the component is available for public use or
+            is restricted.
+        covered: Whether the component is Indoors or outdoors. Default
+            is Indoors.
+        gated: Whether the component is within a gated area or freely
+            accessible without a pass or ticket.
+        lighting: Whether the component is lit or not. Default is well
+            Lit.
+        all_areas_wheelchair_accessible: Whether all areas of the
+            component are wheelchair accessible.
+        person_capacity: Total number of people that component can
+            contain.
+        towards: Direction heading to show for PATH LINK when travelling
+            in its FROM / TO sense.
+        back: Direction heading to show for PATH LINK when travelling in
+            its TO / FROM sense.
+        number_of_steps: Number of steps to take PATH LINK.
+        minimum_height: Minimum Height of PATH LINK. +v1.1
+        minimum_width: Minimum Width of PATH LINK. +v1.1
+        allowed_use: Allowed direction of use: one way or two way.
+            Default is two way.
+        transition: Whether PATH LINK is up down or level in from to
+            direction.
+        gradient: Maximum gradient in degrees (in the direction of the
+            PATH LINK way). +v1.1
+        gradient_type: Coded value of the maximum gradient.+v1.1
+        tilt_angle: Maximum Tilt angle in degrees between -20 and 20 (in
+            the direction of the PATH LINK way). +v1.1
+        tilt_type: Coded value of the maximum tilt. See allowed values.
+            +v1.1
+        access_feature_type: Type of physical feature of PATH LINK.
+        passage_type: Type of passage feature of PATH LINK.
+        flooring_type: Type of flooring of the walking surface. +v1.1
+        flooring_status: Status of the flooring. +v2.0
+        right_side_border: Type of border on the right side (in the
+            direction of the PATH LINK).
+        left_side_border: Type of border on the left side (in the
+            direction of the PATH LINK). +v1.1
+        tactile_warning_strip: Nature of the tactile warning strips (in
+            the direction of the PATH LINK). +v1.1
+        tactile_warning_strip_contrast: Indicates whether the color of
+            the possible warning strip is sufficiently contrasted with
+            the color of the floor. +v2.0
+        tactile_guiding_strip: Indicates whether there are guiding
+            strips. +v1.1
+        tactile_guiding_strip_status: Provides additional details on
+            possible guiding strip. +v2.0
+        maximum_flow_per_minute: Maximum number of passengers who can
+            traverse PATH LINK per minute.
+        transfer_duration: Timings for the transfer.
+        deck_ref:
+        deck_level_ref:
+        fare_class:
+        class_of_use_ref:
+        check_constraints: Impediments to navigation from processes or
+            barriers. For example security, check in etc.
+        equipment_places: EQUIPMENT PLACEs within SITE COMPONENT.
+        place_equipments: Items of fixed EQUIPMENT that may be located
+            in places within the SITE ELEMENT.
+        local_services: LOCAL SERVICEs that may be located in PLACEs
+            within the SITE ELEMENT.
+        label: Additional public label for the DECK PATH LINK
+        from_onboard_space: Start point of DECK PATH LINK.
+        to_onboard_space: Start point of DECK PATH LINK.
+    """
+
     class Meta:
         name = "DeckPathLink_VersionStructure"
 

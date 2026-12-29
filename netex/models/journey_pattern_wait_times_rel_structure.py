@@ -16,6 +16,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class JourneyPatternWaitTimesRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of JOURNEY PATTERN WAIT TIMEs.
+    """
+
     class Meta:
         name = "journeyPatternWaitTimes_RelStructure"
 

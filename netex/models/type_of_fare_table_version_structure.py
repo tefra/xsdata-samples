@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfFareTableVersionStructure(TypeOfValueVersionStructure):
+    """
+    Type for TYPE OF FARE TABLE.
+    """
+
     class Meta:
         name = "TypeOfFareTable_VersionStructure"

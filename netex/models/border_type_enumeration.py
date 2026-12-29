@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class BorderTypeEnumeration(StrEnum):
+    """
+    Allowed values for border types.
+    """
+
     WALL = "wall"
     GRASS = "grass"
     EARTH = "earth"

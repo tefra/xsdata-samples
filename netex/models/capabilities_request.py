@@ -9,5 +9,11 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class CapabilitiesRequest(CapabilitiesRequestStructure):
+    """
+    Requests a the current capabilities of the server.
+
+    Answred with a CpabailitiesResponse.
+    """
+
     class Meta:
         namespace = "http://www.siri.org.uk/siri"

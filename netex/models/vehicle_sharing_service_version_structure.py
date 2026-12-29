@@ -17,6 +17,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleSharingServiceVersionStructure(
     CommonVehicleServiceVersionStructure
 ):
+    """
+    Type for VEHICLE SHARING SERVICE.
+
+    Attributes:
+        vehicle_sharing_ref:
+        sharing_policy_url: URL for info on Sharing policy.
+        minimum_sharing_period: Minimum time period for sharing.
+        maximum_sharing_period: Maximum time period for sharing.
+        floating_vehicles: Whether vehicles are floating of issued from
+            fixed stations.
+        fleets: FLEETs used by service
+    """
+
     class Meta:
         name = "VehicleSharingService_VersionStructure"
 

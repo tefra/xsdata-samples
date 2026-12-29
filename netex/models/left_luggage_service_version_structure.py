@@ -12,6 +12,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LeftLuggageServiceVersionStructure(CustomerServiceVersionStructure):
+    """
+    Type for a LEFT LUGGAGE SERVICE.
+
+    Attributes:
+        counter_service: Whether left luggage is a counter service.
+        self_service_lockers: Whether there are self service lockers.
+        fee_per_bag: Whether there is a fee per bag.
+        locker_fee: Whether there is a locker fee.
+        maximum_bag_width: Width of Locker.
+        maximum_bag_height: Height of Locker.
+        maximum_bag_depth: Depth of Locker.
+        maximum_bag_weight: Maximum weight of the luggage. +v1.1
+        maximum_duration: Maximum time for which luggage can be left.
+            +V1.1
+    """
+
     class Meta:
         name = "LeftLuggageService_VersionStructure"
 

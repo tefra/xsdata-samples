@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassAvailabilityConditionRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    AvailabilityCondition.
+    """
+
     AVAILABILITY_CONDITION = "AvailabilityCondition"

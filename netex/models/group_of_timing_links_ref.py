@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfTimingLinksRef(GroupOfTimingLinksRefStructure):
+    """
+    Reference to a GROUP OF TIMING LINKs.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

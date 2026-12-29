@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassTransportAdministrativeZoneRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    TransportAdministrativeZone.
+    """
+
     TRANSPORT_ADMINISTRATIVE_ZONE = "TransportAdministrativeZone"

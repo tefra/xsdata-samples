@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ScheduledStopPointRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of SCHEDULED STOP POINTs.
+    """
+
     class Meta:
         name = "scheduledStopPointRefs_RelStructure"
 

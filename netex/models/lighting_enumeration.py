@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class LightingEnumeration(StrEnum):
+    """
+    Allowed value for Lighting.
+    """
+
     WELL_LIT = "wellLit"
     POORLY_LIT = "poorlyLit"
     UNLIT = "unlit"

@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class LightingOnMethodEnumeration(StrEnum):
+    """
+    Allowed values for lighting method.
+    """
+
     MOVEMENT_DETECTOR = "movementDetector"
     STEP_DETECTOR = "stepDetector"
     SWITCH_ON_THE_WALL = "switchOnTheWall"

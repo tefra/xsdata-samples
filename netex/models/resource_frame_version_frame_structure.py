@@ -77,6 +77,45 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ResourceFrameVersionFrameStructure(CommonVersionFrameStructure):
+    """
+    Type for a RESOURCE.
+
+    Attributes:
+        data_sources: Definitions of DATA SOURCE included in frame.
+        responsibility_roles: RESPONSIBILITY roles used in frame. +v2.0
+        responsibility_sets: RESPONSIBILITY SETs used in frame.
+        contracts: CONTRACTs used in frame. +v2.0
+        types_of_value: VALUE SETs and TYPE OF VALUEs in frame.
+        contacts: Reusable CONTACTs in frame.
+        organisations: ORGANISATIONs in frame.
+        groups_of_operators: GROUPs OF OPERATORs in frame.
+        operational_contexts: OPERATIONAL CONTEXTs in frame.
+        control_centres: CONTROL CENTREs in frame.
+        open_modes: OPEN MODES in FRAME. +v1.2.2
+        modes_of_operation: MODES OF OPERATION in frame. +v1.2.2
+        equipments: EQUIPMENTs in frame.
+        site_facility_sets: SITE FACILITY SETs in frame . +v1.2.2
+        service_facility_sets: SERVICE FACILITY SETs in frame . +v1.2.2
+        vehicle_types: VEHICLE TYPEs in frame.
+        vehicle_models: VEHICLE MODELs in frame.
+        vehicle_equipment_profiles: VEHICLE EQUIPMENT PROFILEs in frame.
+        vehicle_model_profiles: VEHICLE MODEL PROFILEs in frame. +v1.2.2
+        train_element_types: TRAIN ELEMENT TYPEs in frame _V2.0 in
+            frame.
+        vehicles: VEHICLEs in frame.
+        rolling_stock_inventories: ROLLING STOCK INVENTORies in frame.
+            +v2.0
+        deck_plans: A List OF DECK PLANs. +v2.0
+        schematic_maps: SCHEMATIC MAP in frame.
+        groups_of_entities: GROUPs of ENTITIEs in frame.
+        zones: ZONEs in FRAME
+        blacklists: BLACK LISTs in FRAME.
+        whitelists: WHITE LISTs in FRAME.
+        booking_arrangements: BOOKING ARRANGEMENTs in frame +v2.0.
+        service_booking_arrangements: SERVICE BOOKING ARRANGEMENT in
+            frame. v2.0
+    """
+
     class Meta:
         name = "ResourceFrame_VersionFrameStructure"
 

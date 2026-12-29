@@ -14,6 +14,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class GroupMemberVersionedChildStructure(
     AbstractGroupMemberVersionedChildStructure
 ):
+    """
+    Type for a General purpose member of a GROUP OF ENTITies.
+
+    Attributes:
+        group_ref: Parent GROUP OF ENTITies to which this member assigns
+            service - If given by context, can be omitted.
+        member_object_ref: Reference to a member of the group.
+    """
+
     class Meta:
         name = "GroupMember_VersionedChildStructure"
 

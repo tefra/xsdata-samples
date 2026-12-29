@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassengerSpaceRefStructure(DeckSpaceRefStructure):
+    """
+    Type for a reference to a PASSENGER SPACE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            PassengerSpaceRefStructure
+    """
+
     name_of_ref_class: NameOfClassPassengerSpaceRefStructureType = field(
         default=NameOfClassPassengerSpaceRefStructureType.PASSENGER_SPACE,
         metadata={

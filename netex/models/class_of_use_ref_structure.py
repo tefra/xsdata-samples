@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ClassOfUseRefStructure(TypeOfValueRefStructure):
+    """
+    Type for a reference to a CLASS OF USE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ClassOfUseRefStructure
+    """
+
     name_of_ref_class: NameOfClassClassOfUseRefStructureType = field(
         default=NameOfClassClassOfUseRefStructureType.CLASS_OF_USE,
         metadata={

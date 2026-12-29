@@ -7,6 +7,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StairEndStructure:
+    """
+    End of Flight of stairs.
+
+    Attributes:
+        continuing_handrail: Whether there is a handrail that continues
+            from previous section.
+        textured_surface: Whether there is a textured ground surface.
+        visual_contrast: Whether there is a colour contrast.
+    """
+
     continuing_handrail: bool | None = field(
         default=None,
         metadata={

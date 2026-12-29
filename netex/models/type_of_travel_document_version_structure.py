@@ -16,6 +16,24 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfTravelDocumentVersionStructure(TypeOfEntityVersionStructure):
+    """
+    Type for TYPE OF TRAVEL DOCUMENT.
+
+    Attributes:
+        is_card: Whether the MACHINE READABILITY is a card.
+        is_smart_card: Whether the MACHINE READABILITY can contain
+            applications and or stored value.
+        has_photo: Whether the MACHINE READABILITY has a photo.
+        media_type: Classification of the MACHINE READABILITY by Media
+            Type.
+        machine_readable: Classification of the MACHINE READABILITY by
+            Machine Readable mechanism.
+        types_of_machine_readabilities: Open-ended classification of
+            machine readable capabilities compatible with TRAVEL
+            DOCUMENT.
+        alternative_names: ALTERNATIVE NAMES for MACHINE READABILITY.
+    """
+
     class Meta:
         name = "TypeOfTravelDocument_VersionStructure"
 

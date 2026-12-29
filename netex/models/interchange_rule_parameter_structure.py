@@ -32,6 +32,33 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class InterchangeRuleParameterStructure:
+    """
+    Type for INTERCHANGE RULE PARAMETER.
+
+    Attributes:
+        transport_mode: Identifier of PT MODE of end Point of TRANSFER .
+            Default is all modes.
+        operator_ref:
+        stop_area_ref: Identifier of a Place at end point of transfer.
+        stop_place_ref:
+        all_lines_or_lines_in_direction_refs_or_line_in_direction_ref:
+        scheduled_stop_point_ref:
+        adjacent_stop_point_ref: Prior (feeder) or onwards (distributor)
+            SCHEDULED STOP POINT before/after CONNECTION.
+        adjacent_stop_place_ref: Prior (feeder) or onwards (distributor)
+            SCHEDULED STOP PLACE before/after CONNECTION.
+        adjacent_point_ref: Prior (feeder) or onwards (distributor)
+            POINT (not necessarily a STOP POINT) before/after
+            connection.
+        end_stop_point_ref: Identifier of end i.e. origin (feeder) or
+            destination (Distributor)(SCHEDULED STOP POINT of
+            feeder/distributor JOURNEY.
+        time_demand_type_ref:
+        service_journey_ref_or_journey_designator_or_service_designator:
+        maximum_interchange_window: Maximum interval for making
+            INTERCHANGE.
+    """
+
     transport_mode: AllPublicTransportModesEnumeration | None = field(
         default=None,
         metadata={

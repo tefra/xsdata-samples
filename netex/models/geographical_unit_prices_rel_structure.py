@@ -21,6 +21,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class GeographicalUnitPricesRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of GEOGRAPHICAL UNIT PRICEs.
+    """
+
     class Meta:
         name = "geographicalUnitPrices_RelStructure"
 
@@ -60,6 +64,14 @@ class GeographicalUnitPricesRelStructure(
 class GeographicalUnitPriceVersionedChildStructure(
     FarePriceVersionedChildStructure
 ):
+    """
+    Type for a GEOGRAPHICAL UNIT PRICE.
+
+    Attributes:
+        geographical_unit_ref:
+        prices: Prices for GEOGRAPHICAL UNIT.
+    """
+
     class Meta:
         name = "GeographicalUnitPrice_VersionedChildStructure"
 

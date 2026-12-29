@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DayTypeRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of DAY TYPEs.
+    """
+
     class Meta:
         name = "dayTypeRefs_RelStructure"
 

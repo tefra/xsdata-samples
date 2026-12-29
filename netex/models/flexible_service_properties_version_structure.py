@@ -32,6 +32,28 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FlexibleServicePropertiesVersionStructure(DataManagedObjectStructure):
+    """
+    Type for FLEXIBLE SERVICE PROPERTies.
+
+    Attributes:
+        choice:
+        type_of_flexible_service_ref:
+        flexible_service_type: Flexible service type is
+            FixedPassingTimes/DynamicPassingTimes/FixedHeadwayFrequency
+            (in the last value, this provides a maximum waiting time,
+            but no passing time is defined, all is done dynamically
+            depending on the demand). A NotFlexible value is probably
+            also required to clearly state that a Stop (i.e. Point in
+            JP) is not flexible when others are.
+        cancellation_possible: Whether cancellation is always possible
+            (meaning the Operator can decided to cancel, usually because
+            there are not enough people, or they are too busy to run
+            service).
+        change_of_time_possible: Whether the time of the service may be
+            altered.
+        choice_1:
+    """
+
     class Meta:
         name = "FlexibleServiceProperties_VersionStructure"
 

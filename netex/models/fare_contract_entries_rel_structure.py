@@ -69,6 +69,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareContractEntriesRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of FARE CONTRACT ENTRYs.
+    """
+
     class Meta:
         name = "fareContractEntries_RelStructure"
 
@@ -140,6 +144,41 @@ class FareContractEntriesRelStructure(ContainmentAggregationStructure):
 
 @dataclass(kw_only=True)
 class CustomerPurchasePackageVersionStructure(PriceableObjectVersionStructure):
+    """
+    Type for CUSTOMER PURCHASE PACKAGE.
+
+    Attributes:
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        sales_offer_package_ref:
+        customer_ref:
+        customer_account_ref:
+        fare_contract_ref:
+        customer_purchase_package_status: Status of CUSTOMER PURCHASE
+            PACKAGE +v1.1
+        travel_specification_summary_view:
+        travel_specifications: TRAVEL SPECIFICATIONs for FARE CONTRACT.
+        validity_parameter_assignments: PARAMETER ASSIGNMENTs applying
+            to whole CUSTOMER PURCHASE PACKAGE.
+        distribution_assignments: DiISTRIBUTION ASSIGNMENTS for CUSTOMER
+            PURCHASE PACKAGE.
+        customer_purchase_package_elements: CUSTOMER PURCHASE PACKAGE
+            ELEMENTs in CUSTOMER PURCHASE PACKAGE.
+        sales_transaction_ref:
+        sales_transactions: SALES TRANSACTIONs for CUSTOMER PURCHASE
+            PACKAGE.
+        prices: PRICEs of CUSTOMER PURCHASE PACKAGE ELEMENT.
+        travel_documents: TRAVEL DOCUMENTs associated with package
+        medium_access_device_ref:
+        medium_application_instance_ref:
+        customer_purchase_package_entries: FARE CONTRACT ENTRIES
+            relating to CUSTOMER PURCHASE PACKAGE. May be references to
+            ENTRIEs held, or entry instances inlined here for
+            convenience so that , they may exchanged along with package.
+            This can include any type of entry: note that TRAVEL
+            SPECIFICATIONs and SALES TRANSACTIONS may be referenced
+            separately by a given PACKAGE. +v2.0
+    """
+
     class Meta:
         name = "CustomerPurchasePackage_VersionStructure"
 
@@ -321,6 +360,12 @@ class CustomerPurchasePackageVersionStructure(PriceableObjectVersionStructure):
 
 @dataclass(kw_only=True)
 class CustomerPurchasePackage(CustomerPurchasePackageVersionStructure):
+    """
+    A purchase of a SALES OFFER PACKAGE by a CUSTOMER, giving access rights
+    to one or several FARE PRODUCTs materialised as one or several TRAVEL
+    DOCUMENTs.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -333,6 +378,10 @@ class CustomerPurchasePackage(CustomerPurchasePackageVersionStructure):
 
 @dataclass(kw_only=True)
 class CustomerPurchasePackagesRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for containment in frame of CUSTOMER PURCHASE PACKAGE.
+    """
+
     class Meta:
         name = "customerPurchasePackages_RelStructure"
 
@@ -361,6 +410,31 @@ class CustomerPurchasePackagesRelStructure(OneToManyRelationshipStructure):
 
 @dataclass(kw_only=True)
 class SalesTransactionVersionStructure(FareContractEntryVersionStructure):
+    """
+    Type for SALES TRANSACTION.
+
+    Attributes:
+        amount: PRICE amount. in specified currency.
+        currency: Currency of Price ISO 4217.
+        price_unit_ref:
+        units: Other units for PRICE (If not in a currency).
+        rule_step_results: Interim amounts for any pricing rules applied
+            to derive price , for example VAT amount charged. +v1.1
+        payment_method: Method of payment used.
+        type_of_payment_method_ref:
+        card_number: Card number used,
+        travel_specifications: Travel details bought by Sales
+            Transaction such as validity, price, origin and destination.
+        customer_purchase_packages: Customer Purchase Packages bought by
+            Sales Transaction
+        travel_documents: TRAVEL DOCUMENTS materialising SALES
+            TRANSACTION.
+        collection_point_ref: Point at which to be collected.
+        collection_note: Note on how to collect.
+        organisational_unit_ref:
+        retail_device_ref:
+    """
+
     class Meta:
         name = "SalesTransaction_VersionStructure"
 
@@ -493,6 +567,15 @@ class SalesTransactionVersionStructure(FareContractEntryVersionStructure):
 
 @dataclass(kw_only=True)
 class SalesTransaction(SalesTransactionVersionStructure):
+    """
+    A SALE OF a FIXED PACKAGE or a SALE OF a RELOADABLE PACKAGE.
+
+    Attributes:
+        validity_conditions_or_valid_between:
+        alternative_texts: Additional Translations of text elements.
+        id:
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

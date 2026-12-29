@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ZoneProjectionRefStructure(ProjectionRefStructure):
+    """
+    Type for a reference to a ZONE PROJECTION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ZoneProjectionRefStructure
+    """
+
     name_of_ref_class: NameOfClassZoneProjectionRefStructureType = field(
         default=NameOfClassZoneProjectionRefStructureType.ZONE_PROJECTION,
         metadata={

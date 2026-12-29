@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RechargingPlanRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for Reference to a RECHARGING PLAN.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            RechargingPlanRefStructure
+    """
+
     name_of_ref_class: NameOfClassRechargingPlanRefStructureType = field(
         default=NameOfClassRechargingPlanRefStructureType.RECHARGING_PLAN,
         metadata={

@@ -10,6 +10,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SpotColumnVersionStructure(VersionedChildStructure):
+    """
+    Type for a SPOT COLUMN.
+
+    Attributes:
+        label: Label of SPOT COLUMN.
+        numbering_from_left: Whether number of Columns starts from left
+            of vehicle, facing forward, or right. Default is true.
+    """
+
     class Meta:
         name = "SpotColumn_VersionStructure"
 

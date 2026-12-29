@@ -29,6 +29,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class GroupOfServicesMemberStructure(
     AbstractGroupMemberVersionedChildStructure
 ):
+    """
+    Type for a Member of GROUP OF SERVICE Member.
+
+    Attributes:
+        group_of_services_ref: Parent GROUP OF SERVICEs to which this
+            GROUP OF SERVICEs MEMBER assigns a JOURNEY.
+        choice:
+        notice_assignments: NOTICEs Relevant for this grouping.
+    """
+
     group_of_services_ref: GroupOfServicesRefStructure | None = field(
         default=None,
         metadata={

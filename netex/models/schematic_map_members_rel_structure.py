@@ -15,6 +15,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SchematicMapMembersRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of SCHEMATIC MAP.
+
+    Attributes:
+        schematic_map_member: An element linked to a SCHEMATIC MAP
+            MEMBER.
+    """
+
     class Meta:
         name = "schematicMapMembers_RelStructure"
 

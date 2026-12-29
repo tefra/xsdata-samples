@@ -16,8 +16,6 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbm/technical/v1"
 class TransmissionRequestType(BaseGbmheaderType):
     """
     The definition of the message used to retrieve an agreement.
-
-    :ivar payload: The business object to retrieve
     """
 
     payload: PayloadType = field(
@@ -25,5 +23,6 @@ class TransmissionRequestType(BaseGbmheaderType):
             "name": "Payload",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbm/technical/v1",
+            "doc": "The business object to retrieve",
         }
     )

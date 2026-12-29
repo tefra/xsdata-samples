@@ -14,6 +14,54 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class ServiceRequestContextStructure:
+    """
+    Configurable context for requests.
+
+    Intended Primarily as a documentation mechanism.
+
+    Attributes:
+        check_status_address: Address to which CheckStatus requests are
+            to be sent.
+        subscribe_address: Address to which subscription requests are to
+            be sent.
+        manage_subscription_address: Address to which subscription
+            requests are to be sent. If absent, same as
+            SubscribeAddress.
+        get_data_address: Address to which requests are to return data.
+        status_response_address: Address to which CheckStatus responses
+            and heartbeats are to be sent. If absent, same as
+            SubscriberAddress.
+        subscriber_address: Address to which subscription responses are
+            to be sent.
+        notify_address: Address to which notifcations requests are to be
+            sent. If absent, same as SubscriberAddress.
+        consumer_address: Address to which data is to be sent. If
+            absent, same as NotifyAddress.
+        data_name_spaces: Default names pace used to scope data
+            identifiers.
+        language: Preferred language in which to return text values.
+        wgs_decimal_degrees_or_gml_coordinate_format:
+        distance_units: Units for Distance Type. Default is metres.
+            +SIRI v2.0
+        velocity_units: Units for Distance Type. Default is metres per
+            second. +SIRI v2.0
+        data_horizon: Maximum data horizon for requests.
+        request_timeout: Timeout for requests. [Should this be separate
+            for each type?]
+        delivery_method: Whether Delivery is fetched or retrieved.
+        multipart_despatch: Whether multi-part delivery is allowed, i.e.
+            the breaking up of updates into more than one delivery
+            messages with a MoreData flag,
+        confirm_delivery: Whether Consumers should issue an
+            acknowledgement on successful receipt of a delivery. Default
+            is ' false'.
+        maximimum_number_of_subscriptions: Maximum Number of
+            subscriptions that can be sustained by the subscriber. If
+            absent no limit.
+        allowed_predictors: Who may make a prediction.
+        prediction_function: Name of prediction method used.
+    """
+
     check_status_address: str | None = field(
         default=None,
         metadata={

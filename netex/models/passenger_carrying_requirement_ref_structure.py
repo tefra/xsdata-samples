@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassengerCarryingRequirementRefStructure(VehicleRequirementRefStructure):
+    """
+    Type for a reference to a PASSENGER CARRYING REQUIREMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            PassengerCarryingRequirementRefStructure
+    """
+
     name_of_ref_class: NameOfClassPassengerCarryingRequirementRefStructureType = field(
         default=NameOfClassPassengerCarryingRequirementRefStructureType.PASSENGER_CARRYING_REQUIREMENT,
         metadata={

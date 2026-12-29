@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ChauffeuredVehicleServiceVersionStructure(
     VehiclePoolingServiceVersionStructure
 ):
+    """
+    Type for ChauffeuredVehicle SERVICE.
+    """
+
     class Meta:
         name = "ChauffeuredVehicleService_VersionStructure"

@@ -14,6 +14,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ConnectionEndStructure:
+    """
+    Type for a CONNECTION END.
+
+    Attributes:
+        transport_mode: MODE of end Point of CONNECTION. Default is all
+            modes, MODE of SCHEDULED STOP POINT can be derived.
+        submode: SUBMODE of end Point of CONNECTION. SUBMODE of
+            SCHEDULED STOP POINT can be derived. +v1.2.3
+        transport_organisation_ref:
+        scheduled_stop_point_ref_or_vehicle_meeting_point_ref:
+    """
+
     transport_mode: AllModesEnumeration | None = field(
         default=None,
         metadata={

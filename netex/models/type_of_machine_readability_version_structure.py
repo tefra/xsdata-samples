@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfMachineReadabilityVersionStructure(TypeOfValueVersionStructure):
+    """
+    Type for TYPE OF MACHINE READABILITY.
+    """
+
     class Meta:
         name = "TypeOfMachineReadability_VersionStructure"

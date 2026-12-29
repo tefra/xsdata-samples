@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TargetPassingTimeViewStructure(PassingTimeViewStructure):
+    """
+    Type for Simplified TARGET PASSING TIME.
+
+    Attributes:
+        choice:
+        aimed_headway: Aimed Frequency of service.
+    """
+
     class Meta:
         name = "TargetPassingTime_ViewStructure"
 

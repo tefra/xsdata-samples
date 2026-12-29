@@ -7,6 +7,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TelephoneContactStructure:
+    """
+    A telephone number, using GovTalk constructs.
+
+    Attributes:
+        tel_national_number: Full telephone number including STD prefix.
+        tel_extension_number: Any additional extension number.
+        tel_country_code: Two character country prefix, e.g. 44 for UK.
+    """
+
     tel_national_number: str = field(
         metadata={
             "name": "TelNationalNumber",

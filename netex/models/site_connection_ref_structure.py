@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SiteConnectionRefStructure(ConnectionRefStructure):
+    """
+    Type for a reference to a SITE CONNECTION link.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SiteConnectionRefStructure
+    """
+
     name_of_ref_class: NameOfClassSiteConnectionRefStructureType = field(
         default=NameOfClassSiteConnectionRefStructureType.SITE_CONNECTION,
         metadata={

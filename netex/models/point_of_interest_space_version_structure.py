@@ -26,6 +26,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PointOfInterestSpaceVersionStructure(
     PointOfInterestComponentVersionStructure
 ):
+    """
+    Type for a POINT OF INTEREST SPACE.
+
+    Attributes:
+        access_space_type: Type of ACCESS SPACE.
+        point_of_interest_space_type: Type of POINT OF INTEREST space.
+        passage_type: Type of physical passage space.
+        parent_point_of_interest_space_ref: if Space is a subzone of
+            another POINT OF INTEREST SPACE identifies parent,
+        entrances: Entrances to POINT OF INTEREST SPACE.
+    """
+
     class Meta:
         name = "PointOfInterestSpace_VersionStructure"
 

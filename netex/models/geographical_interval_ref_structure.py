@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GeographicalIntervalRefStructure(FareIntervalRefStructure):
+    """
+    Type for Reference to a GEOGRAPHICAL INTERVAL.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            GeographicalIntervalRefStructure
+    """
+
     name_of_ref_class: NameOfClassGeographicalIntervalRefStructureType = field(
         default=NameOfClassGeographicalIntervalRefStructureType.GEOGRAPHICAL_INTERVAL,
         metadata={

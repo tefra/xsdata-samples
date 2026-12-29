@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehiclePoolingServiceVersionStructure(
     CommonVehicleServiceVersionStructure
 ):
+    """
+    Type for VEHICLE POOLING SERVICE.
+
+    Attributes:
+        vehicle_pooling_ref:
+        pooling_policy_url: URL for info on Pooling policy.
+    """
+
     class Meta:
         name = "VehiclePoolingService_VersionStructure"
 

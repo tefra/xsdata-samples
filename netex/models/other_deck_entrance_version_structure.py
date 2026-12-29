@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OtherDeckEntranceVersionStructure(DeckEntranceVersionStructure):
+    """
+    Type for a OTHER DECK ENTRANCE.
+    """
+
     class Meta:
         name = "OtherDeckEntrance_VersionStructure"

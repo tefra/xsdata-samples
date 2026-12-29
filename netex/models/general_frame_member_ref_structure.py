@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GeneralFrameMemberRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a GENERAL FRAME MEMBER.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            GeneralFrameMemberRefStructure
+    """
+
     name_of_ref_class: NameOfClassGeneralFrameMemberRefStructureType = field(
         default=NameOfClassGeneralFrameMemberRefStructureType.GENERAL_FRAME_MEMBER,
         metadata={

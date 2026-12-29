@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class UserTypeEnumeration(StrEnum):
+    """
+    Allowed values for USER TYPE.
+    """
+
     ADULT = "adult"
     CHILD = "child"
     INFANT = "infant"

@@ -6,6 +6,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassVersionFrameRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    VersionFrame.
+    """
+
     COMPOSITE_FRAME = "CompositeFrame"
     DRIVER_SCHEDULE_FRAME = "DriverScheduleFrame"
     FARE_FRAME = "FareFrame"

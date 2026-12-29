@@ -20,6 +20,23 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PublicationRequestStructure:
+    """
+    Type for Publication Request.
+
+    Attributes:
+        request_timestamp: Time of request.
+        participant_ref:
+        description:
+        topics: One or more filters on a Request, that specify the data
+            to be included in output. Multiple filters are combined with
+            AND.
+        request_policy: Policies to apply when fetching data specified
+            by Topics.
+        subscription_policy: Policy to use when processing Network
+            Subscriptions.
+        version:
+    """
+
     request_timestamp: XmlDateTime = field(
         metadata={
             "name": "RequestTimestamp",
@@ -77,6 +94,12 @@ class PublicationRequestStructure:
 
     @dataclass(kw_only=True)
     class Topics:
+        """
+        Attributes:
+            network_frame_topic: Data filter topic used to select
+                network objects.
+        """
+
         network_frame_topic: Sequence[NetworkFrameTopicStructure] = field(
             default_factory=list,
             metadata={

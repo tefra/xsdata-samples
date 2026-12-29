@@ -16,6 +16,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ServiceBookingArrangementVersionStructure(
     BookingArrangementVersionStructure
 ):
+    """
+    Version of a SERVICE BOOKING ARRANGEMENT.
+
+    Attributes:
+        minimum_booking_duration: Minimum period for which a booking can
+            be made. +v.1.2.2
+        maximum_booking_duration: Maximum period for which a booking can
+            be made. +v.1.2.2
+        deposit_required: Whether a deposit is required. +v1.2.2
+        booking_charge_type: Nature of booking fee. v1.2.2
+    """
+
     class Meta:
         name = "ServiceBookingArrangement_VersionStructure"
 

@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CheckConstraintRef(CheckConstraintRefStructure):
+    """
+    Identifier of a CHECK CONSTRAINT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

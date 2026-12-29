@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ClassInFrameRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of Class Filter references.
+    """
+
     class Meta:
         name = "ClassInFrameRefs_RelStructure"
 

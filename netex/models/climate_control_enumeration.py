@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class ClimateControlEnumeration(StrEnum):
+    """
+    Allowed values for Climate Control Facility.
+    """
+
     UNKNOWN = "unknown"
     NONE = "none"
     AIR_CONDITIONING = "airConditioning"

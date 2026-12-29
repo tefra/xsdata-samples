@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassPassengerInformationEquipmentRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    PassengerInformationEquipment.
+    """
+
     PASSENGER_INFORMATION_EQUIPMENT = "PassengerInformationEquipment"

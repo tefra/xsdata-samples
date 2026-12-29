@@ -15,6 +15,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class DefaultServiceJourneyRunTimesRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of properties of DEFAULT SERVICE JOURNEY / RUN TIME.
+
+    Attributes:
+        default_service_journey_run_time: DEFAULT SERVICE JOURNEY / RUN
+            TIME for a specified TIME DEMAND TYPE.
+    """
+
     class Meta:
         name = "defaultServiceJourneyRunTimes_RelStructure"
 

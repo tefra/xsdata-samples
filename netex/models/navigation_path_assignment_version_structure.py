@@ -21,6 +21,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class NavigationPathAssignmentVersionStructure(StopAssignmentVersionStructure):
+    """
+    Type for a NAVIGATION PATH ASSIGNMENT.
+    """
+
     class Meta:
         name = "NavigationPathAssignment_VersionStructure"
 

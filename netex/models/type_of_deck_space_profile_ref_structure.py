@@ -9,4 +9,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfDeckSpaceProfileRefStructure(TypeOfValueRefStructure):
-    pass
+    """
+    Type for a reference to a TYPE OF DECK SPACE PROFILE.
+    """

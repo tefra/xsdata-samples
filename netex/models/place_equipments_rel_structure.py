@@ -90,6 +90,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PlaceEquipmentsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of LOCAL SERVICEs.
+    """
+
     class Meta:
         name = "placeEquipments_RelStructure"
 

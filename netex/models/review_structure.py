@@ -11,6 +11,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ReviewStructure:
+    """
+    Type for Review.
+
+    Attributes:
+        date: Date of the review
+        ranking: Rating attributed by the reviewer (1 to 5, and the
+            higher is the better)
+        comment: Comment associated with the review
+        user_acronym: Acronym name of the reviewer
+    """
+
     date: XmlDate | None = field(
         default=None,
         metadata={

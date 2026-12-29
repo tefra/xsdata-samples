@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassengerVehicleCapacityRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a PASSENGER VEHICLE CAPACITY.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            PassengerVehicleCapacityRefStructure
+    """
+
     name_of_ref_class: NameOfClassPassengerVehicleCapacityRefStructureType = field(
         default=NameOfClassPassengerVehicleCapacityRefStructureType.PASSENGER_VEHICLE_CAPACITY,
         metadata={

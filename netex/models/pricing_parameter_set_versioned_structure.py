@@ -21,6 +21,24 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PricingParameterSetVersionedStructure(DataManagedObjectStructure):
+    """
+    Type for PRICING PARAMETERS.
+
+    Attributes:
+        name: Name of PRICING PARAMETERS parameter set.
+        price_unit_ref:
+        price_units: Set of rounding parameters.
+        pricing_rules: Table of Month Validity offsets for each month.
+        allow_cumulative_discounts: Whether cumulative discounts are
+            allowed.
+        rounding_ref:
+        roundings: Set of rounding parameters.
+        day_type_ref:
+        month_validity_offsets: Table of Month Validity offsets for each
+            month.
+        pricing_services:
+    """
+
     class Meta:
         name = "PricingParameterSet_VersionedStructure"
 

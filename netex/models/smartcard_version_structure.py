@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SmartcardVersionStructure(MediumAccessDeviceVersionStructure):
+    """
+    Type for SMARTCARD restricts id.
+    """
+
     class Meta:
         name = "Smartcard_VersionStructure"

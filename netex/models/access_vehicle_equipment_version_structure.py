@@ -20,6 +20,39 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class AccessVehicleEquipmentVersionStructure(
     ActualVehicleEquipmentVersionStructure
 ):
+    """
+    Type for an ACCESS VEHICLE EQUIPMENT.
+
+    Attributes:
+        low_floor: Low floor VEHICLES can use stop and be accessible.
+        high_floor: High floor VEHICLES can use stop.
+        hoist: VEHICLE has a hoist or lift for wheelchairs.
+        hoist_operating_radius: Distance from VEHICLE needed to operate
+            hoist.
+        ramp: Whether a ramp may be used to access VEHICLE.
+        bearing_capacity: Maximum weight that the EQUIPMENT can bear.
+            +v2.0
+        number_of_steps: Number of steps to board or alight from
+            VEHICLE.
+        boarding_height: Maximum step height to board.
+        equipment_length: Length of the EQUIPMENT be it hoist or ramp.
+            When fully extended and only the part outside the VEHICLE.
+            +v2.0
+        equipment_width: Width of the EQUIPMENT be it hoist or ramp.
+            When fully extended and only the part outside the VEHICLE.
+            +v2.0
+        gap_to_platform: Normal gap between VEHICLE and platform.
+        width_of_access_area: Width of access area.
+        height_of_access_area: Height of access area.
+        automatic_doors: Whether there are automatic doors.
+        suitable_for: Mobility needs for which access is suitable.
+        assistance_needed: Nature of assistance needed to board - level
+            Access allows self-boarding.
+        assisted_boarding_location: Whether special position on platform
+            is needed for boarding.
+        guide_dogs_allowed: Whether a Guide Dog is allowed.
+    """
+
     class Meta:
         name = "AccessVehicleEquipment_VersionStructure"
 

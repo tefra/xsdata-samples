@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AmountOfPriceUnitRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for list of references to an AMOUNT OF PRICE UNIT PRODUCT.
+    """
+
     class Meta:
         name = "amountOfPriceUnitRefs_RelStructure"
 

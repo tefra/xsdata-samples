@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfLineValueStructure(TypeOfEntityVersionStructure):
+    """
+    Type for a TYPE OF LINE. +v1.1.
+    """
+
     class Meta:
         name = "TypeOfLine_ValueStructure"

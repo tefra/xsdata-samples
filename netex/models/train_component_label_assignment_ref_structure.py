@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrainComponentLabelAssignmentRefStructure(AssignmentRefStructure):
+    """
+    Type for a reference to a TRAIN COMPONENT NUMBER ASSIGNMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TrainComponentLabelAssignmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassTrainComponentLabelAssignmentRefStructureType = field(
         default=NameOfClassTrainComponentLabelAssignmentRefStructureType.TRAIN_COMPONENT_LABEL_ASSIGNMENT,
         metadata={

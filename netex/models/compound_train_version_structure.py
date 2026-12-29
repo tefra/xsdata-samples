@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CompoundTrainVersionStructure(VehicleTypeVersionStructure):
+    """
+    Type for COMPOUND TRAIN.
+
+    Attributes:
+        components: Ordered collection of TRAIN in COMPOUND TRAINs
+            making up COMPOUND TRAIN. Each references a TRAIN.
+    """
+
     class Meta:
         name = "CompoundTrain_VersionStructure"
 

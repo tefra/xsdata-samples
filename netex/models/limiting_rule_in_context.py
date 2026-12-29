@@ -10,6 +10,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LimitingRuleInContext(LimitingRuleVersionedStructure):
+    """
+    OPTIMISED version which can be used only in line; assumes ID of
+    containing context - no ID checking.
+
+    A price for which a discount can be offered.
+
+    Attributes:
+        validity_conditions_or_valid_between:
+        alternative_texts: Additional Translations of text elements.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

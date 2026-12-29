@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PriceGroupRefStructure(GroupOfEntitiesRefStructure):
+    """
+    Type for Reference to a PRICE GROUP.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            PriceGroupRefStructure
+    """
+
     name_of_ref_class: NameOfClassPriceGroupRefStructureType = field(
         default=NameOfClassPriceGroupRefStructureType.PRICE_GROUP,
         metadata={

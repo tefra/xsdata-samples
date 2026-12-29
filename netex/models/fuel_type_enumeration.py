@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class FuelTypeEnumeration(StrEnum):
+    """
+    Allowed values for type of fuel.
+    """
+
     BATTERY = "battery"
     BIODIESEL = "biodiesel"
     DIESEL = "diesel"

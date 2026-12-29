@@ -13,6 +13,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LogVersionStructure(GroupOfEntitiesVersionStructure):
+    """
+    Type for LOG.
+
+    Attributes:
+        log_entries: LOG ENTRies using LOG.
+        name_of_log_entry_class: Name of LogEntry Class of LOG
+    """
+
     class Meta:
         name = "Log_VersionStructure"
 

@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassLineSectionRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    LineSection.
+    """
+
     LINE_SECTION = "LineSection"

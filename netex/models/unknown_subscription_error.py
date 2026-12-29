@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class UnknownSubscriptionError(UnknownSubscriptionErrorStructure):
+    """
+    Error: Subscription not found.
+    """
+
     class Meta:
         namespace = "http://www.siri.org.uk/siri"

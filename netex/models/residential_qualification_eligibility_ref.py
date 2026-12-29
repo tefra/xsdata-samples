@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ResidentialQualificationEligibilityRef(
     ResidentialQualificationEligibilityRefStructure
 ):
+    """
+    Reference to a RESIDENTIAL QUALIFICATION ELIGIBILITY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

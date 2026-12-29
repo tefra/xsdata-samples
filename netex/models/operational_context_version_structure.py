@@ -19,6 +19,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OperationalContextVersionStructure(DataManagedObjectStructure):
+    """
+    Type for an OPERATIONAL CONTEXT.
+
+    Attributes:
+        name: The name of the OPERATIONAL CONTEXT.
+        short_name: A short name of the OPERATIONAL CONTEXT.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        organisation_part_ref:
+        vehicle_mode: PT MODE to which context applies.
+        transport_submode:
+    """
+
     class Meta:
         name = "OperationalContext_VersionStructure"
 

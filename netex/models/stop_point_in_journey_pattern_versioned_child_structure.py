@@ -39,6 +39,64 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class StopPointInJourneyPatternVersionedChildStructure(
     PointInLinkSequenceVersionedChildStructure
 ):
+    """
+    Type for a STOP POINT IN JOURNEY PATTERN.
+
+    Attributes:
+        scheduled_stop_point_ref:
+        onward_timing_link_ref: Onward link - used to disambiguate if
+            there are multiple links from the same stop, e.g. as for
+            cloverleaf route topology. If not given explicitly assume
+            there is only one link that connects the two.
+        is_wait_point: Whether point is a wait point.
+        wait_time_or_wait_times:
+        headways: Set of HEADWAYs (frequency of services) that applies
+            at a (TIMING) POINT IN JOURNEY PATTERN.
+        onward_service_link_ref: Link that connects this to the next
+            point. Allows to disambiguate if there are multiple SERVICE
+            LINKs between two SERVICE POINTs.
+        for_alighting: Whether alighting is allowed at the stop. Default
+            is true.
+        for_boarding: Whether boarding is allowed at the stop. Default
+            is true.
+        alighting_side_in_direction_of_travel: On which side the vehicle
+            can be alighted on this stop in the direction of travel.
+            This is often not relevant. And it is difficult to define
+            this from the QUAY when the direction of travel is not
+            known. +v1.3.1
+        boarding_side_in_direction_of_travel: On which side the vehicle
+            can be boarded on this stop in the direction of travel.
+            +v1.3.1
+        destination_display_ref_or_destination_display_view:
+        vias: Destinations that the SERVICE goes via.
+        flexible_point_properties:
+        change_of_destination_display: Whether DESTINATION DISPLAY
+            should be updated at this point. If DESTINATION NAME value
+            is different from Previous stop this is implicit.
+        change_of_service_requirements: Whether Service Requirements
+            Change at this point.
+        notice_assignments: NOTICEs for POINT IN JOURNEY PATTERN.
+        request_stop: Whether stop is a request stop for this journey.
+            Default is false.
+        request_method: Method to Request Stop in this particular
+            service pattern; if none specified, as as per stop.
+            DEPRECATED: USE BoardingRquestMethod OR
+            AlightingRequestMethod INSTEAD. -v2.0
+        boarding_request_method: Methods to Request Stop for boarding in
+            this particular service pattern; Default is noneRequired.
+            +v2.0
+        alighting_request_method: Methods to Request Stop for alighting
+            in this particular service pattern; Default is noneRequired.
+            +v2.0
+        stop_use: Nature of use of stop, e.g. access, interchange only,
+            or pass through. Default is Access.
+        booking_arrangements_or_booking_arrangements:
+        print: Whether the stop is included in printed media. Default is
+            true. +v1.1
+        dynamic: When STOP POINT IN JOURNEY PATTERN is to be publicised
+            in dynamic media. Default is always. +v1.1
+    """
+
     class Meta:
         name = "StopPointInJourneyPattern_VersionedChildStructure"
 

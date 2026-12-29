@@ -20,6 +20,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupMembershipRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of GROUP OF POINT memberships.
+    """
+
     class Meta:
         name = "groupMembershipRefs_RelStructure"
 

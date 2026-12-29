@@ -11,5 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfRollingStock(TypeOfRollingStockValueStructure):
+    """
+    A classification of a ROLLING STOCK ITEM according to its functional
+    purpose. +v1.1.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

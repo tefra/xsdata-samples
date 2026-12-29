@@ -10,6 +10,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccessVersionStructure(TransferVersionStructure):
+    """
+    Type for an ACCESS link.
+
+    Attributes:
+        from_value: Origin end of ACCESS link.
+        to: Destination end of ACCESS link.
+    """
+
     class Meta:
         name = "Access_VersionStructure"
 

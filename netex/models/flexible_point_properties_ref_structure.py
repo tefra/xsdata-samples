@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FlexiblePointPropertiesRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a FLEXIBLE POINT PROPERTies.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            FlexiblePointPropertiesRefStructure
+    """
+
     name_of_ref_class: NameOfClassFlexiblePointPropertiesRefStructureType = field(
         default=NameOfClassFlexiblePointPropertiesRefStructureType.FLEXIBLE_POINT_PROPERTIES,
         metadata={

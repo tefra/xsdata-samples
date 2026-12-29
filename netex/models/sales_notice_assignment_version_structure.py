@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SalesNoticeAssignmentVersionStructure(NoticeAssignmentVersionStructure):
+    """
+    Type for SALES NOTICE ASSIGNMENT.
+    """
+
     class Meta:
         name = "SalesNoticeAssignment_VersionStructure"
 

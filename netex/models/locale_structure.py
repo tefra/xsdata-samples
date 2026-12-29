@@ -11,6 +11,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LocaleStructure:
+    """
+    Type describing common locale dependent properties.
+
+    Attributes:
+        time_zone_offset: Timezone offset from Greenwich at LOCALE.
+        time_zone: Timezone name at LOCALE.
+        summer_time_zone_offset: Summer timezone offset if different
+            from Time zone offset.
+        summer_time_zone: Summer Time zone name at LOCALE.
+        default_language: Default Language for LOCALE. Assume language
+            use is "normally used"
+        languages: Languages supported at LOCALE.
+    """
+
     time_zone_offset: Decimal | None = field(
         default=None,
         metadata={
@@ -61,6 +75,11 @@ class LocaleStructure:
 
     @dataclass(kw_only=True)
     class Languages:
+        """
+        Attributes:
+            language_usage: Language usage.
+        """
+
         language_usage: Sequence[LanguageUsageStructure] = field(
             default_factory=list,
             metadata={

@@ -9,5 +9,10 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class DataReadyAcknowledgement(DataReadyResponseStructure):
+    """
+    Response from Consumer to Producer to acknowledge to Producer that a
+    DataReadyRequest has been received.
+    """
+
     class Meta:
         namespace = "http://www.siri.org.uk/siri"

@@ -12,6 +12,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PointProjectionVersionStructure(ProjectionVersionStructure):
+    """
+    Type for a POINT PROJECTION.
+
+    Attributes:
+        projected_point_ref: Reference to point that is being projected.
+            May be limited if given by Context.
+        project_to_point_ref: Reference to point onto which projected
+            point is being projected.
+        project_to_link_ref: Link to on which point projects.
+        distance: Distance along link to which point projects.
+    """
+
     class Meta:
         name = "PointProjection_VersionStructure"
 

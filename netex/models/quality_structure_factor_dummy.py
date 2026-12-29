@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class QualityStructureFactorDummy(DataManagedObjectStructure):
+    """
+    Dummy type.
+    """
+
     class Meta:
         name = "QualityStructureFactor_Dummy"
         namespace = "http://www.netex.org.uk/netex"

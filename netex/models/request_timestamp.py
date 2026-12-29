@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class RequestTimestamp:
+    """
+    Timestamp on request.
+    """
+
     class Meta:
         namespace = "http://www.siri.org.uk/siri"
 

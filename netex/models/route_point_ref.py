@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RoutePointRef(RoutePointRefStructure):
+    """
+    Reference to a ROUTE POINT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

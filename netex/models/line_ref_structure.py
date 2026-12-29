@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LineRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a LINE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            LineRefStructure
+    """
+
     name_of_ref_class: NameOfClassLineRefStructureType = field(
         default=NameOfClassLineRefStructureType.LINE,
         metadata={

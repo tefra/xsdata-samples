@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RhythmicalJourneyGroupRef(RhythmicalJourneyGroupRefStructure):
+    """
+    Reference to a RHYTHMICAL JOURNEY GROUP.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

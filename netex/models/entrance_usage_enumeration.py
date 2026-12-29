@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class EntranceUsageEnumeration(StrEnum):
+    """
+    Allowed values for type of DECK ENTRANCE Usage..
+    """
+
     ENTRY_AND_EXIT = "entryAndExit"
     ENTRY = "entry"
     EXIT = "exit"

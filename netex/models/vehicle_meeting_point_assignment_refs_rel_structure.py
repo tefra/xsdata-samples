@@ -17,6 +17,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleMeetingPointAssignmentRefsRelStructure(
     OneToManyRelationshipStructure
 ):
+    """
+    Type for a list of VEHICLE MEETING POINT ASSIGNMENTs.
+    """
+
     class Meta:
         name = "vehicleMeetingPointAssignmentRefs_RelStructure"
 

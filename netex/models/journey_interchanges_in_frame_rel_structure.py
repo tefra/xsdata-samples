@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyInterchangesInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of JOURNEY INTERCHANGEs.
+    """
+
     class Meta:
         name = "journeyInterchangesInFrame_RelStructure"
 

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PlaceSignRefStructure(PlaceEquipmentRefStructure):
+    """
+    Type for a reference to an PLACE SIGN.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            PlaceSignRefStructure
+    """
+
     name_of_ref_class: NameOfClassPlaceSignRefStructureType = field(
         default=NameOfClassPlaceSignRefStructureType.PLACE_SIGN,
         metadata={

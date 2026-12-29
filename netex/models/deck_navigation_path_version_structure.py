@@ -37,6 +37,43 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class DeckNavigationPathVersionStructure(
     GenericNavigationPathVersionStructure
 ):
+    """
+    Type for DECK NAVIGATION PATH.
+
+    Attributes:
+        from_value: Origin end of DECK NAVIGATION path. Only needed if
+            detailed PATH LINKs are not given.
+        to: Destination end of DECK NAVIGATION PATH. Only needed if
+            detailed PATH LINKs not given.
+        accessibility_assessment:
+        access_modes: MODEs of access which may used at associated
+            place, e.g. foot access, bicycle access.
+        summaries: Summaries of access features encountered in path.
+        transfer_duration: Total time needed to navigate path (May be
+            derived from links).
+        public_use: Whether the component is available for public use or
+            is restricted.
+        covered: Whether the component is Indoors or outdoors. Default
+            is Indoors.
+        gated: Whether the component is within a gated area or freely
+            accessible without a pass or ticket.
+        lighting: Whether the component is lit or not. Default is well
+            Lit.
+        all_areas_wheelchair_accessible: Whether all areas of the
+            component are wheelchair accessible.
+        person_capacity: Total number of people that component can
+            contain.
+        presentation: Presentation defaults for DECK ELEMENT. +V2.0
+        facilities: Facilities available at SITE.
+        access_feature_list: Classification of Overall Accessibility of
+            NAVIGATION PATH.
+        deck_navigation_type: Classification of DECK NAVIGATION..
+        deck_places_in_sequence: Ordered collection of References to
+            STOP PLACE spaces Use for a branch path.
+        path_links_in_sequence: Ordered collection of References to PATH
+            LINKs.
+    """
+
     class Meta:
         name = "DeckNavigationPath_VersionStructure"
 

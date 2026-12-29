@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AmountOfPriceUnitProductRefStructure(FareProductRefStructure):
+    """
+    Type for Reference to an AMOUNT OF PRICE UNIT PRODUCT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            AmountOfPriceUnitProductRefStructure
+    """
+
     name_of_ref_class: NameOfClassAmountOfPriceUnitProductRefStructureType = field(
         default=NameOfClassAmountOfPriceUnitProductRefStructureType.AMOUNT_OF_PRICE_UNIT_PRODUCT,
         metadata={

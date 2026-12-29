@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BorderPointRefStructure(TimingPointRefStructure):
+    """
+    Type for a reference to a BORDER POINT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            BorderPointRefStructure
+    """
+
     name_of_ref_class: NameOfClassBorderPointRefStructureType = field(
         default=NameOfClassBorderPointRefStructureType.BORDER_POINT,
         metadata={

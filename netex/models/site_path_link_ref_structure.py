@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SitePathLinkRefStructure(GenericPathLinkRefStructure):
+    """
+    Type for a reference to a SITE PATH LINK.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SitePathLinkRefStructure
+    """
+
     name_of_ref_class: NameOfClassSitePathLinkRefStructureType = field(
         default=NameOfClassSitePathLinkRefStructureType.SITE_PATH_LINK,
         metadata={

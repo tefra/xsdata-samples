@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BlockRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    A collection of one or more references to a BLOCK.
+    """
+
     class Meta:
         name = "blockRefs_RelStructure"
 

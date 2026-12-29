@@ -18,6 +18,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ControllableElementVersionStructure(PriceableObjectVersionStructure):
+    """
+    Type for CONTROLLABLE ELEMENT.
+
+    Attributes:
+        access_right_parameter_assignments: ACCESS RIGHT PARAMETER
+            ASSIGNMENTs associated with VALIDABLE ELEMENT.
+        controllable_elements_in_sequence: VALIDITY PARAMETER
+            ASSIGNMENTs associated with VALIDABLE. ELEMENT.
+        prices: PRICEs for CONTROLLABLE ELEMENT.
+    """
+
     class Meta:
         name = "ControllableElement_VersionStructure"
 

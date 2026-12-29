@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class AllPublicTransportOrganisationsRef(
     AllPublicTransportOrganisationsRefStructure
 ):
+    """
+    Reference to all PUBLIC TRANSPORT ORGANISATIONs.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

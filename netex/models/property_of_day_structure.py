@@ -21,6 +21,24 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PropertyOfDayStructure:
+    """
+    Type for Property of Day.
+
+    Attributes:
+        name: Name of PROPERTY OF DAY.
+        description: Description of PROPERTY OF DAY.
+        days_of_week: Days of week Monday to Sunday, Everyday. Up to
+            seven allowed. Default is Everyday.
+        weeks_of_month: Week of Month. (Default is EveryWeek)
+        month_of_year_or_day_of_month_or_day_of_year:
+        country_ref: Reference to COUNTRY for Holiday.
+        holiday_types: Type of holiday. Default is Any day.
+        seasons: Seasons (Default is Perennially)
+        tides: Tides. Default is All Tides.
+        day_event: Events happening on day.
+        crowding: Relative busyness of day.
+    """
+
     name: MultilingualString | None = field(
         default=None,
         metadata={

@@ -12,6 +12,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CappedDiscountRightVersionStructure(SaleDiscountRightVersionStructure):
+    """
+    Type for CAPPED DISCOUNT RIGHT.
+
+    Attributes:
+        capping_rules: Maximum fare to charge.
+    """
+
     class Meta:
         name = "CappedDiscountRight_VersionStructure"
 

@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class RetailServiceEnumeration(StrEnum):
+    """
+    Allowed values for RETAIL SERVICE.
+    """
+
     FOOD = "food"
     HEALTH_HYGIENE_BEAUTY = "healthHygieneBeauty"
     NEWSPAPER_TOBACCO = "newspaperTobacco"

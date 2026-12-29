@@ -83,6 +83,70 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceJourneyVersionStructure(JourneyVersionStructure):
+    """
+    Data type for a planned VEHICLE JOURNEY (Production Timetable Service).
+
+    Attributes:
+        service_alteration: Whether journey is as planned, a
+            cancellation or an extra journey. Default is as Planned.
+        departure_time: Time of departure.
+        departure_day_offset: Day offset if day of departure time of
+            VEHICLE JOURNEY differs from the current OPERATING DAY.
+        frequency: Frequency of Journey.
+        journey_duration: Total length of Journey. Can be computed from
+            individual times. Add to Departure time to obtain JOURNEY
+            arrival time.
+        day_types: DAY TYPEs for Journey.
+        route_ref:
+        journey_pattern_ref:
+        time_demand_type_ref: Reference to a TIME DEMAND TYPE used at
+            start of JOURNEY.
+        timing_algorithm_type_ref:
+        journey_frequency_group_ref:
+        vehicle_type_ref_or_train_ref:
+        vehicle_equipment_profile_ref:
+        rolling_stock_item_ref_or_vehicle_ref:
+        operational_context_ref:
+        block_ref:
+        course_of_journeys_ref:
+        public_code: Public code for JOURNEY.
+        operator_ref_or_operator_view:
+        choice:
+        direction_type:
+        journey_pattern_view:
+        groups_of_services: Grouping of services of a journey - for a
+            multi-part journey only.
+        time_demand_types: Other TIME DEMAND TYPEs used in journey.
+        train_numbers: TRAIN NUMBERs -= derived through JOURNEY PARTs of
+            a journey - for a multi-part journey only.
+        origin: Origin for JOURNEY.
+        destination: Destination for JOURNEY.
+        print: Whether the journey is included in printed media. Default
+            is true.
+        dynamic: When SERVICE JOURNEY is to be publicised in dynamic
+            media. Default is always.
+        wait_times: WAIT TIMEs for VEHICLE JOURNEY at different TIMING
+            POINTs.
+        run_times: Run times for VEHICLE JOURNEY over different TIMING
+            LINKs.
+        layovers: LAYOVER times for VEHICLE JOURNEY.
+        passing_times: PASSING TIMEs for VEHICLE JOURNEY.
+        passenger_at_stop_times: Times for passenger to be at stop if
+            earlier than departure time. +v2.0
+        parts: JOURNEY PARTs of a journey - for a multi-part journey
+            only.
+        calls: Complete sequence of stops along the route path, in
+            calling order.
+        facilities: FACILITies available associated with JOURNEY.
+        check_constraints: CHECK CONSTRAINTs which apply to SERVICE
+            JOURNEY, e.g. check in time, security time. These are
+            advisory only and not for use in journey planning.
+        passenger_carrying_requirement_ref_or_passenger_carrying_requirements_view:
+        train_size:
+        equipments: VEHICLE EQUIPMENT available on service.
+        flexible_service_properties_ref_or_flexible_service_properties:
+    """
+
     class Meta:
         name = "ServiceJourney_VersionStructure"
 

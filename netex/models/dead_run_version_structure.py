@@ -19,6 +19,24 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeadRunVersionStructure(VehicleJourneyVersionStructure):
+    """
+    Type for DEAD RUN.
+
+    Attributes:
+        operator_ref:
+        line_ref:
+        direction_type:
+        groups_of_services: GROUPS OF SERVICEs to which a DEAD RUN
+            belongs.
+        train_numbers: TRAIN NUMBERs -= derived through JOURNEY PARTs of
+            a JOURNEY - for a multi-part JOURNEY only.
+        origin: Origin for DEAD RUN. Can be Derived from JOURNEY
+            PATTERN.
+        destination: Destination for DEAD RUN. Can be derived from
+            JOURNEY PATTERN.
+        dead_run_type: Type of DEAD RUN.
+    """
+
     class Meta:
         name = "DeadRun_VersionStructure"
 

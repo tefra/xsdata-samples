@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CustomerAccountRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for Reference to a CUSTOMER ACCOUNT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            CustomerAccountRefStructure
+    """
+
     name_of_ref_class: NameOfClassCustomerAccountRefStructureType = field(
         default=NameOfClassCustomerAccountRefStructureType.CUSTOMER_ACCOUNT,
         metadata={

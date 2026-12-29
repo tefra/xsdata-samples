@@ -20,6 +20,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AllSubmodeStructure:
+    """
+    Type for all Sub modes.
+    """
+
     choice: (
         AirSubmode
         | BusSubmode

@@ -11,6 +11,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BookingArrangement(BookingArrangementVersionStructure):
+    """
+    Details of the booking arrangements for a given LINE, STOP, SERVICE
+    etc.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

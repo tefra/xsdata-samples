@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareTablesInFrameRelStructure(FrameContainmentStructure):
+    """
+    Type for containment in frame of TARIFF.
+    """
+
     class Meta:
         name = "fareTablesInFrame_RelStructure"
 

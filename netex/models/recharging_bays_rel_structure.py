@@ -11,6 +11,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RechargingBaysRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of RECHARGING BAYs.
+
+    Attributes:
+        recharging_bay: Can be a STOP PLACE, VEHICLE MEETING POINT, TAXI
+            RANK.
+    """
+
     class Meta:
         name = "rechargingBays_RelStructure"
 

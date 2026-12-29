@@ -11,6 +11,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EligibilityChangePolicyVersionStructure(UsageParameterVersionStructure):
+    """
+    Type for ELIGIBILITY CHANGE POLICY.
+
+    Attributes:
+        on_becoming_eligible_policy: Policy to apply on product holder
+            becoming eligible.
+        on_ceasing_to_be_eligible_policy: Policy to apply on product
+            holder ceasing to be eligible.
+    """
+
     class Meta:
         name = "EligibilityChangePolicy_VersionStructure"
 

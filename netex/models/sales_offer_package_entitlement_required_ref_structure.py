@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class SalesOfferPackageEntitlementRequiredRefStructure(
     UsageParameterRefStructure
 ):
+    """
+    Type for Reference to a E SALES OFFER ENTITLEMENT REQUIRED parameter.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SalesOfferPackageEntitlementRequiredRefStructure
+    """
+
     name_of_ref_class: NameOfClassSalesOfferPackageEntitlementRequiredRefStructureType = field(
         default=NameOfClassSalesOfferPackageEntitlementRequiredRefStructureType.SALES_OFFER_PACKAGE_ENTITLEMENT_REQUIRED,
         metadata={

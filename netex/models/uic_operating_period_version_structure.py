@@ -11,6 +11,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class UicOperatingPeriodVersionStructure(OperatingPeriodVersionStructure):
+    """
+    Type for an OPERATING DAY.
+
+    Attributes:
+        valid_day_bits: String of bits, one for each day in period:
+            whether valid or not valid on the day. Normally there will
+            be a bit for every day between start and end date. If bit is
+            missing, assume available.
+        days_of_week: Days of week to which bits correspond.
+    """
+
     class Meta:
         name = "UicOperatingPeriod_VersionStructure"
 

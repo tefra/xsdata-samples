@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SpatialFeaturesInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of SPATIAL FEATURE.
+    """
+
     class Meta:
         name = "spatialFeaturesInFrame_RelStructure"
 

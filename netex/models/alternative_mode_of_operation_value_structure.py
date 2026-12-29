@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AlternativeModeOfOperationValueStructure(ModeOfOperationValueStructure):
+    """
+    Type for a ALTERNATIVE MODE OF OPERATION.
+    """
+
     class Meta:
         name = "AlternativeModeOfOperation_ValueStructure"

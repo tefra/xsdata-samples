@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareContractSecurityListingRefStructure(SecurityListingRefStructure):
+    """
+    Type for Reference to a FARE CONTRACT SECURITY LISTING..
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            FareContractSecurityListingRefStructure
+    """
+
     name_of_ref_class: NameOfClassFareContractSecurityListingRefStructureType = field(
         default=NameOfClassFareContractSecurityListingRefStructureType.FARE_CONTRACT_SECURITY_LISTING,
         metadata={

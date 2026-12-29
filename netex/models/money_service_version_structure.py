@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class MoneyServiceVersionStructure(LocalServiceVersionStructure):
+    """
+    Type for MONEY SERVICE.
+
+    Attributes:
+        service_list: MONEY SERVICEs available.
+    """
+
     class Meta:
         name = "MoneyService_VersionStructure"
 
