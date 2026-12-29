@@ -199,8 +199,12 @@ from crossref.models.gov.nih.nlm.ncbi.jats1.volume_id import VolumeId
 from crossref.models.gov.nih.nlm.ncbi.jats1.volume_series import VolumeSeries
 from crossref.models.gov.nih.nlm.ncbi.jats1.xref_ref_type import XrefRefType
 from crossref.models.gov.nih.nlm.ncbi.jats1.year import Year
-from crossref.models.org.niso.schemas.ali.pkg_1.free_to_read import FreeToRead
-from crossref.models.org.niso.schemas.ali.pkg_1.license_ref import LicenseRef
+from crossref.models.org.niso.schemas.ali.pkg_1.pkg_0.free_to_read import (
+    FreeToRead,
+)
+from crossref.models.org.niso.schemas.ali.pkg_1.pkg_0.license_ref import (
+    LicenseRef,
+)
 from crossref.models.org.w3.pkg_1998.math.math_ml.math import Math
 from crossref.models.xlink.actuate_type import ActuateType
 from crossref.models.xlink.show_type import ShowType
