@@ -9,7 +9,7 @@
     <CompoundFields defaultName="choice" useSubstitutionGroups="false" forceDefaultName="false" maxNameParts="3">false</CompoundFields>
     <WrapperFields>false</WrapperFields>
     <UnnestClasses>false</UnnestClasses>
-    <IgnorePatterns>false</IgnorePatterns>
+    <IgnoreRestrictions>false</IgnoreRestrictions>
     <IncludeHeader>false</IncludeHeader>
   </Output>
   <Conventions>
