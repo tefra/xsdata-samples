@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:int="http://www.springframework.org/schema/integration"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd
+		http://www.springframework.org/schema/integration https://www.springframework.org/schema/integration/spring-integration.xsd">
+
+	<int:handler-retry-advice id="a1" />
+
+	<int:handler-retry-advice id="a2" max-retries="4" />
+
+	<int:handler-retry-advice id="a3" max-retries="5">
+		<int:fixed-back-off />
+	</int:handler-retry-advice>
+
+	<int:handler-retry-advice id="a4" max-retries="6">
+		<int:fixed-back-off interval="1234" />
+	</int:handler-retry-advice>
+
+	<int:handler-retry-advice id="a5" max-retries="7">
+		<int:exponential-back-off />
+	</int:handler-retry-advice>
+
+	<int:handler-retry-advice id="a6" max-retries="8">
+		<int:exponential-back-off initial="1000" multiplier="3.0" maximum="10000" jitter="6"/>
+	</int:handler-retry-advice>
+
+	<int:handler-retry-advice id="a7" recovery-channel="inputChannel" send-timeout="4567" />
+
+	<int:channel id="inputChannel" />
+
+	<int:service-activator id="sa1" input-channel="inputChannel" expression="'expression'">
+		<int:request-handler-advice-chain>
+			<ref bean="a1"/>
+		</int:request-handler-advice-chain>
+	</int:service-activator>
+
+	<int:service-activator id="sa2" input-channel="inputChannel" expression="'expression'">
+		<int:request-handler-advice-chain>
+			<int:retry-advice max-retries="9" />
+		</int:request-handler-advice-chain>
+	</int:service-activator>
+
+	<int:service-activator id="saDefaultRetry" input-channel="inputChannel" expression="'expression'">
+		<int:request-handler-advice-chain>
+			<int:retry-advice />
+		</int:request-handler-advice-chain>
+	</int:service-activator>
+
+</beans>

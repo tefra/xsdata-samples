@@ -60,6 +60,7 @@ SUITES = {
     "sdmx_ml": "sdmx_ml/repo/schemas/ -r",
     "siri": "siri/SIRI/xsd/siri_wsProducer.wsdl",
     "spacex": "spacex/launches.json",
+    "spring": "spring/schemas",
     "tpdb": "tpdb/repo/xml/xtc.xsd",
     "ubl": "ubl/schemas/maindoc",
     "voko": "voko/dtd",

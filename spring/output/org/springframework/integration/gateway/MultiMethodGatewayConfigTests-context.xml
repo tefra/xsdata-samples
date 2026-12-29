@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:si="http://www.springframework.org/schema/integration" xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd   http://www.springframework.org/schema/integration https://www.springframework.org/schema/integration/spring-integration.xsd">
+  <si:gateway id="myGateway" service-interface="org.springframework.integration.gateway.MultiMethodGatewayConfigTests$TestGateway" default-request-channel="inputC">
+    <si:method name="echo" request-channel="inputA" request-timeout="200" reply-timeout="2"/>
+    <si:method name="echoUpperCase" request-channel="inputB"/>
+    <si:method name="echoViaDefault"/>
+  </si:gateway>
+  <si:channel id="inputA"/>
+  <si:service-activator method="echo" input-channel="inputA">
+    <bean class="org.springframework.integration.gateway.MultiMethodGatewayConfigTests$TestBeanA"/>
+  </si:service-activator>
+  <si:channel id="inputB"/>
+  <si:service-activator method="echo" input-channel="inputB">
+    <bean class="org.springframework.integration.gateway.MultiMethodGatewayConfigTests$TestBeanB"/>
+  </si:service-activator>
+  <si:channel id="inputC"/>
+  <si:service-activator method="echo" input-channel="inputC">
+    <bean class="org.springframework.integration.gateway.MultiMethodGatewayConfigTests$TestBeanC"/>
+  </si:service-activator>
+</beans>

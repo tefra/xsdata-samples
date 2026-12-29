@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans:beans xmlns:beans="http://www.springframework.org/schema/beans" xmlns="http://www.springframework.org/schema/integration" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.springframework.org/schema/beans             https://www.springframework.org/schema/beans/spring-beans.xsd             http://www.springframework.org/schema/integration             https://www.springframework.org/schema/integration/spring-integration.xsd">
+  <channel id="splitter"/>
+  <splitter id="upstream-splitter" output-channel="upstream-splits" input-channel="splitter"/>
+  <splitter id="downstream-splitter" output-channel="downstream-splits" input-channel="upstream-splits"/>
+  <aggregator id="first-aggregator" output-channel="pre-output" input-channel="downstream-splits"/>
+  <aggregator id="second-aggregator" input-channel="pre-output"/>
+  <channel id="router"/>
+  <recipient-list-router id="upstream-router" apply-sequence="true" input-channel="router">
+    <recipient channel="upstream-splits"/>
+    <recipient channel="upstream-another"/>
+  </recipient-list-router>
+  <splitter id="downstream-another" output-channel="downstream-splits" input-channel="upstream-another"/>
+</beans:beans>

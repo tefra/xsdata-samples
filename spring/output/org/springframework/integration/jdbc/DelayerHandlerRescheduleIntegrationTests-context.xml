@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans:beans xmlns:beans="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.springframework.org/schema/integration" xmlns:p="http://www.springframework.org/schema/p" xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd  http://www.springframework.org/schema/integration https://www.springframework.org/schema/integration/spring-integration.xsd">
+  <beans:bean id="messageStore" class="org.springframework.integration.jdbc.store.JdbcMessageStore">
+    <beans:constructor-arg value="#{T (org.springframework.integration.jdbc.DelayerHandlerRescheduleIntegrationTests).dataSource}"/>
+    <beans:property name="lazyLoadMessageGroups" value="false"/>
+  </beans:bean>
+  <beans:bean id="transactionManager" class="org.springframework.jdbc.datasource.DataSourceTransactionManager" p:dataSource="#{T (org.springframework.integration.jdbc.DelayerHandlerRescheduleIntegrationTests).dataSource}"/>
+  <channel id="output">
+    <queue/>
+  </channel>
+  <delayer default-delay="1000" message-store="messageStore" id="#{T (org.springframework.integration.jdbc.DelayerHandlerRescheduleIntegrationTests).DELAYER_ID}" output-channel="output" input-channel="input"/>
+  <channel id="transactionalDelayerOutput"/>
+  <delayer default-delay="50" message-store="messageStore" id="transactionalDelayer" output-channel="transactionalDelayerOutput" input-channel="transactionalDelayerInput">
+    <transactional/>
+  </delayer>
+  <service-activator ref="exceptionHandler" input-channel="transactionalDelayerOutput"/>
+  <beans:bean id="exceptionHandler" class="org.springframework.integration.jdbc.DelayerHandlerRescheduleIntegrationTests$ExceptionMessageHandler"/>
+</beans:beans>

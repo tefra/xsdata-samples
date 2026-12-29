@@ -45,6 +45,7 @@ jobs:
           - { name: "Sdmx-ml", id: "sdmx_ml" }
           - { name: "SIRI", id: "siri" }
           - { name: "SpaceX", id: "spacex" }
+          - { name: "Spring Integration", id: "spring" }
           - { name: "TPDB", id: "tpdb" }
           - { name: "UBL", id: "ubl" }
           - { name: "Voko", id: "voko" }

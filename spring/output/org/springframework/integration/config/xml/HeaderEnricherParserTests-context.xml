@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans:beans xmlns="http://www.springframework.org/schema/integration" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:beans="http://www.springframework.org/schema/beans" xsi:schemaLocation="http://www.springframework.org/schema/beans    https://www.springframework.org/schema/beans/spring-beans.xsd    http://www.springframework.org/schema/integration    https://www.springframework.org/schema/integration/spring-integration.xsd">
+  <header-enricher id="headerEnricherWithDefaults" input-channel="input">
+    <header value="bar" name="foo"/>
+  </header-enricher>
+  <header-enricher id="headerEnricherWithSendTimeout" send-timeout="1234" input-channel="input">
+    <header value="bar" name="foo"/>
+  </header-enricher>
+  <header-enricher should-skip-nulls="true" id="headerEnricherWithShouldSkipNullsTrue" input-channel="input">
+    <header value="bar" name="foo"/>
+  </header-enricher>
+  <header-enricher should-skip-nulls="false" id="headerEnricherWithShouldSkipNullsFalse" input-channel="input">
+    <header value="bar" name="foo"/>
+  </header-enricher>
+  <header-enricher id="headerEnricherWithPriorityAsString" input-channel="input">
+    <header value="1" name="priority"/>
+  </header-enricher>
+  <header-enricher id="headerEnricherWithPriorityAsStringAndType" input-channel="input">
+    <header value="1" type="java.lang.Integer" name="priority"/>
+  </header-enricher>
+</beans:beans>

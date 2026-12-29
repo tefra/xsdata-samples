@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans:beans xmlns="http://www.springframework.org/schema/integration" xmlns:beans="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.springframework.org/schema/beans             https://www.springframework.org/schema/beans/spring-beans.xsd             http://www.springframework.org/schema/integration             https://www.springframework.org/schema/integration/spring-integration.xsd">
+  <service-activator ref="testService" method="test" input-channel="serviceActivatorChannel"/>
+  <transformer ref="testService" method="test" input-channel="transformerChannel"/>
+  <router ref="testService" method="test" input-channel="routerChannel"/>
+  <splitter ref="testService" method="test" input-channel="splitterChannel"/>
+  <filter ref="testService" method="filter" input-channel="filterChannel"/>
+  <channel id="ROUTER_TARGET_CHANNEL">
+    <queue/>
+  </channel>
+  <beans:bean id="testService" class="org.springframework.integration.handler.CustomConverterMessageProcessingTests$TestService"/>
+  <beans:bean id="integrationConversionService" class="org.springframework.context.support.ConversionServiceFactoryBean">
+    <beans:property name="converters">
+      <beans:bean class="org.springframework.integration.handler.CustomConverterMessageProcessingTests$TestConverter"/>
+    </beans:property>
+  </beans:bean>
+</beans:beans>

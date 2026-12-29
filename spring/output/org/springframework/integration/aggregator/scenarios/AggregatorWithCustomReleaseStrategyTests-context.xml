@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:int="http://www.springframework.org/schema/integration" xsi:schemaLocation="http://www.springframework.org/schema/integration https://www.springframework.org/schema/integration/spring-integration.xsd   http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd">
+  <bean id="executor" class="java.util.concurrent.Executors" destroy-method="shutdown" factory-method="newCachedThreadPool"/>
+  <int:splitter output-channel="aggregationChannelFromSplitter" input-channel="in"/>
+  <int:aggregator release-strategy-expression="size() == 2" expire-groups-upon-completion="true" output-channel="resultChannel" input-channel="aggregationChannelFromSplitter"/>
+  <int:aggregator correlation-strategy-expression="headers.correlation" release-strategy-expression="size() == 2" expire-groups-upon-completion="true" output-channel="resultChannel" input-channel="aggregationChannelCustomCorrelation"/>
+  <int:channel id="resultChannel">
+    <int:queue/>
+  </int:channel>
+</beans>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:int="http://www.springframework.org/schema/integration" xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd   http://www.springframework.org/schema/integration https://www.springframework.org/schema/integration/spring-integration.xsd">
+  <int:service-activator ref="testService" method="test" input-channel="serviceActivatorChannel"/>
+  <int:service-activator ref="testService" method="test3" input-channel="serviceActivatorChannel3"/>
+  <int:transformer ref="testService" method="test" input-channel="transformerChannel"/>
+  <int:router ref="testService" method="test" input-channel="routerChannel"/>
+  <int:splitter ref="testService" method="test" input-channel="splitterChannel"/>
+  <int:filter ref="testService" method="filter" input-channel="filterChannel"/>
+  <int:channel id="ROUTER_TARGET_CHANNEL">
+    <int:queue/>
+  </int:channel>
+  <bean id="testService" class="org.springframework.integration.config.xml.ConverterParserTests$TestService"/>
+  <int:converter ref="sampleConverter"/>
+  <bean id="sampleConverter" class="org.springframework.integration.config.xml.ConverterParserTests$TestConverter"/>
+  <int:converter>
+    <bean class="org.springframework.integration.config.xml.ConverterParserTests$TestConverter3"/>
+  </int:converter>
+</beans>

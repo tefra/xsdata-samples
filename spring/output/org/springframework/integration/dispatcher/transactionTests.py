@@ -1,0 +1,145 @@
+from spring.models.org.springframework.schema.beans import Bean
+from spring.models.org.springframework.schema.beans import Beans
+from spring.models.org.springframework.schema.beans import Property
+from spring.models.org.springframework.schema.integration import AdviceChainType
+from spring.models.org.springframework.schema.integration import BasePollerType
+from spring.models.org.springframework.schema.integration import Channel
+from spring.models.org.springframework.schema.integration import QueueType
+from spring.models.org.springframework.schema.integration import ServiceActivator
+from spring.models.org.springframework.schema.integration import TransactionalType
+
+
+obj = Beans(
+    choice=[
+        Channel(
+            id='badInput',
+            choice=QueueType(
+                capacity='1'
+            )
+        ),
+        Channel(
+            id='goodInput',
+            choice=QueueType(
+                capacity='1'
+            )
+        ),
+        Channel(
+            id='goodInputWithAdvice',
+            choice=QueueType(
+                capacity='2'
+            )
+        ),
+        Channel(
+            id='output',
+            choice=QueueType(
+                capacity='2'
+            )
+        ),
+        ServiceActivator(
+            id='badService',
+            ref='testBean',
+            method='bad',
+            choice=[
+                BasePollerType(
+                    transactional_or_advice_chain=TransactionalType(
+                        transaction_manager='txManager'
+                    ),
+                    fixed_delay='1',
+                    receive_timeout='-1',
+                    max_messages_per_poll='1'
+                ),
+            ],
+            output_channel='output',
+            input_channel='badInput',
+            auto_startup=False
+        ),
+        ServiceActivator(
+            id='goodService',
+            ref='testBean',
+            method='good',
+            choice=[
+                BasePollerType(
+                    transactional_or_advice_chain=TransactionalType(
+                        transaction_manager='txManager'
+                    ),
+                    fixed_delay='1',
+                    receive_timeout='-1',
+                    max_messages_per_poll='1'
+                ),
+            ],
+            output_channel='output',
+            input_channel='goodInput',
+            auto_startup=False
+        ),
+        ServiceActivator(
+            id='advisedSa',
+            ref='testBean',
+            method='good',
+            choice=[
+                BasePollerType(
+                    transactional_or_advice_chain=AdviceChainType(
+                        ref_or_other_element=[
+                            AdviceChainType.Ref(
+                                bean='txAdvise'
+                            ),
+                            AdviceChainType.Ref(
+                                bean='adviceA'
+                            ),
+                            Bean(
+                                class_value='org.springframework.integration.dispatcher.PollingTransactionTests$SampleAdvice'
+                            ),
+                            Bean(
+                                class_value='org.springframework.integration.dispatcher.PollingTransactionTests$SimpleRepeatAdvice'
+                            ),
+                        ]
+                    ),
+                    fixed_delay='1',
+                    receive_timeout='-1',
+                    max_messages_per_poll='1'
+                ),
+            ],
+            output_channel='output',
+            input_channel='goodInputWithAdvice',
+            auto_startup=False
+        ),
+        Bean(
+            id='txAdvise',
+            choice=[
+                Property(
+                    name='transactionManager',
+                    ref_attribute='txManager'
+                ),
+                Property(
+                    choice=Bean(
+                        choice=[
+                            Property(
+                                choice=Bean(
+                                    class_value='org.springframework.transaction.interceptor.DefaultTransactionAttribute'
+                                ),
+                                name='transactionAttribute'
+                            ),
+                        ],
+                        class_value='org.springframework.transaction.interceptor.MatchAlwaysTransactionAttributeSource'
+                    ),
+                    name='transactionAttributeSource'
+                ),
+            ],
+            class_value='org.springframework.transaction.interceptor.TransactionInterceptor'
+        ),
+        Bean(
+            id='adviceA',
+            class_value='org.springframework.integration.dispatcher.PollingTransactionTests$SampleAdvice'
+        ),
+        Bean(
+            id='testBean',
+            class_value='org.springframework.integration.dispatcher.TestBean'
+        ),
+        Bean(
+            id='txManager',
+            class_value='org.springframework.integration.util.TestTransactionManager'
+        ),
+    ],
+    other_attributes={
+        '{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'http://www.springframework.org/schema/beans    https://www.springframework.org/schema/beans/spring-beans.xsd    http://www.springframework.org/schema/integration    https://www.springframework.org/schema/integration/spring-integration.xsd',
+    }
+)

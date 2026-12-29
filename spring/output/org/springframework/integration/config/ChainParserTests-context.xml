@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans:beans xmlns="http://www.springframework.org/schema/integration" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:beans="http://www.springframework.org/schema/beans" xsi:schemaLocation="http://www.springframework.org/schema/beans    https://www.springframework.org/schema/beans/spring-beans.xsd    http://www.springframework.org/schema/integration    https://www.springframework.org/schema/integration/spring-integration.xsd">
+  <channel id="pollableInput1">
+    <queue/>
+  </channel>
+  <channel id="pollableInput2">
+    <queue/>
+  </channel>
+  <channel id="output">
+    <queue/>
+  </channel>
+  <channel id="replyOutput">
+    <queue/>
+  </channel>
+  <chain output-channel="output" input-channel="filterInput" id="filterChain">
+    <filter id="filterWithinChain" ref="typeSelector"/>
+    <service-activator id="serviceActivatorWithinChain" ref="testHandler"/>
+  </chain>
+  <chain input-channel="headerEnricherInput" id="headerEnricherChain">
+    <header-enricher id="headerEnricherWithinChain">
+      <reply-channel ref="replyOutput"/>
+      <correlation-id value="ABC"/>
+      <header value="XYZ" name="testValue"/>
+      <header ref="testHeaderValue" name="testRef"/>
+    </header-enricher>
+    <service-activator ref="testHandler"/>
+  </chain>
+  <chain output-channel="output" input-channel="pollableInput1">
+    <filter ref="typeSelector"/>
+    <poller fixed-delay="1000"/>
+    <service-activator ref="testHandler"/>
+  </chain>
+  <chain output-channel="output" input-channel="pollableInput2">
+    <service-activator ref="testHandler"/>
+    <poller ref="topLevelPoller"/>
+  </chain>
+  <poller fixed-delay="1000" id="topLevelPoller"/>
+  <chain output-channel="output" input-channel="beanInput">
+    <beans:bean class="org.springframework.integration.config.ChainParserTests$StubHandler"/>
+  </chain>
+  <chain output-channel="output" input-channel="aggregatorInput" id="aggregatorChain">
+    <aggregator id="aggregatorWithinChain" ref="aggregatorBean" method="aggregate"/>
+    <chain id="nestedChain">
+      <filter id="filterWithinNestedChain" ref="typeSelector"/>
+      <service-activator ref="testHandler"/>
+      <chain id="doubleNestedChain">
+        <filter id="filterWithinDoubleNestedChain" ref="typeSelector"/>
+      </chain>
+    </chain>
+  </chain>
+  <chain output-channel="output" input-channel="aggregator2Input" id="aggregatorChain2">
+    <aggregator id="aggregatorWithinChain" ref="aggregatorBean" method="aggregate"/>
+    <chain id="nestedChain">
+      <filter id="filterWithinNestedChain" ref="typeSelector"/>
+      <service-activator ref="testHandler"/>
+    </chain>
+  </chain>
+  <chain input-channel="payloadTypeRouterInput" id="payloadTypeRouterChain">
+    <payload-type-router id="payloadTypeRouterWithinChain">
+      <mapping type="java.lang.String" channel="strings"/>
+      <mapping type="java.lang.Number" channel="numbers"/>
+    </payload-type-router>
+  </chain>
+  <chain input-channel="headerValueRouterInput" id="headerValueRouterChain">
+    <header-value-router id="headerValueRouterWithinChain" header-name="routingHeader"/>
+  </chain>
+  <chain input-channel="headerValueRouterWithMappingInput">
+    <header-value-router header-name="routingHeader">
+      <mapping value="isString" channel="strings"/>
+      <mapping value="isNumber" channel="numbers"/>
+    </header-value-router>
+  </chain>
+  <chain output-channel="claimCheckOutput" input-channel="claimCheckInput" id="chainWithClaimChecks">
+    <claim-check-in id="claimCheckInWithinChain"/>
+    <claim-check-out id="claimCheckOutWithinChain"/>
+  </chain>
+  <channel id="claimCheckOutput">
+    <queue/>
+  </channel>
+  <chain output-channel="output" send-timeout="9876" input-channel="chainWithSendTimeoutInput" id="chainWithSendTimeout">
+    <filter ref="typeSelector"/>
+    <service-activator ref="testHandler"/>
+  </chain>
+  <chain input-channel="outboundChannelAdapterChannel" id="outboundChain">
+    <outbound-channel-adapter id="outboundChannelAdapterWithinChain" ref="testConsumer"/>
+  </chain>
+  <chain input-channel="loggingChannelAdapterChannel" id="logChain">
+    <object-to-string-transformer charset="cp1251"/>
+    <transformer id="transformerWithinChain" expression="payload.toUpperCase()"/>
+    <logging-channel-adapter id="loggingChannelAdapterWithinChain" level="WARN"/>
+  </chain>
+  <beans:bean id="jsonObjectMapper" class="org.mockito.Mockito" factory-method="mock">
+    <beans:constructor-arg type="java.lang.Class" value="org.springframework.integration.support.json.JsonObjectMapper"/>
+  </beans:bean>
+  <chain input-channel="subComponentsIdSupport1Channel" id="subComponentsIdSupport1">
+    <splitter id="splitterWithinChain"/>
+    <resequencer id="resequencerWithinChain"/>
+    <enricher requires-reply="false" id="enricherWithinChain">
+      <property name="foo" value="bar"/>
+    </enricher>
+    <header-filter header-names="foo" id="headerFilterWithinChain"/>
+    <payload-serializing-transformer id="payloadSerializingTransformerWithinChain"/>
+    <payload-deserializing-transformer id="payloadDeserializingTransformerWithinChain"/>
+    <gateway id="gatewayWithinChain" request-channel="strings" request-timeout="1000" reply-channel="numbers" reply-timeout="100"/>
+    <object-to-string-transformer id="objectToStringTransformerWithinChain"/>
+    <object-to-map-transformer id="objectToMapTransformerWithinChain" flatten="false" object-mapper="jsonObjectMapper"/>
+    <map-to-object-transformer type="org.springframework.integration.config.ChainParserTests$FooPojo" id="mapToObjectTransformerWithinChain"/>
+    <object-to-json-transformer id="objectToJsonTransformerWithinChain"/>
+    <json-to-object-transformer type="org.springframework.integration.config.ChainParserTests$FooPojo" id="jsonToObjectTransformerWithinChain"/>
+    <control-bus id="controlBusWithinChain"/>
+    <router id="routerWithinChain" expression="foo"/>
+  </chain>
+  <chain input-channel="subComponentsIdSupport2Channel" id="exceptionTypeRouterChain">
+    <exception-type-router id="exceptionTypeRouterWithinChain">
+      <mapping exception-type="org.springframework.integration.MessageRejectedException" channel="numbers"/>
+    </exception-type-router>
+  </chain>
+  <chain input-channel="subComponentsIdSupport3Channel" id="recipientListRouterChain">
+    <recipient-list-router id="recipientListRouterWithinChain">
+      <recipient channel="strings"/>
+      <recipient channel="numbers"/>
+    </recipient-list-router>
+  </chain>
+  <chain input-channel="chainReplyRequiredChannel" id="chainReplyRequired">
+    <transformer id="transformerReplyRequired" expression="null"/>
+  </chain>
+  <chain input-channel="chainMessageRejectedExceptionChannel" id="chainMessageRejectedException">
+    <filter id="filterMessageRejectedException" expression="false" throw-exception-on-rejection="true"/>
+  </chain>
+  <beans:bean id="testConsumer" class="org.springframework.integration.config.TestConsumer"/>
+  <channel id="strings">
+    <queue/>
+  </channel>
+  <channel id="numbers">
+    <queue/>
+  </channel>
+  <beans:bean id="aggregatorBean" class="org.springframework.integration.config.ChainParserTests$StubAggregator"/>
+  <beans:bean id="testHeaderValue" class="java.lang.Integer">
+    <beans:constructor-arg value="123"/>
+  </beans:bean>
+  <beans:bean id="typeSelector" class="org.springframework.integration.selector.PayloadTypeSelector">
+    <beans:constructor-arg value="java.lang.String"/>
+  </beans:bean>
+  <beans:bean id="testHandler" class="org.springframework.integration.config.TestHandler">
+    <beans:constructor-arg value="1"/>
+    <beans:property name="replyMessageText" value="foo"/>
+  </beans:bean>
+  <beans:bean id="messageStore" class="org.springframework.integration.store.SimpleMessageStore"/>
+  <chain input-channel="chainWithNoOutputChannel" id="chainWithNoOutput">
+    <header-enricher>
+      <reply-channel expression="headers.myReplyChannel"/>
+    </header-enricher>
+  </chain>
+  <chain input-channel="chainWithTransformNoOutputChannel" id="chainWithTransformNoOutput">
+    <transformer expression="headers.myMessage"/>
+  </chain>
+</beans:beans>

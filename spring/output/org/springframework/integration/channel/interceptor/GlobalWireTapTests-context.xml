@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans:beans xmlns:beans="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.springframework.org/schema/integration" xsi:schemaLocation="http://www.springframework.org/schema/integration https://www.springframework.org/schema/integration/spring-integration.xsd   http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd">
+  <message-history/>
+  <channel id="channel"/>
+  <channel id="wiretap-single">
+    <queue/>
+  </channel>
+  <channel id="wiretap-all">
+    <queue/>
+  </channel>
+  <channel id="wiretap-all2">
+    <queue/>
+  </channel>
+  <channel id="output">
+    <queue/>
+  </channel>
+  <channel id="random-channel"/>
+  <bridge output-channel="output" input-channel="channel"/>
+  <bridge output-channel="output" input-channel="random-channel"/>
+  <wire-tap id="wiretap-single-channel" channel="wiretap-single" pattern="channel" order="0"/>
+  <wire-tap id="wiretap-all-channels" channel="wiretap-all2"/>
+  <wire-tap id="wiretap-all-channels" channel="wiretap-all"/>
+  <publish-subscribe-channel id="unnamedGlobalWireTaps"/>
+  <wire-tap channel="unnamedGlobalWireTaps" pattern="channel"/>
+  <wire-tap channel="unnamedGlobalWireTaps" pattern="channel"/>
+</beans:beans>

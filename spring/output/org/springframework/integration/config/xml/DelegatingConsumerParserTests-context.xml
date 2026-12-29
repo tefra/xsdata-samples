@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:int="http://www.springframework.org/schema/integration" xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd   http://www.springframework.org/schema/integration https://www.springframework.org/schema/integration/spring-integration.xsd">
+  <int:channel id="in"/>
+  <int:channel id="discard">
+    <int:queue/>
+  </int:channel>
+  <int:filter id="directFilter" discard-channel="discard" throw-exception-on-rejection="true" send-timeout="123" input-channel="in">
+    <bean class="org.springframework.integration.config.xml.DelegatingConsumerParserTests$MyFilter"/>
+  </int:filter>
+  <int:filter id="refFilter" ref="myFilter" input-channel="in"/>
+  <bean id="myFilter" class="org.springframework.integration.config.xml.DelegatingConsumerParserTests$MyFilter"/>
+  <int:filter id="filterWithMessageSelectorThatsAlsoAnARPMH" input-channel="in">
+    <bean class="org.springframework.integration.config.xml.DelegatingConsumerParserTests$MySelectorShouldNotBeUsedAsTheHandler"/>
+  </int:filter>
+  <int:router id="directRouter" input-channel="in">
+    <bean class="org.springframework.integration.config.xml.DelegatingConsumerParserTests$MyRouter"/>
+  </int:router>
+  <int:router id="refRouter" ref="myRouter" input-channel="in"/>
+  <bean id="myRouter" class="org.springframework.integration.config.xml.DelegatingConsumerParserTests$MyRouter"/>
+  <int:router id="directRouterMH" input-channel="in">
+    <bean class="org.springframework.integration.config.xml.DelegatingConsumerParserTests$MyRouterMH"/>
+  </int:router>
+  <int:router id="refRouterMH" ref="myRouterMH" input-channel="in"/>
+  <bean id="myRouterMH" class="org.springframework.integration.config.xml.DelegatingConsumerParserTests$MyRouterMH"/>
+  <int:router id="directRouterARPMH" input-channel="in">
+    <bean class="org.springframework.integration.config.xml.DelegatingConsumerParserTests$MyRouterARPMH"/>
+  </int:router>
+  <int:router id="refRouterARPMH" ref="myRouterARPMH" input-channel="in"/>
+  <bean id="myRouterARPMH" class="org.springframework.integration.config.xml.DelegatingConsumerParserTests$MyRouterARPMH"/>
+  <int:service-activator id="directServiceARPMH" input-channel="in">
+    <bean class="org.springframework.integration.config.xml.DelegatingConsumerParserTests$MyServiceARPMH"/>
+  </int:service-activator>
+  <int:transformer id="refServiceARPMH" ref="myServiceARPMH" input-channel="in"/>
+  <bean id="myServiceARPMH" class="org.springframework.integration.config.xml.DelegatingConsumerParserTests$MyServiceARPMH"/>
+  <int:splitter id="directSplitter" input-channel="in">
+    <bean class="org.springframework.integration.config.xml.DelegatingConsumerParserTests$MySplitter"/>
+  </int:splitter>
+  <int:splitter id="refSplitter" ref="mySplitter" input-channel="in"/>
+  <bean id="mySplitter" class="org.springframework.integration.config.xml.DelegatingConsumerParserTests$MySplitter"/>
+  <int:splitter id="splitterWithARPMH" input-channel="in">
+    <bean class="org.springframework.integration.config.xml.DelegatingConsumerParserTests$MySplitterThatIsAnARPMH"/>
+  </int:splitter>
+  <int:splitter id="splitterWithARPMHWithAtts" ref="splitterARPMH" send-timeout="123" input-channel="in"/>
+  <bean id="splitterARPMH" class="org.springframework.integration.config.xml.DelegatingConsumerParserTests$MySplitterThatIsAnARPMH"/>
+  <int:transformer id="directTransformer" input-channel="in">
+    <bean class="org.springframework.integration.config.xml.DelegatingConsumerParserTests$MyTransformer"/>
+  </int:transformer>
+  <int:transformer id="refTransformer" ref="myTransformer" input-channel="in"/>
+  <bean id="myTransformer" class="org.springframework.integration.config.xml.DelegatingConsumerParserTests$MyTransformer"/>
+  <int:transformer id="directTransformerARPMH" input-channel="in">
+    <bean class="org.springframework.integration.config.xml.DelegatingConsumerParserTests$MyTransformerARPMH"/>
+  </int:transformer>
+  <int:transformer id="refTransformerARPMH" ref="myTransformerARPMH" input-channel="in"/>
+  <bean id="myTransformerARPMH" class="org.springframework.integration.config.xml.DelegatingConsumerParserTests$MyTransformerARPMH"/>
+</beans>
