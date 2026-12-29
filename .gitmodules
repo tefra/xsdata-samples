@@ -31,3 +31,6 @@
 [submodule "mathml/mathml-schema"]
 	path = mathml/mathml-schema
 	url = https://github.com/w3c/mathml-schema.git
+[submodule "ooxml/Open-XML-SDK"]
+	path = ooxml/Open-XML-SDK
+	url = https://github.com/dotnet/Open-XML-SDK.git

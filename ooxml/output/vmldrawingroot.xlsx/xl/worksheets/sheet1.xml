@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <dimension ref="A1:D3"/>
+  <sheetViews>
+    <sheetView tabSelected="true" workbookViewId="0">
+      <selection activeCell="B3" sqref="B3"/>
+    </sheetView>
+  </sheetViews>
+  <sheetFormatPr defaultRowHeight="15.0"/>
+  <sheetData>
+    <row r="1" spans="1:4"/>
+    <row r="3" spans="1:4"/>
+  </sheetData>
+  <pageMargins left="0.7" right="0.7" top="0.75" bottom="0.75" header="0.3" footer="0.3"/>
+  <legacyDrawing r:id="rId1"/>
+</worksheet>

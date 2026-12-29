@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <fileVersion appName="xl" lastEdited="4" lowestEdited="4" rupBuild="4505"/>
+  <workbookPr defaultThemeVersion="124226"/>
+  <bookViews>
+    <workbookView xWindow="360" yWindow="315" windowWidth="12000" windowHeight="7815" activeTab="2"/>
+  </bookViews>
+  <sheets>
+    <sheet name="Sheet1" sheetId="1" r:id="rId1"/>
+    <sheet name="Sheet2" sheetId="2" r:id="rId2"/>
+    <sheet name="Sheet3" sheetId="3" r:id="rId3"/>
+  </sheets>
+  <definedNames>
+    <definedName name="myName" comment="This is my New and improved Comment">Sheet3!$A$1</definedName>
+  </definedNames>
+  <calcPr calcId="125725"/>
+  <customWorkbookViews>
+    <customWorkbookView name="Nathan Shomber - Personal View" guid="{65DF1570-0AD3-41CD-B168-21710110C642}" mergeInterval="0" personalView="true" maximized="true" xWindow="1" yWindow="1" windowWidth="825" windowHeight="550" activeSheetId="3" showComments="commNone"/>
+  </customWorkbookViews>
+</workbook>

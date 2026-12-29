@@ -1,0 +1,49 @@
+from ooxml.models.ct_acc import CtR2
+from ooxml.models.ct_ftn_edn import CtFtnEdn
+from ooxml.models.ct_p import CtP
+from ooxml.models.endnotes import Endnotes
+from ooxml.models.st_ftn_edn import StFtnEdn
+
+
+obj = Endnotes(
+    endnote=[
+        CtFtnEdn(
+            choice=[
+                CtP(
+                    choice=[
+                        CtR2(
+                            choice=[
+                                CtR2.Separator(
+
+                                ),
+                            ]
+                        ),
+                    ],
+                    rsid_r=b'\x00\x00\x00\x00',
+                    rsid_rdefault=b'\x00c8\xba'
+                ),
+            ],
+            type_value=StFtnEdn.SEPARATOR,
+            id=-1
+        ),
+        CtFtnEdn(
+            choice=[
+                CtP(
+                    choice=[
+                        CtR2(
+                            choice=[
+                                CtR2.ContinuationSeparator(
+
+                                ),
+                            ]
+                        ),
+                    ],
+                    rsid_r=b'\x00\x00\x00\x00',
+                    rsid_rdefault=b'\x00c8\xba'
+                ),
+            ],
+            type_value=StFtnEdn.CONTINUATION_SEPARATOR,
+            id=0
+        ),
+    ]
+)

@@ -1,0 +1,94 @@
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+from ooxml.models.ct_ax_data_source import CtAxDataSource
+from ooxml.models.ct_dlbls import CtDlbls
+from ooxml.models.ct_dpt import CtDpt
+from ooxml.models.ct_extension_list_1 import CtExtensionList1
+from ooxml.models.ct_marker_2 import CtMarker2
+from ooxml.models.ct_num_data_source import CtNumDataSource
+from ooxml.models.ct_ser_tx import CtSerTx
+from ooxml.models.ct_shape_properties import CtShapeProperties
+from ooxml.models.ct_unsigned_int import CtUnsignedInt
+
+__NAMESPACE__ = "http://schemas.openxmlformats.org/drawingml/2006/chart"
+
+
+@dataclass(kw_only=True)
+class CtRadarSer:
+    class Meta:
+        name = "CT_RadarSer"
+
+    idx: CtUnsignedInt = field(
+        metadata={
+            "type": "Element",
+            "namespace": "http://schemas.openxmlformats.org/drawingml/2006/chart",
+        }
+    )
+    order: CtUnsignedInt = field(
+        metadata={
+            "type": "Element",
+            "namespace": "http://schemas.openxmlformats.org/drawingml/2006/chart",
+        }
+    )
+    tx: CtSerTx | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "namespace": "http://schemas.openxmlformats.org/drawingml/2006/chart",
+        },
+    )
+    sp_pr: CtShapeProperties | None = field(
+        default=None,
+        metadata={
+            "name": "spPr",
+            "type": "Element",
+            "namespace": "http://schemas.openxmlformats.org/drawingml/2006/chart",
+        },
+    )
+    marker: CtMarker2 | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "namespace": "http://schemas.openxmlformats.org/drawingml/2006/chart",
+        },
+    )
+    d_pt: list[CtDpt] = field(
+        default_factory=list,
+        metadata={
+            "name": "dPt",
+            "type": "Element",
+            "namespace": "http://schemas.openxmlformats.org/drawingml/2006/chart",
+        },
+    )
+    d_lbls: CtDlbls | None = field(
+        default=None,
+        metadata={
+            "name": "dLbls",
+            "type": "Element",
+            "namespace": "http://schemas.openxmlformats.org/drawingml/2006/chart",
+        },
+    )
+    cat: CtAxDataSource | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "namespace": "http://schemas.openxmlformats.org/drawingml/2006/chart",
+        },
+    )
+    val: CtNumDataSource | None = field(
+        default=None,
+        metadata={
+            "type": "Element",
+            "namespace": "http://schemas.openxmlformats.org/drawingml/2006/chart",
+        },
+    )
+    ext_lst: CtExtensionList1 | None = field(
+        default=None,
+        metadata={
+            "name": "extLst",
+            "type": "Element",
+            "namespace": "http://schemas.openxmlformats.org/drawingml/2006/chart",
+        },
+    )

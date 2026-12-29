@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xdr:wsDr xmlns:xdr="http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:dgm="http://schemas.openxmlformats.org/drawingml/2006/diagram" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:a14="http://schemas.microsoft.com/office/drawing/2010/main">
+  <xdr:twoCellAnchor>
+    <xdr:from>
+      <xdr:col>11</xdr:col>
+      <xdr:colOff>47625</xdr:colOff>
+      <xdr:row>12</xdr:row>
+      <xdr:rowOff>157162</xdr:rowOff>
+    </xdr:from>
+    <xdr:to>
+      <xdr:col>18</xdr:col>
+      <xdr:colOff>352425</xdr:colOff>
+      <xdr:row>27</xdr:row>
+      <xdr:rowOff>42862</xdr:rowOff>
+    </xdr:to>
+    <xdr:graphicFrame macro="">
+      <xdr:nvGraphicFramePr>
+        <xdr:cNvPr id="2" name="Diagram 1"/>
+        <xdr:cNvGraphicFramePr/>
+      </xdr:nvGraphicFramePr>
+      <xdr:xfrm>
+        <a:off x="0" y="0"/>
+        <a:ext cx="0" cy="0"/>
+      </xdr:xfrm>
+      <a:graphic>
+        <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/diagram">
+          <dgm:relIds r:dm="rId1" r:lo="rId2" r:qs="rId3" r:cs="rId4"/>
+        </a:graphicData>
+      </a:graphic>
+    </xdr:graphicFrame>
+    <xdr:clientData/>
+  </xdr:twoCellAnchor>
+  <xdr:twoCellAnchor>
+    <xdr:from>
+      <xdr:col>3</xdr:col>
+      <xdr:colOff>523875</xdr:colOff>
+      <xdr:row>5</xdr:row>
+      <xdr:rowOff>171450</xdr:rowOff>
+    </xdr:from>
+    <xdr:to>
+      <xdr:col>6</xdr:col>
+      <xdr:colOff>57150</xdr:colOff>
+      <xdr:row>11</xdr:row>
+      <xdr:rowOff>142875</xdr:rowOff>
+    </xdr:to>
+    <xdr:sp macro="" textlink="">
+      <xdr:nvSpPr>
+        <xdr:cNvPr id="3" name="Rectangle 2"/>
+        <xdr:cNvSpPr/>
+      </xdr:nvSpPr>
+      <xdr:spPr>
+        <a:xfrm>
+          <a:off x="2352675" y="1123950"/>
+          <a:ext cx="1362075" cy="1114425"/>
+        </a:xfrm>
+        <a:prstGeom prst="rect">
+          <a:avLst/>
+        </a:prstGeom>
+      </xdr:spPr>
+      <xdr:style>
+        <a:lnRef idx="2">
+          <a:schemeClr val="accent1">
+            <a:shade val="50000"/>
+          </a:schemeClr>
+        </a:lnRef>
+        <a:fillRef idx="1">
+          <a:schemeClr val="accent1"/>
+        </a:fillRef>
+        <a:effectRef idx="0">
+          <a:schemeClr val="accent1"/>
+        </a:effectRef>
+        <a:fontRef idx="minor">
+          <a:schemeClr val="lt1"/>
+        </a:fontRef>
+      </xdr:style>
+      <xdr:txBody>
+        <a:bodyPr vertOverflow="clip" horzOverflow="clip" rtlCol="false" anchor="t"/>
+        <a:lstStyle/>
+        <a:p>
+          <a:pPr algn="l"/>
+          <a:endParaRPr lang="en-US" sz="1100"/>
+        </a:p>
+      </xdr:txBody>
+    </xdr:sp>
+    <xdr:clientData/>
+  </xdr:twoCellAnchor>
+  <xdr:twoCellAnchor>
+    <xdr:from>
+      <xdr:col>7</xdr:col>
+      <xdr:colOff>285750</xdr:colOff>
+      <xdr:row>2</xdr:row>
+      <xdr:rowOff>9525</xdr:rowOff>
+    </xdr:from>
+    <xdr:to>
+      <xdr:col>12</xdr:col>
+      <xdr:colOff>161925</xdr:colOff>
+      <xdr:row>10</xdr:row>
+      <xdr:rowOff>152400</xdr:rowOff>
+    </xdr:to>
+    <xdr:sp macro="" textlink="">
+      <xdr:nvSpPr>
+        <xdr:cNvPr id="4" name="TextBox 3"/>
+        <xdr:cNvSpPr txBox="true"/>
+      </xdr:nvSpPr>
+      <xdr:spPr>
+        <a:xfrm>
+          <a:off x="4552950" y="390525"/>
+          <a:ext cx="2924175" cy="1666875"/>
+        </a:xfrm>
+        <a:prstGeom prst="rect">
+          <a:avLst/>
+        </a:prstGeom>
+        <a:solidFill>
+          <a:schemeClr val="lt1"/>
+        </a:solidFill>
+        <a:ln w="9525" cmpd="sng">
+          <a:solidFill>
+            <a:schemeClr val="lt1">
+              <a:shade val="50000"/>
+            </a:schemeClr>
+          </a:solidFill>
+        </a:ln>
+      </xdr:spPr>
+      <xdr:style>
+        <a:lnRef idx="0">
+          <a:scrgbClr r="0" g="0" b="0"/>
+        </a:lnRef>
+        <a:fillRef idx="0">
+          <a:scrgbClr r="0" g="0" b="0"/>
+        </a:fillRef>
+        <a:effectRef idx="0">
+          <a:scrgbClr r="0" g="0" b="0"/>
+        </a:effectRef>
+        <a:fontRef idx="minor">
+          <a:schemeClr val="dk1"/>
+        </a:fontRef>
+      </xdr:style>
+      <xdr:txBody>
+        <a:bodyPr vertOverflow="clip" horzOverflow="clip" wrap="square" rtlCol="false" anchor="t"/>
+        <a:lstStyle/>
+        <a:p>
+          <a:r>
+            <a:rPr lang="en-US" sz="1100"/>
+            <a:t>Text box</a:t>
+          </a:r>
+        </a:p>
+      </xdr:txBody>
+    </xdr:sp>
+    <xdr:clientData/>
+  </xdr:twoCellAnchor>
+  <xdr:twoCellAnchor editAs="oneCell">
+    <xdr:from>
+      <xdr:col>19</xdr:col>
+      <xdr:colOff>561975</xdr:colOff>
+      <xdr:row>3</xdr:row>
+      <xdr:rowOff>95250</xdr:rowOff>
+    </xdr:from>
+    <xdr:to>
+      <xdr:col>24</xdr:col>
+      <xdr:colOff>19400</xdr:colOff>
+      <xdr:row>30</xdr:row>
+      <xdr:rowOff>86442</xdr:rowOff>
+    </xdr:to>
+    <xdr:pic>
+      <xdr:nvPicPr>
+        <xdr:cNvPr id="7" name="Picture 6" descr="Screen Clipping"/>
+        <xdr:cNvPicPr>
+          <a:picLocks noChangeAspect="true"/>
+        </xdr:cNvPicPr>
+      </xdr:nvPicPr>
+      <xdr:blipFill>
+        <a:blip r:embed="rId6">
+          <a:duotone>
+            <a:prstClr val="black"/>
+            <a:schemeClr val="accent2">
+              <a:tint val="45000"/>
+              <a:satMod val="400000"/>
+            </a:schemeClr>
+          </a:duotone>
+          <a:extLst>
+            <a:ext uri="{BEBA8EAE-BF5A-486C-A8C5-ECC9F3942E4B}">
+              <a14:imgProps>
+                <a14:imgLayer r:embed="rId7">
+                  <a14:imgEffect>
+                    <a14:backgroundRemoval t="10000" b="90000" l="10000" r="90000"/>
+                  </a14:imgEffect>
+                  <a14:imgEffect>
+                    <a14:artisticFilmGrain/>
+                  </a14:imgEffect>
+                </a14:imgLayer>
+              </a14:imgProps>
+            </a:ext>
+            <a:ext uri="{28A0092B-C50C-407E-A947-70E740481C1C}">
+              <a14:useLocalDpi val="0"/>
+            </a:ext>
+          </a:extLst>
+        </a:blip>
+        <a:stretch>
+          <a:fillRect/>
+        </a:stretch>
+      </xdr:blipFill>
+      <xdr:spPr>
+        <a:xfrm>
+          <a:off x="12144375" y="666750"/>
+          <a:ext cx="2505425" cy="5134692"/>
+        </a:xfrm>
+        <a:prstGeom prst="rect">
+          <a:avLst/>
+        </a:prstGeom>
+      </xdr:spPr>
+    </xdr:pic>
+    <xdr:clientData/>
+  </xdr:twoCellAnchor>
+</xdr:wsDr>

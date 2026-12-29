@@ -1,0 +1,595 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<a:theme xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" name="Dad`s Tie">
+  <a:themeElements>
+    <a:clrScheme name="Dad`s Tie 2">
+      <a:dk1>
+        <a:srgbClr val="000000"/>
+      </a:dk1>
+      <a:lt1>
+        <a:srgbClr val="FFFFFF"/>
+      </a:lt1>
+      <a:dk2>
+        <a:srgbClr val="003366"/>
+      </a:dk2>
+      <a:lt2>
+        <a:srgbClr val="5490A8"/>
+      </a:lt2>
+      <a:accent1>
+        <a:srgbClr val="0099CC"/>
+      </a:accent1>
+      <a:accent2>
+        <a:srgbClr val="3366CC"/>
+      </a:accent2>
+      <a:accent3>
+        <a:srgbClr val="FFFFFF"/>
+      </a:accent3>
+      <a:accent4>
+        <a:srgbClr val="000000"/>
+      </a:accent4>
+      <a:accent5>
+        <a:srgbClr val="AACAE2"/>
+      </a:accent5>
+      <a:accent6>
+        <a:srgbClr val="2D5CB9"/>
+      </a:accent6>
+      <a:hlink>
+        <a:srgbClr val="99CCFF"/>
+      </a:hlink>
+      <a:folHlink>
+        <a:srgbClr val="E1E1B7"/>
+      </a:folHlink>
+    </a:clrScheme>
+    <a:fontScheme name="Dad`s Tie">
+      <a:majorFont>
+        <a:latin typeface="Times New Roman"/>
+        <a:ea typeface=""/>
+        <a:cs typeface=""/>
+      </a:majorFont>
+      <a:minorFont>
+        <a:latin typeface="Arial"/>
+        <a:ea typeface=""/>
+        <a:cs typeface=""/>
+      </a:minorFont>
+    </a:fontScheme>
+    <a:fmtScheme name="Office">
+      <a:fillStyleLst>
+        <a:solidFill>
+          <a:schemeClr val="phClr"/>
+        </a:solidFill>
+        <a:gradFill rotWithShape="true">
+          <a:gsLst>
+            <a:gs pos="0">
+              <a:schemeClr val="phClr">
+                <a:tint val="50000"/>
+                <a:satMod val="300000"/>
+              </a:schemeClr>
+            </a:gs>
+            <a:gs pos="35000">
+              <a:schemeClr val="phClr">
+                <a:tint val="37000"/>
+                <a:satMod val="300000"/>
+              </a:schemeClr>
+            </a:gs>
+            <a:gs pos="100000">
+              <a:schemeClr val="phClr">
+                <a:tint val="15000"/>
+                <a:satMod val="350000"/>
+              </a:schemeClr>
+            </a:gs>
+          </a:gsLst>
+          <a:lin ang="16200000" scaled="true"/>
+        </a:gradFill>
+        <a:gradFill rotWithShape="true">
+          <a:gsLst>
+            <a:gs pos="0">
+              <a:schemeClr val="phClr">
+                <a:shade val="51000"/>
+                <a:satMod val="130000"/>
+              </a:schemeClr>
+            </a:gs>
+            <a:gs pos="80000">
+              <a:schemeClr val="phClr">
+                <a:shade val="93000"/>
+                <a:satMod val="130000"/>
+              </a:schemeClr>
+            </a:gs>
+            <a:gs pos="100000">
+              <a:schemeClr val="phClr">
+                <a:shade val="94000"/>
+                <a:satMod val="135000"/>
+              </a:schemeClr>
+            </a:gs>
+          </a:gsLst>
+          <a:lin ang="16200000" scaled="false"/>
+        </a:gradFill>
+      </a:fillStyleLst>
+      <a:lnStyleLst>
+        <a:ln w="9525" cap="flat" cmpd="sng" algn="ctr">
+          <a:solidFill>
+            <a:schemeClr val="phClr">
+              <a:shade val="95000"/>
+              <a:satMod val="105000"/>
+            </a:schemeClr>
+          </a:solidFill>
+          <a:prstDash val="solid"/>
+        </a:ln>
+        <a:ln w="25400" cap="flat" cmpd="sng" algn="ctr">
+          <a:solidFill>
+            <a:schemeClr val="phClr"/>
+          </a:solidFill>
+          <a:prstDash val="solid"/>
+        </a:ln>
+        <a:ln w="38100" cap="flat" cmpd="sng" algn="ctr">
+          <a:solidFill>
+            <a:schemeClr val="phClr"/>
+          </a:solidFill>
+          <a:prstDash val="solid"/>
+        </a:ln>
+      </a:lnStyleLst>
+      <a:effectStyleLst>
+        <a:effectStyle>
+          <a:effectLst>
+            <a:outerShdw blurRad="40000" dist="20000" dir="5400000" rotWithShape="false">
+              <a:srgbClr val="000000">
+                <a:alpha val="38000"/>
+              </a:srgbClr>
+            </a:outerShdw>
+          </a:effectLst>
+        </a:effectStyle>
+        <a:effectStyle>
+          <a:effectLst>
+            <a:outerShdw blurRad="40000" dist="23000" dir="5400000" rotWithShape="false">
+              <a:srgbClr val="000000">
+                <a:alpha val="35000"/>
+              </a:srgbClr>
+            </a:outerShdw>
+          </a:effectLst>
+        </a:effectStyle>
+        <a:effectStyle>
+          <a:effectLst>
+            <a:outerShdw blurRad="40000" dist="23000" dir="5400000" rotWithShape="false">
+              <a:srgbClr val="000000">
+                <a:alpha val="35000"/>
+              </a:srgbClr>
+            </a:outerShdw>
+          </a:effectLst>
+          <a:scene3d>
+            <a:camera prst="orthographicFront">
+              <a:rot lat="0" lon="0" rev="0"/>
+            </a:camera>
+            <a:lightRig rig="threePt" dir="t">
+              <a:rot lat="0" lon="0" rev="1200000"/>
+            </a:lightRig>
+          </a:scene3d>
+          <a:sp3d>
+            <a:bevelT w="63500" h="25400"/>
+          </a:sp3d>
+        </a:effectStyle>
+      </a:effectStyleLst>
+      <a:bgFillStyleLst>
+        <a:solidFill>
+          <a:schemeClr val="phClr"/>
+        </a:solidFill>
+        <a:gradFill rotWithShape="true">
+          <a:gsLst>
+            <a:gs pos="0">
+              <a:schemeClr val="phClr">
+                <a:tint val="40000"/>
+                <a:satMod val="350000"/>
+              </a:schemeClr>
+            </a:gs>
+            <a:gs pos="40000">
+              <a:schemeClr val="phClr">
+                <a:tint val="45000"/>
+                <a:shade val="99000"/>
+                <a:satMod val="350000"/>
+              </a:schemeClr>
+            </a:gs>
+            <a:gs pos="100000">
+              <a:schemeClr val="phClr">
+                <a:shade val="20000"/>
+                <a:satMod val="255000"/>
+              </a:schemeClr>
+            </a:gs>
+          </a:gsLst>
+          <a:path path="circle">
+            <a:fillToRect l="50000" t="-80000" r="50000" b="180000"/>
+          </a:path>
+        </a:gradFill>
+        <a:gradFill rotWithShape="true">
+          <a:gsLst>
+            <a:gs pos="0">
+              <a:schemeClr val="phClr">
+                <a:tint val="80000"/>
+                <a:satMod val="300000"/>
+              </a:schemeClr>
+            </a:gs>
+            <a:gs pos="100000">
+              <a:schemeClr val="phClr">
+                <a:shade val="30000"/>
+                <a:satMod val="200000"/>
+              </a:schemeClr>
+            </a:gs>
+          </a:gsLst>
+          <a:path path="circle">
+            <a:fillToRect l="50000" t="50000" r="50000" b="50000"/>
+          </a:path>
+        </a:gradFill>
+      </a:bgFillStyleLst>
+    </a:fmtScheme>
+  </a:themeElements>
+  <a:objectDefaults>
+    <a:spDef>
+      <a:spPr bwMode="auto">
+        <a:xfrm>
+          <a:off x="0" y="0"/>
+          <a:ext cx="1" cy="1"/>
+        </a:xfrm>
+        <a:custGeom>
+          <a:avLst/>
+          <a:gdLst/>
+          <a:ahLst/>
+          <a:cxnLst/>
+          <a:rect l="0" t="0" r="0" b="0"/>
+          <a:pathLst/>
+        </a:custGeom>
+        <a:solidFill>
+          <a:schemeClr val="accent1"/>
+        </a:solidFill>
+        <a:ln w="9525" cap="flat" cmpd="sng" algn="ctr">
+          <a:solidFill>
+            <a:schemeClr val="tx1"/>
+          </a:solidFill>
+          <a:prstDash val="solid"/>
+          <a:round/>
+          <a:headEnd w="med" len="med"/>
+          <a:tailEnd w="med" len="med"/>
+        </a:ln>
+        <a:effectLst/>
+      </a:spPr>
+      <a:bodyPr vert="horz" wrap="none" lIns="91440" tIns="45720" rIns="91440" bIns="45720" numCol="1" anchor="t" anchorCtr="false" compatLnSpc="true">
+        <a:prstTxWarp prst="textNoShape">
+          <a:avLst/>
+        </a:prstTxWarp>
+      </a:bodyPr>
+      <a:lstStyle>
+        <a:defPPr marL="0" marR="0" indent="0" algn="l" defTabSz="914400" rtl="false" eaLnBrk="true" fontAlgn="base" latinLnBrk="false" hangingPunct="true">
+          <a:lnSpc>
+            <a:spcPct val="100000"/>
+          </a:lnSpc>
+          <a:spcBef>
+            <a:spcPct val="0"/>
+          </a:spcBef>
+          <a:spcAft>
+            <a:spcPct val="0"/>
+          </a:spcAft>
+          <a:buClrTx/>
+          <a:buSzTx/>
+          <a:buFontTx/>
+          <a:buNone/>
+          <a:tabLst/>
+          <a:defRPr kumimoji="false" lang="en-US" sz="2400" b="false" i="false" u="none" strike="noStrike" normalizeH="false" baseline="0" smtClean="false">
+            <a:ln>
+              <a:noFill/>
+            </a:ln>
+            <a:solidFill>
+              <a:schemeClr val="tx1"/>
+            </a:solidFill>
+            <a:effectLst/>
+            <a:latin typeface="Times New Roman" pitchFamily="18" charset="0"/>
+          </a:defRPr>
+        </a:defPPr>
+      </a:lstStyle>
+    </a:spDef>
+    <a:lnDef>
+      <a:spPr bwMode="auto">
+        <a:xfrm>
+          <a:off x="0" y="0"/>
+          <a:ext cx="1" cy="1"/>
+        </a:xfrm>
+        <a:custGeom>
+          <a:avLst/>
+          <a:gdLst/>
+          <a:ahLst/>
+          <a:cxnLst/>
+          <a:rect l="0" t="0" r="0" b="0"/>
+          <a:pathLst/>
+        </a:custGeom>
+        <a:solidFill>
+          <a:schemeClr val="accent1"/>
+        </a:solidFill>
+        <a:ln w="9525" cap="flat" cmpd="sng" algn="ctr">
+          <a:solidFill>
+            <a:schemeClr val="tx1"/>
+          </a:solidFill>
+          <a:prstDash val="solid"/>
+          <a:round/>
+          <a:headEnd w="med" len="med"/>
+          <a:tailEnd w="med" len="med"/>
+        </a:ln>
+        <a:effectLst/>
+      </a:spPr>
+      <a:bodyPr vert="horz" wrap="none" lIns="91440" tIns="45720" rIns="91440" bIns="45720" numCol="1" anchor="t" anchorCtr="false" compatLnSpc="true">
+        <a:prstTxWarp prst="textNoShape">
+          <a:avLst/>
+        </a:prstTxWarp>
+      </a:bodyPr>
+      <a:lstStyle>
+        <a:defPPr marL="0" marR="0" indent="0" algn="l" defTabSz="914400" rtl="false" eaLnBrk="true" fontAlgn="base" latinLnBrk="false" hangingPunct="true">
+          <a:lnSpc>
+            <a:spcPct val="100000"/>
+          </a:lnSpc>
+          <a:spcBef>
+            <a:spcPct val="0"/>
+          </a:spcBef>
+          <a:spcAft>
+            <a:spcPct val="0"/>
+          </a:spcAft>
+          <a:buClrTx/>
+          <a:buSzTx/>
+          <a:buFontTx/>
+          <a:buNone/>
+          <a:tabLst/>
+          <a:defRPr kumimoji="false" lang="en-US" sz="2400" b="false" i="false" u="none" strike="noStrike" normalizeH="false" baseline="0" smtClean="false">
+            <a:ln>
+              <a:noFill/>
+            </a:ln>
+            <a:solidFill>
+              <a:schemeClr val="tx1"/>
+            </a:solidFill>
+            <a:effectLst/>
+            <a:latin typeface="Times New Roman" pitchFamily="18" charset="0"/>
+          </a:defRPr>
+        </a:defPPr>
+      </a:lstStyle>
+    </a:lnDef>
+  </a:objectDefaults>
+  <a:extraClrSchemeLst>
+    <a:extraClrScheme>
+      <a:clrScheme name="Dad`s Tie 1">
+        <a:dk1>
+          <a:srgbClr val="5490A8"/>
+        </a:dk1>
+        <a:lt1>
+          <a:srgbClr val="DDDDDD"/>
+        </a:lt1>
+        <a:dk2>
+          <a:srgbClr val="00172E"/>
+        </a:dk2>
+        <a:lt2>
+          <a:srgbClr val="CCECFF"/>
+        </a:lt2>
+        <a:accent1>
+          <a:srgbClr val="0099CC"/>
+        </a:accent1>
+        <a:accent2>
+          <a:srgbClr val="3366CC"/>
+        </a:accent2>
+        <a:accent3>
+          <a:srgbClr val="AAABAD"/>
+        </a:accent3>
+        <a:accent4>
+          <a:srgbClr val="BDBDBD"/>
+        </a:accent4>
+        <a:accent5>
+          <a:srgbClr val="AACAE2"/>
+        </a:accent5>
+        <a:accent6>
+          <a:srgbClr val="2D5CB9"/>
+        </a:accent6>
+        <a:hlink>
+          <a:srgbClr val="99CCFF"/>
+        </a:hlink>
+        <a:folHlink>
+          <a:srgbClr val="E1E1B7"/>
+        </a:folHlink>
+      </a:clrScheme>
+      <a:clrMap bg1="dk2" tx1="lt1" bg2="dk1" tx2="lt2" accent1="accent1" accent2="accent2" accent3="accent3" accent4="accent4" accent5="accent5" accent6="accent6" hlink="hlink" folHlink="folHlink"/>
+    </a:extraClrScheme>
+    <a:extraClrScheme>
+      <a:clrScheme name="Dad`s Tie 2">
+        <a:dk1>
+          <a:srgbClr val="000000"/>
+        </a:dk1>
+        <a:lt1>
+          <a:srgbClr val="FFFFFF"/>
+        </a:lt1>
+        <a:dk2>
+          <a:srgbClr val="003366"/>
+        </a:dk2>
+        <a:lt2>
+          <a:srgbClr val="5490A8"/>
+        </a:lt2>
+        <a:accent1>
+          <a:srgbClr val="0099CC"/>
+        </a:accent1>
+        <a:accent2>
+          <a:srgbClr val="3366CC"/>
+        </a:accent2>
+        <a:accent3>
+          <a:srgbClr val="FFFFFF"/>
+        </a:accent3>
+        <a:accent4>
+          <a:srgbClr val="000000"/>
+        </a:accent4>
+        <a:accent5>
+          <a:srgbClr val="AACAE2"/>
+        </a:accent5>
+        <a:accent6>
+          <a:srgbClr val="2D5CB9"/>
+        </a:accent6>
+        <a:hlink>
+          <a:srgbClr val="99CCFF"/>
+        </a:hlink>
+        <a:folHlink>
+          <a:srgbClr val="E1E1B7"/>
+        </a:folHlink>
+      </a:clrScheme>
+      <a:clrMap bg1="lt1" tx1="dk1" bg2="lt2" tx2="dk2" accent1="accent1" accent2="accent2" accent3="accent3" accent4="accent4" accent5="accent5" accent6="accent6" hlink="hlink" folHlink="folHlink"/>
+    </a:extraClrScheme>
+    <a:extraClrScheme>
+      <a:clrScheme name="Dad`s Tie 3">
+        <a:dk1>
+          <a:srgbClr val="000000"/>
+        </a:dk1>
+        <a:lt1>
+          <a:srgbClr val="FFFFFF"/>
+        </a:lt1>
+        <a:dk2>
+          <a:srgbClr val="000000"/>
+        </a:dk2>
+        <a:lt2>
+          <a:srgbClr val="393939"/>
+        </a:lt2>
+        <a:accent1>
+          <a:srgbClr val="CBCBCB"/>
+        </a:accent1>
+        <a:accent2>
+          <a:srgbClr val="868686"/>
+        </a:accent2>
+        <a:accent3>
+          <a:srgbClr val="FFFFFF"/>
+        </a:accent3>
+        <a:accent4>
+          <a:srgbClr val="000000"/>
+        </a:accent4>
+        <a:accent5>
+          <a:srgbClr val="E2E2E2"/>
+        </a:accent5>
+        <a:accent6>
+          <a:srgbClr val="797979"/>
+        </a:accent6>
+        <a:hlink>
+          <a:srgbClr val="4D4D4D"/>
+        </a:hlink>
+        <a:folHlink>
+          <a:srgbClr val="EAEAEA"/>
+        </a:folHlink>
+      </a:clrScheme>
+      <a:clrMap bg1="lt1" tx1="dk1" bg2="lt2" tx2="dk2" accent1="accent1" accent2="accent2" accent3="accent3" accent4="accent4" accent5="accent5" accent6="accent6" hlink="hlink" folHlink="folHlink"/>
+    </a:extraClrScheme>
+    <a:extraClrScheme>
+      <a:clrScheme name="Dad`s Tie 4">
+        <a:dk1>
+          <a:srgbClr val="000000"/>
+        </a:dk1>
+        <a:lt1>
+          <a:srgbClr val="FFFFFF"/>
+        </a:lt1>
+        <a:dk2>
+          <a:srgbClr val="666633"/>
+        </a:dk2>
+        <a:lt2>
+          <a:srgbClr val="908A6C"/>
+        </a:lt2>
+        <a:accent1>
+          <a:srgbClr val="808000"/>
+        </a:accent1>
+        <a:accent2>
+          <a:srgbClr val="996633"/>
+        </a:accent2>
+        <a:accent3>
+          <a:srgbClr val="FFFFFF"/>
+        </a:accent3>
+        <a:accent4>
+          <a:srgbClr val="000000"/>
+        </a:accent4>
+        <a:accent5>
+          <a:srgbClr val="C0C0AA"/>
+        </a:accent5>
+        <a:accent6>
+          <a:srgbClr val="8A5C2D"/>
+        </a:accent6>
+        <a:hlink>
+          <a:srgbClr val="CCCC00"/>
+        </a:hlink>
+        <a:folHlink>
+          <a:srgbClr val="D6DEB2"/>
+        </a:folHlink>
+      </a:clrScheme>
+      <a:clrMap bg1="lt1" tx1="dk1" bg2="lt2" tx2="dk2" accent1="accent1" accent2="accent2" accent3="accent3" accent4="accent4" accent5="accent5" accent6="accent6" hlink="hlink" folHlink="folHlink"/>
+    </a:extraClrScheme>
+    <a:extraClrScheme>
+      <a:clrScheme name="Dad`s Tie 5">
+        <a:dk1>
+          <a:srgbClr val="000000"/>
+        </a:dk1>
+        <a:lt1>
+          <a:srgbClr val="FFFFFF"/>
+        </a:lt1>
+        <a:dk2>
+          <a:srgbClr val="181848"/>
+        </a:dk2>
+        <a:lt2>
+          <a:srgbClr val="656F97"/>
+        </a:lt2>
+        <a:accent1>
+          <a:srgbClr val="6666FF"/>
+        </a:accent1>
+        <a:accent2>
+          <a:srgbClr val="333399"/>
+        </a:accent2>
+        <a:accent3>
+          <a:srgbClr val="FFFFFF"/>
+        </a:accent3>
+        <a:accent4>
+          <a:srgbClr val="000000"/>
+        </a:accent4>
+        <a:accent5>
+          <a:srgbClr val="B8B8FF"/>
+        </a:accent5>
+        <a:accent6>
+          <a:srgbClr val="2D2D8A"/>
+        </a:accent6>
+        <a:hlink>
+          <a:srgbClr val="9A9ABC"/>
+        </a:hlink>
+        <a:folHlink>
+          <a:srgbClr val="D2B6CE"/>
+        </a:folHlink>
+      </a:clrScheme>
+      <a:clrMap bg1="lt1" tx1="dk1" bg2="lt2" tx2="dk2" accent1="accent1" accent2="accent2" accent3="accent3" accent4="accent4" accent5="accent5" accent6="accent6" hlink="hlink" folHlink="folHlink"/>
+    </a:extraClrScheme>
+    <a:extraClrScheme>
+      <a:clrScheme name="Dad`s Tie 6">
+        <a:dk1>
+          <a:srgbClr val="CC0066"/>
+        </a:dk1>
+        <a:lt1>
+          <a:srgbClr val="FFFFFF"/>
+        </a:lt1>
+        <a:dk2>
+          <a:srgbClr val="000000"/>
+        </a:dk2>
+        <a:lt2>
+          <a:srgbClr val="CC0099"/>
+        </a:lt2>
+        <a:accent1>
+          <a:srgbClr val="FF9900"/>
+        </a:accent1>
+        <a:accent2>
+          <a:srgbClr val="CC6600"/>
+        </a:accent2>
+        <a:accent3>
+          <a:srgbClr val="AAAAAA"/>
+        </a:accent3>
+        <a:accent4>
+          <a:srgbClr val="DADADA"/>
+        </a:accent4>
+        <a:accent5>
+          <a:srgbClr val="FFCAAA"/>
+        </a:accent5>
+        <a:accent6>
+          <a:srgbClr val="B95C00"/>
+        </a:accent6>
+        <a:hlink>
+          <a:srgbClr val="009900"/>
+        </a:hlink>
+        <a:folHlink>
+          <a:srgbClr val="A50021"/>
+        </a:folHlink>
+      </a:clrScheme>
+      <a:clrMap bg1="dk2" tx1="lt1" bg2="dk1" tx2="lt2" accent1="accent1" accent2="accent2" accent3="accent3" accent4="accent4" accent5="accent5" accent6="accent6" hlink="hlink" folHlink="folHlink"/>
+    </a:extraClrScheme>
+  </a:extraClrSchemeLst>
+</a:theme>

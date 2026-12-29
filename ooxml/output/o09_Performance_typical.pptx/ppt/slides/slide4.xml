@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:sld xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main">
+  <p:cSld>
+    <p:spTree>
+      <p:nvGrpSpPr>
+        <p:cNvPr id="1" name=""/>
+        <p:cNvGrpSpPr/>
+        <p:nvPr/>
+      </p:nvGrpSpPr>
+      <p:grpSpPr>
+        <a:xfrm>
+          <a:off x="0" y="0"/>
+          <a:ext cx="0" cy="0"/>
+          <a:chOff x="0" y="0"/>
+          <a:chExt cx="0" cy="0"/>
+        </a:xfrm>
+      </p:grpSpPr>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="9218" name="Rectangle 2"/>
+          <p:cNvSpPr>
+            <a:spLocks noGrp="true" noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr>
+            <p:ph type="title" sz="quarter"/>
+          </p:nvPr>
+        </p:nvSpPr>
+        <p:spPr/>
+        <p:txBody>
+          <a:bodyPr/>
+          <a:lstStyle/>
+          <a:p>
+            <a:r>
+              <a:rPr lang="en-US"/>
+              <a:t>Inserted Objects</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:graphicFrame>
+        <p:nvGraphicFramePr>
+          <p:cNvPr id="9220" name="Object 4"/>
+          <p:cNvGraphicFramePr>
+            <a:graphicFrameLocks noChangeAspect="true"/>
+          </p:cNvGraphicFramePr>
+          <p:nvPr>
+            <p:ph sz="quarter" idx="1"/>
+          </p:nvPr>
+        </p:nvGraphicFramePr>
+        <p:xfrm>
+          <a:off x="1219200" y="1828800"/>
+          <a:ext cx="2436813" cy="1268413"/>
+        </p:xfrm>
+        <a:graphic>
+          <a:graphicData uri="http://schemas.openxmlformats.org/presentationml/2006/ole">
+            <p:oleObj spid="_x0000_s9220" name="Image Document" r:id="rId4" imgW="3772080" imgH="1962000" progId="Imaging.Document">
+              <p:embed/>
+            </p:oleObj>
+          </a:graphicData>
+        </a:graphic>
+      </p:graphicFrame>
+      <p:graphicFrame>
+        <p:nvGraphicFramePr>
+          <p:cNvPr id="9221" name="Object 5"/>
+          <p:cNvGraphicFramePr>
+            <a:graphicFrameLocks noChangeAspect="true"/>
+          </p:cNvGraphicFramePr>
+          <p:nvPr>
+            <p:ph sz="quarter" idx="2"/>
+          </p:nvPr>
+        </p:nvGraphicFramePr>
+        <p:xfrm>
+          <a:off x="6103938" y="2752725"/>
+          <a:ext cx="1871662" cy="436563"/>
+        </p:xfrm>
+        <a:graphic>
+          <a:graphicData uri="http://schemas.openxmlformats.org/presentationml/2006/ole">
+            <p:oleObj spid="_x0000_s9221" name="WordPad Document" r:id="rId5" imgW="8886960" imgH="2072160" progId="WordPad.Document.1">
+              <p:embed/>
+            </p:oleObj>
+          </a:graphicData>
+        </a:graphic>
+      </p:graphicFrame>
+      <p:graphicFrame>
+        <p:nvGraphicFramePr>
+          <p:cNvPr id="9222" name="Object 6"/>
+          <p:cNvGraphicFramePr>
+            <a:graphicFrameLocks noChangeAspect="true"/>
+          </p:cNvGraphicFramePr>
+          <p:nvPr>
+            <p:ph sz="quarter" idx="3"/>
+          </p:nvPr>
+        </p:nvGraphicFramePr>
+        <p:xfrm>
+          <a:off x="1173163" y="4246563"/>
+          <a:ext cx="3810000" cy="1717675"/>
+        </p:xfrm>
+        <a:graphic>
+          <a:graphicData uri="http://schemas.openxmlformats.org/presentationml/2006/ole">
+            <p:oleObj spid="_x0000_s9222" name="Equation" r:id="rId6" imgW="647640" imgH="291960" progId="Equation.3">
+              <p:embed/>
+            </p:oleObj>
+          </a:graphicData>
+        </a:graphic>
+      </p:graphicFrame>
+      <p:graphicFrame>
+        <p:nvGraphicFramePr>
+          <p:cNvPr id="9223" name="Object 7"/>
+          <p:cNvGraphicFramePr>
+            <a:graphicFrameLocks noChangeAspect="true"/>
+          </p:cNvGraphicFramePr>
+          <p:nvPr>
+            <p:ph sz="quarter" idx="4"/>
+          </p:nvPr>
+        </p:nvGraphicFramePr>
+        <p:xfrm>
+          <a:off x="5719763" y="4114800"/>
+          <a:ext cx="2641600" cy="1981200"/>
+        </p:xfrm>
+        <a:graphic>
+          <a:graphicData uri="http://schemas.openxmlformats.org/presentationml/2006/ole">
+            <p:oleObj spid="_x0000_s9223" name="Slide" r:id="rId7" imgW="2671920" imgH="2003400" progId="PowerPoint.Slide.8">
+              <p:embed/>
+            </p:oleObj>
+          </a:graphicData>
+        </a:graphic>
+      </p:graphicFrame>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="9225" name="Text Box 9"/>
+          <p:cNvSpPr txBox="true">
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="1431925" y="3241675"/>
+            <a:ext cx="2289175" cy="457200"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="9525">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:r>
+              <a:rPr lang="en-US"/>
+              <a:t>Image Document</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+    </p:spTree>
+  </p:cSld>
+  <p:clrMapOvr>
+    <a:masterClrMapping/>
+  </p:clrMapOvr>
+  <p:transition advTm="3728"/>
+</p:sld>

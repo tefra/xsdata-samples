@@ -53,6 +53,7 @@ SUITES = {
     "netex": "netex/NeTEx/xsd/NeTEx_publication.xsd",
     "nfe": "nfe/schemas",
     "npo": "npo/schemas/rs.poms.omroep.nl/v1/schema/api_2013.xsd",
+    "ooxml": "ooxml/schemas",
     "reqif": "reqif/schemas/reqif.xsd",
     "rpc": "rpc/schemas",
     "sabre": "sabre/schemas",

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ap:Properties xmlns:vt="http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes" xmlns:ap="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties">
+  <ap:Template>Organic</ap:Template>
+  <ap:Words>13</ap:Words>
+  <ap:PresentationFormat>Widescreen</ap:PresentationFormat>
+  <ap:Paragraphs>10</ap:Paragraphs>
+  <ap:Slides>2</ap:Slides>
+  <ap:Notes>0</ap:Notes>
+  <ap:TotalTime>2</ap:TotalTime>
+  <ap:HiddenSlides>0</ap:HiddenSlides>
+  <ap:MMClips>0</ap:MMClips>
+  <ap:ScaleCrop>false</ap:ScaleCrop>
+  <ap:HeadingPairs>
+    <vt:vector baseType="variant" size="6">
+      <vt:variant>
+        <vt:lpstr>Fonts Used</vt:lpstr>
+      </vt:variant>
+      <vt:variant>
+        <vt:i4>2</vt:i4>
+      </vt:variant>
+      <vt:variant>
+        <vt:lpstr>Theme</vt:lpstr>
+      </vt:variant>
+      <vt:variant>
+        <vt:i4>1</vt:i4>
+      </vt:variant>
+      <vt:variant>
+        <vt:lpstr>Slide Titles</vt:lpstr>
+      </vt:variant>
+      <vt:variant>
+        <vt:i4>2</vt:i4>
+      </vt:variant>
+    </vt:vector>
+  </ap:HeadingPairs>
+  <ap:TitlesOfParts>
+    <vt:vector baseType="lpstr" size="5">
+      <vt:lpstr>Arial</vt:lpstr>
+      <vt:lpstr>Garamond</vt:lpstr>
+      <vt:lpstr>Organic</vt:lpstr>
+      <vt:lpstr>Title</vt:lpstr>
+      <vt:lpstr>Different Layout</vt:lpstr>
+    </vt:vector>
+  </ap:TitlesOfParts>
+  <ap:LinksUpToDate>false</ap:LinksUpToDate>
+  <ap:SharedDoc>false</ap:SharedDoc>
+  <ap:HyperlinksChanged>false</ap:HyperlinksChanged>
+  <ap:Application>Microsoft Office PowerPoint</ap:Application>
+  <ap:AppVersion>15.0000</ap:AppVersion>
+</ap:Properties>

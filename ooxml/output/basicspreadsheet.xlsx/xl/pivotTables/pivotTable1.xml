@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pivotTableDefinition xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" name="PivotTable2" cacheId="6" applyNumberFormats="false" applyBorderFormats="false" applyFontFormats="false" applyPatternFormats="false" applyAlignmentFormats="false" applyWidthHeightFormats="true" dataCaption="Values" updatedVersion="3" minRefreshableVersion="3" showCalcMbrs="false" useAutoFormatting="true" itemPrintTitles="true" createdVersion="3" indent="0" outline="true" outlineData="true" multipleFieldFilters="false">
+  <location ref="F38:H43" firstHeaderRow="1" firstDataRow="2" firstDataCol="1"/>
+  <pivotFields count="3">
+    <pivotField dataField="true" showAll="false"/>
+    <pivotField axis="axisRow" showAll="false">
+      <items count="4">
+        <item x="0"/>
+        <item x="1"/>
+        <item x="2"/>
+        <item t="default"/>
+      </items>
+    </pivotField>
+    <pivotField dataField="true" showAll="false"/>
+  </pivotFields>
+  <rowFields count="1">
+    <field x="1"/>
+  </rowFields>
+  <rowItems count="4">
+    <i>
+      <x/>
+    </i>
+    <i>
+      <x v="1"/>
+    </i>
+    <i>
+      <x v="2"/>
+    </i>
+    <i t="grand">
+      <x/>
+    </i>
+  </rowItems>
+  <colFields count="1">
+    <field x="-2"/>
+  </colFields>
+  <colItems count="2">
+    <i>
+      <x/>
+    </i>
+    <i i="1">
+      <x v="1"/>
+    </i>
+  </colItems>
+  <dataFields count="2">
+    <dataField name="Sum of a" fld="0" baseField="0" baseItem="0"/>
+    <dataField name="Sum of c" fld="2" baseField="0" baseItem="0"/>
+  </dataFields>
+  <pivotTableStyleInfo name="PivotTable Style 1" showRowHeaders="true" showColHeaders="true" showRowStripes="false" showColStripes="false" showLastColumn="true"/>
+</pivotTableDefinition>

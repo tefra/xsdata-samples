@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ap:Properties xmlns:vt="http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes" xmlns:ap="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties">
+  <ap:Company/>
+  <ap:ScaleCrop>false</ap:ScaleCrop>
+  <ap:HeadingPairs>
+    <vt:vector baseType="variant" size="2">
+      <vt:variant>
+        <vt:lpstr>Worksheets</vt:lpstr>
+      </vt:variant>
+      <vt:variant>
+        <vt:i4>2</vt:i4>
+      </vt:variant>
+    </vt:vector>
+  </ap:HeadingPairs>
+  <ap:TitlesOfParts>
+    <vt:vector baseType="lpstr" size="2">
+      <vt:lpstr>Sheet1</vt:lpstr>
+      <vt:lpstr>Sheet2</vt:lpstr>
+    </vt:vector>
+  </ap:TitlesOfParts>
+  <ap:LinksUpToDate>false</ap:LinksUpToDate>
+  <ap:SharedDoc>false</ap:SharedDoc>
+  <ap:HyperlinksChanged>false</ap:HyperlinksChanged>
+  <ap:Application>Microsoft Excel</ap:Application>
+  <ap:AppVersion>15.0300</ap:AppVersion>
+  <ap:DocSecurity>0</ap:DocSecurity>
+</ap:Properties>

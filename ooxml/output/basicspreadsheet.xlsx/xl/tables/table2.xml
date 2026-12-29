@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<table xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" id="3" name="Table3" displayName="Table3" ref="D30:F35" totalsRowShown="false">
+  <autoFilter ref="D30:F35"/>
+  <tableColumns count="3">
+    <tableColumn id="1" name="Column1"/>
+    <tableColumn id="2" name="Column2"/>
+    <tableColumn id="3" name="Column3"/>
+  </tableColumns>
+  <tableStyleInfo name="Table Style 1" showFirstColumn="false" showLastColumn="false" showRowStripes="true" showColumnStripes="false"/>
+</table>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pivotCacheDefinition xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" r:id="rId1" refreshedBy="Shiguang Dong" refreshedDate="39794.67324467593" createdVersion="3" refreshedVersion="3" minRefreshableVersion="3" recordCount="3">
+  <cacheSource type="worksheet">
+    <worksheetSource ref="A1:C4" sheet="Sheet2"/>
+  </cacheSource>
+  <cacheFields count="3">
+    <cacheField name="a" numFmtId="0">
+      <sharedItems containsSemiMixedTypes="false" containsString="false" containsNumber="true" containsInteger="true" minValue="1.0" maxValue="8.0"/>
+    </cacheField>
+    <cacheField name="b" numFmtId="0">
+      <sharedItems containsSemiMixedTypes="false" containsString="false" containsNumber="true" containsInteger="true" minValue="2.0" maxValue="7.0" count="3">
+        <n v="2.0"/>
+        <n v="4.0"/>
+        <n v="7.0"/>
+      </sharedItems>
+    </cacheField>
+    <cacheField name="c" numFmtId="0">
+      <sharedItems containsSemiMixedTypes="false" containsString="false" containsNumber="true" containsInteger="true" minValue="3.0" maxValue="6.0"/>
+    </cacheField>
+  </cacheFields>
+</pivotCacheDefinition>

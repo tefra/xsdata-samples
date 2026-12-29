@@ -1,0 +1,3305 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:sld xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main">
+  <p:cSld>
+    <p:spTree>
+      <p:nvGrpSpPr>
+        <p:cNvPr id="1" name=""/>
+        <p:cNvGrpSpPr/>
+        <p:nvPr/>
+      </p:nvGrpSpPr>
+      <p:grpSpPr>
+        <a:xfrm>
+          <a:off x="0" y="0"/>
+          <a:ext cx="0" cy="0"/>
+          <a:chOff x="0" y="0"/>
+          <a:chExt cx="0" cy="0"/>
+        </a:xfrm>
+      </p:grpSpPr>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22531" name="Rectangle 3"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="28575" y="2963863"/>
+            <a:ext cx="8763000" cy="541337"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:gradFill rotWithShape="false">
+            <a:gsLst>
+              <a:gs pos="0">
+                <a:srgbClr val="333399"/>
+              </a:gs>
+              <a:gs pos="100000">
+                <a:srgbClr val="333399">
+                  <a:gamma/>
+                  <a:tint val="0"/>
+                  <a:invGamma/>
+                </a:srgbClr>
+              </a:gs>
+            </a:gsLst>
+            <a:lin ang="0" scaled="true"/>
+          </a:gradFill>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22532" name="Line 4"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeShapeType="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="714375" y="2354263"/>
+            <a:ext cx="1588" cy="3051175"/>
+          </a:xfrm>
+          <a:prstGeom prst="line">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:solidFill>
+              <a:schemeClr val="tx1"/>
+            </a:solidFill>
+            <a:round/>
+            <a:headEnd/>
+            <a:tailEnd type="triangle" w="med" len="med"/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22533" name="Line 5"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeShapeType="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="1552575" y="1554163"/>
+            <a:ext cx="7183438" cy="1587"/>
+          </a:xfrm>
+          <a:prstGeom prst="line">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:solidFill>
+              <a:schemeClr val="tx1"/>
+            </a:solidFill>
+            <a:round/>
+            <a:headEnd/>
+            <a:tailEnd type="triangle" w="med" len="med"/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22534" name="Rectangle 6"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="1555750" y="1897063"/>
+            <a:ext cx="1077913" cy="541337"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:solidFill>
+              <a:schemeClr val="tx1"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22535" name="Rectangle 7"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="2865438" y="1897063"/>
+            <a:ext cx="1079500" cy="541337"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:solidFill>
+              <a:schemeClr val="tx1"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22536" name="Rectangle 8"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="4175125" y="1897063"/>
+            <a:ext cx="1077913" cy="541337"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:solidFill>
+              <a:schemeClr val="tx1"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22537" name="Text Box 9"/>
+          <p:cNvSpPr txBox="true">
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="1558925" y="2117725"/>
+            <a:ext cx="1063625" cy="304800"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1400" b="true"/>
+              <a:t>Technology</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22538" name="Text Box 10"/>
+          <p:cNvSpPr txBox="true">
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="2981325" y="1974850"/>
+            <a:ext cx="838200" cy="517525"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1400" b="true"/>
+              <a:t>Business</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1400" b="true"/>
+              <a:t>Services</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22539" name="Text Box 11"/>
+          <p:cNvSpPr txBox="true">
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="4225925" y="2117725"/>
+            <a:ext cx="974725" cy="304800"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1400" b="true"/>
+              <a:t>Consumer</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:grpSp>
+        <p:nvGrpSpPr>
+          <p:cNvPr id="22540" name="Group 12"/>
+          <p:cNvGrpSpPr>
+            <a:grpSpLocks/>
+          </p:cNvGrpSpPr>
+          <p:nvPr/>
+        </p:nvGrpSpPr>
+        <p:grpSpPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="4448175" y="1309688"/>
+            <a:ext cx="1722438" cy="336550"/>
+            <a:chOff x="2976" y="907"/>
+            <a:chExt cx="1151" cy="329"/>
+          </a:xfrm>
+        </p:grpSpPr>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22541" name="Rectangle 13"/>
+            <p:cNvSpPr>
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="2976" y="960"/>
+              <a:ext cx="1151" cy="240"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:solidFill>
+              <a:srgbClr val="DDDDDD"/>
+            </a:solidFill>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="none" anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:endParaRPr lang="en-US"/>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22542" name="Text Box 14"/>
+            <p:cNvSpPr txBox="true">
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="3031" y="907"/>
+              <a:ext cx="1042" cy="329"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="none" anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1600" b="true" i="true"/>
+                <a:t>Industry Sectors</a:t>
+              </a:r>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+      </p:grpSp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22543" name="Rectangle 15"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="28575" y="1897063"/>
+            <a:ext cx="1365250" cy="541337"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:solidFill>
+            <a:srgbClr val="DDDDDD"/>
+          </a:solidFill>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22544" name="Text Box 16"/>
+          <p:cNvSpPr txBox="true">
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="153988" y="1733550"/>
+            <a:ext cx="1112837" cy="825500"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1600" b="true" i="true"/>
+              <a:t>Tailwind</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1600" b="true" i="true"/>
+              <a:t>Investment</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1600" b="true" i="true"/>
+              <a:t>Themes</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22545" name="Text Box 17"/>
+          <p:cNvSpPr txBox="true">
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="285750" y="3132138"/>
+            <a:ext cx="863600" cy="336550"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1600" b="true" i="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg2"/>
+                </a:solidFill>
+              </a:rPr>
+              <a:t>Internet</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22546" name="Rectangle 18"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="1565275" y="3040063"/>
+            <a:ext cx="1076325" cy="442912"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:solidFill>
+              <a:schemeClr val="tx1"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22547" name="Rectangle 19"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="2873375" y="3040063"/>
+            <a:ext cx="1076325" cy="442912"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:solidFill>
+              <a:schemeClr val="tx1"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22548" name="Rectangle 20"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="4170363" y="3035300"/>
+            <a:ext cx="1076325" cy="442913"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:solidFill>
+              <a:schemeClr val="tx1"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22549" name="Text Box 21"/>
+          <p:cNvSpPr txBox="true">
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="1546225" y="3065463"/>
+            <a:ext cx="1111250" cy="457200"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg2"/>
+                </a:solidFill>
+              </a:rPr>
+              <a:t>Web Software</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg2"/>
+                </a:solidFill>
+              </a:rPr>
+              <a:t>Applications</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22550" name="Text Box 22"/>
+          <p:cNvSpPr txBox="true">
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="2960688" y="2943225"/>
+            <a:ext cx="893762" cy="639763"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true"/>
+              <a:t>Web</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true"/>
+              <a:t>Consulting</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true"/>
+              <a:t>Services</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22551" name="Text Box 23"/>
+          <p:cNvSpPr txBox="true">
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="4071938" y="3003550"/>
+            <a:ext cx="1260475" cy="482600"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr"/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true"/>
+              <a:t>E-Retailing</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true"/>
+              <a:t>and Consumer Services</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22552" name="Rectangle 24"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="28575" y="3979863"/>
+            <a:ext cx="8763000" cy="541337"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:gradFill rotWithShape="false">
+            <a:gsLst>
+              <a:gs pos="0">
+                <a:srgbClr val="005528"/>
+              </a:gs>
+              <a:gs pos="100000">
+                <a:srgbClr val="005528">
+                  <a:gamma/>
+                  <a:tint val="0"/>
+                  <a:invGamma/>
+                </a:srgbClr>
+              </a:gs>
+            </a:gsLst>
+            <a:lin ang="0" scaled="true"/>
+          </a:gradFill>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22553" name="Text Box 25"/>
+          <p:cNvSpPr txBox="true">
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="88900" y="4198938"/>
+            <a:ext cx="1235075" cy="336550"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1600" b="true" i="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg2"/>
+                </a:solidFill>
+              </a:rPr>
+              <a:t>Outsourcing</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22554" name="Rectangle 26"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="1565275" y="4030663"/>
+            <a:ext cx="1076325" cy="442912"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:solidFill>
+              <a:schemeClr val="tx1"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22555" name="Rectangle 27"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="2873375" y="4030663"/>
+            <a:ext cx="1076325" cy="442912"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:solidFill>
+              <a:schemeClr val="tx1"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22556" name="Rectangle 28"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="4184650" y="4030663"/>
+            <a:ext cx="1076325" cy="442912"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:solidFill>
+              <a:schemeClr val="tx1"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22557" name="Text Box 29"/>
+          <p:cNvSpPr txBox="true">
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="2032000" y="4179888"/>
+            <a:ext cx="184150" cy="274637"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:endParaRPr lang="en-US" sz="1200" b="true"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22558" name="Text Box 30"/>
+          <p:cNvSpPr txBox="true">
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="3055938" y="4057650"/>
+            <a:ext cx="719137" cy="457200"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true"/>
+              <a:t>Staffing</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true"/>
+              <a:t>Services</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22559" name="Text Box 31"/>
+          <p:cNvSpPr txBox="true">
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="4203700" y="4056063"/>
+            <a:ext cx="1039813" cy="457200"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true"/>
+              <a:t>Sales</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true"/>
+              <a:t>Management</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22560" name="Rectangle 32"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="28575" y="4995863"/>
+            <a:ext cx="8763000" cy="541337"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:gradFill rotWithShape="false">
+            <a:gsLst>
+              <a:gs pos="0">
+                <a:srgbClr val="800000"/>
+              </a:gs>
+              <a:gs pos="100000">
+                <a:srgbClr val="800000">
+                  <a:gamma/>
+                  <a:tint val="0"/>
+                  <a:invGamma/>
+                </a:srgbClr>
+              </a:gs>
+            </a:gsLst>
+            <a:lin ang="0" scaled="true"/>
+          </a:gradFill>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22561" name="Text Box 33"/>
+          <p:cNvSpPr txBox="true">
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="23813" y="5189538"/>
+            <a:ext cx="1360487" cy="336550"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1600" b="true" i="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg2"/>
+                </a:solidFill>
+              </a:rPr>
+              <a:t>Consolidation</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22562" name="Rectangle 34"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="1565275" y="5068888"/>
+            <a:ext cx="1076325" cy="442912"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:solidFill>
+              <a:schemeClr val="tx1"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22563" name="Rectangle 35"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="2873375" y="5068888"/>
+            <a:ext cx="1076325" cy="442912"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:solidFill>
+              <a:schemeClr val="tx1"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22564" name="Rectangle 36"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="4184650" y="5068888"/>
+            <a:ext cx="1076325" cy="442912"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:solidFill>
+              <a:schemeClr val="tx1"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22565" name="Text Box 37"/>
+          <p:cNvSpPr txBox="true">
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="1649413" y="5094288"/>
+            <a:ext cx="920750" cy="457200"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg2"/>
+                </a:solidFill>
+              </a:rPr>
+              <a:t>Voice/Data</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg2"/>
+                </a:solidFill>
+              </a:rPr>
+              <a:t>Integration</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22566" name="Text Box 38"/>
+          <p:cNvSpPr txBox="true">
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="3040063" y="4973638"/>
+            <a:ext cx="762000" cy="639762"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true"/>
+              <a:t>Service</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true"/>
+              <a:t>Provider</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true"/>
+              <a:t>Roll-Ups</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22567" name="Text Box 39"/>
+          <p:cNvSpPr txBox="true">
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="4649788" y="5218113"/>
+            <a:ext cx="184150" cy="274637"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:endParaRPr lang="en-US" sz="1200" b="true"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22568" name="Rectangle 40"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="28575" y="6011863"/>
+            <a:ext cx="8763000" cy="541337"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:gradFill rotWithShape="false">
+            <a:gsLst>
+              <a:gs pos="0">
+                <a:srgbClr val="800080"/>
+              </a:gs>
+              <a:gs pos="100000">
+                <a:srgbClr val="800080">
+                  <a:gamma/>
+                  <a:tint val="0"/>
+                  <a:invGamma/>
+                </a:srgbClr>
+              </a:gs>
+            </a:gsLst>
+            <a:lin ang="0" scaled="true"/>
+          </a:gradFill>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22569" name="Text Box 41"/>
+          <p:cNvSpPr txBox="true">
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="0" y="6180138"/>
+            <a:ext cx="1404938" cy="336550"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1600" b="true" i="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg2"/>
+                </a:solidFill>
+              </a:rPr>
+              <a:t>Demographics</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22570" name="Rectangle 42"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="1565275" y="6088063"/>
+            <a:ext cx="1076325" cy="442912"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:solidFill>
+              <a:schemeClr val="tx1"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22571" name="Rectangle 43"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="2873375" y="6088063"/>
+            <a:ext cx="1076325" cy="442912"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:solidFill>
+              <a:schemeClr val="tx1"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22572" name="Rectangle 44"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="4184650" y="6088063"/>
+            <a:ext cx="1076325" cy="442912"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:solidFill>
+              <a:schemeClr val="tx1"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22573" name="Text Box 45"/>
+          <p:cNvSpPr txBox="true">
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="1646238" y="6113463"/>
+            <a:ext cx="928687" cy="457200"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg2"/>
+                </a:solidFill>
+              </a:rPr>
+              <a:t>Web-Based</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg2"/>
+                </a:solidFill>
+              </a:rPr>
+              <a:t>Services</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22574" name="Text Box 46"/>
+          <p:cNvSpPr txBox="true">
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="2986088" y="6238875"/>
+            <a:ext cx="852487" cy="274638"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true"/>
+              <a:t>Education</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22575" name="Text Box 47"/>
+          <p:cNvSpPr txBox="true">
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="4276725" y="6113463"/>
+            <a:ext cx="904875" cy="457200"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true"/>
+              <a:t>Travel &amp;</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true"/>
+              <a:t>Hospitality</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22576" name="Text Box 48"/>
+          <p:cNvSpPr txBox="true">
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="1527175" y="4025900"/>
+            <a:ext cx="1174750" cy="457200"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg2"/>
+                </a:solidFill>
+              </a:rPr>
+              <a:t>Contract</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg2"/>
+                </a:solidFill>
+              </a:rPr>
+              <a:t>Manufacturing</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22577" name="Text Box 49"/>
+          <p:cNvSpPr txBox="true">
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="4157663" y="5092700"/>
+            <a:ext cx="1147762" cy="457200"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="12700">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true"/>
+              <a:t>Brand</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1200" b="true"/>
+              <a:t>Consolidations</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:grpSp>
+        <p:nvGrpSpPr>
+          <p:cNvPr id="22578" name="Group 50"/>
+          <p:cNvGrpSpPr>
+            <a:grpSpLocks/>
+          </p:cNvGrpSpPr>
+          <p:nvPr/>
+        </p:nvGrpSpPr>
+        <p:grpSpPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="8027988" y="1897063"/>
+            <a:ext cx="1079500" cy="3149600"/>
+            <a:chOff x="3632" y="1296"/>
+            <a:chExt cx="721" cy="3072"/>
+          </a:xfrm>
+        </p:grpSpPr>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22579" name="Rectangle 51"/>
+            <p:cNvSpPr>
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="3632" y="1296"/>
+              <a:ext cx="721" cy="528"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:solidFill>
+                <a:schemeClr val="tx1"/>
+              </a:solidFill>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:endParaRPr lang="en-US"/>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22580" name="Text Box 52"/>
+            <p:cNvSpPr txBox="true">
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="3705" y="1313"/>
+              <a:ext cx="575" cy="505"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="none" anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1400" b="true"/>
+                <a:t>Media &amp;</a:t>
+              </a:r>
+            </a:p>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1400" b="true"/>
+                <a:t>Telecom</a:t>
+              </a:r>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22581" name="Rectangle 53"/>
+            <p:cNvSpPr>
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="3633" y="2016"/>
+              <a:ext cx="719" cy="432"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:solidFill>
+                <a:schemeClr val="tx1"/>
+              </a:solidFill>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:endParaRPr lang="en-US"/>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22582" name="Text Box 54"/>
+            <p:cNvSpPr txBox="true">
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="3666" y="2078"/>
+              <a:ext cx="654" cy="308"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr anchor="ctr"/>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1200" b="true"/>
+                <a:t>New Media and Broadband</a:t>
+              </a:r>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22583" name="Rectangle 55"/>
+            <p:cNvSpPr>
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="3633" y="2640"/>
+              <a:ext cx="719" cy="432"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:solidFill>
+                <a:schemeClr val="tx1"/>
+              </a:solidFill>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:endParaRPr lang="en-US"/>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22584" name="Text Box 56"/>
+            <p:cNvSpPr txBox="true">
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="3646" y="2628"/>
+              <a:ext cx="694" cy="446"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="none" anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1200" b="true"/>
+                <a:t>Tower</a:t>
+              </a:r>
+            </a:p>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1200" b="true"/>
+                <a:t>Management</a:t>
+              </a:r>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22585" name="Rectangle 57"/>
+            <p:cNvSpPr>
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="3633" y="3294"/>
+              <a:ext cx="719" cy="432"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:solidFill>
+                <a:schemeClr val="tx1"/>
+              </a:solidFill>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:endParaRPr lang="en-US"/>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22586" name="Text Box 58"/>
+            <p:cNvSpPr txBox="true">
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="3770" y="3371"/>
+              <a:ext cx="444" cy="268"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="none" anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1200" b="true"/>
+                <a:t>CLECs</a:t>
+              </a:r>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22587" name="Rectangle 59"/>
+            <p:cNvSpPr>
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="3633" y="3936"/>
+              <a:ext cx="719" cy="432"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:solidFill>
+                <a:schemeClr val="tx1"/>
+              </a:solidFill>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:endParaRPr lang="en-US"/>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22588" name="Text Box 60"/>
+            <p:cNvSpPr txBox="true">
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="3675" y="4012"/>
+              <a:ext cx="635" cy="268"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="none" anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1200" b="true"/>
+                <a:t>PCS ESMR</a:t>
+              </a:r>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+      </p:grpSp>
+      <p:grpSp>
+        <p:nvGrpSpPr>
+          <p:cNvPr id="22589" name="Group 61"/>
+          <p:cNvGrpSpPr>
+            <a:grpSpLocks/>
+          </p:cNvGrpSpPr>
+          <p:nvPr/>
+        </p:nvGrpSpPr>
+        <p:grpSpPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="5461000" y="1897063"/>
+            <a:ext cx="2320925" cy="3151187"/>
+            <a:chOff x="4454" y="1296"/>
+            <a:chExt cx="1551" cy="3074"/>
+          </a:xfrm>
+        </p:grpSpPr>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22590" name="Rectangle 62"/>
+            <p:cNvSpPr>
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="4454" y="1296"/>
+              <a:ext cx="720" cy="528"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:solidFill>
+                <a:schemeClr val="tx1"/>
+              </a:solidFill>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:endParaRPr lang="en-US"/>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22591" name="Rectangle 63"/>
+            <p:cNvSpPr>
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="5280" y="1296"/>
+              <a:ext cx="720" cy="528"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:solidFill>
+                <a:schemeClr val="tx1"/>
+              </a:solidFill>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:endParaRPr lang="en-US"/>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22592" name="Text Box 64"/>
+            <p:cNvSpPr txBox="true">
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="4510" y="1313"/>
+              <a:ext cx="597" cy="505"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="none" anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1400" b="true"/>
+                <a:t>Financial</a:t>
+              </a:r>
+            </a:p>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1400" b="true"/>
+                <a:t>Services</a:t>
+              </a:r>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22593" name="Text Box 65"/>
+            <p:cNvSpPr txBox="true">
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="5402" y="1313"/>
+              <a:ext cx="466" cy="505"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="none" anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1400" b="true"/>
+                <a:t>Health</a:t>
+              </a:r>
+            </a:p>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1400" b="true"/>
+                <a:t>Care</a:t>
+              </a:r>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22594" name="Rectangle 66"/>
+            <p:cNvSpPr>
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="4460" y="2016"/>
+              <a:ext cx="719" cy="432"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:solidFill>
+                <a:schemeClr val="tx1"/>
+              </a:solidFill>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:endParaRPr lang="en-US"/>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22595" name="Rectangle 67"/>
+            <p:cNvSpPr>
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="5285" y="2016"/>
+              <a:ext cx="720" cy="432"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:solidFill>
+                <a:schemeClr val="tx1"/>
+              </a:solidFill>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:endParaRPr lang="en-US"/>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22596" name="Text Box 68"/>
+            <p:cNvSpPr txBox="true">
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="4549" y="1915"/>
+              <a:ext cx="532" cy="625"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="none" anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1200" b="true"/>
+                <a:t>Online</a:t>
+              </a:r>
+            </a:p>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1200" b="true"/>
+                <a:t>Financial</a:t>
+              </a:r>
+            </a:p>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1200" b="true"/>
+                <a:t>Services</a:t>
+              </a:r>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22597" name="Text Box 69"/>
+            <p:cNvSpPr txBox="true">
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="5332" y="2004"/>
+              <a:ext cx="621" cy="446"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="none" anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1200" b="true"/>
+                <a:t>Web-Based</a:t>
+              </a:r>
+            </a:p>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1200" b="true"/>
+                <a:t>Diagnostics</a:t>
+              </a:r>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22598" name="Rectangle 70"/>
+            <p:cNvSpPr>
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="4460" y="2640"/>
+              <a:ext cx="719" cy="432"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:solidFill>
+                <a:schemeClr val="tx1"/>
+              </a:solidFill>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:endParaRPr lang="en-US"/>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22599" name="Rectangle 71"/>
+            <p:cNvSpPr>
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="5285" y="2640"/>
+              <a:ext cx="720" cy="432"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:solidFill>
+                <a:schemeClr val="tx1"/>
+              </a:solidFill>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:endParaRPr lang="en-US"/>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22600" name="Text Box 72"/>
+            <p:cNvSpPr txBox="true">
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="4493" y="2628"/>
+              <a:ext cx="650" cy="446"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="none" anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1200" b="true"/>
+                <a:t>Transaction</a:t>
+              </a:r>
+            </a:p>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1200" b="true"/>
+                <a:t>Processing</a:t>
+              </a:r>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22601" name="Text Box 73"/>
+            <p:cNvSpPr txBox="true">
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="5380" y="2540"/>
+              <a:ext cx="525" cy="624"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="none" anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1200" b="true"/>
+                <a:t>Clinical</a:t>
+              </a:r>
+            </a:p>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1200" b="true"/>
+                <a:t>Research</a:t>
+              </a:r>
+            </a:p>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1200" b="true"/>
+                <a:t>Labs</a:t>
+              </a:r>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22602" name="Rectangle 74"/>
+            <p:cNvSpPr>
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="4460" y="3294"/>
+              <a:ext cx="719" cy="432"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:solidFill>
+                <a:schemeClr val="tx1"/>
+              </a:solidFill>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:endParaRPr lang="en-US"/>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22603" name="Rectangle 75"/>
+            <p:cNvSpPr>
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="5285" y="3294"/>
+              <a:ext cx="720" cy="432"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:solidFill>
+                <a:schemeClr val="tx1"/>
+              </a:solidFill>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:endParaRPr lang="en-US"/>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22604" name="Text Box 76"/>
+            <p:cNvSpPr txBox="true">
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="5360" y="3281"/>
+              <a:ext cx="571" cy="446"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="none" anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1200" b="true"/>
+                <a:t>Pharmacy</a:t>
+              </a:r>
+            </a:p>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1200" b="true"/>
+                <a:t>Benefits</a:t>
+              </a:r>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22605" name="Rectangle 77"/>
+            <p:cNvSpPr>
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="4460" y="3936"/>
+              <a:ext cx="719" cy="432"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:solidFill>
+                <a:schemeClr val="tx1"/>
+              </a:solidFill>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:endParaRPr lang="en-US"/>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22606" name="Rectangle 78"/>
+            <p:cNvSpPr>
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="5285" y="3936"/>
+              <a:ext cx="720" cy="432"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:solidFill>
+                <a:schemeClr val="tx1"/>
+              </a:solidFill>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:endParaRPr lang="en-US"/>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22607" name="Text Box 79"/>
+            <p:cNvSpPr txBox="true">
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="4470" y="3924"/>
+              <a:ext cx="695" cy="446"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="none" anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1200" b="true"/>
+                <a:t>Asset</a:t>
+              </a:r>
+            </a:p>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1200" b="true"/>
+                <a:t>Management</a:t>
+              </a:r>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22608" name="Text Box 80"/>
+            <p:cNvSpPr txBox="true">
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="5460" y="3924"/>
+              <a:ext cx="367" cy="446"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="none" anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1200" b="true"/>
+                <a:t>Elder</a:t>
+              </a:r>
+            </a:p>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1200" b="true"/>
+                <a:t>Care</a:t>
+              </a:r>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="22609" name="Text Box 81"/>
+            <p:cNvSpPr txBox="true">
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="4501" y="3281"/>
+              <a:ext cx="593" cy="446"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="none" anchor="ctr">
+              <a:spAutoFit/>
+            </a:bodyPr>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1200" b="true"/>
+                <a:t>Sub-Prime</a:t>
+              </a:r>
+            </a:p>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="1200" b="true"/>
+                <a:t>Lending</a:t>
+              </a:r>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+      </p:grpSp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="22610" name="Rectangle 82"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="1095375" y="228600"/>
+            <a:ext cx="7793038" cy="1143000"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="9525">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="b"/>
+          <a:lstStyle/>
+          <a:p>
+            <a:r>
+              <a:rPr lang="en-US" sz="4400">
+                <a:solidFill>
+                  <a:schemeClr val="tx2"/>
+                </a:solidFill>
+                <a:latin typeface="Tahoma" pitchFamily="34" charset="0"/>
+              </a:rPr>
+              <a:t>Often Slides Have Lots of Little Textboxes</a:t>
+            </a:r>
+            <a:endParaRPr lang="en-US" sz="4400">
+              <a:solidFill>
+                <a:schemeClr val="tx2"/>
+              </a:solidFill>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+    </p:spTree>
+  </p:cSld>
+  <p:clrMapOvr>
+    <a:masterClrMapping/>
+  </p:clrMapOvr>
+  <p:transition advTm="2048"/>
+</p:sld>

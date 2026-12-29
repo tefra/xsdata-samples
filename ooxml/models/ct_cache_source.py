@@ -1,0 +1,55 @@
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+from ooxml.models.ct_consolidation import CtConsolidation
+from ooxml.models.ct_extension_list_3 import CtExtensionList3
+from ooxml.models.ct_worksheet_source import CtWorksheetSource
+from ooxml.models.st_source_type_2 import StSourceType2
+
+__NAMESPACE__ = "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
+
+
+@dataclass(kw_only=True)
+class CtCacheSource:
+    class Meta:
+        name = "CT_CacheSource"
+
+    worksheet_source_or_consolidation_or_ext_lst: (
+        CtWorksheetSource | CtConsolidation | CtExtensionList3 | None
+    ) = field(
+        default=None,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "worksheetSource",
+                    "type": CtWorksheetSource,
+                    "namespace": "http://schemas.openxmlformats.org/spreadsheetml/2006/main",
+                },
+                {
+                    "name": "consolidation",
+                    "type": CtConsolidation,
+                    "namespace": "http://schemas.openxmlformats.org/spreadsheetml/2006/main",
+                },
+                {
+                    "name": "extLst",
+                    "type": CtExtensionList3,
+                    "namespace": "http://schemas.openxmlformats.org/spreadsheetml/2006/main",
+                },
+            ),
+        },
+    )
+    type_value: StSourceType2 = field(
+        metadata={
+            "name": "type",
+            "type": "Attribute",
+        }
+    )
+    connection_id: int = field(
+        default=0,
+        metadata={
+            "name": "connectionId",
+            "type": "Attribute",
+        },
+    )

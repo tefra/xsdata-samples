@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:sld xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main">
+  <p:cSld>
+    <p:spTree>
+      <p:nvGrpSpPr>
+        <p:cNvPr id="1" name=""/>
+        <p:cNvGrpSpPr/>
+        <p:nvPr/>
+      </p:nvGrpSpPr>
+      <p:grpSpPr>
+        <a:xfrm>
+          <a:off x="0" y="0"/>
+          <a:ext cx="0" cy="0"/>
+          <a:chOff x="0" y="0"/>
+          <a:chExt cx="0" cy="0"/>
+        </a:xfrm>
+      </p:grpSpPr>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="11266" name="Rectangle 2"/>
+          <p:cNvSpPr>
+            <a:spLocks noGrp="true" noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr>
+            <p:ph type="title"/>
+          </p:nvPr>
+        </p:nvSpPr>
+        <p:spPr/>
+        <p:txBody>
+          <a:bodyPr/>
+          <a:lstStyle/>
+          <a:p>
+            <a:r>
+              <a:rPr lang="en-US"/>
+              <a:t>Some more text related features…</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="11271" name="Rectangle 7"/>
+          <p:cNvSpPr>
+            <a:spLocks noGrp="true" noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr>
+            <p:ph type="body" sz="half" idx="1"/>
+          </p:nvPr>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:solidFill>
+            <a:srgbClr val="CC99FF"/>
+          </a:solidFill>
+          <a:ln w="25400">
+            <a:solidFill>
+              <a:srgbClr val="800080"/>
+            </a:solidFill>
+          </a:ln>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr/>
+          <a:lstStyle/>
+          <a:p>
+            <a:r>
+              <a:rPr lang="en-US" sz="2800" b="true"/>
+              <a:t>Bold</a:t>
+            </a:r>
+            <a:r>
+              <a:rPr lang="en-US" sz="2800"/>
+              <a:t>, </a:t>
+            </a:r>
+            <a:r>
+              <a:rPr lang="en-US" sz="2800" i="true"/>
+              <a:t>Italicized</a:t>
+            </a:r>
+            <a:r>
+              <a:rPr lang="en-US" sz="2800"/>
+              <a:t>, </a:t>
+            </a:r>
+            <a:r>
+              <a:rPr lang="en-US" sz="2800">
+                <a:effectLst>
+                  <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                    <a:srgbClr val="FFFFFF"/>
+                  </a:outerShdw>
+                </a:effectLst>
+              </a:rPr>
+              <a:t>shadow</a:t>
+            </a:r>
+            <a:r>
+              <a:rPr lang="en-US" sz="2800"/>
+              <a:t>, </a:t>
+            </a:r>
+            <a:r>
+              <a:rPr lang="en-US" sz="2800">
+                <a:solidFill>
+                  <a:srgbClr val="CC99FF"/>
+                </a:solidFill>
+                <a:effectDag name="">
+                  <a:cont type="tree" name="">
+                    <a:effect ref="fillLine"/>
+                    <a:outerShdw dist="38100" dir="13500000" algn="br">
+                      <a:srgbClr val="DDBBFF"/>
+                    </a:outerShdw>
+                  </a:cont>
+                  <a:cont type="tree" name="">
+                    <a:effect ref="fillLine"/>
+                    <a:outerShdw dist="38100" dir="2700000" algn="tl">
+                      <a:srgbClr val="7A5B99"/>
+                    </a:outerShdw>
+                  </a:cont>
+                  <a:effect ref="fillLine"/>
+                </a:effectDag>
+              </a:rPr>
+              <a:t>emboss</a:t>
+            </a:r>
+            <a:r>
+              <a:rPr lang="en-US" sz="2800"/>
+              <a:t>, </a:t>
+            </a:r>
+            <a:r>
+              <a:rPr lang="en-US" sz="2800" u="sng"/>
+              <a:t>underline</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:r>
+              <a:rPr lang="en-US" sz="2800" baseline="30000"/>
+              <a:t>Superscript</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:r>
+              <a:rPr lang="en-US" sz="2800"/>
+              <a:t>Formatted placeholder</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:r>
+              <a:rPr lang="en-US" sz="2800" baseline="-25000"/>
+              <a:t>subscript</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:graphicFrame>
+        <p:nvGraphicFramePr>
+          <p:cNvPr id="11267" name="Object 3"/>
+          <p:cNvGraphicFramePr>
+            <a:graphicFrameLocks noChangeAspect="true"/>
+          </p:cNvGraphicFramePr>
+          <p:nvPr>
+            <p:ph sz="half" idx="2"/>
+          </p:nvPr>
+        </p:nvGraphicFramePr>
+        <p:xfrm>
+          <a:off x="1173163" y="4114800"/>
+          <a:ext cx="7772400" cy="1981200"/>
+        </p:xfrm>
+        <a:graphic>
+          <a:graphicData uri="http://schemas.openxmlformats.org/presentationml/2006/ole">
+            <p:oleObj spid="_x0000_s11267" name="Microsoft WordArt 3.2" r:id="rId3" imgW="7772400" imgH="1981080" progId="MSWordArt.2">
+              <p:embed/>
+            </p:oleObj>
+          </a:graphicData>
+        </a:graphic>
+      </p:graphicFrame>
+    </p:spTree>
+  </p:cSld>
+  <p:clrMapOvr>
+    <a:masterClrMapping/>
+  </p:clrMapOvr>
+  <p:transition advTm="3744"/>
+</p:sld>
