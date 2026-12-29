@@ -17,7 +17,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class TransAbstract:
     """
-    <div> <h3>Translated Abstract</h3> </div>.
+    Translated Abstract.
     """
 
     class Meta:

@@ -35,7 +35,7 @@ class AbstractorSubPortType:
     :ivar vendor_extensions:
     :ivar id:
     :ivar is_io: When present and set to 'true' identifies this port as
-        being an I/O to the containing structure port type.  Only valid
+        being an I/O to the containing structure port type. Only valid
         for subPorts contained in a structured port with
         structType='interface'.
     """
@@ -140,7 +140,7 @@ class AbstractorPortStructuredType:
     :ivar sub_ports:
     :ivar struct_port_type_defs:
     :ivar packed: When not present or set to 'true' indicates that this
-        structured port is 'packed'.  If present and set to 'false',
+        structured port is 'packed'. If present and set to 'false',
         indicates that this structured port is 'unpacked'.
     """
 

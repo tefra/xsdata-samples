@@ -29,7 +29,7 @@ class Ii(AnyType):
     assigning_authority_name
         A human readable name or mnemonic for the assigning authority. This
         name may be provided solely for the convenience of unaided humans
-        interpreting an  value and can have no computational meaning. Note:
+        interpreting an value and can have no computational meaning. Note:
         no automated processing must depend on the assigning authority name
         to be present in any form.
     displayable

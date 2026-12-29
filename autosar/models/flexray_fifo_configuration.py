@@ -26,8 +26,8 @@ class FlexrayFifoConfiguration:
     :ivar base_cycle: FIFO cycle counter acceptance criteria.
     :ivar channel_ref: Fifo channel admittance criteria.
     :ivar cycle_repetition: FIFO cycle counter acceptance criteria.
-    :ivar fifo_depth: FrFifoDepth configures the maximum number of rx-
-        frames which can be contained in the FIFO.
+    :ivar fifo_depth: FrFifoDepth configures the maximum number of
+        rx-frames which can be contained in the FIFO.
     :ivar fifo_ranges: FIFO Frame Id range acceptance criteria.
     :ivar msg_id_mask: FIFO message identifier acceptance criteria (Mask
         filter).

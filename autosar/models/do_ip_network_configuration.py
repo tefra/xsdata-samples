@@ -26,8 +26,10 @@ class DoIpNetworkConfiguration:
     :ivar eid_retrieval: This attribute defines how DoIp Entitiy
         Identification is retrieved.
     :ivar is_activation_line_dependent: This attribute defines whether
-        the network interface * is started "on-demand" when an
-        activation line is sensed or * is always available.
+        the network interface
+
+        * is started "on-demand" when an activation line is sensed or
+        * is always available.
     :ivar max_initial_vehicle_announcement_time: Upper bound for the
         time to wait in [s] for sending first vehicle announcement
         message after IP address assignment. Represents parameter

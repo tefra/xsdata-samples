@@ -14,8 +14,7 @@ class DateMapType(IdentifiableType):
     """
     :ivar source:
     :ivar target:
-    :ivar
-        frequency_dimension_or_mapped_frequencies_or_target_frequency_id:
+    :ivar frequency_dimension_or_mapped_frequencies_or_target_frequency_id:
     :ivar resolve_period: Indicates the point in time to resolve to when
         mapping from low frequency periods to higher frequency periods.
     """

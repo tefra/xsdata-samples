@@ -23,11 +23,13 @@ class BswTriggerDirectImplementation:
         SchM API to raise the appropriate events in components or
         modules receiving the trigger, this ISR directly schedules the
         triggered ExecutableEntitys. The ISR name is required by the
-        integrator to map the BswEvents and RTEEvents to  this ISR.
+        integrator to map the BswEvents and RTEEvents to this ISR.
     :ivar mastered_trigger_ref: The trigger which is directly mastered
-        by this module. There may be several different
-        BswTriggerDirectImplementations mastering the same Trigger. This
-        may be required e.g. due to memory partitioning.
+        by this module.
+
+        There may be several different BswTriggerDirectImplementations
+        mastering the same Trigger. This may be required e.g. due to
+        memory partitioning.
     :ivar task: The name of the OS task, which is controlled by the
         referred trigger. This means, that the module uses the trigger
         condition to directly activate an OS task instead of calling an

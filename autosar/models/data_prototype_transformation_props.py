@@ -37,8 +37,9 @@ class DataPrototypeTransformationProps:
     :ivar data_prototype_ref: Reference to a DataPrototype that is
         transported in the serialized ISignal.
     :ivar ident: This adds the ability to add a shortName to
-        DataPrototypeTransformationProps. Please note that the short-
-        name needs to be provided if the splitable mechanism is used.
+        DataPrototypeTransformationProps. Please note that the
+        short-name needs to be provided if the splitable mechanism is
+        used.
     :ivar network_representation_props: Specification of the actual
         network representation for the referenced primitive
         DataPrototype. If a network representation is provided then the

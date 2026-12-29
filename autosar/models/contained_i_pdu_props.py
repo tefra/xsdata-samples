@@ -40,17 +40,21 @@ class ContainedIPduProps:
         priority.
     :ivar timeout: Defines an IPdu specific sender timeout which adapts
         the ContainerIPdu transmission timer when this containedIPdu is
-        put inside the ContainerIPdu: * f the ContainerIPdu transmission
-        timer is already running, and the transmission timer value is
-        greater than ContainedIPduProps.timeout, then the transmission
-        timer value is reduced to ContainedIPduProps.timeout. * If the
-        ContainerIPdu transmission timer is already running, and the
-        transmission timer value is less than or equal to
-        ContainedIPduProps.timeout, then the transmission timer value is
-        not changed. * If the ContainerIPdu transmission timer is not
-        running, then the transmission timer value is set to
-        ContainedIPduProps.timeout. This attribute is ignored on
-        receiver side.
+        put inside the ContainerIPdu:
+
+        * f the ContainerIPdu transmission timer is already running, and
+          the transmission timer value is greater than
+          ContainedIPduProps.timeout, then the transmission timer value
+          is reduced to ContainedIPduProps.timeout.
+        * If the ContainerIPdu transmission timer is already running,
+          and the transmission timer value is less than or equal to
+          ContainedIPduProps.timeout, then the transmission timer value
+          is not changed.
+        * If the ContainerIPdu transmission timer is not running, then
+          the transmission timer value is set to
+          ContainedIPduProps.timeout.
+
+        This attribute is ignored on receiver side.
     :ivar trigger: Defines whether this IPdu does trigger the sending of
         the ContainerIPdu. This attribute is ignored on receiver side.
     :ivar update_indication_bit_position: The updateIndicationBit

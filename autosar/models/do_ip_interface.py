@@ -45,8 +45,10 @@ class DoIpInterface:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -60,7 +62,7 @@ class DoIpInterface:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar alive_check_response_timeout: This attribute defines the
-        timeout  in seconds for waiting for response to an Alive Check
+        timeout in seconds for waiting for response to an Alive Check
         request before the connection is considered to be disconnected.
         Represents parameter T_TCP_AliveCheck of ISO 13400-2:2012.
     :ivar do_ip_routing_activations: Collection of DoIpRoutingActivation
@@ -90,8 +92,10 @@ class DoIpInterface:
         message after IP address assignment. Represents parameter
         A_DoIP_Announce_Wait of ISO 13400-2:2012
     :ivar is_activation_line_dependent: This attribute defines whether
-        the network interface * is started "on-demand" when an
-        activation line is sensed or * is always available.
+        the network interface
+
+        * is started "on-demand" when an activation line is sensed or
+        * is always available.
     :ivar max_tester_connections: Maximum amount of tester connections
         that shall be maintained at one time before alive check is
         performed.
@@ -127,7 +131,7 @@ class DoIpInterface:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

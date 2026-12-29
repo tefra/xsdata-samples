@@ -17,11 +17,15 @@ class SwValues:
     This meta-class represents a list of values.
 
     These values can either be the input values of a curve (abscissa
-    values) or the associated values (ordinate values). For
-    multidimensional structures, the values are ordered such that they
-    follow the memory layout, see TPS_SWCT_01882 In particular for maps and
-    cuboids etc. the resulting long value list can be subsectioned using
-    ValueGroup. But the processing needs to be done as if vg is not there.
+    values) or the associated values (ordinate values).
+
+    For multidimensional structures, the values are ordered such that they
+    follow the memory layout, see TPS_SWCT_01882
+
+    In particular for maps and cuboids etc. the resulting long value list
+    can be subsectioned using ValueGroup. But the processing needs to be
+    done as if vg is not there.
+
     Note that numerical values and textual values should not be mixed.
 
     :ivar choice:

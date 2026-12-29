@@ -66,8 +66,10 @@ class CompositionSwComponentType:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -89,13 +91,17 @@ class CompositionSwComponentType:
         blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
-        elements. As of now it is modeled as a String.  In general it
-        should follow the pattern: pattern = (placeholder | namePart)*
-        placeholder = "{" namePart "}" namePart = identifier | "_" This
-        is subject to be refined in subsequent versions. Note that this
-        is marked as obsolete. Use the xml attribute namePattern instead
-        as it applies to Identifier and CIdentifier (shortName, symbol
-        etc.)
+        elements. As of now it is modeled as a String. In general it
+        should follow the pattern:
+
+        pattern = (placeholder | namePart)* placeholder = "{" namePart
+        "}" namePart = identifier | "_"
+
+        This is subject to be refined in subsequent versions.
+
+        Note that this is marked as obsolete. Use the xml attribute
+        namePattern instead as it applies to Identifier and CIdentifier
+        (shortName, symbol etc.)
     :ivar sw_component_documentations: This adds a documentation to the
         SwComponentType. The upper multiplicity of this role has been
         increased to * due to resolving an atpVariation stereotype. The
@@ -103,9 +109,11 @@ class CompositionSwComponentType:
     :ivar consistency_needss: This represents the collection of
         ConsistencyNeeds owned by the enclosing SwComponentType.
     :ivar ports: The PortPrototypes through which this SwComponentType
-        can communicate. The aggregation of PortPrototype is subject to
-        variability with the purpose to support the conditional
-        existence of PortPrototypes.
+        can communicate.
+
+        The aggregation of PortPrototype is subject to variability with
+        the purpose to support the conditional existence of
+        PortPrototypes.
     :ivar port_groups: A port group being part of this component.
     :ivar swc_mapping_constraint_refs: Reference to constraints that are
         valid for this SwComponentType.
@@ -120,7 +128,9 @@ class CompositionSwComponentType:
         SwComponentPrototypes is resolved post-build, the deselected
         SwComponentPrototypes are still contained in the ECUs build but
         the instances are inactive in that they are not scheduled by the
-        RTE. The use case for having 0 components owned by the
+        RTE.
+
+        The use case for having 0 components owned by the
         CompositionSwComponentType could be to deliver an empty
         CompositionSwComponentType to e.g. a supplier for filling the
         internal structure. '''end restrict to CP''' '''begin restrict
@@ -129,28 +139,33 @@ class CompositionSwComponentType:
     :ivar connectors: SwConnectors have the principal ability to
         establish a connection among PortPrototypes. They can have many
         roles in the context of a CompositionSwComponentType. Details
-        are refined by subclasses. The aggregation of SwConnectors is
-        subject to variability with the purpose to support variant data
-        flow.
+        are refined by subclasses.
+
+        The aggregation of SwConnectors is subject to variability with
+        the purpose to support variant data flow.
     :ivar constant_value_mapping_refs: Reference to the
         ConstantSpecificationMapping to be applied for initValues of
         PPortComSpecs and RPortComSpec.
     :ivar data_type_mapping_refs: '''begin restrict to CP''' Reference
         to the DataTypeMappingSet to be applied for the used
-        ApplicationDataTypes in PortInterfaces. Background: when
-        developing subsystems it may happen that ApplicationDataTypes
-        are used on the surface of CompositionSwComponentTypes. In this
-        case it would be reasonable to be able to also provide the
-        intended mapping to the ImplementationDataTypes. However, this
-        mapping shall be informal and not technically binding for the
-        implementors mainly because the RTE generator is not concerned
-        about the CompositionSwComponentTypes. Rationale: if the mapping
-        of ApplicationDataTypes on the delegated and inner PortPrototype
-        matches then the mapping to ImplementationDataTypes is not
-        impacting compatibility. '''end restrict to CP''' '''begin
-        restrict to AP''' Reference to the DataTypeMappingSet to be
-        applied for the used ApplicationDataTypes in ServiceInterfaces.
-        '''end restrict to AP'''
+        ApplicationDataTypes in PortInterfaces.
+
+        Background: when developing subsystems it may happen that
+        ApplicationDataTypes are used on the surface of
+        CompositionSwComponentTypes. In this case it would be reasonable
+        to be able to also provide the intended mapping to the
+        ImplementationDataTypes. However, this mapping shall be informal
+        and not technically binding for the implementors mainly because
+        the RTE generator is not concerned about the
+        CompositionSwComponentTypes.
+
+        Rationale: if the mapping of ApplicationDataTypes on the
+        delegated and inner PortPrototype matches then the mapping to
+        ImplementationDataTypes is not impacting compatibility. '''end
+        restrict to CP''' '''begin restrict to AP''' Reference to the
+        DataTypeMappingSet to be applied for the used
+        ApplicationDataTypes in ServiceInterfaces. '''end restrict to
+        AP'''
     :ivar instantiation_rte_event_propss: This allows to define
         instantiation specific properties for RTE Events, in particular
         for instance specific scheduling.
@@ -175,7 +190,7 @@ class CompositionSwComponentType:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

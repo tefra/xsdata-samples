@@ -18,7 +18,10 @@ class MacSecProps:
     (PHY).
 
     :ivar auto_start: This attribute defines how the Port Access Entity
-        (PAE) is started: * true := Autostart * false := Manual Start
+        (PAE) is started:
+
+        * true := Autostart
+        * false := Manual Start
     :ivar mac_sec_kay_config: Properties to configure the MKA instance
         (KaY) for a controlled CouplingPort (PaE).
     :ivar on_fail_permissive_mode: This attribute sets the behavior of

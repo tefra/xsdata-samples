@@ -22,7 +22,7 @@ class AggregationCondition:
         object shall occur. If this primitive attribute is not set, then
         the object is optional.
     :ivar upper_multiplicity: Specifies the maximum number of times an
-        object may occur.  If this primitive attribute is not set, then
+        object may occur. If this primitive attribute is not set, then
         there is no limit with respect to the maximum occurrence.
     :ivar upper_multiplicity_infinite: This explicitly specifies, that
         the upper multiplicity is NOT restricted. Note: The use of

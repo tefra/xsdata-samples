@@ -28,12 +28,19 @@ class ApmcRevisionLabelParamDef:
     """
     This meta-class represents an restricted string parameter for the
     specification of a revision label on the "definition" side of the
-    target-configuration. * supports three integers representing from left
-    to right MajorVersion, MinorVersion, PatchVersion. * may add an
-    application specific suffix separated by one of ".", "_", ";".
+    target-configuration.
 
-    Legal patterns are for example: * 4.0.0 * 4.0.0.1234565 * 4.0.0_vendor
-    specific;13 * 4.0.0;12.
+    * supports three integers representing from left to right MajorVersion,
+      MinorVersion, PatchVersion.
+    * may add an application specific suffix separated by one of ".", "_",
+      ";".
+
+    Legal patterns are for example:
+
+    * 4.0.0
+    * 4.0.0.1234565
+    * 4.0.0_vendor specific;13
+    * 4.0.0;12
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -46,8 +53,10 @@ class ApmcRevisionLabelParamDef:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -60,24 +69,25 @@ class ApmcRevisionLabelParamDef:
         defining a model element (e.g. the ECU Configuration Parameter
         Values). These are not intended as documentation but are mere
         design notes.
-    :ivar origin: This attribute provides  the information whether the
+    :ivar origin: This attribute provides the information whether the
         definition of the configuration element is standardized by
         AUTOSAR or whether it represents a vendor-specific configuration
         element.
     :ivar requires_index: This attribute indicates whether the elements
         of a collection of the enclosing model element carry an index
-        value to allow for the identification of order. In other words,
-        the order is not established on the syntactical level by the
-        appearance in the ARXML files but on a semantic level by
-        evaluating the value of the index attribute.
+        value to allow for the identification of order.
+
+        In other words, the order is not established on the syntactical
+        level by the appearance in the ARXML files but on a semantic
+        level by evaluating the value of the index attribute.
     :ivar element_creation: This attribute gives a hint about how (in
         terms of the AUTOSAR workflow) the model element comes into
         existence.
     :ivar related_trace_item_ref: This contains a sloppy reference to
         the formal ID of the element.
-    :ivar lower_multiplicity: This attribute  specifies the lower
+    :ivar lower_multiplicity: This attribute specifies the lower
         multiplicity of the respective model element.
-    :ivar upper_multiplicity: This attribute  specifies the upper
+    :ivar upper_multiplicity: This attribute specifies the upper
         multiplicity of the respective model element.
     :ivar upper_multiplicity_is_infinite: This attribute indicates (if
         set to true) that the upper multiplicity is set to "infinite".
@@ -96,7 +106,7 @@ class ApmcRevisionLabelParamDef:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

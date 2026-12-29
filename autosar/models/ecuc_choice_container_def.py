@@ -69,8 +69,10 @@ class EcucChoiceContainerDef:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -92,24 +94,38 @@ class EcucChoiceContainerDef:
         definition shall be processed as specified. Otherwise the
         parameter definition shall be ignored.
     :ivar lower_multiplicity: The lower multiplicity of the specified
-        element. 0: optional 1: at least one occurrence n: at least n
-        occurrences
+        element.
+
+        0: optional
+
+        1: at least one occurrence
+
+        n: at least n occurrences
     :ivar upper_multiplicity: The upper multiplicity of the specified
-        element. 0: no occurrence (used for VSMD) 1: at most one
-        occurrence m: at most m occurrences If upperMultiplicity is set
-        than upperMultiplicityInfinite shall not be used.
+        element.
+
+        0: no occurrence (used for VSMD)
+
+        1: at most one occurrence
+
+        m: at most m occurrences
+
+        If upperMultiplicity is set than upperMultiplicityInfinite shall
+        not be used.
     :ivar upper_multiplicity_infinite: To express an infinite number of
         occurrences of this element this attribute has to be set to
-        true. If upperMultiplicityInfinite is set than upperMultiplicity
-        shall not be used.
+        true.
+
+        If upperMultiplicityInfinite is set than upperMultiplicity shall
+        not be used.
     :ivar scope: Specifies the scope of this configuration element.
     :ivar destination_uri_refs: Several destinationUris can be defined
         for an EcucContainerDef. With such destinationUris an
         EcucContainerDef is applicable for several EcucUriReferenceDefs.
     :ivar link_time_support: Indicates whether the container
-        multiplicity can be changed at LinkTime. Please note that Link-
-        Time is only supported in the Vendor Specific Module Definition
-        (VSMD).
+        multiplicity can be changed at LinkTime. Please note that
+        Link-Time is only supported in the Vendor Specific Module
+        Definition (VSMD).
     :ivar multiplicity_config_classes: Specifies which
         MultiplicityConfigurationClass this container is available for
         which ConfigurationVariant. This aggregation is optional if the
@@ -122,19 +138,24 @@ class EcucChoiceContainerDef:
         container is an AUTOSAR standardized container or whether it is
         vendor-specific.
     :ivar post_build_changeable: Specifies if the number of instances of
-        this container may be changed in post-build selectable and post-
-        build loadable time in the ECU Configuration Value Description.
+        this container may be changed in post-build selectable and
+        post-build loadable time in the ECU Configuration Value
+        Description.
+
         This attribute is only applicable to containers which may appear
         multiple times in the configuration set, i.e. their
         upperMultiplicity is greater than lowerMultiplicity and their
-        upperMultiplicity is greater than 1. If a value of this
-        attribute is not defined in the EcucModuleDef with category
-        STANDARDIZED_MODULE_DEFINITION, it shall be defined in the
-        EcucModuleDef with category VENDOR_SPECIFIC_MODULE_DEFINITION
-        for all containers with upperMultiplicity greater than
-        lowerMultiplicity and upperMultiplicity greater than 1. This
-        attribute is removed from the specifications and shall not be
-        used.
+        upperMultiplicity is greater than 1.
+
+        If a value of this attribute is not defined in the EcucModuleDef
+        with category STANDARDIZED_MODULE_DEFINITION, it shall be
+        defined in the EcucModuleDef with category
+        VENDOR_SPECIFIC_MODULE_DEFINITION for all containers with
+        upperMultiplicity greater than lowerMultiplicity and
+        upperMultiplicity greater than 1.
+
+        This attribute is removed from the specifications and shall not
+        be used.
     :ivar post_build_loadable_multiplicity: Indicates whether the
         container multiplicity can be changed at post-build loadable
         time by updating the configuration binary. TRUE means yes, FALSE
@@ -159,7 +180,7 @@ class EcucChoiceContainerDef:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally
@@ -508,8 +529,10 @@ class EcucParamConfContainerDef:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -531,24 +554,38 @@ class EcucParamConfContainerDef:
         definition shall be processed as specified. Otherwise the
         parameter definition shall be ignored.
     :ivar lower_multiplicity: The lower multiplicity of the specified
-        element. 0: optional 1: at least one occurrence n: at least n
-        occurrences
+        element.
+
+        0: optional
+
+        1: at least one occurrence
+
+        n: at least n occurrences
     :ivar upper_multiplicity: The upper multiplicity of the specified
-        element. 0: no occurrence (used for VSMD) 1: at most one
-        occurrence m: at most m occurrences If upperMultiplicity is set
-        than upperMultiplicityInfinite shall not be used.
+        element.
+
+        0: no occurrence (used for VSMD)
+
+        1: at most one occurrence
+
+        m: at most m occurrences
+
+        If upperMultiplicity is set than upperMultiplicityInfinite shall
+        not be used.
     :ivar upper_multiplicity_infinite: To express an infinite number of
         occurrences of this element this attribute has to be set to
-        true. If upperMultiplicityInfinite is set than upperMultiplicity
-        shall not be used.
+        true.
+
+        If upperMultiplicityInfinite is set than upperMultiplicity shall
+        not be used.
     :ivar scope: Specifies the scope of this configuration element.
     :ivar destination_uri_refs: Several destinationUris can be defined
         for an EcucContainerDef. With such destinationUris an
         EcucContainerDef is applicable for several EcucUriReferenceDefs.
     :ivar link_time_support: Indicates whether the container
-        multiplicity can be changed at LinkTime. Please note that Link-
-        Time is only supported in the Vendor Specific Module Definition
-        (VSMD).
+        multiplicity can be changed at LinkTime. Please note that
+        Link-Time is only supported in the Vendor Specific Module
+        Definition (VSMD).
     :ivar multiplicity_config_classes: Specifies which
         MultiplicityConfigurationClass this container is available for
         which ConfigurationVariant. This aggregation is optional if the
@@ -561,19 +598,24 @@ class EcucParamConfContainerDef:
         container is an AUTOSAR standardized container or whether it is
         vendor-specific.
     :ivar post_build_changeable: Specifies if the number of instances of
-        this container may be changed in post-build selectable and post-
-        build loadable time in the ECU Configuration Value Description.
+        this container may be changed in post-build selectable and
+        post-build loadable time in the ECU Configuration Value
+        Description.
+
         This attribute is only applicable to containers which may appear
         multiple times in the configuration set, i.e. their
         upperMultiplicity is greater than lowerMultiplicity and their
-        upperMultiplicity is greater than 1. If a value of this
-        attribute is not defined in the EcucModuleDef with category
-        STANDARDIZED_MODULE_DEFINITION, it shall be defined in the
-        EcucModuleDef with category VENDOR_SPECIFIC_MODULE_DEFINITION
-        for all containers with upperMultiplicity greater than
-        lowerMultiplicity and upperMultiplicity greater than 1. This
-        attribute is removed from the specifications and shall not be
-        used.
+        upperMultiplicity is greater than 1.
+
+        If a value of this attribute is not defined in the EcucModuleDef
+        with category STANDARDIZED_MODULE_DEFINITION, it shall be
+        defined in the EcucModuleDef with category
+        VENDOR_SPECIFIC_MODULE_DEFINITION for all containers with
+        upperMultiplicity greater than lowerMultiplicity and
+        upperMultiplicity greater than 1.
+
+        This attribute is removed from the specifications and shall not
+        be used.
     :ivar post_build_loadable_multiplicity: Indicates whether the
         container multiplicity can be changed at post-build loadable
         time by updating the configuration binary. TRUE means yes, FALSE
@@ -607,7 +649,7 @@ class EcucParamConfContainerDef:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

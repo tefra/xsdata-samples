@@ -24,7 +24,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class JournalMeta:
     """
-    <div> <h3>Journal Metadata</h3> </div>.
+    Journal Metadata.
     """
 
     class Meta:

@@ -127,8 +127,8 @@ class ExecutableImage:
     class LanguageTools:
         """
         :ivar file_builder: A generic placeholder for any file builder
-            like compilers and assemblers.  It contains the file types
-            to which the command should be applied, and the flags to be
+            like compilers and assemblers. It contains the file types to
+            which the command should be applied, and the flags to be
             used with that command.
         :ivar linker:
         :ivar linker_flags_or_linker_command_file:
@@ -178,9 +178,11 @@ class ExecutableImage:
             :ivar replace_default_flags: If true, replace any default
                 flags value with the value in the sibling flags element.
                 Otherwise, append the contents of the sibling flags
-                element to any default flags value. If the value is true
-                and the "flags" element is empty or missing, this will
-                have the result of clearing any default flags value.
+                element to any default flags value.
+
+                If the value is true and the "flags" element is empty or
+                missing, this will have the result of clearing any
+                default flags value.
             :ivar vendor_extensions:
             :ivar id:
             """

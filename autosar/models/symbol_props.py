@@ -15,7 +15,6 @@ class SymbolProps:
     '''begin restrict to CP''' This meta-class represents the ability to
     attach with the symbol attribute a symbolic name that is conform to C
     language requirements to another meta-class, e.g.
-
     AtomicSwComponentType, that is a potential subject to a name clash on
     the level of RTE source code. '''end restrict to CP''' '''begin
     restrict to AP''' This meta-class represents the ability to contribute
@@ -24,9 +23,10 @@ class SymbolProps:
     ability to attach with the symbol attribute a symbolic name that is
     conform to C language requirements to another meta-class, e.g.
     AtomicSwComponentType, that is a potential subject to a name clash on
-    the level of RTE source code. If applied to Adaptive Platform: This
-    meta-class represents the ability to contribute a part of a namespace.
-    '''end restrict to FO'''.
+    the level of RTE source code.
+
+    If applied to Adaptive Platform: This meta-class represents the ability
+    to contribute a part of a namespace. '''end restrict to FO'''.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended

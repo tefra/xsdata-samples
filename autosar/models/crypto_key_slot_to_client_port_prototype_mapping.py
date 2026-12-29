@@ -43,8 +43,10 @@ class CryptoKeySlotToClientPortPrototypeMapping:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -63,13 +65,15 @@ class CryptoKeySlotToClientPortPrototypeMapping:
         DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
         Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar allow_plain_text_export: There are two conditions for a key to
-        become exportable in plain text: # this attribute needs to be
-        set to true. # the API call for using the key provides an
-        argument that explicitly supports the usage of the API for plain
-        text export.
+        become exportable in plain text:
+
+        # this attribute needs to be set to true. # the API call for
+        using the key provides an argument that explicitly supports the
+        usage of the API for plain text export.
     :ivar allow_plain_text_import: This attribute describes whether the
         key slot content is allowed to be imported in plaintext format
         or not by the application referenced in the role process.
+
         Plaintext import is only possible if supported by the
         cryptographic module and by the CryptoProvider implementation.
     :ivar key_slot_ref: This reference represents the mapped
@@ -91,7 +95,7 @@ class CryptoKeySlotToClientPortPrototypeMapping:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

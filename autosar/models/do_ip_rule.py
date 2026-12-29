@@ -18,13 +18,13 @@ class DoIpRule:
     :ivar destination_min_address: Filter to match DoIP messages in
         which the destinationAddress is greater or equal than
         destinationMinAddress.
-    :ivar inverse_protocol_version: Filter to match DoIP messages  in
+    :ivar inverse_protocol_version: Filter to match DoIP messages in
         which the inverseprotocolVersion in the DoIP header matches.
-    :ivar payload_length: Filter to match DoIP messages  in which the
+    :ivar payload_length: Filter to match DoIP messages in which the
         payloadLength in the DoIP header matches.
-    :ivar payload_type: Filter to match DoIP messages  in which the
+    :ivar payload_type: Filter to match DoIP messages in which the
         payloadType in the DoIP header matches.
-    :ivar protocol_version: Filter to match DoIP messages  in which the
+    :ivar protocol_version: Filter to match DoIP messages in which the
         protocolVersion in the DoIP header matches.
     :ivar source_max_address: Filter to match DoIP messages in which the
         sourceAddress is smaller or equal than sourceMaxAddress.

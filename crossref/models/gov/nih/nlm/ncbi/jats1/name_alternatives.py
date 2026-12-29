@@ -11,7 +11,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class NameAlternatives:
     """
-    <div> <h3>Name Alternatives</h3> </div>.
+    Name Alternatives.
     """
 
     class Meta:

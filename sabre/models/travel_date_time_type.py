@@ -12,10 +12,10 @@ class TravelDateTimeType:
     after the given date.
 
     Attributes:
-        departure_date_time: This date should be of the form YYYY-MM-
-            DDTHH:MM:SS
-        arrival_date_time: This date should be of the form YYYY-MM-
-            DDTHH:MM:SS
+        departure_date_time: This date should be of the form
+            YYYY-MM-DDTHH:MM:SS
+        arrival_date_time: This date should be of the form
+            YYYY-MM-DDTHH:MM:SS
         departure_dates:
         arrival_dates: Allowed only for Advanced Calendar API.
         departure_window: This should be of the form HHMMHHMM.
@@ -84,9 +84,11 @@ class TravelDateTimeType:
             length_of_stay: Amount of days between previous leg's
                 DEPARTURE date and current leg's DEPARTURE date. NOTE:
                 Allowed only in 2nd or further
-                "OriginDestinationInformation". Example: for outbound
-                departing on Jan 20, LengthOfStay/@Days="2" means
-                inbound departing on Jan 22.
+                "OriginDestinationInformation".
+
+                Example: for outbound departing on Jan 20,
+                LengthOfStay/@Days="2" means inbound departing on Jan
+                22.
             length_of_stay_range: See comment on "LengthOfStay" element.
         """
 

@@ -50,10 +50,10 @@ class AddressSpaces:
         :ivar display_name:
         :ivar short_description:
         :ivar description:
-        :ivar range: The address range of an address block.  Expressed
-            as the number of addressable units accessible to the block.
-            The range and the width are related by the following
-            formulas: number_of_bits_in_block = ipxact:addressUnitBits *
+        :ivar range: The address range of an address block. Expressed as
+            the number of addressable units accessible to the block. The
+            range and the width are related by the following formulas:
+            number_of_bits_in_block = ipxact:addressUnitBits *
             ipxact:range number_of_rows_in_block =
             number_of_bits_in_block / ipxact:width
         :ivar width: The bit width of a row in the address block. The
@@ -64,9 +64,9 @@ class AddressSpaces:
         :ivar segments: Address segments withing an addressSpace
         :ivar address_unit_bits:
         :ivar local_memory_map: Provides the local memory map of an
-            address space.  Blocks in this memory map are accessable to
+            address space. Blocks in this memory map are accessable to
             initiator interfaces on this component that reference this
-            address space.   They are not accessable to any external
+            address space. They are not accessable to any external
             initiator interface.
         :ivar parameters: Data specific to this address space.
         :ivar vendor_extensions:
@@ -173,8 +173,8 @@ class AddressSpaces:
                 :ivar description:
                 :ivar address_offset: Address offset of the segment
                     within the containing address space.
-                :ivar range: The address range of asegment.  Expressed
-                    as the number of addressable units accessible to the
+                :ivar range: The address range of asegment. Expressed as
+                    the number of addressable units accessible to the
                     segment.
                 :ivar vendor_extensions:
                 :ivar id:

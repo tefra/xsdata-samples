@@ -43,8 +43,10 @@ class DiagnosticSovdOperation:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -66,10 +68,11 @@ class DiagnosticSovdOperation:
         method.
     :ivar proximity_proof_required: If true, the execution of the
         operation requires proof of co-location, and the offline
-        capability description includes the attribute x-sovd-proximity-
-        proof-required in the PathItem object. An SOVD client can use
-        this information to filter operations in advance if a co-
-        location proof cannot be provided.
+        capability description includes the attribute
+        x-sovd-proximity-proof-required in the PathItem object.
+
+        An SOVD client can use this information to filter operations in
+        advance if a co-location proof cannot be provided.
     :ivar read_status: This aggregation identifies the "read status"
         operation primitive.
     :ivar start: This aggregation identifies the "start" operation
@@ -89,7 +92,7 @@ class DiagnosticSovdOperation:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

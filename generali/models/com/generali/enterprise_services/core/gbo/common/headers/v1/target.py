@@ -14,8 +14,7 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class Target(TargetType):
     """
-    <description xmlns="">The specification of the target country, locale,
-    system of the message.</description>.
+    The specification of the target country, locale, system of the message.
     """
 
     class Meta:

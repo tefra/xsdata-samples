@@ -12,8 +12,7 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 @dataclass(kw_only=True)
 class StatusHistoryTypeStateTransitionReasons:
     """
-    :ivar reason_code: <description xmlns="">The code describing why the
-        transition occured.</description>
+    :ivar reason_code: The code describing why the transition occured.
     """
 
     class Meta:

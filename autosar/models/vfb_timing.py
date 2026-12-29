@@ -80,8 +80,10 @@ class VfbTiming:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -98,13 +100,17 @@ class VfbTiming:
         blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
-        elements. As of now it is modeled as a String.  In general it
-        should follow the pattern: pattern = (placeholder | namePart)*
-        placeholder = "{" namePart "}" namePart = identifier | "_" This
-        is subject to be refined in subsequent versions. Note that this
-        is marked as obsolete. Use the xml attribute namePattern instead
-        as it applies to Identifier and CIdentifier (shortName, symbol
-        etc.)
+        elements. As of now it is modeled as a String. In general it
+        should follow the pattern:
+
+        pattern = (placeholder | namePart)* placeholder = "{" namePart
+        "}" namePart = identifier | "_"
+
+        This is subject to be refined in subsequent versions.
+
+        Note that this is marked as obsolete. Use the xml attribute
+        namePattern instead as it applies to Identifier and CIdentifier
+        (shortName, symbol etc.)
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for: ARPackage.element Not
         Applicable for:
@@ -117,19 +123,24 @@ class VfbTiming:
     :ivar timing_conditions: The timing condition specifies a specific
         condition.
     :ivar timing_descriptions: The timing descriptions that belong to a
-        specific timing specification. In order to support different
-        timing description variants within a timing specification, the
-        aggregation is marked with the stereotype "atpVariation".
+        specific timing specification.
+
+        In order to support different timing description variants within
+        a timing specification, the aggregation is marked with the
+        stereotype "atpVariation".
     :ivar timing_guarantees: The timing constraints that belong to a
         specific timing specification in the role of a timing guarantee.
+
         In order to support different timing constraint variants within
         a timing specification, the aggregation is marked with the
         stereotype "atpVariation".
     :ivar timing_requirements: The timing constraints that belong to a
         specific timing specification in the role of a timing
-        requirement. In order to support different timing constraint
-        variants within a timing specification, the aggregation is
-        marked with the stereotype "atpVariation".
+        requirement.
+
+        In order to support different timing constraint variants within
+        a timing specification, the aggregation is marked with the
+        stereotype "atpVariation".
     :ivar timing_resource: The timing resource contains all instance
         references referred from within a timing condition formula of a
         timing view.
@@ -149,7 +160,7 @@ class VfbTiming:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

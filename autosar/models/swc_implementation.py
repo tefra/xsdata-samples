@@ -55,8 +55,10 @@ class SwcImplementation:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -84,15 +86,15 @@ class SwcImplementation:
     :ivar generated_artifacts: Relates to an artifact that will be
         generated during the integration of this Implementation by an
         associated generator tool. Note that this is an optional
-        information since it might  not always be in the scope of a
-        single module or component  to provide this information.
+        information since it might not always be in the scope of a
+        single module or component to provide this information.
     :ivar hw_element_refs: The hardware elements (e.g. the processor)
         required for this implementation.
     :ivar linkers: Specifies the linker for which this implementation
         has been released.
-    :ivar mc_support: The measurement &amp; calibration support data
-        belonging to this implementation. The measurement &amp;
-        calibration support data belonging to this implementation.
+    :ivar mc_support: The measurement & calibration support data
+        belonging to this implementation. The measurement & calibration
+        support data belonging to this implementation.
     :ivar programming_language: Programming language the implementation
         was created in.
     :ivar required_artifacts: Specifies that this Implementation depends
@@ -105,15 +107,15 @@ class SwcImplementation:
         generator tool in order to generate additional artifacts during
         integration.
     :ivar resource_consumption: All static and dynamic resources for
-        each implementation are described  within the
-        ResourceConsumption class.
+        each implementation are described within the ResourceConsumption
+        class.
     :ivar sw_version: Software version of this implementation. The
         numbering contains three levels (like major, minor, patch), its
         values are vendor specific.
     :ivar swc_bsw_mapping_ref: This allows a mapping between an SWC and
         a BSW behavior to be attached to an implementation description
         (for AUTOSAR Service, ECU Abstraction and Complex Driver
-        Components).  It is up to the methodology to define whether this
+        Components). It is up to the methodology to define whether this
         reference has to be set for the Swc- or BswImplementtion or for
         both.
     :ivar used_code_generator: Optional: code generator used.
@@ -123,7 +125,7 @@ class SwcImplementation:
         Implementation.
     :ivar per_instance_memory_sizes: Allows a definition of the size of
         the per-instance memory for this implementation. The aggregation
-        of PerInstanceMemorySize  is subject to variability with the
+        of PerInstanceMemorySize is subject to variability with the
         purpose to support variability in the software components
         implementations. Typically different algorithms in the
         implementation are requiring different number of memory objects,
@@ -148,7 +150,7 @@ class SwcImplementation:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

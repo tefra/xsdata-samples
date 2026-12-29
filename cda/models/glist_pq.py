@@ -27,7 +27,7 @@ class GlistPq(AnyType):
         is divided, effectively the number of times the sequence
         generates the same sequence item value before incrementing to
         the next sequence item value. For example, to generate the
-        sequence (1; 1; 1; 2; 2; 2; 3; 3; 3; ...)  the denominator is 3.
+        sequence (1; 1; 1; 2; 2; 2; 3; 3; 3; ...) the denominator is 3.
     """
 
     class Meta:

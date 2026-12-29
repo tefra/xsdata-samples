@@ -12,7 +12,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class ExtendedBy:
     """
-    <div> <h3>Extended-by Model</h3> </div>.
+    Extended-by Model.
     """
 
     class Meta:

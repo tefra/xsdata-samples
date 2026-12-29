@@ -111,18 +111,18 @@ class TEvento:
         :ivar cnpj: CNPJ
         :ivar cpf: CPF
         :ivar ch_nfe: Chave de Acesso da NF-e vinculada ao evento
-        :ivar dh_evento: Data e Hora do Evento, formato UTC (AAAA-MM-
-            DDThh:mm:ssTZD, onde TZD = +hh:mm ou -hh:mm)
+        :ivar dh_evento: Data e Hora do Evento, formato UTC
+            (AAAA-MM-DDThh:mm:ssTZD, onde TZD = +hh:mm ou -hh:mm)
         :ivar tp_evento: Tipo do Evento
         :ivar n_seq_evento: Seqüencial do evento para o mesmo tipo de
-            evento.  Para maioria dos eventos será 1, nos casos em que
+            evento. Para maioria dos eventos será 1, nos casos em que
             possa existir mais de um evento, como é o caso da carta de
             correção, o autor do evento deve numerar de forma
             seqüencial.
         :ivar ver_evento: Versão do Tipo do Evento
         :ivar det_evento: Detalhe Específico do Evento
         :ivar id: Identificador da TAG a ser assinada, a regra de
-            formação do Id é: “ID” + tpEvento +  chave da NF-e +
+            formação do Id é: “ID” + tpEvento + chave da NF-e +
             nSeqEvento
         """
 
@@ -284,11 +284,11 @@ class TProtNFe:
         :ivar ch_nfe: Chaves de acesso da NF-e, compostas por: UF do
             emitente, AAMM da emissão da NFe, CNPJ do emitente, modelo,
             série e número da NF-e e código numérico+DV.
-        :ivar dh_recbto: Data e hora de processamento, no formato AAAA-
-            MM-DDTHH:MM:SS (ou AAAA-MM-DDTHH:MM:SSTZD, de acordo com
-            versão). Deve ser preenchida com data e hora da gravação no
-            Banco em caso de Confirmação. Em caso de Rejeição, com data
-            e hora do recebimento do Lote de NF-e enviado.
+        :ivar dh_recbto: Data e hora de processamento, no formato
+            AAAA-MM-DDTHH:MM:SS (ou AAAA-MM-DDTHH:MM:SSTZD, de acordo
+            com versão). Deve ser preenchida com data e hora da gravação
+            no Banco em caso de Confirmação. Em caso de Rejeição, com
+            data e hora do recebimento do Lote de NF-e enviado.
         :ivar n_prot: Número do Protocolo de Status da NF-e. 1 posição
             (1 – Secretaria de Fazenda Estadual 2 – Receita Federal); 2
             - códiga da UF - 2 posições ano; 10 seqüencial no ano.
@@ -434,9 +434,9 @@ class TRetCancNFe:
         :ivar ch_nfe: Chaves de acesso da NF-e, compostas por: UF do
             emitente, AAMM da emissão da NFe, CNPJ do emitente, modelo,
             série e número da NF-e e código numérico + DV.
-        :ivar dh_recbto: Data e hora de recebimento, no formato AAAA-MM-
-            DDTHH:MM:SS. Deve ser preenchida com data e hora da gravação
-            no Banco em caso de Confirmação.
+        :ivar dh_recbto: Data e hora de recebimento, no formato
+            AAAA-MM-DDTHH:MM:SS. Deve ser preenchida com data e hora da
+            gravação no Banco em caso de Confirmação.
         :ivar n_prot: Número do Protocolo de Status da NF-e. 1 posição
             (1 – Secretaria de Fazenda Estadual 2 – Receita Federal); 2
             - código da UF - 2 posições ano; 10 seqüencial no ano.

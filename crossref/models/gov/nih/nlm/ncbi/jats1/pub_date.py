@@ -15,7 +15,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class PubDate:
     """
-    <div> <h3>Publication Date</h3> </div>.
+    Publication Date.
     """
 
     class Meta:

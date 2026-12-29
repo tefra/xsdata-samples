@@ -19,13 +19,11 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class CacheType(BaseHeaderType):
     """
-    <description xmlns="">Mandatory cache parameter supported by all
-    services (a service must understand the directive even if no caching
-    support in the service – this allows for future extensibility of the
-    service implementation)</description>.
+    Mandatory cache parameter supported by all services (a service must
+    understand the directive even if no caching support in the service –
+    this allows for future extensibility of the service implementation).
 
-    :ivar use_cache: <description xmlns="">Indicates whether caching
-        should be used or not.</description>
+    :ivar use_cache: Indicates whether caching should be used or not.
     :ivar max_age_quantity:
     :ivar last_modified_date_time:
     """

@@ -45,14 +45,15 @@ class System:
     Description.
 
     The System description defines five major elements: Topology, Software,
-    Communication, Mapping and Mapping Constraints. The System element
-    directly aggregates the elements describing the Software, Mapping and
-    Mapping Constraints; it contains a reference to an ASAM FIBEX
-    description specifying Communication and Topology. '''end restrict to
-    CP''' '''begin restrict to AP''' The top level element of the System
-    Description. '''end restrict to AP''' '''begin restrict to FO''' The
-    top level element of the Abstract Platform System Description. '''end
-    restrict to FO'''.
+    Communication, Mapping and Mapping Constraints.
+
+    The System element directly aggregates the elements describing the
+    Software, Mapping and Mapping Constraints; it contains a reference to
+    an ASAM FIBEX description specifying Communication and Topology. '''end
+    restrict to CP''' '''begin restrict to AP''' The top level element of
+    the System Description. '''end restrict to AP''' '''begin restrict to
+    FO''' The top level element of the Abstract Platform System
+    Description. '''end restrict to FO'''.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -65,8 +66,10 @@ class System:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -102,31 +105,36 @@ class System:
         that share a common address space for the routing of messages.
     :ivar mappings: '''begin restrict to CP''' Aggregation of all
         mapping aspects (mapping of SW components to ECUs, mapping of
-        data elements to signals, and mapping constraints). In order to
-        support OEM / Tier 1 interaction and shared development for one
-        common System this aggregation is atpSplitable and atpVariation.
-        The content of SystemMapping can be provided by several parties
-        using different names for the SystemMapping. This element is not
-        required when the System description is used for a network-only
-        use-case. '''end restrict to CP''' '''begin restrict to AP'''
-        Aggregation of all mapping aspects relevant in the System
-        Description. '''end restrict to AP'''
+        data elements to signals, and mapping constraints).
+
+        In order to support OEM / Tier 1 interaction and shared
+        development for one common System this aggregation is
+        atpSplitable and atpVariation. The content of SystemMapping can
+        be provided by several parties using different names for the
+        SystemMapping.
+
+        This element is not required when the System description is used
+        for a network-only use-case. '''end restrict to CP''' '''begin
+        restrict to AP''' Aggregation of all mapping aspects relevant in
+        the System Description. '''end restrict to AP'''
     :ivar pnc_vector_length: Length of the partial networking request
         release information vector (in bytes).
-    :ivar pnc_vector_offset: Absolute offset (with respect to the NM-
-        PDU) of the partial networking request release information
+    :ivar pnc_vector_offset: Absolute offset (with respect to the
+        NM-PDU) of the partial networking request release information
         vector that is defined in bytes as an index starting with 0.
     :ivar root_software_compositions: '''begin restrict to CP AP'''
         Aggregation of the root software composition, containing all
         software components in the System in a hierarchical structure.
         This element is not required when the System description is used
-        for a network-only use-case. atpVariation: The
-        RootSwCompositionPrototype can vary. '''end restrict to CP AP'''
-        '''begin restrict to FO''' Aggregation of the root software
-        composition, containing all software components in the System in
-        a hierarchical structure. '''end restrict to FO''' The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
+        for a network-only use-case.
+
+        atpVariation: The RootSwCompositionPrototype can vary. '''end
+        restrict to CP AP''' '''begin restrict to FO''' Aggregation of
+        the root software composition, containing all software
+        components in the System in a hierarchical structure. '''end
+        restrict to FO''' The upper multiplicity of this role has been
+        increased to * due to resolving an atpVariation stereotype. The
+        previous value was 1.
     :ivar sw_clusters: CP Software Clusters of this System This property
         was modified due to atpVariation (DirectedAssociationPattern).
     :ivar system_com_spec_definition_refs: Reference to the set of
@@ -146,7 +154,7 @@ class System:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

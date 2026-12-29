@@ -14,8 +14,8 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class NotifyProgramGbmresponse(NotifyProgramGbmresponseType):
     """
-    <description xmlns="">The definition of the response message that
-    supports retrieve of a program</description>.
+    The definition of the response message that supports retrieve of a
+    program.
     """
 
     class Meta:

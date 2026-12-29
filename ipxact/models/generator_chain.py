@@ -31,8 +31,7 @@ class GeneratorChain:
         vlnv.
     :ivar short_description:
     :ivar description:
-    :ivar
-        generator_chain_selector_or_component_generator_selector_or_generator:
+    :ivar generator_chain_selector_or_component_generator_selector_or_generator:
     :ivar chain_group: Identifies this generator chain as belonging to
         the named group. This is used by other generator chains to
         select this chain for programmatic inclusion.

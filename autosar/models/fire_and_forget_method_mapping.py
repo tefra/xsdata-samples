@@ -27,9 +27,9 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class FireAndForgetMethodMapping:
     """
-    Mapping of a Fire&amp;Forget Method that is located in a
-    ServiceInterface to a VariableDataPrototype in a
-    SenderReceiverInterface or to a Trigger in a TriggerInterface.
+    Mapping of a Fire&Forget Method that is located in a ServiceInterface
+    to a VariableDataPrototype in a SenderReceiverInterface or to a Trigger
+    in a TriggerInterface.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -42,8 +42,10 @@ class FireAndForgetMethodMapping:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -58,12 +60,11 @@ class FireAndForgetMethodMapping:
         design notes.
     :ivar data_element_ref: Reference to a VariableDataPrototype that is
         located in a SenderReceiverInterface in case that the
-        Fire&amp;Forget Method is represented by this
-        VariableDataPrototype.
-    :ivar method_ref: Reference to a Fire&amp;Forget Method that is
-        located in a ServiceInterface.
+        Fire&Forget Method is represented by this VariableDataPrototype.
+    :ivar method_ref: Reference to a Fire&Forget Method that is located
+        in a ServiceInterface.
     :ivar trigger_ref: Reference to a Trigger that is located in a
-        TriggerInterface in case that the Fire&amp;Forget Method is
+        TriggerInterface in case that the Fire&Forget Method is
         represented by this Trigger.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
@@ -78,7 +79,7 @@ class FireAndForgetMethodMapping:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

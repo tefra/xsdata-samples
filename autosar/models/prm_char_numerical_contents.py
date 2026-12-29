@@ -17,7 +17,7 @@ class PrmCharNumericalContents:
     :ivar choice:
     :ivar prm_unit: This is the measurement unit. Note that due to the
         fact that Prm is also available outside of MSRSW / AUTOSAR, this
-        is not a formal reference  to a unit.
+        is not a formal reference to a unit.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

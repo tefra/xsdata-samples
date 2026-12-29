@@ -20,8 +20,7 @@ class SwRecordLayoutGroupContent:
     Note that since this is atpMixed, multiple properties can be inserted
     for each iteration.
 
-    :ivar
-        sw_record_layout_ref_or_sw_record_layout_v_or_sw_record_layout_group:
+    :ivar sw_record_layout_ref_or_sw_record_layout_v_or_sw_record_layout_group:
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

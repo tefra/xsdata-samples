@@ -23,8 +23,10 @@ class TransmissionModeDeclaration:
     modeDrivenFalseCondition (evaluated by BswM and invoking
     Com_SwitchIpduTxMode COM API). If modeDrivenTrueCondition and
     modeDrivenFalseCondition are defined they shall never evaluate to true
-    both at the same time. The mixing of Transmission Mode Switch via API
-    and signal value is not allowed.
+    both at the same time.
+
+    The mixing of Transmission Mode Switch via API and signal value is not
+    allowed.
 
     :ivar mode_driven_false_conditions: Defines the trigger for the
         Com_SwitchIpduTxMode Transmission Mode switch. Only if all

@@ -34,28 +34,39 @@ class MemorySection:
     component, which actually allocates the memory in its code. This means
     in case of data prototypes which are allocated by the RTE, that the
     generated Implementation Description of the RTE shall contain the
-    corresponding MemorySections. The attribute "symbol" (if symbol is
-    missing: "shortName") defines the module or component specific section
-    name used in the code. For details see the document "Specification of
-    Memory Mapping". Typically the section name is build according the
-    pattern: &lt;SwAddrMethod shortName&gt;[_&lt;further specialization
-    nominator&gt;][_&lt;alignment&gt;] where * '''[&lt;SwAddrMethod
-    shortName&gt;]''' is the shortName of the referenced SwAddrMethod *
-    '''[_&lt;further specialization nominator&gt;]''' is an optional infix
-    to indicate the specialization in the case that several MemorySections
-    for different purpose of the same Implementation Description referring
-    to the same or equally named SwAddrMethods. *
-    '''[_&lt;alignment&gt;]''' is the alignment attributes value and is
-    only applicable in the case that the memoryAllocationKeywordPolicy
-    value of the referenced SwAddrMethod is set to
-    addrMethodShortNameAndAlignment MemorySection used to Implement the
-    code of RunnableEntitys and BswSchedulableEntitys shall have a symbol
-    (if missing: shortName) identical to the referred SwAddrMethod to
-    conform to the generated RTE header files. In addition to the section
-    name described above, a prefix is used in the corresponding macro code
-    in order to define a name space. This prefix is by default given by the
-    shortName of the BswModuleDescription resp. the SwComponentType. It can
-    be superseded by the prefix attribute.
+    corresponding MemorySections.
+
+    The attribute "symbol" (if symbol is missing: "shortName") defines the
+    module or component specific section name used in the code. For details
+    see the document "Specification of Memory Mapping". Typically the
+    section name is build according the pattern:
+
+    <SwAddrMethod shortName>[_<further specialization
+    nominator>][_<alignment>]
+
+    where
+
+    * '''[<SwAddrMethod shortName>]''' is the shortName of the referenced
+      SwAddrMethod
+    * '''[_<further specialization nominator>]''' is an optional infix to
+      indicate the specialization in the case that several MemorySections
+      for different purpose of the same Implementation Description
+      referring to the same or equally named SwAddrMethods.
+    * '''[_<alignment>]''' is the alignment attributes value and is only
+      applicable in the case that the memoryAllocationKeywordPolicy value
+      of the referenced SwAddrMethod is set to
+      addrMethodShortNameAndAlignment
+
+    MemorySection used to Implement the code of RunnableEntitys and
+    BswSchedulableEntitys shall have a symbol (if missing: shortName)
+    identical to the referred SwAddrMethod to conform to the generated RTE
+    header files.
+
+    In addition to the section name described above, a prefix is used in
+    the corresponding macro code in order to define a name space. This
+    prefix is by default given by the shortName of the BswModuleDescription
+    resp. the SwComponentType. It can be superseded by the prefix
+    attribute.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -68,8 +79,10 @@ class MemorySection:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -87,28 +100,35 @@ class MemorySection:
     :ivar executable_entity_refs: Reference to the ExecutableEntitites
         located in this section. This allows to locate different
         ExecutableEntitities in different sections even if the
-        associated SwAddrmethod is the same. This is applicable to code
-        sections only.
-    :ivar mem_class_symbol: Defines a specific  symbol in order to
-        generate the compiler abstraction  "memclass" code for this
+        associated SwAddrmethod is the same.
+
+        This is applicable to code sections only.
+    :ivar mem_class_symbol: Defines a specific symbol in order to
+        generate the compiler abstraction "memclass" code for this
         MemorySection. The existence of this attribute supersedes the
-        usage of swAddrmethod.shortName for this purpose. The complete
-        name of the  "memclass" preprocessor symbol is constructed as
-        &lt;prefix&gt;_&lt;memClassSymbol&gt; where prefix is defined in
-        the same way as for the enclosing MemorySection. See also
+        usage of swAddrmethod.shortName for this purpose.
+
+        The complete name of the "memclass" preprocessor symbol is
+        constructed as <prefix>_<memClassSymbol> where prefix is defined
+        in the same way as for the enclosing MemorySection. See also
         AUTOSAR_SWS_CompilerAbstraction SWS_COMPILER_00040.
     :ivar options: The service (in AUTOSAR: BswModuleEntry) is
         implemented in a way that it either resolves to aninline
         function or to a standard function depending on conditions set
-        at a later point in time. The following two values are
-        standardized (to be used for code sections only and exclusively
-        to each other): * INLINE - The code section is declared with the
-        keyword "inline". * LOCAL_INLINE  - The code section is declared
-        with the keyword "static inline". In both cases (INLINE and
-        LOCAL_INLINE) the inline expansion depends on the compiler.
-        Depending on this, the code section either corresponds to an
-        actual section in memory or is put into the section of the
-        caller.
+        at a later point in time.
+
+        The following two values are standardized (to be used for code
+        sections only and exclusively to each other):
+
+        * INLINE - The code section is declared with the keyword
+          "inline".
+        * LOCAL_INLINE - The code section is declared with the keyword
+          "static inline".
+
+        In both cases (INLINE and LOCAL_INLINE) the inline expansion
+        depends on the compiler. Depending on this, the code section
+        either corresponds to an actual section in memory or is put into
+        the section of the caller.
     :ivar prefix_ref: The prefix used to set the memory section's
         namespace in the code. The existence of a prefix element
         supersedes rules for a default prefix (such as the
@@ -121,14 +141,15 @@ class MemorySection:
         SwAddrMethod, referred by the upstream declarations (e.g.
         calibration parameters, data element prototypes, code entities)
         which share a common addressing strategy. This can be evaluated
-        for the ECU configuration of the build support. This association
-        shall always be declared by the Implementation description of
-        the module or component, which allocates the memory in its code.
-        This means in case of data prototypes which are allocated by the
-        RTE, that the software components only declare the grouping of
-        its data prototypes to SwAddrMethods, and the generated
-        Implementation Description of the RTE actually sets up this
-        association.
+        for the ECU configuration of the build support.
+
+        This association shall always be declared by the Implementation
+        description of the module or component, which allocates the
+        memory in its code. This means in case of data prototypes which
+        are allocated by the RTE, that the software components only
+        declare the grouping of its data prototypes to SwAddrMethods,
+        and the generated Implementation Description of the RTE actually
+        sets up this association.
     :ivar symbol: Defines the section name as explained in the main
         description. By using this attribute for code generation
         (instead of the shortName) it is possible to define several
@@ -150,7 +171,7 @@ class MemorySection:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

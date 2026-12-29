@@ -12,6 +12,6 @@ class ScheduleEventTypeEnum(StrEnum):
 
 ScheduleEventTypeEnum.ON_DEMAND.__doc__ = (
     "This type is used for schedule events which are not broadcasted, but only"
-    " available as VOD. This is used for example for NPO Start.\nNew since "
+    " available as VOD. This is used for example for NPO Start.\n\nNew since "
     "poms 8.13"
 )

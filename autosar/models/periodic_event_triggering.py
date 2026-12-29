@@ -45,8 +45,10 @@ class PeriodicEventTriggering:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -61,9 +63,10 @@ class PeriodicEventTriggering:
         design notes.
     :ivar trace_refs: This association represents the ability to trace
         to upstream requirements / constraints. This supports for
-        example  the bottom up tracing ProjectObjectives &lt;-
-        MainRequirements &lt;- Features &lt;- RequirementSpecs &lt;-
-        BSW/AI
+        example the bottom up tracing
+
+        ProjectObjectives <- MainRequirements <- Features <-
+        RequirementSpecs <- BSW/AI
     :ivar timing_condition_ref: A timing condition the timing constraint
         depends on. In other words it specifies the condition the timing
         constraint holds.
@@ -73,8 +76,9 @@ class PeriodicEventTriggering:
         TimingExtension.timingRequirement
     :ivar event_ref: The referenced timing event
     :ivar minimum_inter_arrival_time: The minimum time distance between
-        subsequent consecutive occurrences of the associated event. If
-        the minimumInterArrivalTime is less than the period minus the
+        subsequent consecutive occurrences of the associated event.
+
+        If the minimumInterArrivalTime is less than the period minus the
         jitter, then the minimumInterArrivalTime has no effect on the
         properties of the constraint.
     :ivar jitter: The maximum deviation of the periodic event
@@ -94,7 +98,7 @@ class PeriodicEventTriggering:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

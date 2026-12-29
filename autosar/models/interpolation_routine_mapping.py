@@ -16,9 +16,11 @@ class InterpolationRoutineMapping:
     matching interpolation routines.
 
     This allows to formally specify the semantics of the interpolation
-    routines. The use case is such that the curves/Maps define an
-    interpolation method. This mapping table specifies which interpolation
-    routine implements methods for a particular record layout. Using this
+    routines.
+
+    The use case is such that the curves/Maps define an interpolation
+    method. This mapping table specifies which interpolation routine
+    implements methods for a particular record layout. Using this
     information, the implementer of a software-component can select the
     appropriate interpolation routine.
 

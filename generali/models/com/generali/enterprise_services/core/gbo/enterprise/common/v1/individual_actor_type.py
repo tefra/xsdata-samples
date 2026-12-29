@@ -32,24 +32,15 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class IndividualActorType(BaseComponentType):
     """
-    <description xmlns=""/>.
-
-    :ivar name: <description xmlns="">The name of the
-        individual.</description>
-    :ivar birth_date: <description xmlns="">Date on which the Individual
-        was born.</description>
-    :ivar death_date: <description xmlns="">Date on which the Individual
-        died.</description>
-    :ivar death_indicator: <description xmlns="">Flag indicating whether
-        the Individual has died</description>
-    :ivar nationality_code: <description xmlns="">Nationality of the
-        Individual</description>
-    :ivar language_code: <description xmlns="">Language of the
-        Individual</description>
-    :ivar gender_code: <description xmlns="">Gender of the
-        Individual</description>
-    :ivar marital_status_code: <description xmlns="">Martial status of
-        the Individual</description>
+    :ivar name: The name of the individual.
+    :ivar birth_date: Date on which the Individual was born.
+    :ivar death_date: Date on which the Individual died.
+    :ivar death_indicator: Flag indicating whether the Individual has
+        died
+    :ivar nationality_code: Nationality of the Individual
+    :ivar language_code: Language of the Individual
+    :ivar gender_code: Gender of the Individual
+    :ivar marital_status_code: Martial status of the Individual
     :ivar employee_code:
     """
 

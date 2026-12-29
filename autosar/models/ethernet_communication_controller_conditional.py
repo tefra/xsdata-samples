@@ -24,10 +24,14 @@ class EthernetCommunicationControllerConditional:
     This element was generated/modified due to an atpVariation stereotype.
 
     :ivar wake_up_by_controller_supported: Defines whether the ECU shall
-        be woken up by this CommunicationController. TRUE: wake up is
-        possible FALSE: wake up is not supported Note: If
-        wakeUpByControllerSupported is set to TRUE the feature shall be
-        supported by both hardware and basic software.
+        be woken up by this CommunicationController.
+
+        TRUE: wake up is possible
+
+        FALSE: wake up is not supported
+
+        Note: If wakeUpByControllerSupported is set to TRUE the feature
+        shall be supported by both hardware and basic software.
     :ivar can_xl_config_ref: If the Ethernet frames handled by this
         EthernetCommunicationController are to be tunneled through CAN
         XL, then this reference shall refer to the
@@ -48,9 +52,10 @@ class EthernetCommunicationControllerConditional:
         buffer length (frame length) in bytes.
     :ivar maximum_transmission_unit: This attribute is deprecated and
         will be removed in future. It is replaced by
-        EthernetCommunicationConnector.maximumTransmissionUnit. Old
-        description: This attribute specifies the maximum transmission
-        unit in bytes.
+        EthernetCommunicationConnector.maximumTransmissionUnit.
+
+        Old description: This attribute specifies the maximum
+        transmission unit in bytes.
     :ivar maximum_transmit_buffer_length: Determines the maximum
         transmit buffer length (frame length) in bytes.
     :ivar slave_act_as_passive_communication_slave: This attribute

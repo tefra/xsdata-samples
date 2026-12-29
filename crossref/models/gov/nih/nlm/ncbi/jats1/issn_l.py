@@ -8,7 +8,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class IssnL:
     """
-    <div> <h3>Issn Linking</h3> </div>.
+    Issn Linking.
     """
 
     class Meta:

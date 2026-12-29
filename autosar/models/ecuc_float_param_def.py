@@ -54,8 +54,10 @@ class EcucFloatParamDef:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -77,16 +79,30 @@ class EcucFloatParamDef:
         definition shall be processed as specified. Otherwise the
         parameter definition shall be ignored.
     :ivar lower_multiplicity: The lower multiplicity of the specified
-        element. 0: optional 1: at least one occurrence n: at least n
-        occurrences
+        element.
+
+        0: optional
+
+        1: at least one occurrence
+
+        n: at least n occurrences
     :ivar upper_multiplicity: The upper multiplicity of the specified
-        element. 0: no occurrence (used for VSMD) 1: at most one
-        occurrence m: at most m occurrences If upperMultiplicity is set
-        than upperMultiplicityInfinite shall not be used.
+        element.
+
+        0: no occurrence (used for VSMD)
+
+        1: at most one occurrence
+
+        m: at most m occurrences
+
+        If upperMultiplicity is set than upperMultiplicityInfinite shall
+        not be used.
     :ivar upper_multiplicity_infinite: To express an infinite number of
         occurrences of this element this attribute has to be set to
-        true. If upperMultiplicityInfinite is set than upperMultiplicity
-        shall not be used.
+        true.
+
+        If upperMultiplicityInfinite is set than upperMultiplicity shall
+        not be used.
     :ivar scope: Specifies the scope of this configuration element.
     :ivar configuration_class_affection: Specifies whether changes on
         this parameter have some affection on other parameters.
@@ -144,16 +160,20 @@ class EcucFloatParamDef:
         symbolic name definition. See chapter "Representation of
         Symbolic Names" in Ecuc specification for more details.
     :ivar with_auto: Specifies whether it shall be allowed on the value
-        side to specify this parameter value as "AUTO". If withAuto is
-        "true" it shall be possible to set the "isAutoValue" attribute
-        of the respective parameter to "true". This means that the
-        actual value will not be considered during ECU Configuration but
-        will be (re-)calculated by the code generator and stored in the
-        value attribute afterwards. These implicit updated values might
-        require a re-generation of other modules which reference these
-        values. If withAuto is "false" it shall not be possible to set
-        the "isAutoValue" attribute of the respective parameter to
-        "true". If withAuto is not present the default is "false".
+        side to specify this parameter value as "AUTO".
+
+        If withAuto is "true" it shall be possible to set the
+        "isAutoValue" attribute of the respective parameter to "true".
+        This means that the actual value will not be considered during
+        ECU Configuration but will be (re-)calculated by the code
+        generator and stored in the value attribute afterwards. These
+        implicit updated values might require a re-generation of other
+        modules which reference these values.
+
+        If withAuto is "false" it shall not be possible to set the
+        "isAutoValue" attribute of the respective parameter to "true".
+
+        If withAuto is not present the default is "false".
     :ivar default_value: Default value of the float configuration
         parameter.
     :ivar max: Max value allowed for the parameter defined.
@@ -171,7 +191,7 @@ class EcucFloatParamDef:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

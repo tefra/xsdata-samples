@@ -147,11 +147,12 @@ class FileSetType:
         :ivar return_type: Function return type. Possible values are
             void and int.
         :ivar argument: Arguments passed in when the function is called.
-            Arguments are passed in order. This is an extension of the
-            name-value pair which includes the data type in the
-            ipxact:dataType attribute.  The argument name is in the
-            ipxact:name element and its value is in the ipxact:value
-            element.
+            Arguments are passed in order.
+
+            This is an extension of the name-value pair which includes
+            the data type in the ipxact:dataType attribute. The argument
+            name is in the ipxact:name element and its value is in the
+            ipxact:value element.
         :ivar disabled: Specifies if the SW function is enabled. If not
             present the function is always enabled.
         :ivar source_file: Location information for the source file of
@@ -240,7 +241,7 @@ class FileSetType:
         @dataclass(kw_only=True)
         class SourceFile:
             """
-            :ivar source_name: Source file for the boot load.  Relative
+            :ivar source_name: Source file for the boot load. Relative
                 names are searched for in the project directory and the
                 source of the component directory.
             :ivar file_type:

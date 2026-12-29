@@ -42,8 +42,10 @@ class SomeipProvidedEventGroup:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -60,24 +62,30 @@ class SomeipProvidedEventGroup:
         System Manifest for which the ServiceInstance related EventGroup
         settings are valid.
     :ivar event_multicast_udp_port: UdpPort configuration that is used
-        for Event communication in the IP-Multicast case. During SOME/IP
-        Service Discovery: Send in the SD-SubscribeEventGroupAck Message
-        to client (answer to SD-SubscribeEventGroup). Event: This is the
-        destination-port where the server sends the multicast event
-        messages if the multicastThreshold is exceeded.
+        for Event communication in the IP-Multicast case.
+
+        During SOME/IP Service Discovery: Send in the
+        SD-SubscribeEventGroupAck Message to client (answer to
+        SD-SubscribeEventGroup).
+
+        Event: This is the destination-port where the server sends the
+        multicast event messages if the multicastThreshold is exceeded.
     :ivar ipv_4_multicast_ip_address: Multicast IPv4 Address that is
         transmitted in the EventGroupSubscribeAck message.
     :ivar ipv_6_multicast_ip_address: Multicast IPv6 Address that is
         transmitted in the EventGroupSubscribeAck message.
     :ivar multicast_threshold: Specifies the number of subscribed
         clients that trigger the server to change the transmission of
-        events to multicast. Example: If configured to 0 only unicast
-        will be used. If configured to 1 the first client will be
-        already served by multicast. If configured to 2 the first client
-        will be served with unicast and as soon as the 2nd client
-        arrives both will be served by multicast. This does not
-        influence the handling of initial events, which are served using
-        unicast only.
+        events to multicast.
+
+        Example: If configured to 0 only unicast will be used. If
+        configured to 1 the first client will be already served by
+        multicast. If configured to 2 the first client will be served
+        with unicast and as soon as the 2nd client arrives both will be
+        served by multicast.
+
+        This does not influence the handling of initial events, which
+        are served using unicast only.
     :ivar sd_server_event_group_timing_config_ref: Server Timing
         configuration settings that are EventGroup specific.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -93,7 +101,7 @@ class SomeipProvidedEventGroup:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

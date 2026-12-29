@@ -18,17 +18,13 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 @dataclass(kw_only=True)
 class BaseSimpleComponentType(BaseComponentType):
     """
-    <description xmlns="">A simple component that is not identified, it
-    contains fields for a name, description and type.</description>.
+    A simple component that is not identified, it contains fields for a
+    name, description and type.
 
-    :ivar name_text: <description xmlns="">The name of the
-        characteristic.</description>
-    :ivar desc_text: <description xmlns="">The description of the
-        characteristic.</description>
-    :ivar full_name: <description xmlns="">Full Name of the
-        characteristic.</description>
-    :ivar type_code: <description xmlns="">The type of the
-        characteristic.</description>
+    :ivar name_text: The name of the characteristic.
+    :ivar desc_text: The description of the characteristic.
+    :ivar full_name: Full Name of the characteristic.
+    :ivar type_code: The type of the characteristic.
     """
 
     name_text: TextType | None = field(

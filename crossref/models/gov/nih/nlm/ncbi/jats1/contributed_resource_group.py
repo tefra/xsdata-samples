@@ -15,7 +15,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class ContributedResourceGroup:
     """
-    <div> <h3>Contributed Resource Group</h3> </div>.
+    Contributed Resource Group.
     """
 
     class Meta:

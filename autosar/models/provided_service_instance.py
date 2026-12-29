@@ -49,8 +49,10 @@ class ProvidedServiceInstance:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -75,8 +77,8 @@ class ProvidedServiceInstance:
         of this role has been increased to * due to resolving an
         atpVariation stereotype. The previous value was 1.
     :ivar routing_group_refs: The ServiceDiscovery module is able to
-        activate and deactivate the PDU routing from and to TCP/IP-
-        sockets.
+        activate and deactivate the PDU routing from and to
+        TCP/IP-sockets.
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for:
         ServiceInstanceCollectionSet.serviceInstance Not Applicable for:
@@ -138,7 +140,7 @@ class ProvidedServiceInstance:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

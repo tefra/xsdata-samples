@@ -48,8 +48,10 @@ class DiagnosticDynamicallyDefineDataIdentifierClass:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -75,10 +77,12 @@ class DiagnosticDynamicallyDefineDataIdentifierClass:
     :ivar check_per_source_id: If set to TRUE, the Dcm module shall
         check the session, security and mode dependencies per source
         DIDs with a ReadDataByIdentifier (0x22) with DID in the range
-        0xF200 to 0xF3FF. If set to FALSE. the Dcm module shall not
-        check the session, security and mode dependencies per source
-        DIDs with a ReadDataByIdentifier (0x22) with DID in the range
         0xF200 to 0xF3FF.
+
+        If set to FALSE. the Dcm module shall not check the session,
+        security and mode dependencies per source DIDs with a
+        ReadDataByIdentifier (0x22) with DID in the range 0xF200 to
+        0xF3FF.
     :ivar configuration_handling: This configuration switch defines
         whether DDDID definition is handled as non-volatile information
         or not.
@@ -99,7 +103,7 @@ class DiagnosticDynamicallyDefineDataIdentifierClass:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

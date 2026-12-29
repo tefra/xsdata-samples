@@ -30,8 +30,8 @@ class TrainStructure:
     :ivar private_code:
     :ivar reversing_direction: Whether vehicles of the type have a
         reversing direction.
-    :ivar self_propelled: Whether vehicles of the type are self-
-        propelled.
+    :ivar self_propelled: Whether vehicles of the type are
+        self-propelled.
     :ivar type_of_fuel: The type of fuel used by a vehicle of the type.
     :ivar euro_class: Euroclass of the vehicle type. Corresponds to the
         12-digit European Identification Number (EIN).

@@ -16,11 +16,10 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class SourceType(BaseSystemTraceabilityType):
     """
-    <description xmlns="">The specification of the source country, locale,
-    system of the message.</description>.
+    The specification of the source country, locale, system of the message.
 
-    :ivar sent_date_time: <description xmlns="">The date and time on
-        which the message was sent.</description>
+    :ivar sent_date_time: The date and time on which the message was
+        sent.
     """
 
     sent_date_time: XmlDateTime | None = field(

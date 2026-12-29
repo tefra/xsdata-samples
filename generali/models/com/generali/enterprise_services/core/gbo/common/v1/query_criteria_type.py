@@ -15,20 +15,19 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 @dataclass(kw_only=True)
 class QueryCriteriaType:
     """
-    :ivar query_expression: <description xmlns="">A query expression
-        that allows complex queries to be formulated out of a series of
-        value expressions (criteria).</description>
-    :ivar start_index: <description xmlns="">A field that supports the
-        specification of pagination by a requester. The start index
-        indicates the number of the instance matching the query criteria
-        from which the page to be returned starts.</description>
-    :ivar index_per_page: <description xmlns="">A field that supports
-        the specification of the size of the page to be returned in a
-        query.</description>
-    :ivar matching_algorithm: <description xmlns="">An optional
-        indicator of either the strength of matching or the specific
-        algorithm to use in matching the records on the server. The
-        default is Strict, i.e. match strings exactly.</description>
+    :ivar query_expression: A query expression that allows complex
+        queries to be formulated out of a series of value expressions
+        (criteria).
+    :ivar start_index: A field that supports the specification of
+        pagination by a requester. The start index indicates the number
+        of the instance matching the query criteria from which the page
+        to be returned starts.
+    :ivar index_per_page: A field that supports the specification of the
+        size of the page to be returned in a query.
+    :ivar matching_algorithm: An optional indicator of either the
+        strength of matching or the specific algorithm to use in
+        matching the records on the server. The default is Strict, i.e.
+        match strings exactly.
     """
 
     query_expression: QueryCriteriaTypeQueryExpression = field(

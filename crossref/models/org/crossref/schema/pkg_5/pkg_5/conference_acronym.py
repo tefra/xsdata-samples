@@ -8,12 +8,12 @@ __NAMESPACE__ = "http://www.crossref.org/schema/5.5.0"
 @dataclass(kw_only=True)
 class ConferenceAcronym:
     """
-    The popularly known as or jargon name (e.g.
+    The popularly known as or jargon name (e.g. SIGGRAPH for "Special
+    Interest Group on Computer Graphics").
 
-    SIGGRAPH for "Special Interest Group on Computer Graphics"). Authors
-    commonly cite the conference acronym rather than the full conference or
-    proceedings name, so it is best to include this element when it is
-    available.
+    Authors commonly cite the conference acronym rather than the full
+    conference or proceedings name, so it is best to include this element
+    when it is available.
     """
 
     class Meta:

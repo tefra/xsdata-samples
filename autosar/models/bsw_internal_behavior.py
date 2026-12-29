@@ -88,8 +88,10 @@ class BswInternalBehavior:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -103,13 +105,17 @@ class BswInternalBehavior:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar constant_memorys: Describes a read only memory object
-        containing characteristic value(s)  implemented by this
-        InternalBehavior. The shortName of ParameterDataPrototype has to
-        be equal to the ''C' identifier of the described constant. The
-        characteristic value(s) might be shared between
-        SwComponentPrototypes of the same SwComponentType. The
-        aggregation of constantMemory is subject to variability with the
-        purpose to support variability in the software component or
+        containing characteristic value(s) implemented by this
+        InternalBehavior.
+
+        The shortName of ParameterDataPrototype has to be equal to the
+        ''C' identifier of the described constant.
+
+        The characteristic value(s) might be shared between
+        SwComponentPrototypes of the same SwComponentType.
+
+        The aggregation of constantMemory is subject to variability with
+        the purpose to support variability in the software component or
         module implementations. Typically different algorithms in the
         implementation are requiring different number of memory objects.
     :ivar constant_value_mapping_refs: Reference to the
@@ -130,13 +136,17 @@ class BswInternalBehavior:
         software component. The term "static" is used in the meaning of
         "non-temporary" and does not necessarily specify a linker
         encapsulation. This kind of memory is only supported if
-        supportsMultipleInstantiation is FALSE. The shortName of the
-        VariableDataPrototype has to be equal with the ''C' identifier
-        of the described variable. The aggregation of staticMemory is
-        subject to variability with the purpose to support variability
-        in the software component's implementations. Typically different
-        algorithms in the implementation are requiring different number
-        of memory objects.
+        supportsMultipleInstantiation is FALSE.
+
+        The shortName of the VariableDataPrototype has to be equal with
+        the ''C' identifier of the described variable.
+
+        The aggregation of staticMemory is subject to variability with
+        the purpose to support variability in the software component's
+        implementations.
+
+        Typically different algorithms in the implementation are
+        requiring different number of memory objects.
     :ivar ar_typed_per_instance_memorys: Defines an AUTOSAR typed
         memory-block that needs to be available for each instance of the
         Basic Software Module. The aggregation of
@@ -150,7 +160,7 @@ class BswInternalBehavior:
     :ivar client_policys: Policy for a requiredClientServerEntry. The
         policy selects the options of the Schedule Manager API
         generation.
-    :ivar exclusive_area_policys: Policy for an  ExclusiveArea in this
+    :ivar exclusive_area_policys: Policy for an ExclusiveArea in this
         BswInternalBehavior. The policy selects the options of the
         Schedule Manager API generation.
     :ivar included_data_type_sets: The includedDataTypeSet is used by a
@@ -160,10 +170,10 @@ class BswInternalBehavior:
     :ivar internal_triggering_point_policys: Policy for an
         internalTriggeringPoint in this BswInternalBehavior.. The policy
         selects the options of the Schedule Manager API generation.
-    :ivar parameter_policys: Policy for a  perInstanceParameter in this
+    :ivar parameter_policys: Policy for a perInstanceParameter in this
         BswInternalBehavior. The policy selects the options of the
         Schedule Manager API generation.
-    :ivar released_trigger_policys: Policy for a  releasedTrigger. The
+    :ivar released_trigger_policys: Policy for a releasedTrigger. The
         policy selects the options of the Schedule Manager API
         generation.
     :ivar send_policys: Policy for a providedData. The policy selects
@@ -180,21 +190,27 @@ class BswInternalBehavior:
     :ivar mode_receiver_policys: Implementation policy for the reception
         of mode switches.
     :ivar service_dependencys: Defines the requirements on AUTOSAR
-        Services for a particular item. The aggregation is subject to
-        variability with the purpose to support the conditional
-        existence of ServiceNeeds. The aggregation is splitable in order
-        to support that ServiceNeeds might be provided in later
-        development steps.
+        Services for a particular item.
+
+        The aggregation is subject to variability with the purpose to
+        support the conditional existence of ServiceNeeds.
+
+        The aggregation is splitable in order to support that
+        ServiceNeeds might be provided in later development steps.
     :ivar per_instance_parameters: Describes a read only memory object
-        containing characteristic value(s)  needed by this
+        containing characteristic value(s) needed by this
         BswInternalBehavior. The role name perInstanceParameter is
         chosen in analogy to the similar role in the context of
-        SwcInternalBehavior. In contrast to constantMemory, this object
-        is not allocated locally by the module's code, but by the BSW
-        Scheduler and it is accessed from the BSW module via the BSW
-        Scheduler API. The main use case is the support of software
-        emulation of calibration data. The aggregation is subject to
-        variability with the purpose to support implementation variants.
+        SwcInternalBehavior.
+
+        In contrast to constantMemory, this object is not allocated
+        locally by the module's code, but by the BSW Scheduler and it is
+        accessed from the BSW module via the BSW Scheduler API. The main
+        use case is the support of software emulation of calibration
+        data.
+
+        The aggregation is subject to variability with the purpose to
+        support implementation variants.
     :ivar scheduler_name_prefixs: Optional definition of one or more
         prefixes to be used for the BswScheduler.
     :ivar reception_policys: Data reception policy for inter-partition
@@ -214,7 +230,7 @@ class BswInternalBehavior:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

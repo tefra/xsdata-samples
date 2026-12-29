@@ -56,10 +56,10 @@ class AddressBlockDefinitions:
             multiple addressBlock elements contain the exact same
             information except for the elements in the
             addressBlockInstanceGroup.
-        :ivar range: The address range of an address block.  Expressed
-            as the number of addressable units accessible to the block.
-            The range and the width are related by the following
-            formulas: number_of_bits_in_block = ipxact:addressUnitBits *
+        :ivar range: The address range of an address block. Expressed as
+            the number of addressable units accessible to the block. The
+            range and the width are related by the following formulas:
+            number_of_bits_in_block = ipxact:addressUnitBits *
             ipxact:range number_of_rows_in_block =
             number_of_bits_in_block / ipxact:width
         :ivar width: The bit width of a row in the address block. The
@@ -67,7 +67,7 @@ class AddressBlockDefinitions:
             number_of_bits_in_block = ipxact:addressUnitBits *
             ipxact:range number_of_rows_in_block =
             number_of_bits_in_block / ipxact:width
-        :ivar usage: Indicates the usage of this block.  Possible values
+        :ivar usage: Indicates the usage of this block. Possible values
             are 'memory', 'register' and 'reserved'.
         :ivar volatile:
         :ivar access_policies:

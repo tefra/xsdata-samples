@@ -33,8 +33,9 @@ class ISignalIPdu:
 
     The ISignalIPdu assembled and disassembled in AUTOSAR COM consists of
     one or more signals. In case no multiplexing is performed this IPdu is
-    routed to/from the Interface Layer. A maximum of one dynamic length
-    signal per IPdu is allowed.
+    routed to/from the Interface Layer.
+
+    A maximum of one dynamic length signal per IPdu is allowed.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -47,8 +48,10 @@ class ISignalIPdu:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -73,8 +76,9 @@ class ISignalIPdu:
         (containing a dynamical length signal), this value indicates the
         maximum data length. It should be noted that in former AUTOSAR
         releases (Rel 2.1, Rel 3.0, Rel 3.1, Rel 4.0 Rev. 1) this
-        parameter was defined in bits. The Pdu length of zero bytes is
-        allowed.
+        parameter was defined in bits.
+
+        The Pdu length of zero bytes is allowed.
     :ivar meta_data_length: Number of additional bytes of MetaData in
         the PDU data field. The MetaData contains auxiliary information
         for the PDU, e.g. the CAN ID.
@@ -83,13 +87,15 @@ class ISignalIPdu:
     :ivar i_pdu_timing_specifications: Timing specification for Com
         IPdus (Transmission Modes). This information is mandatory for
         the sender in a System Extract. This information may be omitted
-        on receivers in a System Extract. atpVariation: The timing of a
-        Pdu can vary. The upper multiplicity of this role has been
-        increased to * due to resolving an atpVariation stereotype. The
-        previous value was 1.
+        on receivers in a System Extract.
+
+        atpVariation: The timing of a Pdu can vary. The upper
+        multiplicity of this role has been increased to * due to
+        resolving an atpVariation stereotype. The previous value was 1.
     :ivar i_signal_to_pdu_mappings: Definition of SignalToIPduMappings
-        included in the SignalIPdu. atpVariation: The content of a PDU
-        can be variable.
+        included in the SignalIPdu.
+
+        atpVariation: The content of a PDU can be variable.
     :ivar pdu_counters: An included Pdu counter is used to ensure that a
         sequence of Pdus is maintained. The upper multiplicity of this
         role has been increased to * due to resolving an atpVariation
@@ -119,7 +125,7 @@ class ISignalIPdu:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

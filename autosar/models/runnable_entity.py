@@ -64,8 +64,10 @@ class RunnableEntity:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -81,9 +83,11 @@ class RunnableEntity:
     :ivar activation_reasons: If the ExecutableEntity provides at least
         one activationReason element the RTE resp. BSW Scheduler shall
         provide means to read the activation vector of this executable
-        entity execution. If no activationReason element is provided the
-        feature of being able to determine the activating RTEEvent is
-        disabled for this ExecutableEntity.
+        entity execution.
+
+        If no activationReason element is provided the feature of being
+        able to determine the activating RTEEvent is disabled for this
+        ExecutableEntity.
     :ivar can_enters: This means that the executable entity can
         enter/leave the referenced exclusive area through explicit API
         calls. This property was modified due to atpVariation
@@ -98,10 +102,11 @@ class RunnableEntity:
         be separated.
     :ivar reentrancy_level: The reentrancy level of this
         ExecutableEntity. See the documentation of the enumeration type
-        ReentrancyLevelEnum for details. Please note that nonReentrant
-        interfaces can have also reentrant or multicoreReentrant
-        implementations, and reentrant interfaces can also have
-        multicoreReentrant implementations.
+        ReentrancyLevelEnum for details.
+
+        Please note that nonReentrant interfaces can have also reentrant
+        or multicoreReentrant implementations, and reentrant interfaces
+        can also have multicoreReentrant implementations.
     :ivar runs_insides: The executable entity runs completely inside the
         referenced exclusive area. This property was modified due to
         atpVariation (DirectedAssociationPattern).
@@ -110,17 +115,18 @@ class RunnableEntity:
     :ivar sw_addr_method_ref: Addressing method related to this code
         entity. Via an association to the same SwAddrMethod, it can be
         specified that several code entities (even of different modules
-        or components)  shall be located in the same memory without
+        or components) shall be located in the same memory without
         already specifying the memory section itself.
     :ivar arguments: This represents the formal definition of an
         argument to a RunnableEntity.
     :ivar asynchronous_server_call_result_points: The server call result
         point admits a runnable to fetch the result of an asynchronous
-        server call. The aggregation of
-        AsynchronousServerCallResultPoint is subject to variability with
-        the purpose to support the conditional existence of client
-        server PortPrototypes and the variant existence of server call
-        result points in the implementation.
+        server call.
+
+        The aggregation of AsynchronousServerCallResultPoint is subject
+        to variability with the purpose to support the conditional
+        existence of client server PortPrototypes and the variant
+        existence of server call result points in the implementation.
     :ivar can_be_invoked_concurrently: If the value of this attribute is
         set to "true" the enclosing RunnableEntity can be invoked
         concurrently (even for one instance of the corresponding
@@ -129,38 +135,47 @@ class RunnableEntity:
         take care of this form of concurrency.
     :ivar data_read_accesss: RunnableEntity has implicit read access to
         dataElement of a sender-receiver PortPrototype or nv data of a
-        nv data PortPrototype. The aggregation of dataReadAccess is
-        subject to variability with the purpose to support the
-        conditional existence of sender receiver ports or the variant
-        existence of dataReadAccess in the implementation.
+        nv data PortPrototype.
+
+        The aggregation of dataReadAccess is subject to variability with
+        the purpose to support the conditional existence of sender
+        receiver ports or the variant existence of dataReadAccess in the
+        implementation.
     :ivar data_receive_point_by_arguments: RunnableEntity has explicit
         read access to dataElement of a sender-receiver PortPrototype or
         nv data of a nv data PortPrototype. The result is passed back to
         the application by means of an argument in the function
-        signature. The aggregation of dataReceivePointByArgument is
-        subject to variability with the purpose to support the
-        conditional existence of sender receiver PortPrototype or the
-        variant existence of data receive points in the implementation.
+        signature.
+
+        The aggregation of dataReceivePointByArgument is subject to
+        variability with the purpose to support the conditional
+        existence of sender receiver PortPrototype or the variant
+        existence of data receive points in the implementation.
     :ivar data_receive_point_by_values: RunnableEntity has explicit read
         access to dataElement of a sender-receiver PortPrototype or nv
-        data of a nv data PortPrototype. The result is passed back to
-        the application by means of the return value. The aggregation of
-        dataReceivePointByValue is subject to variability with the
-        purpose to support the conditional existence of sender receiver
-        ports or the variant existence of data receive points in the
-        implementation.
-    :ivar data_send_points: RunnableEntity has explicit write access to
-        dataElement of a sender-receiver PortPrototype or nv data of a
-        nv data PortPrototype. The aggregation of dataSendPoint is
-        subject to variability with the purpose to support the
-        conditional existence of sender receiver PortPrototype or the
-        variant existence of data send points in the implementation.
-    :ivar data_write_accesss: RunnableEntity has implicit write access
-        to dataElement of a sender-receiver PortPrototype or nv data of
-        a nv data PortPrototype. The aggregation of dataWriteAccess is
+        data of a nv data PortPrototype.
+
+        The result is passed back to the application by means of the
+        return value. The aggregation of dataReceivePointByValue is
         subject to variability with the purpose to support the
         conditional existence of sender receiver ports or the variant
-        existence of dataWriteAccess in the implementation.
+        existence of data receive points in the implementation.
+    :ivar data_send_points: RunnableEntity has explicit write access to
+        dataElement of a sender-receiver PortPrototype or nv data of a
+        nv data PortPrototype.
+
+        The aggregation of dataSendPoint is subject to variability with
+        the purpose to support the conditional existence of sender
+        receiver PortPrototype or the variant existence of data send
+        points in the implementation.
+    :ivar data_write_accesss: RunnableEntity has implicit write access
+        to dataElement of a sender-receiver PortPrototype or nv data of
+        a nv data PortPrototype.
+
+        The aggregation of dataWriteAccess is subject to variability
+        with the purpose to support the conditional existence of sender
+        receiver ports or the variant existence of dataWriteAccess in
+        the implementation.
     :ivar external_triggering_points: The aggregation of
         ExternalTriggeringPoint is subject to variability with the
         purpose to support the conditional existence of trigger ports or
@@ -183,15 +198,18 @@ class RunnableEntity:
     :ivar parameter_accesss: The presence of a ParameterAccess implies
         that a RunnableEntity needs read only access to a
         ParameterDataPrototype which may either be local or within a
-        PortPrototype. The aggregation of ParameterAccess is subject to
-        variability with the purpose to support the conditional
-        existence of parameter ports and component local parameters as
-        well as the variant existence of ParameterAccess (points) in the
+        PortPrototype.
+
+        The aggregation of ParameterAccess is subject to variability
+        with the purpose to support the conditional existence of
+        parameter ports and component local parameters as well as the
+        variant existence of ParameterAccess (points) in the
         implementation.
     :ivar read_local_variables: The presence of a readLocalVariable
         implies that a RunnableEntity needs read access to a
         VariableDataPrototype in the role of
         implicitInterRunnableVariable or explicitInterRunnableVariable.
+
         The aggregation of readLocalVariable is subject to variability
         with the purpose to support the conditional existence of
         implicitInterRunnableVariable and explicitInterRunnableVariable
@@ -210,6 +228,7 @@ class RunnableEntity:
         writtenLocalVariable implies that a RunnableEntity needs write
         access to a VariableDataPrototype in the role of
         implicitInterRunnableVariable or explicitInterRunnableVariable.
+
         The aggregation of writtenLocalVariable is subject to
         variability with the purpose to support the conditional
         existence of implicitInterRunnableVariable and
@@ -231,7 +250,7 @@ class RunnableEntity:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

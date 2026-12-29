@@ -54,9 +54,9 @@ class ServiceDeliveryBodyStructure:
         producer must establish a proper initial state or baseline for
         each and every data object (e.g. journeys in the context of
         SIRI-ET and SIRI-VM) after a new subscription is established
-        with the client/consumer. Use with caution! For each SIRI-
-        profile or agreement among participants of a certain SIRI-
-        implementation, it should be decided if and how
+        with the client/consumer. Use with caution! For each
+        SIRI-profile or agreement among participants of a certain
+        SIRI-implementation, it should be decided if and how
         ContainsAllDataForNewInitialState is implemented. In the context
         of SIRI-ET, for example, a baseline of a journey is synonymous
         to an EstimatedVehicleJourney message with

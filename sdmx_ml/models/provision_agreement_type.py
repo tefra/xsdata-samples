@@ -23,8 +23,8 @@ class ProvisionAgreementType(ProvisionAgreementBaseType):
     :ivar dataflow: Dataflow provides a reference to a pre-existing
         dataflow in the registry. The reference is provided via a URN
         and/or a full set of reference fields.
-    :ivar data_provider: DataProvider provides a reference to a pre-
-        existing data provider in the registry. The reference is
+    :ivar data_provider: DataProvider provides a reference to a
+        pre-existing data provider in the registry. The reference is
         provided via a URN and/or a full set of reference fields.
     """
 

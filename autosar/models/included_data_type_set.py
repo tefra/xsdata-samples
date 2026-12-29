@@ -19,9 +19,11 @@ class IncludedDataTypeSet:
     This information is required if the AutosarDataType is not used for any
     DataPrototype owned by this software component or if the enumeration
     literals, lowerLimit and upperLimit constants shall be generated with a
-    literalPrefix. The optional literalPrefix is used to add a common
-    prefix on enumeration literals, lowerLimit and upperLimit constants
-    created by the RTE.
+    literalPrefix.
+
+    The optional literalPrefix is used to add a common prefix on
+    enumeration literals, lowerLimit and upperLimit constants created by
+    the RTE.
 
     :ivar data_type_refs: AutosarDataType belonging to the
         includedDataTypeSet.

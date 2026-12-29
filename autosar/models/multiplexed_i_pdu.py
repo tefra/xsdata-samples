@@ -29,15 +29,16 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class MultiplexedIPdu:
     """
-    A MultiplexedPdu (i.e.
+    A MultiplexedPdu (i.e. NOT a COM I-PDU) contains a DynamicPart, an
+    optional StaticPart and a selectorField.
 
-    NOT a COM I-PDU) contains a DynamicPart, an optional StaticPart and a
-    selectorField. In case of multiplexing this IPdu is routed between the
-    Pdu Multiplexer and the Interface Layer. A multiplexer is used to
-    define variable parts within an IPdu that may carry different signals.
-    The receivers of such a IPdu can determine which signalPdus are
-    transmitted by evaluating the selector field, which carries a unique
-    selector code for each sub-part.
+    In case of multiplexing this IPdu is routed between the Pdu Multiplexer
+    and the Interface Layer.
+
+    A multiplexer is used to define variable parts within an IPdu that may
+    carry different signals. The receivers of such a IPdu can determine
+    which signalPdus are transmitted by evaluating the selector field,
+    which carries a unique selector code for each sub-part.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -50,8 +51,10 @@ class MultiplexedIPdu:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -76,8 +79,9 @@ class MultiplexedIPdu:
         (containing a dynamical length signal), this value indicates the
         maximum data length. It should be noted that in former AUTOSAR
         releases (Rel 2.1, Rel 3.0, Rel 3.1, Rel 4.0 Rev. 1) this
-        parameter was defined in bits. The Pdu length of zero bytes is
-        allowed.
+        parameter was defined in bits.
+
+        The Pdu length of zero bytes is allowed.
     :ivar meta_data_length: Number of additional bytes of MetaData in
         the PDU data field. The MetaData contains auxiliary information
         for the PDU, e.g. the CAN ID.
@@ -87,26 +91,30 @@ class MultiplexedIPdu:
         some parts of the IPdu have a different layout. In a complete
         System Description a MultiplexedIPdu shall contain a
         DynamicPart. The following use cases support the multiplicity to
-        be 0..1: * If a MultiplexedIPdu is received by a Pdu Gateway and
-        is not delivered to the IPduM but routed directly to a bus
-        interface then the content of the MulitplexedIPdu doesn't need
-        to be described in the System Extract/Ecu Extract. * If a
-        MultiplexedIPdu is received by an ECU which is only interested
-        in the static part of the MultiplexedIPdu then the dynamicPart
-        does not need to be described in the System Extract/Ecu Extract.
-        atpVariation: Content of a multiplexed PDU can vary. The upper
-        multiplicity of this role has been increased to * due to
-        resolving an atpVariation stereotype. The previous value was 1.
+        be 0..1:
+
+        * If a MultiplexedIPdu is received by a Pdu Gateway and is not
+          delivered to the IPduM but routed directly to a bus interface
+          then the content of the MulitplexedIPdu doesn't need to be
+          described in the System Extract/Ecu Extract.
+        * If a MultiplexedIPdu is received by an ECU which is only
+          interested in the static part of the MultiplexedIPdu then the
+          dynamicPart does not need to be described in the System
+          Extract/Ecu Extract. atpVariation: Content of a multiplexed
+          PDU can vary. The upper multiplicity of this role has been
+          increased to * due to resolving an atpVariation stereotype.
+          The previous value was 1.
     :ivar selector_field_byte_order: This attribute defines the order of
         the bytes of the selectorField and the packing into the
         MultiplexedIPdu. Please consider that constr_3247 and
-        constr_3223 are restricting the usage of this attribute. In a
-        complete System Description this attribute is mandatory. If a
-        MultiplexedPdu is received by a Pdu Gateway and is not delivered
-        to the IPduM but routed directly to a bus interface then the
-        content of the MulitplexedPdu doesn't need to be described in
-        the System Extract/Ecu Extract. To support this use case the
-        multiplicity is set to 0..1.
+        constr_3223 are restricting the usage of this attribute.
+
+        In a complete System Description this attribute is mandatory. If
+        a MultiplexedPdu is received by a Pdu Gateway and is not
+        delivered to the IPduM but routed directly to a bus interface
+        then the content of the MulitplexedPdu doesn't need to be
+        described in the System Extract/Ecu Extract. To support this use
+        case the multiplicity is set to 0..1.
     :ivar selector_field_length: The size in bits of the selector field
         shall be configurable in a range of 1-16 bits. In a complete
         System Description this attribute is mandatory. If a
@@ -117,6 +125,7 @@ class MultiplexedIPdu:
         multiplicity is set to 0..1.
     :ivar selector_field_start_position: This parameter is necessary to
         describe the position of the selector field within the IPdu.
+
         Note that the absolute position of the selectorField in the
         MultiplexedIPdu is determined by the definition of the
         selectorFieldByteOrder attribute of the Multiplexed Pdu. If Big
@@ -127,37 +136,43 @@ class MultiplexedIPdu:
         the bit counting is always set to "sawtooth" and the bit order
         is set to "Decreasing". The bit counting in byte 0 starts with
         bit 0 (least significant bit). The most significant bit in byte
-        0 is bit 7. In a complete System Description this attribute is
-        mandatory. If a MultiplexedPdu is received by a Pdu Gateway and
-        is not delivered to the IPduM but routed directly to a bus
-        interface then the content of the MulitplexedPdu doesn't need to
-        be described in the System Extract/Ecu Extract. To support this
-        use case the multiplicity is set to 0..1.
+        0 is bit 7.
+
+        In a complete System Description this attribute is mandatory. If
+        a MultiplexedPdu is received by a Pdu Gateway and is not
+        delivered to the IPduM but routed directly to a bus interface
+        then the content of the MulitplexedPdu doesn't need to be
+        described in the System Extract/Ecu Extract. To support this use
+        case the multiplicity is set to 0..1.
     :ivar static_parts: The static part of the multiplexed IPdu is the
         same regardless of the selector field. The static part is
-        optional. atpVariation: Content of a multiplexed PDU can vary.
-        The upper multiplicity of this role has been increased to * due
-        to resolving an atpVariation stereotype. The previous value was
-        1.
+        optional.
+
+        atpVariation: Content of a multiplexed PDU can vary. The upper
+        multiplicity of this role has been increased to * due to
+        resolving an atpVariation stereotype. The previous value was 1.
     :ivar trigger_mode: IPduM can be configured to send a transmission
         request for the new multiplexed IPdu to the PDU-Router because
         of the trigger conditions/ modes that are described in the
-        TriggerMode enumeration. In a complete System Description this
-        attribute is mandatory. If a MultiplexedPdu is received by a Pdu
-        Gateway and is not delivered to the IPduM but routed directly to
-        a bus interface then the content of the MulitplexedPdu doesn't
-        need to be described in the System Extract/Ecu Extract. To
-        support this use case the multiplicity is set to 0..1.
+        TriggerMode enumeration.
+
+        In a complete System Description this attribute is mandatory. If
+        a MultiplexedPdu is received by a Pdu Gateway and is not
+        delivered to the IPduM but routed directly to a bus interface
+        then the content of the MulitplexedPdu doesn't need to be
+        described in the System Extract/Ecu Extract. To support this use
+        case the multiplicity is set to 0..1.
     :ivar unused_bit_pattern: AUTOSAR COM and AUTOSAR IPDUM are filling
         not used areas of an IPdu with this bit-pattern. This attribute
         is mandatory to avoid undefined behavior. This byte-pattern will
-        be repeated throughout the IPdu. In a complete System
-        Description this attribute is mandatory. If a MultiplexedPdu is
-        received by a Pdu Gateway and is not delivered to the IPduM but
-        routed directly to a bus interface then the content of the
-        MulitplexedPdu doesn't need to be described in the System
-        Extract/Ecu Extract. To support this use case the multiplicity
-        is set to 0..1.
+        be repeated throughout the IPdu.
+
+        In a complete System Description this attribute is mandatory. If
+        a MultiplexedPdu is received by a Pdu Gateway and is not
+        delivered to the IPduM but routed directly to a bus interface
+        then the content of the MulitplexedPdu doesn't need to be
+        described in the System Extract/Ecu Extract. To support this use
+        case the multiplicity is set to 0..1.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -171,7 +186,7 @@ class MultiplexedIPdu:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

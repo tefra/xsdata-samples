@@ -39,8 +39,10 @@ class SupervisedEntityNeeds:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -59,8 +61,9 @@ class SupervisedEntityNeeds:
         belonging to the Supervised Entity. This property was modified
         due to atpVariation (DirectedAssociationPattern).
     :ivar enable_deactivation: true: software-component shall be allowed
-        to deactivate supervision of this SupervisedEntity false:
-        software-component shall be not allowed to deactivate
+        to deactivate supervision of this SupervisedEntity
+
+        false: software-component shall be not allowed to deactivate
         supervision of this SupervisedEntity
     :ivar expected_alive_cycle: Expected cycle time of alive trigger of
         this SupervisedEntity (in seconds).
@@ -71,9 +74,10 @@ class SupervisedEntityNeeds:
     :ivar tolerated_failed_cycles: Number of consecutive failed alive
         cycles for this SupervisedEntity which shall be tolerated until
         the supervision status of the SupervisedEntity is set to
-        WDGM_ALIVE_EXPIRED (see SWS WdgM for more details). Note that
-        this value has to be recalculated with respect to the WdgM's own
-        cycle time for ECU configuration.
+        WDGM_ALIVE_EXPIRED (see SWS WdgM for more details).
+
+        Note that this value has to be recalculated with respect to the
+        WdgM's own cycle time for ECU configuration.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -87,7 +91,7 @@ class SupervisedEntityNeeds:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

@@ -30,8 +30,8 @@ class IndirectInterfaceType:
     :ivar memory_map_ref_or_transparent_bridge:
     :ivar bits_in_lau:
     :ivar endianness: 'big': means the most significant element of any
-        multi-element  data field is stored at the lowest memory
-        address. 'little' means the least significant element of any
+        multi-element data field is stored at the lowest memory address.
+        'little' means the least significant element of any
         multi-element data field is stored at the lowest memory address.
         If this element is not present the default is 'little' endian.
     :ivar parameters:

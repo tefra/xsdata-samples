@@ -38,16 +38,16 @@ class ServiceProviderEnumSimple(StrEnum):
         to the intrusion detection security management (IdsM).
     :cvar J_1939_DCM: This service relates to the J1939 Dcm.
     :cvar J_1939_REQUEST_MANAGER: The service relates to the J1939Rm.
-    :cvar NON_VOLATILE_RAM_MANAGER: The service relates to the Non-
-        Volatile RAM Manager (NvM).
+    :cvar NON_VOLATILE_RAM_MANAGER: The service relates to the
+        Non-Volatile RAM Manager (NvM).
     :cvar OPERATING_SYSTEM: The service relates to the Operating System
         (OS).
     :cvar SECURE_ON_BOARD_COMMUNICATION: The service relates to the
         SecOc module.
     :cvar SYNC_BASE_TIME_MANAGER: The service relates to the Sync Time
         Base Manager (StbM).
-    :cvar TIME_SERVICE: The service relates to the provision of general-
-        purpose timers.
+    :cvar TIME_SERVICE: The service relates to the provision of
+        general-purpose timers.
     :cvar V_2_X_FACILITIES: This service relates to the Vehicle to X
         facilities.
     :cvar V_2_X_MANAGEMENT: This service relates to the Vehicle to X

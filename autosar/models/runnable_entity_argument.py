@@ -27,10 +27,11 @@ class RunnableEntityArgument:
         ClientServerOperation, rather than a port-defined argument
         value.
     :ivar server_argument_impl_policy: This attribute defines how the
-        argument type of the server's RunnableEntity is implemented. If
-        the attribute is not defined this has the same semantics as if
-        the attribute is set to the value useArgumentType for primitive
-        arguments and structures.
+        argument type of the server's RunnableEntity is implemented.
+
+        If the attribute is not defined this has the same semantics as
+        if the attribute is set to the value useArgumentType for
+        primitive arguments and structures.
     :ivar symbol: This represents the symbol to be generated into the
         actual signature on the level of the C programming language.
     :ivar s: Checksum calculated by the user's tool environment for an

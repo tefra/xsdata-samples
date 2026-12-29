@@ -11,9 +11,11 @@ class NumericalValue:
     This primitive specifies a numerical value.
 
     It can be denoted in different formats such as Decimal, Octal,
-    Hexadecimal, Float. See the xsd pattern for details. The value can be
-    expressed in octal, hexadecimal, binary representation. Negative
-    numbers can only be expressed in decimal or float notation.
+    Hexadecimal, Float. See the xsd pattern for details.
+
+    The value can be expressed in octal, hexadecimal, binary
+    representation. Negative numbers can only be expressed in decimal or
+    float notation.
 
     :ivar value:
     :ivar s: Checksum calculated by the user's tool environment for an

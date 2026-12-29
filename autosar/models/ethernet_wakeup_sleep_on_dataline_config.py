@@ -41,8 +41,10 @@ class EthernetWakeupSleepOnDatalineConfig:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -70,14 +72,14 @@ class EthernetWakeupSleepOnDatalineConfig:
         repetitions exceed. If count of repetitions exceed, the Ethernet
         hardware (PHY) transit to sleep without acknowledgement of the
         connected link partner.
-    :ivar wakeup_forward_local_enabled: If enabled, then a remote wake-
-        up received on the physical dataline (e.g. 100BASE-T1) is
+    :ivar wakeup_forward_local_enabled: If enabled, then a remote
+        wake-up received on the physical dataline (e.g. 100BASE-T1) is
         forwarded as local wake-up (e.g. via an I/O pin). If disabled,
         then a remote wake-up is not forwarded as local wake-up.
-    :ivar wakeup_forward_remote_enabled: If enabled, then a local wake-
-        up is forwarded to the physical dataline (e.g. 100BASE-T1). If
-        disabled, then a local wake-up is not forwarded to the physical
-        dataline.
+    :ivar wakeup_forward_remote_enabled: If enabled, then a local
+        wake-up is forwarded to the physical dataline (e.g. 100BASE-T1).
+        If disabled, then a local wake-up is not forwarded to the
+        physical dataline.
     :ivar wakeup_local_detection_time: Specify the detection time if a
         local wake-up in seconds is present on the local wake-up
         connection (e.g. I/O pin). A local wake-up has to be present at
@@ -117,7 +119,7 @@ class EthernetWakeupSleepOnDatalineConfig:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

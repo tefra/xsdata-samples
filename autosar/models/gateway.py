@@ -40,8 +40,10 @@ class Gateway:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -64,19 +66,22 @@ class Gateway:
     :ivar frame_mappings: Frame Gateway: The entire source frame is
         mapped as it is onto the target frame (what in general is only
         possible inside of a common platform). In this case source and
-        target frame should be the identical object. atpVariation: If
-        frames are variable in clusters, the gateway frame mapping needs
-        to be variable, too.
+        target frame should be the identical object.
+
+        atpVariation: If frames are variable in clusters, the gateway
+        frame mapping needs to be variable, too.
     :ivar i_pdu_mappings: IPdu Gateway: Arranges those IPdus that are
         transferred by the gateway from one channel to the other in
-        pairs and defines the mapping between them. atpVariation: If
-        PDUs are variable in clusters, the gateway PDU mapping needs to
-        be variable, too.
+        pairs and defines the mapping between them.
+
+        atpVariation: If PDUs are variable in clusters, the gateway PDU
+        mapping needs to be variable, too.
     :ivar signal_mappings: Signal Gateway: Arranges those signals that
         are transferred by the gateway from one channel to the other in
-        pairs and defines the mapping between them. atpVariation: If
-        signals are variable in clusters, the gateway signal mapping
-        needs to be variable, too.
+        pairs and defines the mapping between them.
+
+        atpVariation: If signals are variable in clusters, the gateway
+        signal mapping needs to be variable, too.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -90,7 +95,7 @@ class Gateway:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

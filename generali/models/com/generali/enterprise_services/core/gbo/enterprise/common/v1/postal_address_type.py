@@ -20,45 +20,33 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class PostalAddressType:
     """
-    <description xmlns=""> <description>A definition of a postal
-    address.</description> </description>.
+    A definition of a postal address.
 
-    :ivar occupant_name_text: <description xmlns="">The occupant at this
-        address</description>
-    :ivar address_line1_text: <description xmlns="">The first line of
-        the postal address</description>
-    :ivar address_line2_text: <description xmlns="">The first line of
-        the postal address</description>
-    :ivar address_line3_text: <description xmlns="">The first line of
-        the postal address</description>
-    :ivar portal_door_text: <description xmlns="">The portal door number
-        of the apartment or flat</description>
-    :ivar portal_text: <description xmlns="">The portal name of the
-        apartment or flat</description>
-    :ivar floor_number_text: <description xmlns="">The floor number
-        within a building</description>
-    :ivar floor_type: <description xmlns="">A description of the level
-        within a building where numbers are not used</description>
-    :ivar building_number_text: <description xmlns="">The building
-        number expressed as text, for this address. e.g. 38,
-        55a</description>
-    :ivar building_name_text: <description xmlns="">The building name,
-        expressed as text, of this address</description>
-    :ivar street_name_text: <description xmlns="">The street, expressed
-        as text, of this address</description>
-    :ivar street_suffix_text: <description xmlns="">A modifier to a
-        street name often to denote a relative direction</description>
-    :ivar street_type: <description xmlns="">The kind of thoroughfare.
-        Example alley, avenue, boulevard, crescent etc</description>
-    :ivar post_code_id: <description xmlns=""> <description>The PostCode
-        or ZipCode of the postal address.</description> </description>
-    :ivar county_text: <description xmlns="">Name of the county in which
-        the city falls, where applicable</description>
-    :ivar country_code_id: <description xmlns=""> <description>The
-        ISO3166 country code for the address.</description>
-        </description>
-    :ivar country_name_text: <description xmlns=""> <description>The
-        full name of the country.</description> </description>
+    :ivar occupant_name_text: The occupant at this address
+    :ivar address_line1_text: The first line of the postal address
+    :ivar address_line2_text: The first line of the postal address
+    :ivar address_line3_text: The first line of the postal address
+    :ivar portal_door_text: The portal door number of the apartment or
+        flat
+    :ivar portal_text: The portal name of the apartment or flat
+    :ivar floor_number_text: The floor number within a building
+    :ivar floor_type: A description of the level within a building where
+        numbers are not used
+    :ivar building_number_text: The building number expressed as text,
+        for this address. e.g. 38, 55a
+    :ivar building_name_text: The building name, expressed as text, of
+        this address
+    :ivar street_name_text: The street, expressed as text, of this
+        address
+    :ivar street_suffix_text: A modifier to a street name often to
+        denote a relative direction
+    :ivar street_type: The kind of thoroughfare. Example alley, avenue,
+        boulevard, crescent etc
+    :ivar post_code_id: The PostCode or ZipCode of the postal address.
+    :ivar county_text: Name of the county in which the city falls, where
+        applicable
+    :ivar country_code_id: The ISO3166 country code for the address.
+    :ivar country_name_text: The full name of the country.
     """
 
     occupant_name_text: TextType | None = field(

@@ -19,12 +19,14 @@ class EcucConfigurationVariantEnumSimple(StrEnum):
         configuration parameters.
     :cvar VARIANT_POST_BUILD_LOADABLE: Specifies that the BSW Module
         implementation may use PreCompileTime, LinkTime and PostBuild
-        loadable configuration parameters (supported in the VSMD). This
-        attribute is removed from the specifications and shall not be
-        used.
+        loadable configuration parameters (supported in the VSMD).
+
+        This attribute is removed from the specifications and shall not
+        be used.
     :cvar VARIANT_POST_BUILD_SELECTABLE: Specifies that the BSW Module
         implementation may use PreCompileTime, LinkTime and PostBuild
         selectable configuration parameters (supported in the VSMD).
+
         This attribute is removed from the specifications and shall not
         be used.
     :cvar VARIANT_PRE_COMPILE: Specifies that the BSW Module

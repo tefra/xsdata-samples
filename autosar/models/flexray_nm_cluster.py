@@ -45,8 +45,10 @@ class FlexrayNmCluster:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -62,9 +64,10 @@ class FlexrayNmCluster:
     :ivar communication_cluster_ref: Association to a
         CommunicationCluster in the topology description.
     :ivar nm_channel_id: This attribute has the status "removed" and
-        shall not be used any longer. Old description: Channel
-        identification number of the corresponding channel. Must be
-        unique over all NmClusters.
+        shall not be used any longer.
+
+        Old description: Channel identification number of the
+        corresponding channel. Must be unique over all NmClusters.
     :ivar nm_channel_sleep_master: This parameter shall be set to
         indicate if the sleep of this network can be absolutely decided
         by the local node only and that no other nodes can oppose that
@@ -73,6 +76,7 @@ class FlexrayNmCluster:
         COMM_FULL_COMMUNICATION sub-state COMM_FULL_COM_READY_SLEEP is
         left.
     :ivar nm_nodes: Collection of NmNodes of the NmCluster.
+
         atpVariation: Derived, because NmNode can be variable.
     :ivar nm_node_detection_enabled: Enables the Request Repeat Message
         Request support. Only valid if nmNodeIdEnabled is set to true.
@@ -88,8 +92,10 @@ class FlexrayNmCluster:
     :ivar pnc_cluster_vector_length: Optionally defines the length of
         the PNC Request Bit Vector per CommunicationCluster (and VLAN in
         case of UdpNm). If not defined then System.pncVectorLength
-        applies. Should only make the PNC Request Bit Vector shorter (or
-        same length as defined in System.pncVectorLength).
+        applies.
+
+        Should only make the PNC Request Bit Vector shorter (or same
+        length as defined in System.pncVectorLength).
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for: NmConfig.nmCluster
     :ivar nm_car_wake_up_bit_position: Specifies the bit position of the
@@ -111,8 +117,8 @@ class FlexrayNmCluster:
     :ivar nm_data_cycle: Number of FlexRay Communication Cycles needed
         to transmit the Nm Data PDUs of all FlexRay Nm Ecus of this
         FlexRayNmCluster.
-    :ivar nm_data_enabled: Switch to enable the separated sending of NM-
-        Data. True: enables False: disables
+    :ivar nm_data_enabled: Switch to enable the separated sending of
+        NM-Data. True: enables False: disables
     :ivar nm_detection_lock: The time for which a node will not set the
         repeat message request bit even in the presence of a repeat
         message request (in seconds).
@@ -125,11 +131,12 @@ class FlexrayNmCluster:
     :ivar nm_ready_sleep_count: This attribute is deprecated and will be
         removed in future. nmReadySleepTime in the
         FlexrayCommunicationConnector shall be used instead to influence
-        the shutdown behavior of the FlexRay Nm. Old description:
-        Numbers of repetitions in the ready sleep state before NM
-        switches to bus sleep mode. On a value of "1", the NM-State
-        Machine will leave the Ready Sleep State after one NM Repetition
-        Cycle with no "keep awake" votes.
+        the shutdown behavior of the FlexRay Nm.
+
+        Old description: Numbers of repetitions in the ready sleep state
+        before NM switches to bus sleep mode. On a value of "1", the
+        NM-State Machine will leave the Ready Sleep State after one NM
+        Repetition Cycle with no "keep awake" votes.
     :ivar nm_remote_sleep_indication_time: Timeout for Remote Sleep
         Indication in seconds. It defines the time how long it shall
         take to recognize that all other nodes are ready to sleep.
@@ -140,7 +147,7 @@ class FlexrayNmCluster:
         Repeat Message State.
     :ivar nm_repetition_cycle: Number of FlexRay Communication Cycles
         used to repeat the transmission of the Nm vote Pdus of all
-        FlexRay NmEcus of this FlexRayNmCluster.  This value shall be an
+        FlexRay NmEcus of this FlexRayNmCluster. This value shall be an
         integral multiple of nmVotingCycle.
     :ivar nm_voting_cycle: Number of FlexRay CommunicationCycles needed
         to transmit the Nm vote of Pdus of all FlexRay NmEcus of this
@@ -158,7 +165,7 @@ class FlexrayNmCluster:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

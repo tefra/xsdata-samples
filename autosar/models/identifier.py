@@ -13,6 +13,7 @@ class Identifier:
     define for their Identifiers.
 
     This datatype represents a string, that can be used as a c-Identifier.
+
     It shall start with a letter, may consist of letters, digits and
     underscores.
 
@@ -32,8 +33,9 @@ class Identifier:
         blueprint.
     :ivar name_pattern: This attribute represents a pattern which shall
         be used to define the value of the identifier if the identifier
-        in question is part of a blueprint. For more details refer to
-        TPS_StandardizationTemplate.
+        in question is part of a blueprint.
+
+        For more details refer to TPS_StandardizationTemplate.
     """
 
     class Meta:

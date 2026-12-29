@@ -15,9 +15,11 @@ class CanControllerXlConfiguration:
 
     :ivar error_signaling_enabled: Specifies if error signaling shall be
         enabled. This is not possible when the transceiver is switched
-        to PWM mode (trcvPwmModeEnabled set to TRUE). TRUE: Error
-        signaling shall be enabled. FALSE: Error signaling shall be
-        disabled.
+        to PWM mode (trcvPwmModeEnabled set to TRUE).
+
+        TRUE: Error signaling shall be enabled.
+
+        FALSE: Error signaling shall be disabled.
     :ivar prop_seg: Specifies propagation delay in time quantas.
     :ivar pwm_l: Specifies the PWM long phase length.
     :ivar pwm_o: Specifies the PWM time offset.
@@ -34,8 +36,11 @@ class CanControllerXlConfiguration:
     :ivar time_seg_1: Specifies phase segment 1 in time quantas.
     :ivar time_seg_2: Specifies phase segment 2 in time quantas.
     :ivar trcv_pwm_mode_enabled: Specifies if the transceiver shall be
-        set to the PWM mode. TRUE: The transceiver shall be switched to
-        PWM mode. FALSE: The transceiver shall work in classic CAN mode.
+        set to the PWM mode.
+
+        TRUE: The transceiver shall be switched to PWM mode.
+
+        FALSE: The transceiver shall work in classic CAN mode.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

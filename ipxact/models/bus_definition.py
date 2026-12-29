@@ -41,10 +41,10 @@ class BusDefinition:
         compatible with. This bus definition may change the definitions
         in the existing bus definition
     :ivar max_initiators: Indicates the maximum number of initiators
-        this bus supports.  If this element is not present, the number
-        of initiators allowed is unbounded.
+        this bus supports. If this element is not present, the number of
+        initiators allowed is unbounded.
     :ivar max_targets: Indicates the maximum number of targets this bus
-        supports.  If the element is not present, the number of targets
+        supports. If the element is not present, the number of targets
         allowed is unbounded.
     :ivar system_group_names: Indicates the list of system group names
         that are defined for this bus definition.

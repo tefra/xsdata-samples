@@ -40,8 +40,10 @@ class ArgumentDataPrototype:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -63,10 +65,11 @@ class ArgumentDataPrototype:
     :ivar direction: This attribute specifies the direction of the
         argument.
     :ivar server_argument_impl_policy: This defines how the argument
-        type of the servers RunnableEntity is implemented. If the
-        attribute is not defined this has the same semantics as if the
-        attribute is set to the value useArgumentType for primitive
-        arguments and structures.
+        type of the servers RunnableEntity is implemented.
+
+        If the attribute is not defined this has the same semantics as
+        if the attribute is set to the value useArgumentType for
+        primitive arguments and structures.
     :ivar type_blueprints: This allows to denote the intended type
         within blueprints. It shall be replaced by a proper type when
         deriving Interfaces from the Blueprint. Use instead
@@ -88,7 +91,7 @@ class ArgumentDataPrototype:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

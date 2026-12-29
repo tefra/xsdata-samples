@@ -29,7 +29,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class EventDesc:
     """
-    <div> <h3>Event Description</h3> </div>.
+    Event Description.
     """
 
     class Meta:

@@ -21,20 +21,16 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 @dataclass(kw_only=True)
 class AttachmentType(BaseIdentifiedComponentType):
     """
-    <description xmlns="">A type that specifies an attachment to a business
-    object either as an embedded object or as a reference to an external
-    document.</description>.
+    A type that specifies an attachment to a business object either as an
+    embedded object or as a reference to an external document.
 
-    :ivar size_measure: <description xmlns="">The size in Bytes of the
-        of the document or attachment. If this component contains the
-        embedded data then the size is the size of the embedded data, if
-        it is a reference without the data then it is the size of the
-        referenced document.</description>
-    :ivar binary_object: <description xmlns="">Stores embedded base64
-        encoded data. Used to carry documents, images, etc. within the
-        parent business object.</description>
-    :ivar reference_uri: <description xmlns="">A URI reference to an
-        external document.</description>
+    :ivar size_measure: The size in Bytes of the of the document or
+        attachment. If this component contains the embedded data then
+        the size is the size of the embedded data, if it is a reference
+        without the data then it is the size of the referenced document.
+    :ivar binary_object: Stores embedded base64 encoded data. Used to
+        carry documents, images, etc. within the parent business object.
+    :ivar reference_uri: A URI reference to an external document.
     """
 
     size_measure: AttachmentTypeSizeMeasure | None = field(

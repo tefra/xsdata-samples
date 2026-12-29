@@ -8,7 +8,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class Break:
     """
-    <div> <h3>Line Break</h3> </div>.
+    Line Break.
     """
 
     class Meta:

@@ -46,8 +46,10 @@ class DiagnosticSecurityAccess:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -68,13 +70,16 @@ class DiagnosticSecurityAccess:
     :ivar access_permission_ref: This represents the collection of
         DiagnosticAccessPermissions that allow for the execution of the
         referencing DiagnosticServiceInstance..
-    :ivar request_seed_id: This would be 0x01, 0x03, 0x05, ... The
-        sendKey id can be computed by adding 1 to the requestSeedId
+    :ivar request_seed_id: This would be 0x01, 0x03, 0x05, ...
+
+        The sendKey id can be computed by adding 1 to the requestSeedId
     :ivar security_access_class_ref: This reference substantiates that
         abstract reference in the role serviceClass for this specific
-        concrete class. Thereby, the reference represents the ability to
-        access shared attributes among all DiagnosticSecurityAccess in
-        the given context.
+        concrete class.
+
+        Thereby, the reference represents the ability to access shared
+        attributes among all DiagnosticSecurityAccess in the given
+        context.
     :ivar security_delay_time_on_boot: Start delay timer on power on in
         seconds. This delay indicates the time after ECU boot power-on
         where no security access request is accepted.
@@ -93,7 +98,7 @@ class DiagnosticSecurityAccess:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

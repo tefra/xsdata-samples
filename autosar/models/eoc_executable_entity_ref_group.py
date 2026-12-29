@@ -48,8 +48,10 @@ class EocExecutableEntityRefGroup:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -69,10 +71,13 @@ class EocExecutableEntityRefGroup:
     :ivar let_interval_refs: This association references the
         TimingDescriptionEventChain that plays the role of a LET
         interval the executable entities in the group are assigned to.
+
         constr_4554 applies.
     :ivar max_cycle_repetitions: '''Repetitive Execution Order
-        Constraint only:''' The number of repetitions (cycles) of the
-        event in the Repetitive Execution Order Constraint.
+        Constraint only:'''
+
+        The number of repetitions (cycles) of the event in the
+        Repetitive Execution Order Constraint.
     :ivar max_cycles: In case of a Repetitive Execution Order Constraint
         this attribute specifies the number of cycles the Execution
         Order Constraint is considering.
@@ -80,9 +85,11 @@ class EocExecutableEntityRefGroup:
         this attribute specifies the number of slots every cycle of the
         Execution Order Constraint is consisting of.
     :ivar max_slots_per_cycle: '''Repetitive Execution Order Constraint
-        only:''' The number of ExecutableEntitys (slots) that are
-        executed in a given order within a cycle, for the Repetitive
-        Execution Order Constraint.
+        only:'''
+
+        The number of ExecutableEntitys (slots) that are executed in a
+        given order within a cycle, for the Repetitive Execution Order
+        Constraint.
     :ivar nested_element_refs: This association is used to establish
         hierarchies of EOCEER Groups and References.
     :ivar successor_refs: The logical successor of an executable entity
@@ -103,7 +110,7 @@ class EocExecutableEntityRefGroup:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

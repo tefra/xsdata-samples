@@ -15,21 +15,19 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 @dataclass(kw_only=True)
 class QueryExpressionType:
     """
-    <description xmlns="">A query expression that allows complex queries to
-    be formulated out of a series of value expressions
-    (criteria).</description>.
+    A query expression that allows complex queries to be formulated out of
+    a series of value expressions (criteria).
 
-    :ivar value_expression: <description xmlns="">The value to be
-        matched in a query criteria. The repeating structure allows more
-        than one value to be specified, these must be taken as an
-        implict OR function, i.e. This Value-1 OR Value-2 OR
-        Value-3.</description>
-    :ivar logical_operator_code: <description xmlns="">A field
-        indicating how consecutive query expression should be evaluated,
-        e.g. Condition-1 AND Condition-2.</description>
-    :ivar negation_indicator: <description xmlns="">An indicator of
-        whether the query expression should have a NOT applied to it,
-        i.e. does NOT equal or is NOT less than.</description>
+    :ivar value_expression: The value to be matched in a query criteria.
+        The repeating structure allows more than one value to be
+        specified, these must be taken as an implict OR function, i.e.
+        This Value-1 OR Value-2 OR Value-3.
+    :ivar logical_operator_code: A field indicating how consecutive
+        query expression should be evaluated, e.g. Condition-1 AND
+        Condition-2.
+    :ivar negation_indicator: An indicator of whether the query
+        expression should have a NOT applied to it, i.e. does NOT equal
+        or is NOT less than.
     """
 
     value_expression: list[ValueExpressionType] = field(

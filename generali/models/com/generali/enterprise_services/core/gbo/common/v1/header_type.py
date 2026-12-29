@@ -30,9 +30,10 @@ class HeaderType:
     :ivar conversation_id: Identifies a conversation or flow of a
         message through a series of services. This allows the life of a
         request to be tracked from the point it is received in the
-        integration layer, through to its eventual destination. This is
-        used to enable visibility of multiple message hops in a single
-        integration flow. Correlation of individual messages for
+        integration layer, through to its eventual destination.
+
+        This is used to enable visibility of multiple message hops in a
+        single integration flow. Correlation of individual messages for
         interaction purposes (for example Request-Reply), should be
         achieved using the wsa:RelatesTo element instead.
     :ivar message_id: The Identifier of the transmission.

@@ -33,12 +33,13 @@ class DiagnosticParameter:
         diagnostic parameter (or the tail of the telegram). The unit is
         bit and the values shall be multiples of 8.
     :ivar ident: The aggregation in the role ident provides the ability
-        to make the DiagnosticAbstractParameter identifiable. From the
-        semantical point of view, the AbstractDiagnosticParameter is
-        considered a first-class Identifiable and therefore the
-        aggregation in the role ident shall always exist (until it may
-        be possible to let AbstractDiagnosticParameter directly inherit
-        from Identifiable).
+        to make the DiagnosticAbstractParameter identifiable.
+
+        From the semantical point of view, the
+        AbstractDiagnosticParameter is considered a first-class
+        Identifiable and therefore the aggregation in the role ident
+        shall always exist (until it may be possible to let
+        AbstractDiagnosticParameter directly inherit from Identifiable).
     :ivar support_info: This attribute represents the ability to define
         which bit of the support info byte is representing this part of
         the PID.

@@ -66,8 +66,10 @@ class BswSchedulableEntity:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -83,9 +85,11 @@ class BswSchedulableEntity:
     :ivar activation_reasons: If the ExecutableEntity provides at least
         one activationReason element the RTE resp. BSW Scheduler shall
         provide means to read the activation vector of this executable
-        entity execution. If no activationReason element is provided the
-        feature of being able to determine the activating RTEEvent is
-        disabled for this ExecutableEntity.
+        entity execution.
+
+        If no activationReason element is provided the feature of being
+        able to determine the activating RTEEvent is disabled for this
+        ExecutableEntity.
     :ivar can_enters: This means that the executable entity can
         enter/leave the referenced exclusive area through explicit API
         calls. This property was modified due to atpVariation
@@ -100,10 +104,11 @@ class BswSchedulableEntity:
         be separated.
     :ivar reentrancy_level: The reentrancy level of this
         ExecutableEntity. See the documentation of the enumeration type
-        ReentrancyLevelEnum for details. Please note that nonReentrant
-        interfaces can have also reentrant or multicoreReentrant
-        implementations, and reentrant interfaces can also have
-        multicoreReentrant implementations.
+        ReentrancyLevelEnum for details.
+
+        Please note that nonReentrant interfaces can have also reentrant
+        or multicoreReentrant implementations, and reentrant interfaces
+        can also have multicoreReentrant implementations.
     :ivar runs_insides: The executable entity runs completely inside the
         referenced exclusive area. This property was modified due to
         atpVariation (DirectedAssociationPattern).
@@ -112,7 +117,7 @@ class BswSchedulableEntity:
     :ivar sw_addr_method_ref: Addressing method related to this code
         entity. Via an association to the same SwAddrMethod, it can be
         specified that several code entities (even of different modules
-        or components)  shall be located in the same memory without
+        or components) shall be located in the same memory without
         already specifying the memory section itself.
     :ivar accessed_mode_groups: A mode group which is accessed via API
         call by this entity. It shall be a ModeDeclarationGroupPrototype
@@ -121,19 +126,23 @@ class BswSchedulableEntity:
     :ivar activation_points: Activation point used by the module entity
         to activate one or more internal triggers. This property was
         modified due to atpVariation (DirectedAssociationPattern).
-    :ivar call_points: A call point used in the code of this entity. The
-        variability of this association is especially targeted at debug
-        scenarios: It is possible to have one variant calling into the
-        AUTOSAR debug module and another one which doesn't.
+    :ivar call_points: A call point used in the code of this entity.
+
+        The variability of this association is especially targeted at
+        debug scenarios: It is possible to have one variant calling into
+        the AUTOSAR debug module and another one which doesn't.
     :ivar called_entrys: The entry of another (or the same) BSW module
         which is called by this entry (usually via C function call).
-        This information allows to set up a model of call chains. The
-        variablity of this association is especially targeted at debug
-        scenarios: It is possible to have one variant calling into the
-        AUTOSAR debug module and another one which doesn't. Note that
-        this relation has been marked as obsolete, since the more
-        powerful definition of a callPoint should be used. This property
-        was modified due to atpVariation (DirectedAssociationPattern).
+        This information allows to set up a model of call chains.
+
+        The variablity of this association is especially targeted at
+        debug scenarios: It is possible to have one variant calling into
+        the AUTOSAR debug module and another one which doesn't.
+
+        Note that this relation has been marked as obsolete, since the
+        more powerful definition of a callPoint should be used. This
+        property was modified due to atpVariation
+        (DirectedAssociationPattern).
     :ivar data_receive_points: The data is received via the BSW
         Scheduler.
     :ivar data_send_points: The data is sent via the BSW Scheduler.
@@ -150,9 +159,12 @@ class BswSchedulableEntity:
     :ivar scheduler_name_prefix_ref: A prefix to be used in generated
         names for the BswModuleScheduler in the context of this
         BswModuleEntity, for example entry point prototypes, macros for
-        dealing with exclusive areas, header file names. Details are
-        defined in the SWS RTE. The prefix supersedes default rules for
-        the prefix of those names.
+        dealing with exclusive areas, header file names.
+
+        Details are defined in the SWS RTE.
+
+        The prefix supersedes default rules for the prefix of those
+        names.
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for:
         BswInternalBehavior.entity
@@ -169,7 +181,7 @@ class BswSchedulableEntity:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

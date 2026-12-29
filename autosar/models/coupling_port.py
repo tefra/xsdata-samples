@@ -61,8 +61,10 @@ class CouplingPort:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -88,20 +90,21 @@ class CouplingPort:
         the VLAN segment to which this port is connected. Also, if a
         CouplingPort has not been configured with any VLAN memberships,
         the virtual switch's Port VLAN ID (pvid) becomes the default
-        VLAN ID for the ports connection. This identifier/tag is added
-        for incoming untagged messages at the port (ingress tagging).
-        For outgoing messages with this identifier, the tag is removed
-        at the port (egress untagging, depending on the
-        VlanMembership.sendActivity).
+        VLAN ID for the ports connection.
+
+        This identifier/tag is added for incoming untagged messages at
+        the port (ingress tagging). For outgoing messages with this
+        identifier, the tag is removed at the port (egress untagging,
+        depending on the VlanMembership.sendActivity).
     :ivar mac_address_vlan_assignments: Statically defines the
         assignment of MAC-Multicast-Addresses, optionally together with
         VLANs, to this CouplingPort.
     :ivar mac_layer_type: Specifies the mac layer type of the
         CouplingPort.
-    :ivar mac_multicast_address_refs: Assigns a set of MAC-Multicast-
-        Addresses which are addressable via this CouplingPort. This is a
-        static pre-configuration and further addresses may be learned
-        during runtime.
+    :ivar mac_multicast_address_refs: Assigns a set of
+        MAC-Multicast-Addresses which are addressable via this
+        CouplingPort. This is a static pre-configuration and further
+        addresses may be learned during runtime.
     :ivar mac_sec_propss: Properties to configure MACsec (Media access
         control security) and the MKA (MACsec Key Agreement) for the
         CouplingPort (PHY).
@@ -119,8 +122,9 @@ class CouplingPort:
     :ivar vlan_modifier_ref: All incoming messages at this CouplingPort
         shall be tagged with this VLAN Id. This tagging is performed
         regardless whether the message already has a VLAN tag or is
-        untagged, an existing VLAN tag will be overwritten. This feature
-        is XOR with CoupligPort.defaultVlan.
+        untagged, an existing VLAN tag will be overwritten.
+
+        This feature is XOR with CoupligPort.defaultVlan.
     :ivar wakeup_sleep_on_dataline_config_ref: Optional reference to
         EthernetWakeupSleepOnDatalineConfig.
     :ivar variation_point: This element was generated/modified due to an
@@ -140,7 +144,7 @@ class CouplingPort:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

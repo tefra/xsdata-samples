@@ -21,10 +21,10 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/enterprise/org
 class OrganisationGbotype:
     """
     - <xs:description
-    xmlns:xs="http://www.w3.org/2001/XMLSchema">Documentation for the
-    elements below can be found at
-    https://itservices.generali.co.uk/workspace/display/BPR/Organization+Data+Dictionary
-    </xs:description>.
+      xmlns:xs="http://www.w3.org/2001/XMLSchema">Documentation for the
+      elements below can be found at
+      https://itservices.generali.co.uk/workspace/display/BPR/Organization+Data+Dictionary
+      </xs:description>
 
     :ivar dunsnumber:
     :ivar gunsnumber:
@@ -41,14 +41,12 @@ class OrganisationGbotype:
     :ivar duplicate:
     :ivar is_linked:
     :ivar active:
-    :ivar creation_date: <description xmlns=""> The date and time the
-        business object or component was created. A date and time
-        formatted in compliance with the ISO8601 standard must be used.
-        </description>
-    :ivar date_last_update: <description xmlns=""> The date and time the
-        business object or component was last modified. A date and time
-        formatted in compliance with the ISO8601 standard must be used.
-        </description>
+    :ivar creation_date: The date and time the business object or
+        component was created. A date and time formatted in compliance
+        with the ISO8601 standard must be used.
+    :ivar date_last_update: The date and time the business object or
+        component was last modified. A date and time formatted in
+        compliance with the ISO8601 standard must be used.
     :ivar user_last_change_by:
     :ivar extended_record:
     """

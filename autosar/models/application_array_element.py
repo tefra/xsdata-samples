@@ -46,8 +46,10 @@ class ApplicationArrayElement:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -71,7 +73,7 @@ class ApplicationArrayElement:
     :ivar array_size_semantics: This attribute controls how the
         information about the array size shall be interpreted.
     :ivar index_data_type_ref: This reference can be taken to assign a
-        CompuMethod of category TEXTTABLE  to the array. The texttable
+        CompuMethod of category TEXTTABLE to the array. The texttable
         entries associate a textual value to an index number such that
         the element with that index number is represented by a symbolic
         name.
@@ -90,7 +92,7 @@ class ApplicationArrayElement:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

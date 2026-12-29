@@ -39,7 +39,9 @@ class DiagnosticEventNeeds:
 
     Its shortName can be regarded as a symbol identifying the diagnostic
     event from the viewpoint of the component or module which owns this
-    element. In case the diagnostic event specifies a production error, the
+    element.
+
+    In case the diagnostic event specifies a production error, the
     shortName shall be the name of the production error.
 
     :ivar short_name: This specifies an identifying shortName for the
@@ -53,8 +55,10 @@ class DiagnosticEventNeeds:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -72,13 +76,15 @@ class DiagnosticEventNeeds:
         documentation but also subsequent audience specific
         implementation.
     :ivar diag_requirement: This denotes the requirement identifier to
-        which the object can be linked to. Note that with the
-        implementation of a generic tracing concept in AUTOSAR this
-        attribute might become obsolete.
+        which the object can be linked to.
+
+        Note that with the implementation of a generic tracing concept
+        in AUTOSAR this attribute might become obsolete.
     :ivar security_access_level: This attribute denotes the level of
         security which is touched by the diagnostic object. The higher
-        the level the more relevance for the security exists. This level
-        shall be mapped to the security level in the ECU.
+        the level the more relevance for the security exists.
+
+        This level shall be mapped to the security level in the ECU.
     :ivar consider_pto_status: PTO (Power Take Off) has an impact on the
         respective emission-related event (OBD). This information shall
         be provided by SW-C description in order to consider the PTO
@@ -91,8 +97,9 @@ class DiagnosticEventNeeds:
     :ivar diag_event_debounce_algorithm: Specifies the abstract need on
         the Debounce Algorithm applied by the Diagnostic Event Manager.
     :ivar dtc_kind: This attribute indicates the kind of the diagnostic
-        monitor according to the SWS Diagnostic Event Manger. This
-        attribute applies for the UDS diagnostics use case.
+        monitor according to the SWS Diagnostic Event Manger.
+
+        This attribute applies for the UDS diagnostics use case.
     :ivar dtc_number: This represents a reasonable Diagnostic Trouble
         Code. This allows to predefine the Diagnostic Trouble Code if
         the a function developer has received a particular requirement
@@ -109,8 +116,9 @@ class DiagnosticEventNeeds:
     :ivar obd_dtc_number: This represents a reasonable Diagnostic
         Trouble Code. This allows to predefine the Diagnostic Trouble
         Code, e.g. if the a function developer has received a particular
-        requirement from the OEM or from a standardization body. This
-        attribute applies for the OBD diagnostics use case.
+        requirement from the OEM or from a standardization body.
+
+        This attribute applies for the OBD diagnostics use case.
     :ivar prestored_freezeframe_stored_in_nvm: If the Event uses a
         prestored freeze-frame (using the operations PrestoreFreezeFrame
         and ClearPrestoredFreezeFrame of the service interface
@@ -124,8 +132,9 @@ class DiagnosticEventNeeds:
     :ivar uds_dtc_number: This represents a reasonable Diagnostic
         Trouble Code. This allows to predefine the Diagnostic Trouble
         Code, e.g. if the a function developer has received a particular
-        requirement from the OEM or from a standardization body. This
-        attribute applies for the UDS diagnostics use case.
+        requirement from the OEM or from a standardization body.
+
+        This attribute applies for the UDS diagnostics use case.
     :ivar uses_monitor_data: This attribute defines whether additional
         monitor data shall be added to the reporting of events.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -141,7 +150,7 @@ class DiagnosticEventNeeds:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

@@ -30,7 +30,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class FundingStatement:
     """
-    <div> <h3>Funding Statement</h3> </div>.
+    Funding Statement.
     """
 
     class Meta:

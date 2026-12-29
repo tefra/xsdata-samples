@@ -35,8 +35,10 @@ class PhmHealthChannelStatus:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -53,12 +55,14 @@ class PhmHealthChannelStatus:
         the indication of this status the Phm.
     :ivar triggers_recovery_notification: Defines whether this
         PhmHealthChannelStatus shall cause the Phm to trigger the Health
-        Channel recovery notification. * true: Indicates unhealthy
-        state. Phm to trigger the Health Channel recovery notification
-        when the Health channel status changes to this state. * false:
-        Indicates healthy state. Phm not to trigger the Health Channel
-        recovery notification when the Health channel status changes to
-        this state.
+        Channel recovery notification.
+
+        * true: Indicates unhealthy state. Phm to trigger the Health
+          Channel recovery notification when the Health channel status
+          changes to this state.
+        * false: Indicates healthy state. Phm not to trigger the Health
+          Channel recovery notification when the Health channel status
+          changes to this state.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -72,7 +76,7 @@ class PhmHealthChannelStatus:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

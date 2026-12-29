@@ -12,16 +12,11 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class DurationType:
     """
-    <ns1:DictionaryEntryName
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Duration.
-
-    Type</ns1:DictionaryEntryName> <ns1:Version
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">2.00</ns1:Version>
-    <ns1:Definition
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">A
-    time duration, using the standard XML type to support 2 days or 3
-    minutes.</ns1:Definition> <ns1:PrimitiveType
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Duration</ns1:PrimitiveType>.
+    - DictionaryEntryName: Duration. Type
+    - Version: 2.00
+    - Definition: A time duration, using the standard XML type to support 2
+      days or 3 minutes.
+    - PrimitiveType: Duration
     """
 
     value: XmlDuration = field()

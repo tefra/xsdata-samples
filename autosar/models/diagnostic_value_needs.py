@@ -30,13 +30,16 @@ class DiagnosticValueNeeds:
     (e.g. a PID).
 
     The main use case is the mapping of service ports to the DCM which are
-    not related to a particular item. In the case of using a sender
-    receiver communicated value, the related value shall be taken via
-    assignedData in the role "signalBasedDiagnostics". In case of using a
-    client/server communicated value, the related value shall be
-    communicated via the port referenced by assignedPort. The details of
-    this communication (e.g. appropriate naming conventions) are specified
-    in the related software specifications (SWS).
+    not related to a particular item.
+
+    In the case of using a sender receiver communicated value, the related
+    value shall be taken via assignedData in the role
+    "signalBasedDiagnostics".
+
+    In case of using a client/server communicated value, the related value
+    shall be communicated via the port referenced by assignedPort. The
+    details of this communication (e.g. appropriate naming conventions) are
+    specified in the related software specifications (SWS).
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -49,8 +52,10 @@ class DiagnosticValueNeeds:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -68,28 +73,33 @@ class DiagnosticValueNeeds:
         documentation but also subsequent audience specific
         implementation.
     :ivar diag_requirement: This denotes the requirement identifier to
-        which the object can be linked to. Note that with the
-        implementation of a generic tracing concept in AUTOSAR this
-        attribute might become obsolete.
+        which the object can be linked to.
+
+        Note that with the implementation of a generic tracing concept
+        in AUTOSAR this attribute might become obsolete.
     :ivar security_access_level: This attribute denotes the level of
         security which is touched by the diagnostic object. The higher
-        the level the more relevance for the security exists. This level
-        shall be mapped to the security level in the ECU.
+        the level the more relevance for the security exists.
+
+        This level shall be mapped to the security level in the ECU.
     :ivar data_length: This attribute is applicable only if the
         DiagnosticValueNeeds is aggregated within a BswModuleDependency.
+
         This attribute represents the length of data (in bytes) provided
         for this particular PID signal.
     :ivar diagnostic_value_access: This attribute is applicable only if
         the DiagnosticValueNeeds is aggregated within a
-        BswModuleDependency. This attribute controls whether the data
-        can be read and written or whether it is to be handled read-
-        only.
+        BswModuleDependency.
+
+        This attribute controls whether the data can be read and written
+        or whether it is to be handled read-only.
     :ivar did_number: This represents a Data identifier for the
         diagnostic value. This allows to predefine the DID number if the
         responsible function developer has received a particular
         requirement from the OEM or from a standardization body.
     :ivar fixed_length: This attribute is applicable only if the
         DiagnosticValueNeeds is aggregated within a BswModuleDependency.
+
         This attribute controls whether the data length of the data is
         fixed.
     :ivar processing_style: This attribute controls whether interaction
@@ -110,7 +120,7 @@ class DiagnosticValueNeeds:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

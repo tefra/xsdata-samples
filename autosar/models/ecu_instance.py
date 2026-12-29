@@ -78,8 +78,10 @@ class EcuInstance:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -99,12 +101,14 @@ class EcuInstance:
         Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar associated_com_i_pdu_group_refs: With this reference it is
         possible to identify which ISignalIPduGroups are applicable for
-        which CommunicationConnector/ ECU. Only top level
-        ISignalIPduGroups shall be referenced by an EcuInstance. If an
-        ISignalIPduGroup contains other ISignalIPduGroups than these
-        contained ISignalIPduGroups shall not be referenced by the
-        EcuInstance. Contained ISignalIPduGroups are associated to an
-        EcuInstance via the top level ISignalIPduGroup.
+        which CommunicationConnector/ ECU.
+
+        Only top level ISignalIPduGroups shall be referenced by an
+        EcuInstance. If an ISignalIPduGroup contains other
+        ISignalIPduGroups than these contained ISignalIPduGroups shall
+        not be referenced by the EcuInstance. Contained
+        ISignalIPduGroups are associated to an EcuInstance via the top
+        level ISignalIPduGroup.
     :ivar associated_consumed_provided_service_instance_groups: With
         this reference it is possible to identify which
         ConsumedProvidedServiceInstanceGroups are applicable for which
@@ -114,9 +118,11 @@ class EcuInstance:
         possible to identify which PduR IPdu Groups are applicable for
         which CommunicationConnector/ ECU.
     :ivar can_tp_address_refs: Please note that this reference is
-        deprecated and will be removed in future. A Tp Address can be
-        assigned to an ECU without an existing TP Configuration. If
-        TpNodes are described this reference shall not be used.
+        deprecated and will be removed in future.
+
+        A Tp Address can be assigned to an ECU without an existing TP
+        Configuration. If TpNodes are described this reference shall not
+        be used.
     :ivar channel_synchronous_wakeup: If this parameter is available and
         set to true, then all available channels will be woken up as
         soon as at least one channel wakeup occurs. If PNCs are
@@ -139,7 +145,7 @@ class EcuInstance:
         module of this EcuInstance the minimum delay time monitoring for
         cyclic and repeated transmissions (TransmissionModeTiming has
         cyclicTiming assigned or eventControlledTiming with
-        numberOfRepetitions &gt; 0).
+        numberOfRepetitions > 0).
     :ivar comm_controllers: CommunicationControllers of the ECU.
     :ivar connectors: All channels controlled by a single controller.
     :ivar diagnostic_address: An ECU specific ID for responses of
@@ -177,17 +183,22 @@ class EcuInstance:
         channel wakeup occurs. This is ensured by adding all PNCs to all
         channel wakeup sources during upstream mapping.
     :ivar sleep_mode_supported: Specifies whether the ECU instance may
-        be put to a "low power mode" * true: sleep mode is supported *
-        false: sleep mode is not supported Note: This flag may only be
-        set to "true" if the feature is supported by both hardware and
-        basic software.
+        be put to a "low power mode"
+
+        * true: sleep mode is supported
+        * false: sleep mode is not supported
+
+        Note: This flag may only be set to "true" if the feature is
+        supported by both hardware and basic software.
     :ivar tcp_ip_icmp_props_ref: EcuInstance specific ICMP (Internet
         Control Message Protocol) attributes
     :ivar tcp_ip_props_ref: EcuInstance specific TcpIp Stack attributes.
     :ivar tp_address_refs: Please note that this reference is deprecated
-        and will be removed in future. A Tp Address can be assigned to
-        an ECU without an existing TP Configuration. If TpNodes are
-        described this reference shall not be used.
+        and will be removed in future.
+
+        A Tp Address can be assigned to an ECU without an existing TP
+        Configuration. If TpNodes are described this reference shall not
+        be used.
     :ivar v_2_x_supported: This attribute is used to control the
         existence of the V2X stack on the given EcuInstance.
     :ivar wake_up_over_bus_supported: Driver support for wakeup over
@@ -205,7 +216,7 @@ class EcuInstance:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

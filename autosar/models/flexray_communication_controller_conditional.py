@@ -18,10 +18,14 @@ class FlexrayCommunicationControllerConditional:
     This element was generated/modified due to an atpVariation stereotype.
 
     :ivar wake_up_by_controller_supported: Defines whether the ECU shall
-        be woken up by this CommunicationController. TRUE: wake up is
-        possible FALSE: wake up is not supported Note: If
-        wakeUpByControllerSupported is set to TRUE the feature shall be
-        supported by both hardware and basic software.
+        be woken up by this CommunicationController.
+
+        TRUE: wake up is possible
+
+        FALSE: wake up is not supported
+
+        Note: If wakeUpByControllerSupported is set to TRUE the feature
+        shall be supported by both hardware and basic software.
     :ivar accepted_startup_range: Expanded range of measured clock
         deviation allowed for startup frames during integration.
         Unit:microtick
@@ -97,13 +101,13 @@ class FlexrayCommunicationControllerConditional:
         dynamic channel of a frame in 16 bit WORDS.
     :ivar micro_initial_offset_a: Number of microticks between the
         closest macrotick boundary described by gMacroInitialOffset and
-        the secondary time reference point.  The parameter depends on
+        the secondary time reference point. The parameter depends on
         pDelayCompensationA and therefore it has to be set independently
         for each channel. This optional parameter shall only be filled
         out if channel A is used.
     :ivar micro_initial_offset_b: Number of microticks between the
         closest macrotick boundary described by gMacroInitialOffset and
-        the secondary time reference point.  The parameter depends on
+        the secondary time reference point. The parameter depends on
         pDelayCompensationB and therefore it has to be set independently
         for each channel. This optional parameter shall only be filled
         out if channel B is used.
@@ -122,9 +126,10 @@ class FlexrayCommunicationControllerConditional:
     :ivar rate_correction_out: Magnitude of the maximum permissible rate
         correction value and the maximum drift offset between two nodes
         operating with unsynchronized clocks for one communication
-        cycle. Unit:Microticks (pRateCorrectionOut) Remarks: This
-        parameter maps to FlexRay Protocol 2.1 Rev. A parameter
-        pdMaxDrift.
+        cycle. Unit:Microticks (pRateCorrectionOut)
+
+        Remarks: This parameter maps to FlexRay Protocol 2.1 Rev. A
+        parameter pdMaxDrift.
     :ivar samples_per_microtick: Number of samples per microtick
     :ivar second_key_slot_id: ID of the second Key slot, in which a
         second startup frame shall be sent in TT-L Time Triggered Local

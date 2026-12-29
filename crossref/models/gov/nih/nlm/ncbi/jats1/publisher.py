@@ -13,7 +13,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class Publisher:
     """
-    <div> <h3>Publisher</h3> </div>.
+    Publisher.
     """
 
     class Meta:

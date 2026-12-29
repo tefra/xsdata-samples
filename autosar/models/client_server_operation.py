@@ -44,8 +44,10 @@ class ClientServerOperation:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -63,16 +65,19 @@ class ClientServerOperation:
         implementation of diagnostic routines to support the case where
         input and output arguments are allocated in a shared buffer and
         might unintentionally overwrite input arguments by tentative
-        write operations to output arguments. This situation can happen
-        during sliced execution or while output parameters are arrays
-        (call by reference). The value true means that the
-        ClientServerOperation is aware of the usage of a shared buffer
-        and takes precautions to avoid unintentional overwrite of input
-        arguments. If the attribute does not exist or is set to false
-        the ClientServerOperation does not have to consider the usage of
-        a shared buffer.
+        write operations to output arguments.
+
+        This situation can happen during sliced execution or while
+        output parameters are arrays (call by reference). The value true
+        means that the ClientServerOperation is aware of the usage of a
+        shared buffer and takes precautions to avoid unintentional
+        overwrite of input arguments.
+
+        If the attribute does not exist or is set to false the
+        ClientServerOperation does not have to consider the usage of a
+        shared buffer.
     :ivar fire_and_forget: This attribute defines whether this method is
-        a fire&amp;forget method (true) or not (false).
+        a fire&forget method (true) or not (false).
     :ivar possible_ap_error_refs: This reference identifies
         AdaptivePlatformApplicationErrors as a possible error raised by
         the enclosing ClientServerOperation.
@@ -108,7 +113,7 @@ class ClientServerOperation:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

@@ -14,7 +14,7 @@ class DiagnosticJumpToBootLoaderEnumSimple(StrEnum):
     :cvar OEM_BOOT_RESP_APP: This diagnostic session allows to jump to
         OEM Bootloader and application sends final response.
     :cvar SYSTEM_SUPPLIER_BOOT: This diagnostic session allows to jump
-        to System Supplier Bootloader.  In this case the bootloader send
+        to System Supplier Bootloader. In this case the bootloader send
         the final response.
     :cvar SYSTEM_SUPPLIER_BOOT_RESP_APP: This diagnostic session allows
         to jump to System Supplier Bootloader and application sends

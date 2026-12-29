@@ -122,9 +122,10 @@ class BswServiceDependency:
     :ivar diagnostic_relevance: If this attribute indicates a relevance
         for diagnostics then the integrator has a much easier time
         identifying the candidates for the configuration of the
-        diagnostic stack. Example: identification of mode conditions
-        (e.g. communication between application and BswM) relevant for
-        the Dcm.
+        diagnostic stack.
+
+        Example: identification of mode conditions (e.g. communication
+        between application and BswM) relevant for the Dcm.
     :ivar symbolic_name_props: This attribute can be taken to contribute
         to the creation of symbolic name values.
     :ivar ident: This adds the ability to become referrable to

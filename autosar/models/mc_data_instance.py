@@ -38,21 +38,24 @@ class McDataInstance:
     Describes the specific properties of one data instance in order to
     support measurement and/or calibration of this data instance.
 
-    The most important attributes are: * Its shortName is copied from the
-    ECU Flat map (if applicable) and will be used as identifier and for
-    display by the MC system. * The category is copied from the
-    corresponding data type (ApplicationDataType if defined, otherwise
-    ImplementationDataType) as far as applicable. * The symbol is the one
-    used in the programming language. It will be used to find out the
-    actual memory address by the final generation tool with the help of
-    linker generated information. It is assumed that in the M1 model this
-    part and all the aggregated and referred elements (with the exception
-    of the Flat Map and the references from
-    ImplementationElementInParameterInstanceRef and McAccessDetails) are
-    completely generated from "upstream" information. This means, that even
-    if an element like e.g. a CompuMethod is only used via reference here,
-    it will be copied into the M1 artifact which holds the complete
-    McSupportData for a given Implementation.
+    The most important attributes are:
+
+    * Its shortName is copied from the ECU Flat map (if applicable) and
+      will be used as identifier and for display by the MC system.
+    * The category is copied from the corresponding data type
+      (ApplicationDataType if defined, otherwise ImplementationDataType) as
+      far as applicable.
+    * The symbol is the one used in the programming language. It will be
+      used to find out the actual memory address by the final generation
+      tool with the help of linker generated information.
+
+    It is assumed that in the M1 model this part and all the aggregated and
+    referred elements (with the exception of the Flat Map and the
+    references from ImplementationElementInParameterInstanceRef and
+    McAccessDetails) are completely generated from "upstream" information.
+    This means, that even if an element like e.g. a CompuMethod is only
+    used via reference here, it will be copied into the M1 artifact which
+    holds the complete McSupportData for a given Implementation.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -65,8 +68,10 @@ class McDataInstance:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -88,12 +93,14 @@ class McDataInstance:
         the ECU Flat Map. This allows to trace back to the original
         specification of the generated data instance. This link shall be
         added by the RTE generator mainly for documentation purposes.
-        The reference is optional because * The McDataInstance may
-        represent an array or struct in which only the subElements
-        correspond to FlatMap entries. * The McDataInstance may
-        represent a task local buffer for rapid prototyping access which
-        is different from the "main instance" used for measurement
-        access.
+
+        The reference is optional because
+
+        * The McDataInstance may represent an array or struct in which
+          only the subElements correspond to FlatMap entries.
+        * The McDataInstance may represent a task local buffer for rapid
+          prototyping access which is different from the "main instance"
+          used for measurement access.
     :ivar instance_in_memory: Reference to the corresponding data
         instance in the description of calibration data structures
         published by the RTE generator. This is used to support
@@ -108,7 +115,7 @@ class McDataInstance:
         variation point although it is not variant. Therefore, this
         variation point shall not exist in models. See constr_2638.
     :ivar resulting_properties: These are the generated properties
-        resulting from decisions taken by the RTE  generator for the
+        resulting from decisions taken by the RTE generator for the
         actually implemented data instance. Only those properties are
         relevant here, which are needed for the measurement and
         calibration system. This aggregation contains a variation point
@@ -131,15 +138,20 @@ class McDataInstance:
         during final generation of the MC configuration data (e.g. "A2L"
         file) . It shall be the name of the element in the programming
         language such that it can be identified in linker generated
-        information. In case the McDataInstance is part of composite
-        data in the programming language, the symbol String may include
-        parts denoting the element context, unless the context is given
-        by the symbol attribute of an enclosing McDataInstance. This
-        means in particular for the C language that the "." character
-        shall be used as a separator between the name of a "struct"
-        variable the name of one of its elements. The symbol can differ
-        from the shortName in case of generated C data declarations. It
-        is an optional attribute since it may be missing in case the
+        information.
+
+        In case the McDataInstance is part of composite data in the
+        programming language, the symbol String may include parts
+        denoting the element context, unless the context is given by the
+        symbol attribute of an enclosing McDataInstance. This means in
+        particular for the C language that the "." character shall be
+        used as a separator between the name of a "struct" variable the
+        name of one of its elements.
+
+        The symbol can differ from the shortName in case of generated C
+        data declarations.
+
+        It is an optional attribute since it may be missing in case the
         instance represents an element (e.g. a single array element)
         which has no name in the linker map.
     :ivar variation_point: This element was generated/modified due to an
@@ -160,7 +172,7 @@ class McDataInstance:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

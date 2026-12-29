@@ -53,8 +53,10 @@ class DdsCpProvidedServiceInstance:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -79,8 +81,8 @@ class DdsCpProvidedServiceInstance:
         of this role has been increased to * due to resolving an
         atpVariation stereotype. The previous value was 1.
     :ivar routing_group_refs: The ServiceDiscovery module is able to
-        activate and deactivate the PDU routing from and to TCP/IP-
-        sockets.
+        activate and deactivate the PDU routing from and to
+        TCP/IP-sockets.
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for:
         ServiceInstanceCollectionSet.serviceInstance Not Applicable for:
@@ -127,16 +129,18 @@ class DdsCpProvidedServiceInstance:
     :ivar provided_service_instance_id: This attribute describes the
         provided service instance ID.
     :ivar static_remote_multicast_addresses: This reference defines the
-        remote multicast address of Service consumers. This reference
-        shall ONLY be used if the remote multicast address of the
-        clients is determined from the configuration and not at runtime.
-        This property was modified due to atpVariation
+        remote multicast address of Service consumers.
+
+        This reference shall ONLY be used if the remote multicast
+        address of the clients is determined from the configuration and
+        not at runtime. This property was modified due to atpVariation
         (DirectedAssociationPattern).
     :ivar static_remote_unicast_addresses: This reference defines the
-        remote unicast addresses of Service consumers. This reference
-        shall ONLY be used if the remote unicast address of the clients
-        is determined from the configuration and not at runtime. This
-        property was modified due to atpVariation
+        remote unicast addresses of Service consumers.
+
+        This reference shall ONLY be used if the remote unicast address
+        of the clients is determined from the configuration and not at
+        runtime. This property was modified due to atpVariation
         (DirectedAssociationPattern).
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
@@ -151,7 +155,7 @@ class DdsCpProvidedServiceInstance:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

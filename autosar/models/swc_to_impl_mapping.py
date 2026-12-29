@@ -36,8 +36,10 @@ class SwcToImplMapping:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -51,10 +53,12 @@ class SwcToImplMapping:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar component_implementation_ref: Reference to a specific
-        Implementation description. Implementation to be used by the
-        specified SW component instance. This allows to achieve more
-        precise estimates for the resource consumption that results from
-        mapping the instance of an atomic SW component onto an ECU.
+        Implementation description.
+
+        Implementation to be used by the specified SW component
+        instance. This allows to achieve more precise estimates for the
+        resource consumption that results from mapping the instance of
+        an atomic SW component onto an ECU.
     :ivar component_irefs: Reference to the software component instances
         that are being mapped to the specified Implementation. The
         targeted SwComponentPrototype needs be of the
@@ -76,7 +80,7 @@ class SwcToImplMapping:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

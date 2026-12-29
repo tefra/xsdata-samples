@@ -11,38 +11,26 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class MeasureType:
     """
-    <ns1:UniqueID
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">UNDT000007</ns1:UniqueID>
-    <ns1:Acronym
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">CCT</ns1:Acronym>
-    <ns1:DictionaryEntryName
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Measure.
-
-    Type</ns1:DictionaryEntryName> <ns1:Version
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">2.01</ns1:Version>
-    <ns1:Definition
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">A
-    numeric value determined by measuring an object along with the
-    specified unit of measure.</ns1:Definition>
-    <ns1:PrimaryRepresentationTerm
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Measure</ns1:PrimaryRepresentationTerm>
-    <ns1:PrimitiveType
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">decimal</ns1:PrimitiveType>.
+    - UniqueID: UNDT000007
+    - Acronym: CCT
+    - DictionaryEntryName: Measure. Type
+    - Version: 2.01
+    - Definition: A numeric value determined by measuring an object along
+      with the specified unit of measure.
+    - PrimaryRepresentationTerm: Measure
+    - PrimitiveType: decimal
 
     :ivar value:
-    :ivar unit_code: <ns1:Name
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Measure.
-        Unit. Code</ns1:Name> <ns1:Definition
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">The
-        type of unit of measure.</ns1:Definition> <ns1:PrimitiveType
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">string</ns1:PrimitiveType>
-    :ivar unit_code_list_version_id: <ns1:Name
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Measure
-        Unit. Code List Version. Identifier</ns1:Name> <ns1:Definition
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">The
-        version of the measure unit code list.</ns1:Definition>
-        <ns1:PrimitiveType
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">string</ns1:PrimitiveType>
+    :ivar unit_code:
+
+        - Name: Measure. Unit. Code
+        - Definition: The type of unit of measure.
+        - PrimitiveType: string
+    :ivar unit_code_list_version_id:
+
+        - Name: Measure Unit. Code List Version. Identifier
+        - Definition: The version of the measure unit code list.
+        - PrimitiveType: string
     """
 
     value: Decimal = field()

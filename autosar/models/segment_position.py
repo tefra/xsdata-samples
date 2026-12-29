@@ -24,17 +24,19 @@ class SegmentPosition:
         the usage of this attribute.
     :ivar segment_length: Data Length of the segment in bits.
     :ivar segment_position: Segments bit position relatively to the
-        beginning of a multiplexed IPdu. Note that the absolute position
-        of the segment in the MultiplexedIPdu is determined by the
-        definition of the segmentByteOrder attribute of the
-        SegmentPosition. If Big Endian is specified, the start position
-        indicates the bit position of the most significant bit in the
-        IPdu. If Little Endian is specified, the start position
-        indicates the bit position of the least significant bit in the
-        IPdu. In AUTOSAR the bit counting is always set to "sawtooth"
-        and the bit order is set to "Decreasing". The bit counting in
-        byte 0 starts with bit 0 (least significant bit). The most
-        significant bit in byte 0 is bit 7.
+        beginning of a multiplexed IPdu.
+
+        Note that the absolute position of the segment in the
+        MultiplexedIPdu is determined by the definition of the
+        segmentByteOrder attribute of the SegmentPosition. If Big Endian
+        is specified, the start position indicates the bit position of
+        the most significant bit in the IPdu. If Little Endian is
+        specified, the start position indicates the bit position of the
+        least significant bit in the IPdu. In AUTOSAR the bit counting
+        is always set to "sawtooth" and the bit order is set to
+        "Decreasing". The bit counting in byte 0 starts with bit 0
+        (least significant bit). The most significant bit in byte 0 is
+        bit 7.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

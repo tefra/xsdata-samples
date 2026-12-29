@@ -12,7 +12,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class ArticleCategories:
     """
-    <div> <h3>Article Grouping Data</h3> </div>.
+    Article Grouping Data.
     """
 
     class Meta:

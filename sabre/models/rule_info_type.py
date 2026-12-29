@@ -19,7 +19,7 @@ class RuleInfoType:
 
     Attributes:
         res_ticketing_rules: General container for rules regarding fare
-            reservation,  ticketing and sale restrictions
+            reservation, ticketing and sale restrictions
         length_of_stay_rules: Rules providing minimum or maximum stay
             restrictions.
     """

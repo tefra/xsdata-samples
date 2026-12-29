@@ -228,9 +228,9 @@ class MonitoredVehicleJourneyStructure:
         origin and all intermediate stops up to but not including the
         current stop, in order or visits. Should only be included if the
         detail level was requested.
-    :ivar monitored_call: Monitored CALL at the current stop. For SIRI-
-        SM this is the stop for which data is requested. For SIRI-VM
-        this is the most recent stop visited by the VEHICLE.
+    :ivar monitored_call: Monitored CALL at the current stop. For
+        SIRI-SM this is the stop for which data is requested. For
+        SIRI-VM this is the most recent stop visited by the VEHICLE.
     :ivar onward_calls: Information on CALLs at the intermediate stops
         beyond the current stop, up to and including the destination, in
         order of visits. Should only be included if the detail level was

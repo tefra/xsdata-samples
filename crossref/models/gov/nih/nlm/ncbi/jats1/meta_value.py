@@ -52,7 +52,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class MetaValue:
     """
-    <div> <h3>Metadata Data Value For Custom Metadata</h3> </div>.
+    Metadata Data Value For Custom Metadata.
     """
 
     class Meta:

@@ -50,11 +50,12 @@ class BusInterfaceType:
         interface is required for proper component functionality.
     :ivar bits_in_lau:
     :ivar bit_steering: Indicates whether bit steering should be used to
-        map this interface onto a bus of different data width. Values
-        are "0", "1" (defaults to "0").
+        map this interface onto a bus of different data width.
+
+        Values are "0", "1" (defaults to "0").
     :ivar endianness: 'big': means the most significant element of any
-        multi-element  data field is stored at the lowest memory
-        address. 'little' means the least significant element of any
+        multi-element data field is stored at the lowest memory address.
+        'little' means the least significant element of any
         multi-element data field is stored at the lowest memory address.
         If this element is not present the default is 'little' endian.
     :ivar parameters:
@@ -291,6 +292,7 @@ class BusInterfaceType:
         :ivar memory_map_ref_or_transparent_bridge:
         :ivar file_set_ref_group: This reference is used to point the
             filesets that are associated with this target port.
+
             Depending on the target port function, there may be
             completely different software drivers associated with the
             different ports.

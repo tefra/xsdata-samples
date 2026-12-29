@@ -15,11 +15,10 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbm/enterprise/org
 @dataclass(kw_only=True)
 class NotifyOrganisationGbmrequestType(BaseGbmheaderType):
     """
-    <description xmlns="">The definition of the request message that
-    supports notifying on an Organisation</description>.
+    The definition of the request message that supports notifying on an
+    Organisation.
 
-    :ivar organisation_gbo: <description xmlns="">The business object to
-        notify on</description>
+    :ivar organisation_gbo: The business object to notify on
     """
 
     class Meta:

@@ -46,8 +46,10 @@ class CpSoftwareClusterBinaryManifestDescriptor:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -67,8 +69,9 @@ class CpSoftwareClusterBinaryManifestDescriptor:
         Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar cp_software_cluster_ref: This reference identifies the
         CpSoftwareCluster to which the enclosing
-        CpSoftwareClusterBinaryManifestDescriptor belongs, The
-        CpSoftwareClusterBinaryManifestDescriptor is defined in an
+        CpSoftwareClusterBinaryManifestDescriptor belongs,
+
+        The CpSoftwareClusterBinaryManifestDescriptor is defined in an
         integration phase while the referenced CpSoftwareCluster
         represents a design element. Therefore, it makes sense to use a
         reference rather than an aggregation in the relation of the two
@@ -99,7 +102,7 @@ class CpSoftwareClusterBinaryManifestDescriptor:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

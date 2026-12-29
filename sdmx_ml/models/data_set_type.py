@@ -81,8 +81,8 @@ class DataSetType(AnnotableType):
     :ivar valid_to_date: The validToDate indicates the inclusive end
         time indicating the validity of the information in the data or
         metadata set.
-    :ivar publication_year: The publicationYear holds the ISO 8601 four-
-        digit year.
+    :ivar publication_year: The publicationYear holds the ISO 8601
+        four-digit year.
     :ivar publication_period: The publicationPeriod specifies the period
         of publication of the data or metadata in terms of whatever
         provisioning agreements might be in force (i.e., "Q1 2005" if

@@ -35,28 +35,30 @@ class ParameterType:
     :ivar parameter_id: ID attribute for uniquely identifying a
         parameter within its document. Attribute is used to refer to
         this from a configurable element.
-    :ivar prompt: Provides a string used to prompt the user for user-
-        resolved property values.
+    :ivar prompt: Provides a string used to prompt the user for
+        user-resolved property values.
     :ivar choice_ref: For user defined properties, refers the choice
         element enumerating the values to choose from.
     :ivar order: For components with auto-generated configuration forms,
         the user-resolved properties with order attibutes will be
         presented in ascending order.
     :ivar config_groups: Tags configurable properties so that they may
-        be grouped together.  Configurable properties with matching
+        be grouped together. Configurable properties with matching
         values for this attribute are contained in the same group. The
         format of this attribute is a string. There is no semantic
         meaning to this attribute.
     :ivar minimum: For user-resolved properties with numeric values,
         this indicates the minimum value allowed. Only valid for the
         types: byte, shortint, int, longint, shortreal and real. The
-        type of this value is the same as the type of the parameter-
-        value, which is specified by the parameter-type attribute.
+        type of this value is the same as the type of the
+        parameter-value, which is specified by the parameter-type
+        attribute.
     :ivar maximum: For user-resolved properties with numeric values,
         this indicates the maximum value allowed. Only valid for the
         types: byte, shortint, int, longint, shortreal and real. The
-        type of this value is the same as the type of the parameter-
-        value, which is specified by the parameter-type attribute.
+        type of this value is the same as the type of the
+        parameter-value, which is specified by the parameter-type
+        attribute.
     :ivar type_value: Specifies the type of the value of the parameter.
         A parameter of type byte is resolved to an 8-bit integer value,
         shortint is resolved to a 16-bit integer value, int is resolved

@@ -35,13 +35,15 @@ class SwRecordLayoutGroup:
     :ivar category: This attribute denotes the semantics in particular
         in terms of the corresponding A2L-Keyword. This is to support
         the mapping of the more general record layouts in AUTOSAR/MSR to
-        the specific A2l keywords. It is possible to express the
-        specific semantics of A2l recordlayout keywords in
-        swRecordlayoutGroup but not always vice versa. Therefore the
-        mapping is provided in this optional attribute.
+        the specific A2l keywords.
+
+        It is possible to express the specific semantics of A2l
+        recordlayout keywords in swRecordlayoutGroup but not always vice
+        versa. Therefore the mapping is provided in this optional
+        attribute.
     :ivar desc: This aggregation allows a brief description about the
         particular record layout group which can help to identify the
-        entry. In-depth documentation should be added  to the
+        entry. In-depth documentation should be added to the
         introduction of the surrounding record layout.
     :ivar sw_record_layout_group_axis: This attribute specifies the
         iteration axis number for a SwRecordLayoutGroup. The current
@@ -56,33 +58,39 @@ class SwRecordLayoutGroup:
         specify record layout groups to iterate over generic axis
         parameters. For example, if the generic axis parameter is an
         array, the record layout group will iterate over this array.
+
         Obviously, the axis referred to by swRecordLayoutGroupAxis shall
         be a generic axis in which the referenced SwGenericAxisType is
         aggregated.
     :ivar sw_record_layout_group_from: This attribute specifies the
         iterator index for the point in the axis from which a record
-        layout group is commenced. Negative values are also possible,
-        i.e. the value -4 counts from the fourth value from the end. If
-        this property is missing, the iteration starts with '1'.
+        layout group is commenced.
+
+        Negative values are also possible, i.e. the value -4 counts from
+        the fourth value from the end. If this property is missing, the
+        iteration starts with '1'.
     :ivar sw_record_layout_group_to: This attribute specifies the end
         point for the iteration. Negative values are also possible, i.e.
         the value -4 counts up to the fourth value from the end. If this
         property is not there, the iteration ends at "-1" which is the
-        last element. Note that depending on the arraySizeSemantics of
-        SwTextProps the iteration ends at the value specified in
-        swMaxTextSize.
+        last element.
+
+        Note that depending on the arraySizeSemantics of SwTextProps the
+        iteration ends at the value specified in swMaxTextSize.
     :ivar sw_record_layout_group_step: This attribute specifies the step
         width for the iterator index that is used for the current record
-        layout group. Note that negative values are also possible, in
-        case of the starting point is higher than the endpoint. If the
-        property is missing, the step width is "1".
+        layout group.
+
+        Note that negative values are also possible, in case of the
+        starting point is higher than the endpoint. If the property is
+        missing, the step width is "1".
     :ivar sw_record_layout_component: This attribute is used to denote
         the component to which the group in question applies. Thus, the
-        record layout supports structured objects. This secures
-        independence from the sequence of components, because they can
-        be referred to via name.
-    :ivar
-        sw_record_layout_ref_or_sw_record_layout_v_or_sw_record_layout_group:
+        record layout supports structured objects.
+
+        This secures independence from the sequence of components,
+        because they can be referred to via name.
+    :ivar sw_record_layout_ref_or_sw_record_layout_v_or_sw_record_layout_group:
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

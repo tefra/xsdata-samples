@@ -15,7 +15,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class PubId:
     """
-    <div> <h3>Publication Identifier For a Cited Publication</h3> </div>.
+    Publication Identifier For a Cited Publication.
     """
 
     class Meta:

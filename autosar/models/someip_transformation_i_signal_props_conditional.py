@@ -48,11 +48,14 @@ class SomeipTransformationISignalPropsConditional:
     :ivar implements_legacy_string_serialization: This attribute
         indicates that Strings in the SOME/IP message shall NOT be
         serialized according to the SOME/IP specification for Strings.
+
         If this attribute is set to true, BOM and null-termination shall
         NOT be added in the serialization for Strings in the payload. If
-        this attribute is set to false (or not set) BOM and null-
-        termination shall be added in the serialization for Strings in
-        the payload according to the SOME/IP specification for Strings.
+        this attribute is set to false (or not set) BOM and
+        null-termination shall be added in the serialization for Strings
+        in the payload according to the SOME/IP specification for
+        Strings.
+
         NOTE! This attribute is not future safe, and will be removed in
         an upcoming AUTOSAR release!"
     :ivar implements_someip_string_handling: This attribute indicates

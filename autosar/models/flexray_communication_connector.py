@@ -48,8 +48,10 @@ class FlexrayCommunicationConnector:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -65,12 +67,14 @@ class FlexrayCommunicationConnector:
     :ivar comm_controller_ref: Reference to the communication
         controller. The CommunicationConnector and referenced
         CommunicationController shall be aggregated by the same
-        ECUInstance. The communicationController can be referenced by
-        several CommunicationConnector elements. This is important for
-        the FlexRay Bus. FlexRay communicates via two physical channels.
-        But only one controller in an ECU is responsible for both
-        channels. Thus, two connectors (for channel A and for channel B)
-        shall reference to the same controller.
+        ECUInstance.
+
+        The communicationController can be referenced by several
+        CommunicationConnector elements. This is important for the
+        FlexRay Bus. FlexRay communicates via two physical channels. But
+        only one controller in an ECU is responsible for both channels.
+        Thus, two connectors (for channel A and for channel B) shall
+        reference to the same controller.
     :ivar create_ecu_wakeup_source: If this parameter is available and
         set to true then a channel wakeup source shall be created for
         the PhysicalChannel referencing this CommunicationConnector.
@@ -79,6 +83,7 @@ class FlexrayCommunicationConnector:
         functionality on this CommunicationConnector and its respective
         PhysicalChannel.
     :ivar ecu_comm_port_instances: An ECUs reception or send ports.
+
         atpVariation: If signals/PDUs/frames are variable, the
         corresponding ports shall be variable, too.
     :ivar explicit_wakeup_channels: Defines a restriction which
@@ -103,7 +108,7 @@ class FlexrayCommunicationConnector:
         Not Applicable for: MachineDesign.communicationConnector
     :ivar nm_ready_sleep_time: The value of this attribute influences
         the shutdown behavior of the FlexRay NM. FrNm switches to bus
-        sleep mode nmReadySleepTime seconds after  the completion of the
+        sleep mode nmReadySleepTime seconds after the completion of the
         last repetition cycle containing a NM vote.
     :ivar pnc_filter_data_mask: Bit mask for FlexRay Payload used to
         configure the NM filter mask for the Network Management.
@@ -122,7 +127,7 @@ class FlexrayCommunicationConnector:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

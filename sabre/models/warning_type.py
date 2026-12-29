@@ -19,7 +19,7 @@ class WarningType(FreeTextType):
             that uses a recommended set of values to indicate the
             warning type. The validating XSD can expect to accept values
             that it has NOT been explicitly coded for and process them
-            by using Type ="Unknown".  Refer to OTA Code List Error
+            by using Type ="Unknown". Refer to OTA Code List Error
             Warning Type (EWT).
         short_text:
         code: If present, this refers to a table of coded values

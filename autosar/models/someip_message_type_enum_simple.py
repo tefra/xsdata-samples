@@ -11,7 +11,7 @@ class SomeipMessageTypeEnumSimple(StrEnum):
     :cvar NOTIFICATION: A request of a notification expecting no
         response.
     :cvar REQUEST: A request expecting a response.
-    :cvar REQUEST_NO_RETURN: A fire&amp;forget request.
+    :cvar REQUEST_NO_RETURN: A fire&forget request.
     :cvar RESPONSE: The response message.
     """
 

@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class Degrees:
     """
-    <div> <h3>Degree(s)</h3> </div>.
+    Degree(s).
     """
 
     class Meta:

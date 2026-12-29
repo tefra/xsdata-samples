@@ -42,8 +42,10 @@ class End2EndMethodProtectionProps:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -58,12 +60,13 @@ class End2EndMethodProtectionProps:
         design notes.
     :ivar data_ids: This represents a numerical identifier that is
         included in the CRC calculation. This dataId is used for call
-        and response. Note: ID is used for protection against
-        masquerading. The details concerning the maximum number of
-        values (this information is specific for each E2E profile)
-        applicable for this attribute are controlled by a semantic
-        constraint that depends on the category of the
-        EndToEndProtection.
+        and response.
+
+        Note: ID is used for protection against masquerading. The
+        details concerning the maximum number of values (this
+        information is specific for each E2E profile) applicable for
+        this attribute are controlled by a semantic constraint that
+        depends on the category of the EndToEndProtection.
     :ivar data_length: Length of payload including E2E header in bits.
     :ivar data_update_period: This attribute describes the period in
         which the applications are assumed to process E2E-protected
@@ -79,12 +82,13 @@ class End2EndMethodProtectionProps:
         header in bits.
     :ivar source_id: This represents a unique numerical identifier
         identifying the source of a certain transmission. In case of C/S
-        communication, this ID uniquely identifies the client. Note: ID
-        is used for protection against masquerading. The details
-        concerning the maximum number of values (this information is
-        specific for each E2E profile) applicable for this attribute are
-        controlled by a semantic constraint that depends on the category
-        of the EndToEndProtection.
+        communication, this ID uniquely identifies the client.
+
+        Note: ID is used for protection against masquerading. The
+        details concerning the maximum number of values (this
+        information is specific for each E2E profile) applicable for
+        this attribute are controlled by a semantic constraint that
+        depends on the category of the EndToEndProtection.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -98,7 +102,7 @@ class End2EndMethodProtectionProps:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

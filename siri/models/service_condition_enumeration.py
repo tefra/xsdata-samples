@@ -37,8 +37,8 @@ class ServiceConditionEnumeration(StrEnum):
     :cvar TRAIN_SHORTENED: TPEG Pts43_23, train shortened
     :cvar ADDITIONAL_RIDE: TPEG Pts43_24, additional ride
     :cvar REPLACEMENT_RIDE: TPEG Pts43_25, replacement ride
-    :cvar TEMPORARILY_NON_STOPPING: TPEG Pts43_26, temporarily non-
-        stopping
+    :cvar TEMPORARILY_NON_STOPPING: TPEG Pts43_26, temporarily
+        non-stopping
     :cvar TEMPORARY_STOPPLACE: TPEG Pts43_27, temporary stopplace
     :cvar MOBILITY_IMPAIRED_ACCESS_LIMITED: Access is limited for
         mobility impaired passengers. The value should correspond to the

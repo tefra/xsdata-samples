@@ -28,8 +28,7 @@ class JourneyCreation:
     :ivar end: Only required if the created journey ends before the last
         point in the cloned vehicle journey or referenced journey
         pattern.
-    :ivar
-        cloned_vehicle_journey_ref_or_journey_pattern_ref_or_middle_call:
+    :ivar cloned_vehicle_journey_ref_or_journey_pattern_ref_or_middle_call:
     :ivar reinforced_vehicle_journey_ref: Reference to the VEHICLE
         JOURNEY that the newly created VEHICLE JOURNEY may reinforce
     :ivar new_journey_code: Identifier for the newly created VEHICLE

@@ -31,9 +31,10 @@ class DataExchangePoint:
     An informal description is provided by the 'desc' and 'introduction'
     attributes of the DataExchangePoint. The informal description SHOULD
     include the subject that is described by this data exchange point. E.g.
-    * producible data of tool A, version x * consumable data of tool B,
-    version y * agreed profile between partner A and partner B in project
-    xyz.
+
+    * producible data of tool A, version x
+    * consumable data of tool B, version y
+    * agreed profile between partner A and partner B in project xyz
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -46,8 +47,10 @@ class DataExchangePoint:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -66,9 +69,11 @@ class DataExchangePoint:
         DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
         Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar kind: Specifies the kind of this DataExchangePoint. It
-        provides information if this DataExchangePoint represents * the
-        output of a tool that produce data, * the input of a tool that
-        consumes data or * an agreed profile
+        provides information if this DataExchangePoint represents
+
+        * the output of a tool that produce data,
+        * the input of a tool that consumes data or
+        * an agreed profile
     :ivar referenced_baseline: The baseline of the AUTOSAR standard that
         is used as a reference within this Data Exchange Point.
     :ivar specification_scope: The speficication of the relevant subset
@@ -89,7 +94,7 @@ class DataExchangePoint:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

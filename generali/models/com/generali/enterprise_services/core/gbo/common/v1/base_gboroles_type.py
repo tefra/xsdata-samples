@@ -12,8 +12,7 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 @dataclass(kw_only=True)
 class BaseGborolesType(BaseComponentType):
     """
-    <description xmlns="">The base type for the business object roles
-    components.</description>.
+    The base type for the business object roles components.
     """
 
     class Meta:

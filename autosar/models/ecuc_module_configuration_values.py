@@ -30,12 +30,17 @@ class EcucModuleConfigurationValues:
     Head of the configuration of one Module.
 
     A Module can be a BSW module as well as the RTE and ECU Infrastructure.
+
     As part of the BSW module description, the
-    EcucModuleConfigurationValues element has two different roles: The
-    recommendedConfiguration contains parameter values recommended by the
-    BSW module vendor. The preconfiguredConfiguration contains values for
-    those parameters which are fixed by the implementation and cannot be
-    changed. These two EcucModuleConfigurationValues are used when the base
+    EcucModuleConfigurationValues element has two different roles:
+
+    The recommendedConfiguration contains parameter values recommended by
+    the BSW module vendor.
+
+    The preconfiguredConfiguration contains values for those parameters
+    which are fixed by the implementation and cannot be changed.
+
+    These two EcucModuleConfigurationValues are used when the base
     EcucModuleConfigurationValues (as part of the base ECU configuration)
     is created to fill parameters with initial values.
 
@@ -50,8 +55,10 @@ class EcucModuleConfigurationValues:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -74,10 +81,12 @@ class EcucModuleConfigurationValues:
         vendor specific module configuration.
     :ivar ecuc_def_edition: This is the version info of the ModuleDef
         ECUC Parameter definition to which this values conform to / are
-        based on. For the Definition of ModuleDef ECUC Parameters the
-        AdminData shall be used to express the semantic changes. The
-        compatibility rules between the definition and value revision
-        labels is up to the module's vendor.
+        based on.
+
+        For the Definition of ModuleDef ECUC Parameters the AdminData
+        shall be used to express the semantic changes. The compatibility
+        rules between the definition and value revision labels is up to
+        the module's vendor.
     :ivar implementation_config_variant: Specifies the kind of
         deliverable this EcucModuleConfigurationValues element provides.
         If this element is not used in a particular role (e.g.
@@ -112,7 +121,7 @@ class EcucModuleConfigurationValues:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

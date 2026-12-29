@@ -10,15 +10,10 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class NumberType:
     """
-    <ns1:DictionaryEntryName
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Number.
-
-    Type</ns1:DictionaryEntryName> <ns1:Version
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">2.00</ns1:Version>
-    <ns1:Definition
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">A
-    particular whole number.</ns1:Definition> <ns1:PrimitiveType
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Integer</ns1:PrimitiveType>.
+    - DictionaryEntryName: Number. Type
+    - Version: 2.00
+    - Definition: A particular whole number.
+    - PrimitiveType: Integer
     """
 
     value: int = field()

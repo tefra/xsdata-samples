@@ -15,8 +15,7 @@ class WillWaitStructure:
 
     :ivar wait_until_time: Time up until which the distributor will
         wait. (since SIRI 2.0)
-    :ivar
-        driver_has_acknowledge_will_wait_or_driver_has_acknowledged_will_wait:
+    :ivar driver_has_acknowledge_will_wait_or_driver_has_acknowledged_will_wait:
     """
 
     wait_until_time: XmlDateTime = field(

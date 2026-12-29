@@ -459,9 +459,9 @@ class BaseMediaType:
             "doc": (
                 "This attribute is used to indicate whether a program/segment "
                 "is available in HD quality for internet VOD. For\ngroups this"
-                " indicates the default value for its members/episodes.\nThis "
-                "is an experimental feature which is/will be used in 2024 for "
-                "the player."
+                " indicates the default value for its "
+                "members/episodes.\n\nThis is an experimental feature which "
+                "is/will be used in 2024 for the player."
             ),
         },
     )

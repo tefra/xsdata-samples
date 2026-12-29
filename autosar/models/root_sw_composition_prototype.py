@@ -29,28 +29,30 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class RootSwCompositionPrototype:
     """
     The RootSwCompositionPrototype represents the top-level-composition of
-    software components within a given System. '''begin restrict to CP
-    AP''' According to the use case of the System, this may for example be
-    a more or less complete VFB description, the software of a System
-    Extract or the software of a flat ECU Extract with only atomic SWCs.
-    '''begin restrict to FO''' This may for example be a more or less
-    complete VFB++ description. '''end restrict to FO''' Therefore the
-    RootSwComposition will only occasionally contain all atomic software
-    components that are used in a complete VFB System.
+    software components within a given System.
 
-    The OEM is primarily interested in the required functionality and the
+    '''begin restrict to CP AP''' According to the use case of the System,
+    this may for example be a more or less complete VFB description, the
+    software of a System Extract or the software of a flat ECU Extract with
+    only atomic SWCs. '''begin restrict to FO''' This may for example be a
+    more or less complete VFB++ description. '''end restrict to FO'''
+    Therefore the RootSwComposition will only occasionally contain all
+    atomic software components that are used in a complete VFB System. The
+    OEM is primarily interested in the required functionality and the
     interfaces defining the integration of the Software Component into the
     System. The internal structure of such a component contains often
     substantial intellectual property of a supplier. Therefore a top-level
     software composition will often contain empty compositions which
-    represent subsystems. '''begin restrict to CP AP''' The contained
-    SwComponentPrototypes are fully specified by their SwComponentTypes
-    (including PortPrototypes, PortInterfaces, VariableDataPrototypes,
-    SwcInternalBehavior etc.), and their ports are interconnected using
-    SwConnectorPrototypes. '''begin restrict to FO''' The contained
-    SwComponentPrototypes are fully specified by their SwComponentTypes
-    (including PortPrototypes, PortInterfaces, VariableDataPrototypes,
-    etc.). '''end restrict to FO'''.
+    represent subsystems.
+
+    '''begin restrict to CP AP''' The contained SwComponentPrototypes are
+    fully specified by their SwComponentTypes (including PortPrototypes,
+    PortInterfaces, VariableDataPrototypes, SwcInternalBehavior etc.), and
+    their ports are interconnected using SwConnectorPrototypes. '''begin
+    restrict to FO''' The contained SwComponentPrototypes are fully
+    specified by their SwComponentTypes (including PortPrototypes,
+    PortInterfaces, VariableDataPrototypes, etc.). '''end restrict to
+    FO'''.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -63,8 +65,10 @@ class RootSwCompositionPrototype:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -83,7 +87,7 @@ class RootSwCompositionPrototype:
     :ivar flat_map_ref: The FlatMap used in the scope of this
         RootSwCompositionPrototype.
     :ivar software_composition_tref: We assume that there is exactly one
-        top-level composition that includes all  Component instances  of
+        top-level composition that includes all Component instances of
         the system.
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for:
@@ -101,7 +105,7 @@ class RootSwCompositionPrototype:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

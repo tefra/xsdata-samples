@@ -29,16 +29,18 @@ class ClientServerArrayElementMapping:
     ClientServerCompositeTypeMapping is typed by an ApplicationDataType the
     reference to the ApplicationArrayElement shall be used. If the
     VariableDataPrototype is typed by the ImplementationDataType the
-    reference to the ImplementationArrayElement shall be used. If the
-    element is composite, there will be no mapping to the "SystemSignal"
-    (multiplicity 0). In this case the "ArrayElementMapping" Element will
-    aggregate the "TypeMapping" Element. In that way also the composite
-    datatypes can be mapped to SystemSignals. Regardless whether composite
-    or primitive array element is mapped the indexed array element always
-    needs to be specified.
+    reference to the ImplementationArrayElement shall be used.
+
+    If the element is composite, there will be no mapping to the
+    "SystemSignal" (multiplicity 0). In this case the "ArrayElementMapping"
+    Element will aggregate the "TypeMapping" Element. In that way also the
+    composite datatypes can be mapped to SystemSignals.
+
+    Regardless whether composite or primitive array element is mapped the
+    indexed array element always needs to be specified.
 
     :ivar complex_type_mapping: This aggregation will be used if the
-        element is  composite.
+        element is composite.
     :ivar indexed_array_element: Reference to an indexed array element
         in the context of the mappedOperation or in the context of a
         composite element.
@@ -229,13 +231,15 @@ class ClientServerRecordElementMapping:
     ClientServerCompositeTypeMapping is typed by an ApplicationDataType the
     reference to the ApplicationRecordElement shall be used. If the
     VariableDataPrototype is typed by the ImplementationDataType the
-    reference to the ImplementationRecordElement shall be used. If the
-    element is composite, there will be no mapping (multiplicity 0). In
-    this case the "RecordElementMapping" Element will aggregate the
+    reference to the ImplementationRecordElement shall be used.
+
+    If the element is composite, there will be no mapping (multiplicity 0).
+    In this case the "RecordElementMapping" Element will aggregate the
     "TypeMapping" Element. In that way also the composite datatypes can be
-    mapped to SystemSignals. Regardless whether composite or primitive
-    record element is mapped the record element always needs to be
-    specified.
+    mapped to SystemSignals.
+
+    Regardless whether composite or primitive record element is mapped the
+    record element always needs to be specified.
 
     :ivar application_record_element_ref: Reference to a
         applicationRecordElement in the context of the mappedOperation
@@ -244,7 +248,7 @@ class ClientServerRecordElementMapping:
         the ClientServerCompositeTypeMapping is typed by an
         ApplicationDataType.
     :ivar complex_type_mapping: This aggregation will be used if the
-        element is  composite.
+        element is composite.
     :ivar implementation_record_element_ref: Reference to a
         ImplementationRecordElement in the context of the
         mappedOperation or in the context of a composite element. This

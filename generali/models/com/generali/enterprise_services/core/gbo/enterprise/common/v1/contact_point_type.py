@@ -23,19 +23,15 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class ContactPointType(BaseSimpleComponentType):
     """
-    <description xmlns="">A type defining a contact point.
+    A type defining a contact point.
 
-    This is the address at which someone or something may be
-    contacted.</description>.
+    This is the address at which someone or something may be contacted.
 
-    :ivar email: <description xmlns="">The contact point is an Email
-        Address.</description>
-    :ivar telephone: <description xmlns="">Telephone as contact
-        point</description>
-    :ivar postal: <description xmlns="">Postal as contact
-        point</description>
-    :ivar sms: <description xmlns="">SMS as contact point</description>
-    :ivar fax: <description xmlns="">SMS as contact point</description>
+    :ivar email: The contact point is an Email Address.
+    :ivar telephone: Telephone as contact point
+    :ivar postal: Postal as contact point
+    :ivar sms: SMS as contact point
+    :ivar fax: SMS as contact point
     """
 
     email: EmailAddressFullType | None = field(

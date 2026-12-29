@@ -16,7 +16,7 @@ class OrganisationReferencesType:
     """
     :ivar organisation_reference: The ID of the organisation in external
         system, could be the Company VAT Number, the SiretNumber, could
-        be D&amp;B number
+        be D&B number
     """
 
     organisation_reference: list[OrganisationReferenceType] = field(

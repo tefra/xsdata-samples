@@ -87,10 +87,11 @@ class RoadSituationElementStructure(SituationElementStructure):
         SITUATION, and not the way around: in the opposite case (a
         SITUATION being the reason for the CONTROL ACTION, some weather
         condition, or an accident, for example) the CONTROL ACTION will
-        refer the SITUATION. Note that if the ControlAction is the
-        master ControlAction of a GroupOfControlActions it is assumed
-        that the reference is valid for all the ControlActions of the
-        group.
+        refer the SITUATION.
+
+        Note that if the ControlAction is the master ControlAction of a
+        GroupOfControlActions it is assumed that the reference is valid
+        for all the ControlActions of the group.
     :ivar severity:
     :ivar priority: Arbitrary rating of priority 1-High.
     :ivar sensitivity: Confidentiality of SITUATION.
@@ -550,7 +551,9 @@ class RoadSituationElementStructure(SituationElementStructure):
                 opposite case (a SITUATION being the reason for the
                 CONTROL ACTION, some weather condition, or an accident,
                 for example) the CONTROL ACTION will refer the
-                SITUATION. Note that if the ControlAction is the master
+                SITUATION.
+
+                Note that if the ControlAction is the master
                 ControlAction of a GroupOfControlActions it is assumed
                 that the reference is valid for all the ControlActions
                 of the group.

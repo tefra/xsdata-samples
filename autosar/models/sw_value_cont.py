@@ -23,9 +23,10 @@ class SwValueCont:
         interfaces of tools.
     :ivar sw_arraysize: This attribute defines the size of each
         dimension for compound primitives CURVE, MAP, CUBOID, CUBE_4,
-        CUBE_5, COM_AXIS, RES_AXIS, VAL_BLK. For each dimension one
-        value has to be defined, e.g. one in case of COM_AXIS and two or
-        more in case of MAP.
+        CUBE_5, COM_AXIS, RES_AXIS, VAL_BLK.
+
+        For each dimension one value has to be defined, e.g. one in case
+        of COM_AXIS and two or more in case of MAP.
     :ivar sw_values_phys: swValuesPhys represents the values in the
         physical domain.
     :ivar s: Checksum calculated by the user's tool environment for an

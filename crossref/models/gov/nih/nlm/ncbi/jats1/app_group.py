@@ -54,7 +54,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class AppGroup:
     """
-    <div> <h3>Appendix Group</h3> </div>.
+    Appendix Group.
     """
 
     class Meta:

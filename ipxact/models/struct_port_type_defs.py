@@ -31,7 +31,7 @@ class StructPortTypeDefs:
             file containing the type definition.
         :ivar type_parameters:
         :ivar role: Indicates the role that this structured port plays
-            in the connection.  Only valid for structured ports with
+            in the connection. Only valid for structured ports with
             structType='interface'. In SystemVerilog, this indicates the
             modport for the SystemVerilog interface corresponding to
             this structuredPortType.

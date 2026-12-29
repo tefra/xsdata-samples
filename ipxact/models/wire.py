@@ -165,7 +165,7 @@ class Wire:
         class Width(UnsignedPositiveIntExpression):
             """
             :ivar all_bits: false: mapping is optional, any number of
-                bits can be mapped. true: mapping is required  the full
+                bits can be mapped. true: mapping is required the full
                 width is supposed to be mapped.
             """
 
@@ -240,7 +240,7 @@ class Wire:
         class Width(UnsignedPositiveIntExpression):
             """
             :ivar all_bits: false: mapping is optional, any number of
-                bits can be mapped. true: mapping is required  the full
+                bits can be mapped. true: mapping is required the full
                 width is supposed to be mapped.
             """
 
@@ -315,7 +315,7 @@ class Wire:
         class Width(UnsignedPositiveIntExpression):
             """
             :ivar all_bits: false: mapping is optional, any number of
-                bits can be mapped. true: mapping is required  the full
+                bits can be mapped. true: mapping is required the full
                 width is supposed to be mapped.
             """
 

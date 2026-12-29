@@ -331,10 +331,10 @@ class AirSearchPrefsType:
                 solutions for ESV2
             num_of_must_price_inrl_sol: Number of must price interline
                 solutions for ESV2
-            num_of_must_price_nstp_onl_sol: Number of must price non-
-                stop online solutions for ESV2
-            num_of_must_price_nstp_inrl_sol: Number of must price non-
-                stop interline solutions for ESV2
+            num_of_must_price_nstp_onl_sol: Number of must price
+                non-stop online solutions for ESV2
+            num_of_must_price_nstp_inrl_sol: Number of must price
+                non-stop interline solutions for ESV2
             num_of_must_price_sstop_onl_sol: Number of must price single
                 stop online solutions for ESV2
             stp_penalty_in_usd: Stop penalty in dollars for ESV2

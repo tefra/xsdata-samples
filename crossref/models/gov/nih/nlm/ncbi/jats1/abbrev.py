@@ -214,7 +214,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class CompoundKwd:
     """
-    <div> <h3>Compound Keyword</h3> </div>.
+    Compound Keyword.
     """
 
     class Meta:
@@ -289,7 +289,7 @@ class CompoundKwd:
 @dataclass(kw_only=True)
 class CompoundSubject:
     """
-    <div> <h3>Compound Subject Name</h3> </div>.
+    Compound Subject Name.
     """
 
     class Meta:
@@ -364,7 +364,7 @@ class CompoundSubject:
 @dataclass(kw_only=True)
 class Abbrev:
     """
-    <div> <h3>Abbreviation or Acronym</h3> </div>.
+    Abbreviation or Acronym.
     """
 
     class Meta:
@@ -482,7 +482,7 @@ class Abbrev:
 @dataclass(kw_only=True)
 class Abstract:
     """
-    <div> <h3>Abstract</h3> </div>.
+    Abstract.
     """
 
     class Meta:
@@ -560,7 +560,7 @@ class Abstract:
 @dataclass(kw_only=True)
 class Alternatives:
     """
-    <div> <h3>Alternatives For Processing</h3> </div>.
+    Alternatives For Processing.
     """
 
     class Meta:
@@ -692,7 +692,7 @@ class Alternatives:
 @dataclass(kw_only=True)
 class Annotation:
     """
-    <div> <h3>Annotation in a Citation</h3> </div>.
+    Annotation in a Citation.
     """
 
     class Meta:
@@ -746,7 +746,7 @@ class Annotation:
 @dataclass(kw_only=True)
 class AuthorComment:
     """
-    <div> <h3>Author Comment</h3> </div>.
+    Author Comment.
     """
 
     class Meta:
@@ -806,7 +806,7 @@ class AuthorComment:
 @dataclass(kw_only=True)
 class BlockAlternatives:
     """
-    <div> <h3>Block-Level Alternatives For Processing</h3> </div>.
+    Block-Level Alternatives For Processing.
     """
 
     class Meta:
@@ -873,7 +873,7 @@ class BlockAlternatives:
 @dataclass(kw_only=True)
 class Caption:
     """
-    <div> <h3>Caption of a Figure, Table, Etc.</h3> </div>.
+    Caption of a Figure, Table, Etc.
     """
 
     class Meta:
@@ -938,7 +938,7 @@ class Caption:
 @dataclass(kw_only=True)
 class CitationAlternatives:
     """
-    <div> <h3>Citation Alternatives</h3> </div>.
+    Citation Alternatives.
     """
 
     class Meta:
@@ -992,7 +992,7 @@ class CitationAlternatives:
 @dataclass(kw_only=True)
 class ConfSponsor:
     """
-    <div> <h3>Conference Sponsor</h3> </div>.
+    Conference Sponsor.
     """
 
     class Meta:
@@ -1057,7 +1057,7 @@ class ConfSponsor:
 @dataclass(kw_only=True)
 class CopyrightHolder:
     """
-    <div> <h3>Copyright Holder</h3> </div>.
+    Copyright Holder.
     """
 
     class Meta:
@@ -1130,7 +1130,7 @@ class CopyrightHolder:
 @dataclass(kw_only=True)
 class Def:
     """
-    <div> <h3>Definition List: Definition</h3> </div>.
+    Definition List: Definition.
     """
 
     class Meta:
@@ -1185,7 +1185,7 @@ class Def:
 @dataclass(kw_only=True)
 class Edition:
     """
-    <div> <h3>Edition Statement, Cited</h3> </div>.
+    Edition Statement, Cited.
     """
 
     class Meta:
@@ -1256,7 +1256,7 @@ class Edition:
 @dataclass(kw_only=True)
 class Fn:
     """
-    <div> <h3>Footnote</h3> </div>.
+    Footnote.
     """
 
     class Meta:
@@ -1329,7 +1329,7 @@ class Fn:
 @dataclass(kw_only=True)
 class IndexTerm:
     """
-    <div> <h3>Index Term</h3> </div>.
+    Index Term.
     """
 
     class Meta:
@@ -1436,7 +1436,7 @@ class IndexTerm:
 @dataclass(kw_only=True)
 class Institution:
     """
-    <div> <h3>Institution Name: in an Address</h3> </div>.
+    Institution Name: in an Address.
     """
 
     class Meta:
@@ -1552,7 +1552,7 @@ class Institution:
 @dataclass(kw_only=True)
 class License:
     """
-    <div> <h3>License Information</h3> </div>.
+    License Information.
     """
 
     class Meta:
@@ -1664,7 +1664,7 @@ class License:
 @dataclass(kw_only=True)
 class OpenAccess:
     """
-    <div> <h3>Open Access</h3> </div>.
+    Open Access.
     """
 
     class Meta:
@@ -1711,7 +1711,7 @@ class OpenAccess:
 @dataclass(kw_only=True)
 class AddrLine:
     """
-    <div> <h3>Address Line</h3> </div>.
+    Address Line.
     """
 
     class Meta:
@@ -1904,7 +1904,7 @@ class AddrLine:
 @dataclass(kw_only=True)
 class AltTitle:
     """
-    <div> <h3>Alternate Title</h3> </div>.
+    Alternate Title.
     """
 
     class Meta:
@@ -2114,7 +2114,7 @@ class AltTitle:
 @dataclass(kw_only=True)
 class Array:
     """
-    <div> <h3>Array (Simple Tabular Array)</h3> </div>.
+    Array (Simple Tabular Array).
     """
 
     class Meta:
@@ -2236,7 +2236,7 @@ class Array:
 @dataclass(kw_only=True)
 class ArticleTitle:
     """
-    <div> <h3>Article Title</h3> </div>.
+    Article Title.
     """
 
     class Meta:
@@ -2432,7 +2432,7 @@ class ArticleTitle:
 @dataclass(kw_only=True)
 class Attrib:
     """
-    <div> <h3>Attribution</h3> </div>.
+    Attribution.
     """
 
     class Meta:
@@ -2631,7 +2631,7 @@ class Attrib:
 @dataclass(kw_only=True)
 class AwardId:
     """
-    <div> <h3>Award Identifier</h3> </div>.
+    Award Identifier.
     """
 
     class Meta:
@@ -2865,7 +2865,7 @@ class AwardId:
 @dataclass(kw_only=True)
 class Bold:
     """
-    <div> <h3>Bold</h3> </div>.
+    Bold.
     """
 
     class Meta:
@@ -3063,7 +3063,7 @@ class Bold:
 @dataclass(kw_only=True)
 class DefItem:
     """
-    <div> <h3>Definition List: Definition Item</h3> </div>.
+    Definition List: Definition Item.
     """
 
     class Meta:
@@ -3115,7 +3115,7 @@ class DefItem:
 @dataclass(kw_only=True)
 class FnGroup:
     """
-    <div> <h3>Footnote Group</h3> </div>.
+    Footnote Group.
     """
 
     class Meta:
@@ -3181,7 +3181,7 @@ class FnGroup:
 @dataclass(kw_only=True)
 class InstitutionWrap:
     """
-    <div> <h3>Institution Wrapper</h3> </div>.
+    Institution Wrapper.
     """
 
     class Meta:
@@ -3220,7 +3220,7 @@ class InstitutionWrap:
 @dataclass(kw_only=True)
 class Speaker:
     """
-    <div> <h3>Speaker</h3> </div>.
+    Speaker.
     """
 
     class Meta:
@@ -3309,7 +3309,7 @@ class Speaker:
 @dataclass(kw_only=True)
 class Address:
     """
-    <div> <h3>Address/Contact Information</h3> </div>.
+    Address/Contact Information.
     """
 
     class Meta:
@@ -3432,7 +3432,7 @@ class Address:
 @dataclass(kw_only=True)
 class Aff:
     """
-    <div> <h3>Affiliation</h3> </div>.
+    Affiliation.
     """
 
     class Meta:
@@ -3629,7 +3629,7 @@ class Aff:
 @dataclass(kw_only=True)
 class ChapterTitle:
     """
-    <div> <h3>Chapter Title in a Citation</h3> </div>.
+    Chapter Title in a Citation.
     """
 
     class Meta:
@@ -3800,7 +3800,7 @@ class ChapterTitle:
 @dataclass(kw_only=True)
 class ChemStruct:
     """
-    <div> <h3>Chemical Structure (Display)</h3> </div>.
+    Chemical Structure (Display).
     """
 
     class Meta:
@@ -4049,7 +4049,7 @@ class ChemStruct:
 @dataclass(kw_only=True)
 class Code:
     """
-    <div> <h3>Code Text</h3> </div>.
+    Code Text.
     """
 
     class Meta:
@@ -4274,7 +4274,7 @@ class Code:
 @dataclass(kw_only=True)
 class ConfLoc:
     """
-    <div> <h3>Conference Location</h3> </div>.
+    Conference Location.
     """
 
     class Meta:
@@ -4367,7 +4367,7 @@ class ConfLoc:
 @dataclass(kw_only=True)
 class CopyrightStatement:
     """
-    <div> <h3>Copyright Statement</h3> </div>.
+    Copyright Statement.
     """
 
     class Meta:
@@ -4496,7 +4496,7 @@ class CopyrightStatement:
 @dataclass(kw_only=True)
 class DataTitle:
     """
-    <div> <h3>Data Title in a Citation</h3> </div>.
+    Data Title in a Citation.
     """
 
     class Meta:
@@ -4637,7 +4637,7 @@ class DataTitle:
 @dataclass(kw_only=True)
 class ExtLink:
     """
-    <div> <h3>External Link</h3> </div>.
+    External Link.
     """
 
     class Meta:
@@ -4812,7 +4812,7 @@ class ExtLink:
 @dataclass(kw_only=True)
 class PublisherName:
     """
-    <div> <h3>Publisher's Name</h3> </div>.
+    Publisher's Name.
     """
 
     class Meta:
@@ -4870,7 +4870,7 @@ class PublisherName:
 @dataclass(kw_only=True)
 class AffAlternatives:
     """
-    <div> <h3>Affiliation Alternatives</h3> </div>.
+    Affiliation Alternatives.
     """
 
     class Meta:
@@ -4903,7 +4903,7 @@ class AffAlternatives:
 @dataclass(kw_only=True)
 class Answer:
     """
-    <div> <h3>Answer Elements</h3> </div>.
+    Answer Elements.
     """
 
     class Meta:
@@ -5242,7 +5242,7 @@ class Answer:
 @dataclass(kw_only=True)
 class ChemStructWrap:
     """
-    <div> <h3>Chemical Structure Wrapper</h3> </div>.
+    Chemical Structure Wrapper.
     """
 
     class Meta:
@@ -5429,7 +5429,7 @@ class ChemStructWrap:
 @dataclass(kw_only=True)
 class Comment:
     """
-    <div> <h3>Comment in a Citation</h3> </div>.
+    Comment in a Citation.
     """
 
     class Meta:
@@ -5635,7 +5635,7 @@ class Comment:
 @dataclass(kw_only=True)
 class DefHead:
     """
-    <div> <h3>Definition List: Definition Head</h3> </div>.
+    Definition List: Definition Head.
     """
 
     class Meta:
@@ -5820,7 +5820,7 @@ class DefHead:
 @dataclass(kw_only=True)
 class DispFormula:
     """
-    <div> <h3>Formula, Display</h3> </div>.
+    Formula, Display.
     """
 
     class Meta:
@@ -6038,7 +6038,7 @@ class DispFormula:
 @dataclass(kw_only=True)
 class FixedCase:
     """
-    <div> <h3>Fixed Case</h3> </div>.
+    Fixed Case.
     """
 
     class Meta:
@@ -6237,7 +6237,7 @@ class FixedCase:
 @dataclass(kw_only=True)
 class Graphic:
     """
-    <div> <h3>Graphic</h3> </div>.
+    Graphic.
     """
 
     class Meta:
@@ -6449,7 +6449,7 @@ class Graphic:
 @dataclass(kw_only=True)
 class Permissions:
     """
-    <div> <h3>Permissions</h3> </div>.
+    Permissions.
     """
 
     class Meta:
@@ -6509,7 +6509,7 @@ class Permissions:
 @dataclass(kw_only=True)
 class PublisherLoc:
     """
-    <div> <h3>Publisher's Location</h3> </div>.
+    Publisher's Location.
     """
 
     class Meta:
@@ -6607,7 +6607,7 @@ class PublisherLoc:
 @dataclass(kw_only=True)
 class AnswerSet:
     """
-    <div> <h3>Answer Set</h3> </div>.
+    Answer Set.
     """
 
     class Meta:
@@ -6704,7 +6704,7 @@ class AnswerSet:
 @dataclass(kw_only=True)
 class DefList:
     """
-    <div> <h3>Definition List</h3> </div>.
+    Definition List.
     """
 
     class Meta:
@@ -6813,7 +6813,7 @@ class DefList:
 @dataclass(kw_only=True)
 class DispFormulaGroup:
     """
-    <div> <h3>Formula, Display Group</h3> </div>.
+    Formula, Display Group.
     """
 
     class Meta:
@@ -6946,7 +6946,7 @@ class DispFormulaGroup:
 @dataclass(kw_only=True)
 class FundingSource:
     """
-    <div> <h3>Funding Source</h3> </div>.
+    Funding Source.
     """
 
     class Meta:
@@ -7180,7 +7180,7 @@ class FundingSource:
 @dataclass(kw_only=True)
 class Gov:
     """
-    <div> <h3>Government Report, Cited</h3> </div>.
+    Government Report, Cited.
     """
 
     class Meta:
@@ -7297,7 +7297,7 @@ class Gov:
 @dataclass(kw_only=True)
 class InlineFormula:
     """
-    <div> <h3>Formula, Inline</h3> </div>.
+    Formula, Inline.
     """
 
     class Meta:
@@ -7455,7 +7455,7 @@ class InlineFormula:
 @dataclass(kw_only=True)
 class InlineMedia:
     """
-    <div> <h3>Inline Media Object</h3> </div>.
+    Inline Media Object.
     """
 
     class Meta:
@@ -7682,7 +7682,7 @@ class InlineMedia:
 @dataclass(kw_only=True)
 class InlineSupplementaryMaterial:
     """
-    <div> <h3>Inline Supplementary Material</h3> </div>.
+    Inline Supplementary Material.
     """
 
     class Meta:
@@ -7883,7 +7883,7 @@ class InlineSupplementaryMaterial:
 @dataclass(kw_only=True)
 class Bio:
     """
-    <div> <h3>Biography</h3> </div>.
+    Biography.
     """
 
     class Meta:
@@ -8259,7 +8259,7 @@ class Bio:
 @dataclass(kw_only=True)
 class BoxedText:
     """
-    <div> <h3>Boxed Text</h3> </div>.
+    Boxed Text.
     """
 
     class Meta:
@@ -8606,7 +8606,7 @@ class BoxedText:
 @dataclass(kw_only=True)
 class Italic:
     """
-    <div> <h3>Italic</h3> </div>.
+    Italic.
     """
 
     class Meta:
@@ -8804,7 +8804,7 @@ class Italic:
 @dataclass(kw_only=True)
 class Collab:
     """
-    <div> <h3>Collaborative (Group) Author</h3> </div>.
+    Collaborative (Group) Author.
     """
 
     class Meta:
@@ -9110,7 +9110,7 @@ class Collab:
 @dataclass(kw_only=True)
 class DispQuote:
     """
-    <div> <h3>Quote, Displayed</h3> </div>.
+    Quote, Displayed.
     """
 
     class Meta:
@@ -9405,7 +9405,7 @@ class DispQuote:
 @dataclass(kw_only=True)
 class Kwd:
     """
-    <div> <h3>Keyword</h3> </div>.
+    Keyword.
     """
 
     class Meta:
@@ -9542,7 +9542,7 @@ class Kwd:
 @dataclass(kw_only=True)
 class Label:
     """
-    <div> <h3>Label of a Figure, Reference, Etc.</h3> </div>.
+    Label of a Figure, Reference, Etc.
     """
 
     class Meta:
@@ -9667,7 +9667,7 @@ class Label:
 @dataclass(kw_only=True)
 class Monospace:
     """
-    <div> <h3>Monospace Text (Typewriter Text)</h3> </div>.
+    Monospace Text (Typewriter Text).
     """
 
     class Meta:
@@ -9865,7 +9865,7 @@ class Monospace:
 @dataclass(kw_only=True)
 class CollabAlternatives:
     """
-    <div> <h3>Collaboration Alternatives</h3> </div>.
+    Collaboration Alternatives.
     """
 
     class Meta:
@@ -9898,7 +9898,7 @@ class CollabAlternatives:
 @dataclass(kw_only=True)
 class Explanation:
     """
-    <div> <h3>Explanation</h3> </div>.
+    Explanation.
     """
 
     class Meta:
@@ -10231,7 +10231,7 @@ class Explanation:
 @dataclass(kw_only=True)
 class Fig:
     """
-    <div> <h3>Figure</h3> </div>.
+    Figure.
     """
 
     class Meta:
@@ -10490,7 +10490,7 @@ class Fig:
 @dataclass(kw_only=True)
 class List:
     """
-    <div> <h3>List</h3> </div>.
+    List.
     """
 
     class Meta:
@@ -10586,7 +10586,7 @@ class List:
 @dataclass(kw_only=True)
 class NestedKwd:
     """
-    <div> <h3>Nested Keyword</h3> </div>.
+    Nested Keyword.
     """
 
     class Meta:
@@ -10673,7 +10673,7 @@ class NestedKwd:
 @dataclass(kw_only=True)
 class NlmCitation:
     """
-    <div> <h3>Nlm Citation Model</h3> </div>.
+    Nlm Citation Model.
     """
 
     class Meta:
@@ -10974,7 +10974,7 @@ class NlmCitation:
 @dataclass(kw_only=True)
 class Note:
     """
-    <div> <h3>Note in a Reference List</h3> </div>.
+    Note in a Reference List.
     """
 
     class Meta:
@@ -11039,7 +11039,7 @@ class Note:
 @dataclass(kw_only=True)
 class Contrib:
     """
-    <div> <h3>Contributor</h3> </div>.
+    Contributor.
     """
 
     class Meta:
@@ -11280,7 +11280,7 @@ class Contrib:
 @dataclass(kw_only=True)
 class ElementCitation:
     """
-    <div> <h3>Element Citation</h3> </div>.
+    Element Citation.
     """
 
     class Meta:
@@ -11966,7 +11966,7 @@ class ElementCitation:
 @dataclass(kw_only=True)
 class FigGroup:
     """
-    <div> <h3>Figure Group</h3> </div>.
+    Figure Group.
     """
 
     class Meta:
@@ -12134,7 +12134,7 @@ class FigGroup:
 @dataclass(kw_only=True)
 class KwdGroup:
     """
-    <div> <h3>Keyword Group</h3> </div>.
+    Keyword Group.
     """
 
     class Meta:
@@ -12233,7 +12233,7 @@ class KwdGroup:
 @dataclass(kw_only=True)
 class MixedCitation:
     """
-    <div> <h3>Mixed Citation</h3> </div>.
+    Mixed Citation.
     """
 
     class Meta:
@@ -12710,7 +12710,7 @@ class MixedCitation:
 @dataclass(kw_only=True)
 class PersonGroup:
     """
-    <div> <h3>Person Group For a Cited Publication</h3> </div>.
+    Person Group For a Cited Publication.
     """
 
     class Meta:
@@ -12814,7 +12814,7 @@ class PersonGroup:
 @dataclass(kw_only=True)
 class ContribGroup:
     """
-    <div> <h3>Contributor Group</h3> </div>.
+    Contributor Group.
     """
 
     class Meta:
@@ -12931,7 +12931,7 @@ class ContribGroup:
 @dataclass(kw_only=True)
 class Glossary:
     """
-    <div> <h3>Glossary Elements</h3> </div>.
+    Glossary Elements.
     """
 
     class Meta:
@@ -13227,7 +13227,7 @@ class Glossary:
 @dataclass(kw_only=True)
 class Media:
     """
-    <div> <h3>Media Object</h3> </div>.
+    Media Object.
     """
 
     class Meta:
@@ -13439,7 +13439,7 @@ class Media:
 @dataclass(kw_only=True)
 class Ref:
     """
-    <div> <h3>Reference Item</h3> </div>.
+    Reference Item.
     """
 
     class Meta:
@@ -13526,7 +13526,7 @@ class Ref:
 @dataclass(kw_only=True)
 class NamedContent:
     """
-    <div> <h3>Named Special (Subject) Content</h3> </div>.
+    Named Special (Subject) Content.
     """
 
     class Meta:
@@ -13935,7 +13935,7 @@ class NamedContent:
 @dataclass(kw_only=True)
 class Option:
     """
-    <div> <h3>Option Elements</h3> </div>.
+    Option Elements.
     """
 
     class Meta:
@@ -14270,7 +14270,7 @@ class Option:
 @dataclass(kw_only=True)
 class Overline:
     """
-    <div> <h3>Overline</h3> </div>.
+    Overline.
     """
 
     class Meta:
@@ -14468,7 +14468,7 @@ class Overline:
 @dataclass(kw_only=True)
 class P:
     """
-    <div> <h3>Paragraph</h3> </div>.
+    Paragraph.
     """
 
     class Meta:
@@ -14814,7 +14814,7 @@ class P:
 @dataclass(kw_only=True)
 class PartTitle:
     """
-    <div> <h3>Part Title in a Citation</h3> </div>.
+    Part Title in a Citation.
     """
 
     class Meta:
@@ -14985,7 +14985,7 @@ class PartTitle:
 @dataclass(kw_only=True)
 class Preformat:
     """
-    <div> <h3>Preformatted Text</h3> </div>.
+    Preformatted Text.
     """
 
     class Meta:
@@ -15170,7 +15170,7 @@ class Preformat:
 @dataclass(kw_only=True)
 class Rb:
     """
-    <div> <h3>Ruby Base</h3> </div>.
+    Ruby Base.
     """
 
     class Meta:
@@ -15267,7 +15267,7 @@ class Rb:
 @dataclass(kw_only=True)
 class Question:
     """
-    <div> <h3>Question</h3> </div>.
+    Question.
     """
 
     class Meta:
@@ -15616,7 +15616,7 @@ class Question:
 @dataclass(kw_only=True)
 class Ruby:
     """
-    <div> <h3>Ruby Wrapper</h3> </div>.
+    Ruby Wrapper.
     """
 
     class Meta:
@@ -15666,7 +15666,7 @@ class Ruby:
 @dataclass(kw_only=True)
 class Speech:
     """
-    <div> <h3>Speech</h3> </div>.
+    Speech.
     """
 
     class Meta:
@@ -15732,7 +15732,7 @@ class Speech:
 @dataclass(kw_only=True)
 class Statement:
     """
-    <div> <h3>Statement, Formal</h3> </div>.
+    Statement, Formal.
     """
 
     class Meta:
@@ -15835,7 +15835,7 @@ class Statement:
 @dataclass(kw_only=True)
 class QuestionWrap:
     """
-    <div> <h3>Question Wrap</h3> </div>.
+    Question Wrap.
     """
 
     class Meta:
@@ -15919,7 +15919,7 @@ class QuestionWrap:
 @dataclass(kw_only=True)
 class RelatedArticle:
     """
-    <div> <h3>Related Article Information</h3> </div>.
+    Related Article Information.
     """
 
     class Meta:
@@ -16376,7 +16376,7 @@ class RelatedArticle:
 @dataclass(kw_only=True)
 class RelatedObject:
     """
-    <div> <h3>Related Object Information</h3> </div>.
+    Related Object Information.
     """
 
     class Meta:
@@ -16861,7 +16861,7 @@ class RelatedObject:
 @dataclass(kw_only=True)
 class QuestionPreamble:
     """
-    <div> <h3>Question Preamble</h3> </div>.
+    Question Preamble.
     """
 
     class Meta:
@@ -17170,7 +17170,7 @@ class QuestionPreamble:
 @dataclass(kw_only=True)
 class Roman:
     """
-    <div> <h3>Roman</h3> </div>.
+    Roman.
     """
 
     class Meta:
@@ -17368,7 +17368,7 @@ class Roman:
 @dataclass(kw_only=True)
 class QuestionWrapGroup:
     """
-    <div> <h3>Question Wrap Group</h3> </div>.
+    Question Wrap Group.
     """
 
     class Meta:
@@ -17468,7 +17468,7 @@ class QuestionWrapGroup:
 @dataclass(kw_only=True)
 class SansSerif:
     """
-    <div> <h3>Sans Serif</h3> </div>.
+    Sans Serif.
     """
 
     class Meta:
@@ -17666,7 +17666,7 @@ class SansSerif:
 @dataclass(kw_only=True)
 class Sc:
     """
-    <div> <h3>Small Caps</h3> </div>.
+    Small Caps.
     """
 
     class Meta:
@@ -17864,7 +17864,7 @@ class Sc:
 @dataclass(kw_only=True)
 class Strike:
     """
-    <div> <h3>Strike Through</h3> </div>.
+    Strike Through.
     """
 
     class Meta:
@@ -18062,7 +18062,7 @@ class Strike:
 @dataclass(kw_only=True)
 class StyledContent:
     """
-    <div> <h3>Styled Special (Subject) Content</h3> </div>.
+    Styled Special (Subject) Content.
     """
 
     class Meta:
@@ -18405,7 +18405,7 @@ class StyledContent:
 @dataclass(kw_only=True)
 class Sub:
     """
-    <div> <h3>Subscript</h3> </div>.
+    Subscript.
     """
 
     class Meta:
@@ -18603,7 +18603,7 @@ class Sub:
 @dataclass(kw_only=True)
 class Sup:
     """
-    <div> <h3>Superscript</h3> </div>.
+    Superscript.
     """
 
     class Meta:
@@ -18801,7 +18801,7 @@ class Sup:
 @dataclass(kw_only=True)
 class StdOrganization:
     """
-    <div> <h3>Standards Organization</h3> </div>.
+    Standards Organization.
     """
 
     class Meta:
@@ -18874,7 +18874,7 @@ class StdOrganization:
 @dataclass(kw_only=True)
 class Target:
     """
-    <div> <h3>Target of an Internal Link</h3> </div>.
+    Target of an Internal Link.
     """
 
     class Meta:
@@ -18990,7 +18990,7 @@ class Target:
 @dataclass(kw_only=True)
 class Version:
     """
-    <div> <h3>Version Statement, Cited</h3> </div>.
+    Version Statement, Cited.
     """
 
     class Meta:
@@ -19061,7 +19061,7 @@ class Version:
 @dataclass(kw_only=True)
 class Underline:
     """
-    <div> <h3>Underline</h3> </div>.
+    Underline.
     """
 
     class Meta:
@@ -19266,7 +19266,7 @@ class Underline:
 @dataclass(kw_only=True)
 class CompoundSubjectPart:
     """
-    <div> <h3>Compound Subject Part Name</h3> </div>.
+    Compound Subject Part Name.
     """
 
     class Meta:
@@ -19393,7 +19393,7 @@ class CompoundSubjectPart:
 @dataclass(kw_only=True)
 class Price:
     """
-    <div> <h3>Price</h3> </div>.
+    Price.
     """
 
     class Meta:
@@ -19500,7 +19500,7 @@ class Price:
 @dataclass(kw_only=True)
 class Role:
     """
-    <div> <h3>Role or Function Title of Contributor</h3> </div>.
+    Role or Function Title of Contributor.
     """
 
     class Meta:
@@ -19658,7 +19658,7 @@ class Role:
 @dataclass(kw_only=True)
 class Series:
     """
-    <div> <h3>Series</h3> </div>.
+    Series.
     """
 
     class Meta:
@@ -19775,7 +19775,7 @@ class Series:
 @dataclass(kw_only=True)
 class Subject:
     """
-    <div> <h3>Subject Name</h3> </div>.
+    Subject Name.
     """
 
     class Meta:
@@ -19936,7 +19936,7 @@ class Subject:
 @dataclass(kw_only=True)
 class TextualForm:
     """
-    <div> <h3>Textual Form</h3> </div>.
+    Textual Form.
     """
 
     class Meta:
@@ -20067,7 +20067,7 @@ class TextualForm:
 @dataclass(kw_only=True)
 class Xref:
     """
-    <div> <h3>X(cross) Reference</h3> </div>.
+    X(cross) Reference.
     """
 
     class Meta:
@@ -20205,7 +20205,7 @@ class Xref:
 @dataclass(kw_only=True)
 class CompoundKwdPart:
     """
-    <div> <h3>Compound Keyword Part</h3> </div>.
+    Compound Keyword Part.
     """
 
     class Meta:
@@ -20344,7 +20344,7 @@ class CompoundKwdPart:
 @dataclass(kw_only=True)
 class OnBehalfOf:
     """
-    <div> <h3>On Behalf of</h3> </div>.
+    On Behalf of.
     """
 
     class Meta:
@@ -20474,7 +20474,7 @@ class OnBehalfOf:
 @dataclass(kw_only=True)
 class See:
     """
-    <div> <h3>See</h3> </div>.
+    See.
     """
 
     class Meta:
@@ -20716,7 +20716,7 @@ class See:
 @dataclass(kw_only=True)
 class SeeAlso:
     """
-    <div> <h3>See-Also Term</h3> </div>.
+    See-Also Term.
     """
 
     class Meta:
@@ -20985,7 +20985,7 @@ class SeeAlso:
 @dataclass(kw_only=True)
 class Source:
     """
-    <div> <h3>Source</h3> </div>.
+    Source.
     """
 
     class Meta:
@@ -21246,7 +21246,7 @@ class SubjGroup:
 @dataclass(kw_only=True)
 class Subtitle:
     """
-    <div> <h3>Article Subtitle</h3> </div>.
+    Article Subtitle.
     """
 
     class Meta:
@@ -21456,7 +21456,7 @@ class Subtitle:
 @dataclass(kw_only=True)
 class Term:
     """
-    <div> <h3>Definition List: Term</h3> </div>.
+    Definition List: Term.
     """
 
     class Meta:
@@ -21732,7 +21732,7 @@ class Term:
 @dataclass(kw_only=True)
 class TermHead:
     """
-    <div> <h3>Definition List: Term Head</h3> </div>.
+    Definition List: Term Head.
     """
 
     class Meta:
@@ -21917,7 +21917,7 @@ class TermHead:
 @dataclass(kw_only=True)
 class Title:
     """
-    <div> <h3>Title</h3> </div>.
+    Title.
     """
 
     class Meta:
@@ -22136,7 +22136,7 @@ class Title:
 @dataclass(kw_only=True)
 class TransSource:
     """
-    <div> <h3>Translated Source</h3> </div>.
+    Translated Source.
     """
 
     class Meta:
@@ -22314,7 +22314,7 @@ class TransSource:
 @dataclass(kw_only=True)
 class TransTitle:
     """
-    <div> <h3>Translated Title</h3> </div>.
+    Translated Title.
     """
 
     class Meta:
@@ -22524,7 +22524,7 @@ class TransTitle:
 @dataclass(kw_only=True)
 class VerseLine:
     """
-    <div> <h3>Line of a Verse</h3> </div>.
+    Line of a Verse.
     """
 
     class Meta:
@@ -22724,7 +22724,7 @@ class VerseLine:
 @dataclass(kw_only=True)
 class ListItem:
     """
-    <div> <h3>List Item</h3> </div>.
+    List Item.
     """
 
     class Meta:
@@ -22796,7 +22796,7 @@ class ListItem:
 @dataclass(kw_only=True)
 class SecMeta:
     """
-    <div> <h3>Section Metadata</h3> </div>.
+    Section Metadata.
     """
 
     class Meta:
@@ -22862,7 +22862,7 @@ class SecMeta:
 @dataclass(kw_only=True)
 class Std:
     """
-    <div> <h3>Standard, Cited</h3> </div>.
+    Standard, Cited.
     """
 
     class Meta:
@@ -23015,7 +23015,7 @@ class Std:
 @dataclass(kw_only=True)
 class Supplement:
     """
-    <div> <h3>Supplement</h3> </div>.
+    Supplement.
     """
 
     class Meta:
@@ -23184,7 +23184,7 @@ class Supplement:
 @dataclass(kw_only=True)
 class TableWrapFoot:
     """
-    <div> <h3>Table Wrap Footer</h3> </div>.
+    Table Wrap Footer.
     """
 
     class Meta:
@@ -23247,7 +23247,7 @@ class TableWrapFoot:
 @dataclass(kw_only=True)
 class VerseGroup:
     """
-    <div> <h3>Verse Form For Poetry</h3> </div>.
+    Verse Form For Poetry.
     """
 
     class Meta:
@@ -23358,7 +23358,7 @@ class VerseGroup:
 @dataclass(kw_only=True)
 class Product:
     """
-    <div> <h3>Product Information</h3> </div>.
+    Product Information.
     """
 
     class Meta:
@@ -24831,8 +24831,7 @@ class Thead:
 @dataclass(kw_only=True)
 class Table:
     """
-    <div> <h3>Table: Table Element ..............................</h3>
-    </div>.
+    Table: Table Element ..............................
     """
 
     class Meta:
@@ -24956,7 +24955,7 @@ class Table:
 @dataclass(kw_only=True)
 class TableWrap:
     """
-    <div> <h3>Table Wrapper</h3> </div>.
+    Table Wrapper.
     """
 
     class Meta:
@@ -25202,7 +25201,7 @@ class TableWrap:
 @dataclass(kw_only=True)
 class SupplementaryMaterial:
     """
-    <div> <h3>Supplementary Material</h3> </div>.
+    Supplementary Material.
     """
 
     class Meta:
@@ -25525,7 +25524,7 @@ class SupplementaryMaterial:
 @dataclass(kw_only=True)
 class TableWrapGroup:
     """
-    <div> <h3>Table Wrapper Group</h3> </div>.
+    Table Wrapper Group.
     """
 
     class Meta:
@@ -25669,7 +25668,7 @@ class TableWrapGroup:
 @dataclass(kw_only=True)
 class LicenseP:
     """
-    <div> <h3>License Paragraph</h3> </div>.
+    License Paragraph.
     """
 
     class Meta:
@@ -26012,7 +26011,7 @@ class LicenseP:
 @dataclass(kw_only=True)
 class RefList:
     """
-    <div> <h3>Reference List (Bibliographic Reference List)</h3> </div>.
+    Reference List (Bibliographic Reference List).
     """
 
     class Meta:
@@ -26315,7 +26314,7 @@ class RefList:
 @dataclass(kw_only=True)
 class Sec:
     """
-    <div> <h3>Section</h3> </div>.
+    Section.
     """
 
     class Meta:

@@ -29,9 +29,12 @@ class FlexrayArTpChannel:
     :ivar ack_type: Type of Acknowledgement.
     :ivar cancellation: With this switch Tx and Rx Cancellation can be
         turned on or off.
-    :ivar extended_addressing: Adressing Type of this connection: true:
-        Two Bytes false: One Byte
-    :ivar flow_control_pdu_ref: Reference to the  Flow Control NPdu.
+    :ivar extended_addressing: Adressing Type of this connection:
+
+        true: Two Bytes
+
+        false: One Byte
+    :ivar flow_control_pdu_ref: Reference to the Flow Control NPdu.
         Please note that this reference is deprecated and will be
         removed in future.
     :ivar max_ar: This attribute defines the maximum number of trying to
@@ -44,16 +47,18 @@ class FlexrayArTpChannel:
         between two FCs (block size). Valid values are 1 .. 16 when
         retry is activated, and 0 .. 255 otherwise.
     :ivar max_buffer_request: Please note that this attribute is
-        deprecated and will be removed in future. maxFcWait will be used
-        instead to configure the maximum number of wait frames on
-        receiver side. On the sender side, timeCs defines the maximum
-        time for retries.
+        deprecated and will be removed in future.
+
+        maxFcWait will be used instead to configure the maximum number
+        of wait frames on receiver side. On the sender side, timeCs
+        defines the maximum time for retries.
     :ivar max_fc_wait: This attribute defines the maximal number of wait
         frames to be sent for a pending connection. Range is 0..255.
     :ivar max_fr_if: Please note that this attribute is deprecated and
-        will be removed in future. Old description: This attribute
-        defines the maximum number of trying to send a frame when the
-        FrIf returns an error.
+        will be removed in future.
+
+        Old description: This attribute defines the maximum number of
+        trying to send a frame when the FrIf returns an error.
     :ivar max_retries: This attribute defines the maximum number of
         retries (if retry is configured for the particular channel).
     :ivar maximum_message_length: This specifies the maximum message
@@ -63,29 +68,37 @@ class FlexrayArTpChannel:
         segmented transmission in seconds. Valid values are 0, 100µs,
         200µs ... 900µs, 1ms, 2ms .. 127ms. The value can be changed at
         runtime using the FrArTp_ChangeParameter interface.
+
         minimumMulticastSeparationTime shall be an integer multiple of
         the cycle length multiplied with the multiplexing factor, i.e.
         minimumMulticastSeparationTime = n * cycle * m, where n is an
-        integer &gt;= 0, cycle is FlexrayCluster.cycle, and m is the
-        cycle multiplexor of those cycles where PDUs of the PDU pool are
+        integer >= 0, cycle is FlexrayCluster.cycle, and m is the cycle
+        multiplexor of those cycles where PDUs of the PDU pool are
         scheduled. Please note: Due to the scheduling strategies of
         FrTp, minimumMulticastSeparationTime can only be kept to a
         degree defined by the maximum temporal distance of the PDUs of a
-        PDU pool within one FlexRay cycle. Range: 0 .. 0.127
+        PDU pool within one FlexRay cycle.
+
+        Range: 0 .. 0.127
     :ivar minimum_separation_time: This attribute defines the minimum
         amount of time between two succeeding CFs of a 1:1 segmented
         transmission in seconds. Valid values are 0, 100µs, 200µs ..
         900µs, 1ms, 2ms .. 127ms. The value can be changed at runtime
-        using the FrArTp_ChangeParameter interface. The
-        minimumSeparationTime shall be an integer multiple of the cycle
-        length multiplied with the multiplexing factor, i.e.
+        using the FrArTp_ChangeParameter interface.
+
+        The minimumSeparationTime shall be an integer multiple of the
+        cycle length multiplied with the multiplexing factor, i.e.
         minimumSeparationTime = n * cycle * m, where n is an integer
-        &gt;=0, cycle is FlexrayCluster.cycle, and m is the cycle
+        >=0, cycle is FlexrayCluster.cycle, and m is the cycle
         multiplexor of those cycles where PDUs of the PDU pool are
-        scheduled. Please note: Due to the scheduling strategies of
-        FrTp, minimumSeparationTime can only be kept to a degree defined
-        by the maximum temporal distance of the PDUs of a PDU pool
-        within one FlexRay cycle. Range: 0 .. 0.127
+        scheduled.
+
+        Please note: Due to the scheduling strategies of FrTp,
+        minimumSeparationTime can only be kept to a degree defined by
+        the maximum temporal distance of the PDUs of a PDU pool within
+        one FlexRay cycle.
+
+        Range: 0 .. 0.127
     :ivar multicast_segmentation: This attribute defines whether
         segmentation within a 1:n connection is allowed or not.
     :ivar n_pdu_refs: A FlexRayTpChannel references a set of NPdus.
@@ -101,21 +114,23 @@ class FlexrayArTpChannel:
         receiving the last CF of a block or an FF-x (or SF-x) and
         sending out an FC or AF.
     :ivar time_buffer: Please note that this attribute is deprecated and
-        will be removed in future. timeBr will be used instead to
-        configure the delay between two wait frames (and thus two buffer
-        requests) on receiver side. On sender side, the main task cycle
-        will be used.
+        will be removed in future.
+
+        timeBr will be used instead to configure the delay between two
+        wait frames (and thus two buffer requests) on receiver side. On
+        sender side, the main task cycle will be used.
     :ivar time_cs: This attribute defines the time in seconds between
         the sending of two consecutive frames or between a consecutive
         frame and a flow control (for Transmit Cancellation) or between
         reception of an flow control or Acknowledgement Frame and
-        sending of the next consecutive frame or a  flow control (for
+        sending of the next consecutive frame or a flow control (for
         Transmit Cancellation).
     :ivar time_fr_if: Please note that this attribute is deprecated and
-        will be removed in future. Old description: This attribute
-        defines the time in seconds of waiting for the next try (if
-        retry is activated) to send via FrIf_Transmit. Specified in
-        seconds.
+        will be removed in future.
+
+        Old description: This attribute defines the time in seconds of
+        waiting for the next try (if retry is activated) to send via
+        FrIf_Transmit. Specified in seconds.
     :ivar timeout_ar: This attribute states the timeout in seconds
         between the PDU transmit request of the Transport Layer to the
         FlexRay Interface and the corresponding confirmation of the
@@ -137,6 +152,7 @@ class FlexrayArTpChannel:
     :ivar transmit_cancellation: This attribute states whether Transmit
         Cancellation is supported on this channel. When not set, the
         value of this attribute may be specified by the ECU integrator.
+
         Please note that this attribute is deprecated and will be
         removed in future.
     :ivar variation_point: This element was generated/modified due to an

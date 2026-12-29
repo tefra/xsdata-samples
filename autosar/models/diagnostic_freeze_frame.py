@@ -40,8 +40,10 @@ class DiagnosticFreezeFrame:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -66,9 +68,12 @@ class DiagnosticFreezeFrame:
     :ivar trigger: This attribute defines the primary trigger to
         allocate an event memory entry.
     :ivar update: This attribute defines the approach when the freeze
-        frame record is stored/updated. true: FreezeFrame record is
-        captured every time. false: FreezeFrame record is only captured
-        for new event memory entries.
+        frame record is stored/updated.
+
+        true: FreezeFrame record is captured every time.
+
+        false: FreezeFrame record is only captured for new event memory
+        entries.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -82,7 +87,7 @@ class DiagnosticFreezeFrame:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

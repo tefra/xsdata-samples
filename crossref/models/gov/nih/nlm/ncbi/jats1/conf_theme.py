@@ -42,7 +42,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class ConfTheme:
     """
-    <div> <h3>Conference Theme</h3> </div>.
+    Conference Theme.
     """
 
     class Meta:

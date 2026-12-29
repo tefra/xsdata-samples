@@ -25,7 +25,7 @@ class Std:
     :ivar long_name_1: This specifies the long name of the object. The
         role is longName1 for compatibiilty to ASAM FSX
     :ivar subtitle: This represents the subtitle of the standard.
-    :ivar state: This represents  version and state of a standard. Kept
+    :ivar state: This represents version and state of a standard. Kept
         as a string.
     :ivar date: This element specifies the release date of the external
         standard if applicable.

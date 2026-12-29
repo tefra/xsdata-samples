@@ -29,12 +29,15 @@ class OtaAirLowFareSearchRs:
     The Low Fare Search Response message contains a number of .Priced
     Itinerary. options.
 
-    Each includes: - A set of available flights matching the client.s
-    request. - Pricing information including taxes and full fare breakdown
-    for each passenger type - Ticketing information - Fare Basis Codes and
-    the information necessary to make a rules entry. This message contains
-    similar information to a standard airline CRS or GDS Low Fare Search
-    Response message.
+    Each includes:
+
+    - A set of available flights matching the client.s request.
+    - Pricing information including taxes and full fare breakdown for each
+      passenger type
+    - Ticketing information
+    - Fare Basis Codes and the information necessary to make a rules entry.
+      This message contains similar information to a standard airline CRS
+      or GDS Low Fare Search Response message.
 
     Attributes:
         errors: In case of failure errors are returned.
@@ -64,8 +67,8 @@ class OtaAirLowFareSearchRs:
             message is indicated by a decimal value.
         transaction_identifier: A unique identifier to relate all
             messages within a transaction (e.g. this would be sent in
-            all request and response messages that are part of an on-
-            going transaction).
+            all request and response messages that are part of an
+            on-going transaction).
         sequence_nmbr: Used to identify the sequence number of the
             transaction as assigned by the sending system; allows for an
             application to process messages in a certain order or to

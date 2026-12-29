@@ -15,15 +15,13 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 @dataclass(kw_only=True)
 class BaseGbmeventType(BaseGbmtype):
     """
-    <description xmlns="">The base definition of all business events and
-    notifications.</description>.
+    The base definition of all business events and notifications.
 
-    :ivar event_code: <description xmlns="">A value representing the
-        event that occurred on the publishing system to generate this
-        notify event.</description>
-    :ivar business_event_code: <description xmlns="">A value
-        representing the business event that occurred on the publishing
-        system to generate this notify event.</description>
+    :ivar event_code: A value representing the event that occurred on
+        the publishing system to generate this notify event.
+    :ivar business_event_code: A value representing the business event
+        that occurred on the publishing system to generate this notify
+        event.
     """
 
     class Meta:

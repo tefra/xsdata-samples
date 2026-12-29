@@ -35,8 +35,10 @@ class E2EProfileCompatibilityProps:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -56,20 +58,25 @@ class E2EProfileCompatibilityProps:
         Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar combined_no_data_init_count: E2E State machine behavior
         concerning counting of detected counter errors and missing
-        messages in states NODATA and INIT * value = 0 (false) or not
-        defined: counting of detected counter errors and missing
-        messages in states NODATA and INIT are counted per state
-        separated (Autosar R23-11 or former behavior) * value = 1
-        (true): counting of detected counter errors and missing messages
-        in states NODATA and INIT are counted in total
+        messages in states NODATA and INIT
+
+        * value = 0 (false) or not defined: counting of detected counter
+          errors and missing messages in states NODATA and INIT are
+          counted per state separated (Autosar R23-11 or former
+          behavior)
+        * value = 1 (true): counting of detected counter errors and
+          missing messages in states NODATA and INIT are counted in
+          total
     :ivar transit_to_invalid_extended: E2E State machine behavior
-        concerning transition from NODATA/INIT to INVALID value=0
-        (false): no direct transition from NODATA to INVALID, no
+        concerning transition from NODATA/INIT to INVALID
+
+        value=0 (false): no direct transition from NODATA to INVALID, no
         transition from INIT to INVALID due to counter-related faults
-        (Autosar R19-11 or former behavior) value=1 (true): direct
-        transition from NODATA to INVALID covered, transition from INIT
-        to INVALID due to counter-related faults covered (state machine
-        extended)
+        (Autosar R19-11 or former behavior)
+
+        value=1 (true): direct transition from NODATA to INVALID
+        covered, transition from INIT to INVALID due to counter-related
+        faults covered (state machine extended)
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -83,7 +90,7 @@ class E2EProfileCompatibilityProps:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

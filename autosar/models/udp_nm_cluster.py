@@ -49,8 +49,10 @@ class UdpNmCluster:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -66,9 +68,10 @@ class UdpNmCluster:
     :ivar communication_cluster_ref: Association to a
         CommunicationCluster in the topology description.
     :ivar nm_channel_id: This attribute has the status "removed" and
-        shall not be used any longer. Old description: Channel
-        identification number of the corresponding channel. Must be
-        unique over all NmClusters.
+        shall not be used any longer.
+
+        Old description: Channel identification number of the
+        corresponding channel. Must be unique over all NmClusters.
     :ivar nm_channel_sleep_master: This parameter shall be set to
         indicate if the sleep of this network can be absolutely decided
         by the local node only and that no other nodes can oppose that
@@ -77,6 +80,7 @@ class UdpNmCluster:
         COMM_FULL_COMMUNICATION sub-state COMM_FULL_COM_READY_SLEEP is
         left.
     :ivar nm_nodes: Collection of NmNodes of the NmCluster.
+
         atpVariation: Derived, because NmNode can be variable.
     :ivar nm_node_detection_enabled: Enables the Request Repeat Message
         Request support. Only valid if nmNodeIdEnabled is set to true.
@@ -92,8 +96,10 @@ class UdpNmCluster:
     :ivar pnc_cluster_vector_length: Optionally defines the length of
         the PNC Request Bit Vector per CommunicationCluster (and VLAN in
         case of UdpNm). If not defined then System.pncVectorLength
-        applies. Should only make the PNC Request Bit Vector shorter (or
-        same length as defined in System.pncVectorLength).
+        applies.
+
+        Should only make the PNC Request Bit Vector shorter (or same
+        length as defined in System.pncVectorLength).
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for: NmConfig.nmCluster
     :ivar network_configuration: Configuration of a UDP port and UDP
@@ -163,7 +169,7 @@ class UdpNmCluster:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

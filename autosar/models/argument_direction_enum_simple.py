@@ -10,7 +10,7 @@ class ArgumentDirectionEnumSimple(StrEnum):
     :cvar IN: The argument value is passed to the callee.
     :cvar INOUT: The argument value is passed to the callee but also
         passed back from the callee to the caller.
-    :cvar OUT: The argument value is passed from the callee  to the
+    :cvar OUT: The argument value is passed from the callee to the
         caller.
     """
 

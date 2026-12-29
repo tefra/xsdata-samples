@@ -13,7 +13,7 @@ class InterfaceType:
 
     :ivar component_instance_ref: Reference to a component instance
         name.
-    :ivar bus_ref: Reference to the components  bus interface
+    :ivar bus_ref: Reference to the components bus interface
     :ivar id:
     """
 

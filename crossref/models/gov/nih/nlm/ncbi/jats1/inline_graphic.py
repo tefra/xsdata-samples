@@ -15,7 +15,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class InlineGraphic:
     """
-    <div> <h3>Inline Graphic</h3> </div>.
+    Inline Graphic.
     """
 
     class Meta:

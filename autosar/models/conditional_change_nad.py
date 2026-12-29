@@ -32,10 +32,15 @@ class ConditionalChangeNad:
         target of this assignment. Optional in case
         LinConfigurationEntry.assignedLinSlaveConfig exists.
     :ivar assigned_lin_slave_config_ref: The LIN slave that is target of
-        this assignment. Please note that this reference is redundant to
-        the assignedController reference. In an Ecu Extract of the
-        LinMaster the LinSlave Ecus shall not be available. The
-        information that is described here is necessary in the ECU
+        this assignment.
+
+        Please note that this reference is redundant to the
+        assignedController reference.
+
+        In an Ecu Extract of the LinMaster the LinSlave Ecus shall not
+        be available.
+
+        The information that is described here is necessary in the ECU
         Extract for the configuration of the LinMaster.
     :ivar byte: Byte Position of Data Byte that should be used for the
         bitwise XOR with Invert and the bitwise AND with Mask.

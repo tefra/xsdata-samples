@@ -8,7 +8,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class PubDateNotAvailable:
     """
-    <div> <h3>Date Not Available Flag</h3> </div>.
+    Date Not Available Flag.
     """
 
     class Meta:

@@ -11,9 +11,11 @@ class String:
     This represents a String in which white-space shall be normalized
     before processing.
 
-    For example: in order to compare two Strings: * leading and trailing
-    white-space needs to be removed * consecutive white-space (blank, cr,
-    lf, tab) needs to be replaced by one blank.
+    For example: in order to compare two Strings:
+
+    * leading and trailing white-space needs to be removed
+    * consecutive white-space (blank, cr, lf, tab) needs to be replaced by
+      one blank.
 
     :ivar value:
     :ivar s: Checksum calculated by the user's tool environment for an

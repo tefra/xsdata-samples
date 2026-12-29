@@ -7,9 +7,9 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
 class ShowResourcePageEnumSimple(StrEnum):
     """
-    :cvar NO_SHOW_PAGE: The page number  of the target is '''not'''
+    :cvar NO_SHOW_PAGE: The page number of the target is '''not'''
         rendered at the place of the reference.
-    :cvar SHOW_PAGE: The page number  of the target is rendered at the
+    :cvar SHOW_PAGE: The page number of the target is rendered at the
         place of the reference.
     """
 

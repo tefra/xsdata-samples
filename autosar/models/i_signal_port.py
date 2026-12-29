@@ -43,8 +43,10 @@ class ISignalPort:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -62,8 +64,8 @@ class ISignalPort:
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for:
         CommunicationConnector.ecuCommPortInstance
-    :ivar data_filter: Optional specification of  a signal COM filter at
-        the receiver side in case that  the System Description doesn't
+    :ivar data_filter: Optional specification of a signal COM filter at
+        the receiver side in case that the System Description doesn't
         use a complete Software Component Description (VFB View). This
         supports the inclusion of legacy system signals. If a full
         DataMapping exist for the SystemSignal this information may be
@@ -79,31 +81,36 @@ class ISignalPort:
     :ivar handle_invalid: This attribute defines how invalidation is
         applied to the ISignals received in the context of this
         ISignalPort.
-    :ivar timeout: * ISignalPort with communicationDirection = in:
-        Optional timeout value in seconds for the reception of the
-        ISignal. The attribute value is used to configure the ComTimeout
-        in the COM module. The RTE ignores this attribute. The timeout
-        can also be specified with the
-        NonqueuedReceiverComSpec.aliveTimeout attribute. If a full
-        DataMapping exists for the SystemSignal and the value is
-        available in the configured ReceiverComSpec, then the timeout
-        value in the ReceiverComSpec overrides this optional timeout
-        specification during the creation of the Base Ecu Configuration
-        of the COM module. * ISignalPort with communicationDirection =
-        out: Optional timeout value in seconds for the transmission of
-        the ISignal. The attribute value is used to configure the
-        ComTimeout in the COM module. The RTE ignores this attribute.
-        The timeout can also be specified with the
-        SenderComSpec.transmissionAcknowledge.timeout attribute. If a
-        full DataMapping exists for the SystemSignal and the value is
-        available in the configured SenderComSpec, then the timeout
-        value in the SenderComSpec overrides this optional timeout
-        specification during the creation of the Base Ecu Configuration
-        of the COM module. This attribute can be used in the following
-        cases: * legacy signal where the System Description doesn’t use
-        a complete Software Component Description (VFB View) and where
-        the DataMapping is missing. * bus monitoring use cases in which
-        the DataMapping is ignored.
+    :ivar timeout:
+
+        * ISignalPort with communicationDirection = in: Optional timeout
+          value in seconds for the reception of the ISignal. The
+          attribute value is used to configure the ComTimeout in the COM
+          module. The RTE ignores this attribute. The timeout can also
+          be specified with the NonqueuedReceiverComSpec.aliveTimeout
+          attribute. If a full DataMapping exists for the SystemSignal
+          and the value is available in the configured ReceiverComSpec,
+          then the timeout value in the ReceiverComSpec overrides this
+          optional timeout specification during the creation of the Base
+          Ecu Configuration of the COM module.
+        * ISignalPort with communicationDirection = out: Optional
+          timeout value in seconds for the transmission of the ISignal.
+          The attribute value is used to configure the ComTimeout in the
+          COM module. The RTE ignores this attribute. The timeout can
+          also be specified with the
+          SenderComSpec.transmissionAcknowledge.timeout attribute. If a
+          full DataMapping exists for the SystemSignal and the value is
+          available in the configured SenderComSpec, then the timeout
+          value in the SenderComSpec overrides this optional timeout
+          specification during the creation of the Base Ecu
+          Configuration of the COM module.
+
+        This attribute can be used in the following cases:
+
+        * legacy signal where the System Description doesn’t use a
+          complete Software Component Description (VFB View) and where
+          the DataMapping is missing.
+        * bus monitoring use cases in which the DataMapping is ignored.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -117,7 +124,7 @@ class ISignalPort:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

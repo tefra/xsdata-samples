@@ -21,21 +21,16 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 @dataclass(kw_only=True)
 class TelephoneNumberType:
     """
-    <description xmlns="">A definition of a land line telephone number or
-    MSISDN.</description>.
+    A definition of a land line telephone number or MSISDN.
 
-    :ivar full_number_text: <description xmlns=""> <description>The full
-        telephone number, e.g. +44 0790 028 2454</description>
-        </description>
-    :ivar country_code_text: <description xmlns=""> <description>The
-        Country Code of the Telephone Number, 1-3 digits.</description>
-        </description>
-    :ivar identification_code_text: <description xmlns="">
-        <description>The Identification Code or Destination Code of the
-        Telephone Number, 1-3 digits.</description> </description>
-    :ivar subscriber_number_text: <description xmlns="">
-        <description>The Subscriber Number of the Telephone Number, 1-3
-        digits.</description> </description>
+    :ivar full_number_text: The full telephone number, e.g. +44 0790 028
+        2454
+    :ivar country_code_text: The Country Code of the Telephone Number,
+        1-3 digits.
+    :ivar identification_code_text: The Identification Code or
+        Destination Code of the Telephone Number, 1-3 digits.
+    :ivar subscriber_number_text: The Subscriber Number of the Telephone
+        Number, 1-3 digits.
     """
 
     full_number_text: TextType = field(

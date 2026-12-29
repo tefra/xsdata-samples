@@ -13,7 +13,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class IssueId:
     """
-    <div> <h3>Issue Identifier</h3> </div>.
+    Issue Identifier.
     """
 
     class Meta:

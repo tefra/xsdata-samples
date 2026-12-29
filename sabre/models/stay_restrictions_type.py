@@ -19,7 +19,7 @@ class StayRestrictionsType:
         minimum_stay: Specifies restrictions for the shortest
             length/period of time or earliest day return travel can
             commence or be completed.
-        maximum_stay: Specifies restrictions for the  longest
+        maximum_stay: Specifies restrictions for the longest
             length/period of time or last day to begin or complete the
             return.
         stay_restrictions_ind: True indicates that Stay Restrictions

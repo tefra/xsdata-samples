@@ -11,7 +11,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class ResourceWrap:
     """
-    <div> <h3>Resource Wrap</h3> </div>.
+    Resource Wrap.
     """
 
     class Meta:

@@ -20,17 +20,15 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class OrganisationActorType(BaseComponentType):
     """
-    <description xmlns="">The definition of an Organisation parties basic
-    details</description>.
+    The definition of an Organisation parties basic details.
 
     :ivar legal_name: The legal name of the Organisation
     :ivar gunsnumber: The Generali Universal Numbering System,
         abbreviated as GUNS, is the unique identifier assigned by
         Generali to a single business entity held in the Business
         Partner Repository (BPR).
-    :ivar dunsnumber: The D&amp;B Universal Numbering System,
-        abbreviated as DUNS, is the unique identifier assigned by
-        D&amp;B.
+    :ivar dunsnumber: The D&B Universal Numbering System, abbreviated as
+        DUNS, is the unique identifier assigned by D&B.
     :ivar national_id:
     """
 

@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class Anonymous:
     """
-    <div> <h3>Anonymous</h3> </div>.
+    Anonymous.
     """
 
     class Meta:

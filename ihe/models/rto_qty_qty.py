@@ -13,7 +13,7 @@ class RtoQtyQty(Qty):
     Parameters
     ----------
     numerator
-        The quantity that is being divided in the ratio.  The default is the
+        The quantity that is being divided in the ratio. The default is the
         integer number 1 (one).
     denominator
         The quantity that devides the numerator in the ratio. The default is

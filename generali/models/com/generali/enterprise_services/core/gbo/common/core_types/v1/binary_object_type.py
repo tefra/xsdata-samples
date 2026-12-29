@@ -10,67 +10,48 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class BinaryObjectType:
     """
-    <ns1:UniqueID
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">UNDT000002</ns1:UniqueID>
-    <ns1:Acronym
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">CCT</ns1:Acronym>
-    <ns1:DictionaryEntryName
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Binary
-    Object.
-
-    Type</ns1:DictionaryEntryName> <ns1:Version
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">2.01</ns1:Version>
-    <ns1:Definition
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">A
-    set of finite-length sequences of binary octets.</ns1:Definition>
-    <ns1:PrimaryRepresentationTerm
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Binary
-    Object</ns1:PrimaryRepresentationTerm> <ns1:PrimitiveType
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">binary</ns1:PrimitiveType>.
+    - UniqueID: UNDT000002
+    - Acronym: CCT
+    - DictionaryEntryName: Binary Object. Type
+    - Version: 2.01
+    - Definition: A set of finite-length sequences of binary octets.
+    - PrimaryRepresentationTerm: Binary Object
+    - PrimitiveType: binary
 
     :ivar value:
-    :ivar format: <ns1:Name
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Binary
-        Object. Format. Text</ns1:Name> <ns1:Definition
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">The
-        format of the binary content.</ns1:Definition>
-        <ns1:PrimitiveType
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">string</ns1:PrimitiveType>
-    :ivar mime_code: <ns1:Name
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Binary
-        Object. Mime. Code</ns1:Name> <ns1:Definition
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">The
-        mime type of the binary object.</ns1:Definition>
-        <ns1:PrimitiveType
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">string</ns1:PrimitiveType>
-    :ivar encoding_code: <ns1:Name
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Binary
-        Object. Encoding. Code</ns1:Name> <ns1:Definition
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Specifies
-        the decoding algorithm of the binary object.</ns1:Definition>
-        <ns1:PrimitiveType
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">string</ns1:PrimitiveType>
-    :ivar character_set_code: <ns1:Name
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Binary
-        Object. Character Set. Code</ns1:Name> <ns1:Definition
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">The
-        character set of the binary object if the mime type is
-        text.</ns1:Definition> <ns1:PrimitiveType
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">string</ns1:PrimitiveType>
-    :ivar uri: <ns1:Name
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Binary
-        Object. Uniform Resource. Identifier</ns1:Name> <ns1:Definition
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">The
-        Uniform Resource Identifier that identifies where the binary
-        object is located.</ns1:Definition> <ns1:PrimitiveType
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">string</ns1:PrimitiveType>
-    :ivar file_name: <ns1:Name
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Binary
-        Object. File. Name</ns1:Name> <ns1:Definition
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">The
-        filename of the binary object.</ns1:Definition>
-        <ns1:PrimitiveType
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">string</ns1:PrimitiveType>
+    :ivar format:
+
+        - Name: Binary Object. Format. Text
+        - Definition: The format of the binary content.
+        - PrimitiveType: string
+    :ivar mime_code:
+
+        - Name: Binary Object. Mime. Code
+        - Definition: The mime type of the binary object.
+        - PrimitiveType: string
+    :ivar encoding_code:
+
+        - Name: Binary Object. Encoding. Code
+        - Definition: Specifies the decoding algorithm of the binary
+          object.
+        - PrimitiveType: string
+    :ivar character_set_code:
+
+        - Name: Binary Object. Character Set. Code
+        - Definition: The character set of the binary object if the mime
+          type is text.
+        - PrimitiveType: string
+    :ivar uri:
+
+        - Name: Binary Object. Uniform Resource. Identifier
+        - Definition: The Uniform Resource Identifier that identifies
+          where the binary object is located.
+        - PrimitiveType: string
+    :ivar file_name:
+
+        - Name: Binary Object. File. Name
+        - Definition: The filename of the binary object.
+        - PrimitiveType: string
     """
 
     value: bytes = field(

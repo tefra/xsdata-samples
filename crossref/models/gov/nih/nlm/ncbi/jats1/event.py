@@ -29,7 +29,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class Event:
     """
-    <div> <h3>Event in Publishing History</h3> </div>.
+    Event in Publishing History.
     """
 
     class Meta:

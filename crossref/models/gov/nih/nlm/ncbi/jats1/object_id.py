@@ -8,7 +8,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class ObjectId:
     """
-    <div> <h3>Object Identifier</h3> </div>.
+    Object Identifier.
     """
 
     class Meta:

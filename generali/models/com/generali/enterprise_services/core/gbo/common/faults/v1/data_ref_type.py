@@ -10,14 +10,13 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class DataRefType:
     """
-    <description xmlns="">A reference to the specific field or component
-    within the GBO that generated the failure.</description>.
+    A reference to the specific field or component within the GBO that
+    generated the failure.
 
-    :ivar path_name_text: <description xmlns="">The pseudo-XPath
-        reference to the specific field or component within the
-        GBO.</description>
-    :ivar path_value_text: <description xmlns="">The value of the field
-        referenced by the Path Name.</description>
+    :ivar path_name_text: The pseudo-XPath reference to the specific
+        field or component within the GBO.
+    :ivar path_value_text: The value of the field referenced by the Path
+        Name.
     """
 
     path_name_text: str = field(

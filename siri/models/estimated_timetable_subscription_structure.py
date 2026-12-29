@@ -37,35 +37,41 @@ class EstimatedTimetableSubscriptionStructure(AbstractSubscriptionStructure):
     :ivar skip_recorded_call_updates: Indicates whether actual
         arrival-/departure times should be delivered as incremental
         updates, i.e. whether RECORDED CALL updates are transmitted
-        immediately after an event occurs. (since SIRI 2.1) - 'false':
-        Specifies that the data producer should transmit RECORDED CALL
-        data, in particular actual arrival-/departure information as an
-        incremental update immediately after an event occurs (with
-        hysteresis taken into account) as is generally the case. The
-        server will automatically proceed with 'false' if capability is
-        not supported. - 'true': Can be requested if the data traffic is
-        to be reduced and an immediate transmissions is not required in
-        any of the consumer systems. 'true' specifies that the data
-        producer should skip RECORDED CALL updates (if capability is
-        supported after all), i.e., deliver them with the next update
-        instead. - No specification: Default value 'false' applies
-        (don't skip updates of recorded data).
+        immediately after an event occurs. (since SIRI 2.1)
+
+        - 'false': Specifies that the data producer should transmit
+          RECORDED CALL data, in particular actual arrival-/departure
+          information as an incremental update immediately after an
+          event occurs (with hysteresis taken into account) as is
+          generally the case. The server will automatically proceed with
+          'false' if capability is not supported.
+        - 'true': Can be requested if the data traffic is to be reduced
+          and an immediate transmissions is not required in any of the
+          consumer systems. 'true' specifies that the data producer
+          should skip RECORDED CALL updates (if capability is supported
+          after all), i.e., deliver them with the next update instead.
+        - No specification: Default value 'false' applies (don't skip
+          updates of recorded data).
     :ivar include_only_recorded_call_updates: Indicates whether ONLY
         actual arrival-/departure times should be delivered. In other
         words, whether all updates related to ESTIMATED CALL should be
-        skipped. (since SIRI 2.1) - 'false': Specifies that the data
-        producer should transmit ESTIMATED and RECORDED CALL data as an
-        incremental update immediately after an event occurs (with
-        hysteresis taken into account) as is generally the case. The
-        server will automatically proceed with 'false' if capability is
-        not supported. - 'true': Can be requested if a consumer system
-        is only interested in the actual times / recorded events because
-        it only wants to check the performance for example. 'true'
-        specifies that the data producer should only deliver RECORDED
-        CALL updates and skip ESTIMATED CALL updates (if capability is
-        supported after all), i.e., deliver ESTIMATED CALL updates only
-        with the next RECORDED CALL update. - No specification: Default
-        value 'false' applies (don't skip updates of estimated data).
+        skipped. (since SIRI 2.1)
+
+        - 'false': Specifies that the data producer should transmit
+          ESTIMATED and RECORDED CALL data as an incremental update
+          immediately after an event occurs (with hysteresis taken into
+          account) as is generally the case. The server will
+          automatically proceed with 'false' if capability is not
+          supported.
+        - 'true': Can be requested if a consumer system is only
+          interested in the actual times / recorded events because it
+          only wants to check the performance for example. 'true'
+          specifies that the data producer should only deliver RECORDED
+          CALL updates and skip ESTIMATED CALL updates (if capability is
+          supported after all), i.e., deliver ESTIMATED CALL updates
+          only with the next RECORDED CALL update.
+        - No specification: Default value 'false' applies (don't skip
+          updates of estimated data).
     :ivar extensions:
     """
 

@@ -44,8 +44,10 @@ class ApmcUriForeignReferenceValue:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -63,14 +65,16 @@ class ApmcUriForeignReferenceValue:
         the collection carries a dedicated semantics
     :ivar definition_ref: This reference implements the concrete
         relation of container element configuration on the "value" side
-        to container element  configuration on the "definition" side in
+        to container element configuration on the "definition" side in
         the abstract structure of the machine configuration model.
     :ivar value_ref: This reference identifies the target model element
         that exists outside the target-configuration, i.e. in the design
-        model. The referenced model element does not need to exist in
-        the current model scope. The reference itself carries a
-        semantics of being an identifying factor, even without the
-        target element to exist.
+        model.
+
+        The referenced model element does not need to exist in the
+        current model scope. The reference itself carries a semantics of
+        being an identifying factor, even without the target element to
+        exist.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -84,7 +88,7 @@ class ApmcUriForeignReferenceValue:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

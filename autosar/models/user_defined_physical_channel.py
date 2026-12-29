@@ -44,8 +44,10 @@ class UserDefinedPhysicalChannel:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -62,20 +64,25 @@ class UserDefinedPhysicalChannel:
         atpVariation (DirectedAssociationPattern).
     :ivar frame_triggerings: One frame triggering is defined for exactly
         one channel. Channels may have assigned an arbitrary number of
-        frame triggerings. atpVariation: If signals/PDUs/frames are
-        variable, the corresponding triggerings shall be variable, too.
+        frame triggerings.
+
+        atpVariation: If signals/PDUs/frames are variable, the
+        corresponding triggerings shall be variable, too.
     :ivar i_signal_triggerings: One ISignalTriggering is defined for
         exactly one channel. Channels may have assigned an arbitrary
-        number of ISignaltriggerings. atpVariation: If
-        signals/PDUs/frames are variable, the corresponding triggerings
-        shall be variable, too.
+        number of ISignaltriggerings.
+
+        atpVariation: If signals/PDUs/frames are variable, the
+        corresponding triggerings shall be variable, too.
     :ivar managed_physical_channel_refs: Reference between a channel
         with role managing channel and a channel with role managed
         channel.
     :ivar pdu_triggerings: One PduTriggering is defined for exactly one
         channel. Channels may have assigned an arbitrary number of I-Pdu
-        triggerings. atpVariation: If signals/PDUs/frames are variable,
-        the corresponding triggerings shall be variable, too.
+        triggerings.
+
+        atpVariation: If signals/PDUs/frames are variable, the
+        corresponding triggerings shall be variable, too.
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for:
         CommunicationClusterContent.physicalChannel
@@ -92,7 +99,7 @@ class UserDefinedPhysicalChannel:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

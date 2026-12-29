@@ -16,11 +16,13 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class RoleBasedDataAssignment:
     """
     This class specifies an assignment of a role to a particular data
-    object in either * the SwcInternalBehavior of a software component (or
-    in the BswInternalBehavior of a BSW module or BSW cluster) in the
-    context of an AUTOSAR Service or * an NvBlockDescriptor to sort out the
-    assignment of event-based writing strategies to data elements in a
-    PortPrototype.
+    object in either
+
+    * the SwcInternalBehavior of a software component (or in the
+      BswInternalBehavior of a BSW module or BSW cluster) in the context of
+      an AUTOSAR Service or
+    * an NvBlockDescriptor to sort out the assignment of event-based
+      writing strategies to data elements in a PortPrototype.
 
     With this assignment, the role of the data can be mapped to a
     DataPrototype that is used in the context of the definition of a
@@ -28,23 +30,29 @@ class RoleBasedDataAssignment:
     create the correct access or writing strategy.
 
     :ivar role: This is the role of the assigned data in the given
-        context. Possible values need to be specified on M1 level.
-        Additionally the TPS Software Component Template provides a list
-        of applicable roles for various service dependencies and service
+        context.
+
+        Possible values need to be specified on M1 level. Additionally
+        the TPS Software Component Template provides a list of
+        applicable roles for various service dependencies and service
         use cases in chapter 13 "Service Dependencies and Service Use
         Cases" (e.g., ramBlock in case of the needs for a permanent RAM
         block).
     :ivar used_data_element: The VariableDataPrototype used in this
-        role, e.g. * Permanent RAM Block of an NVRAM Block which shall
-        belong to the same SwcInternalBehavior or BswInternalBehavior. *
-        In the role signalBasedDiagnostics it has to refer to a
-        VariableDataPrototype in a SenderReceiverInterface or a
-        NvDataInterface.
+        role, e.g.
+
+        * Permanent RAM Block of an NVRAM Block which shall belong to
+          the same SwcInternalBehavior or BswInternalBehavior.
+        * In the role signalBasedDiagnostics it has to refer to a
+          VariableDataPrototype in a SenderReceiverInterface or a
+          NvDataInterface.
     :ivar used_parameter_element: The ParameterDataPrototype used in
-        this role, e.g. * ROM Block of an NVRAM Block. It shall belong
-        to the same SwcInternalBehavior or BswInternalbehavior. * In the
-        role signalBasedDiagnostics it has to refer to a
-        ParameterDataPrototype in a ParameterInterface.
+        this role, e.g.
+
+        * ROM Block of an NVRAM Block. It shall belong to the same
+          SwcInternalBehavior or BswInternalbehavior.
+        * In the role signalBasedDiagnostics it has to refer to a
+          ParameterDataPrototype in a ParameterInterface.
     :ivar used_pim_ref: The (untyped) PerInstanceMemory used in this
         role (e.g. as a Permanent RAM Block for an NVRAM Block).
     :ivar variation_point: This element was generated/modified due to an

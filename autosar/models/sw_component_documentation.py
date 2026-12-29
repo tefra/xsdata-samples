@@ -51,6 +51,7 @@ class SwComponentDocumentation:
         in models. See constr_2638.
     :ivar chapter: These chapters provide additional information about
         the software component that do not fit in the other chapters.
+
         Note that this is subject to variation because Chapter
         aggregations in the role chapter are variant within the
         documentation in general.

@@ -12,8 +12,8 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbm/enterprise/org
 @dataclass(kw_only=True)
 class GetOrganisationGbmresponse(GetOrganisationGbmresponseType):
     """
-    <description xmlns="">The definition of the response message that
-    supports retrieval of an Organisation</description>.
+    The definition of the response message that supports retrieval of an
+    Organisation.
     """
 
     class Meta:

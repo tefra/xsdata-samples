@@ -21,7 +21,9 @@ class DiagnosticEnvModeCondition:
     The formulation of this condition uses only one DiagnosticEnvElement,
     which contains enough information to deduce the variable part (i.e. the
     part that changes at runtime) as well as the constant part of the
-    comparison. Only DiagnosticCompareTypeEnum.isEqual or
+    comparison.
+
+    Only DiagnosticCompareTypeEnum.isEqual or
     DiagnosticCompareTypeEnum.isNotEqual are eligible values for
     DiagnosticAtomicCondition.compareType.
 

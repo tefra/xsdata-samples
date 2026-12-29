@@ -20,7 +20,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class PrincipalAwardRecipient:
     """
-    <div> <h3>Principal Award Recipient</h3> </div>.
+    Principal Award Recipient.
     """
 
     class Meta:

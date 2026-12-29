@@ -9,8 +9,8 @@ class TraceSwitchEnumSimple(StrEnum):
     """
     :cvar TRACE_SWITCH_ARTI: The message will be routed to ARTI-trace
         with minimal runtime influence.
-    :cvar TRACE_SWITCH_ARTI_AND_LOG: The message will be routed to ARTI-
-        trace and to the logger.
+    :cvar TRACE_SWITCH_ARTI_AND_LOG: The message will be routed to
+        ARTI-trace and to the logger.
     :cvar TRACE_SWITCH_LOG: The message will be routed to the logger
         that further processes the message to different sinks (see
         LogMode) with different verbosities at runtime.

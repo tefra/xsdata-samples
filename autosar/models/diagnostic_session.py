@@ -36,8 +36,10 @@ class DiagnosticSession:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -59,17 +61,20 @@ class DiagnosticSession:
         DiagnosticSession in the scope of diagnostic workflow
     :ivar jump_to_boot_loader: This attribute represents the ability to
         define whether this diagnostic session allows to jump to
-        Bootloader (OEM Bootloader or System Supplier Bootloader). If
-        this diagnostic session doesn't allow to jump to Bootloader the
-        value JumpToBootLoaderEnum.noBoot shall be chosen.
+        Bootloader (OEM Bootloader or System Supplier Bootloader).
+
+        If this diagnostic session doesn't allow to jump to Bootloader
+        the value JumpToBootLoaderEnum.noBoot shall be chosen.
     :ivar p_2_server_max: This is the session value for P2ServerMax in
-        seconds (per Session Control). The AUTOSAR configuration
-        standard is to use SI units, so this parameter is defined as a
-        float value in seconds.
+        seconds (per Session Control).
+
+        The AUTOSAR configuration standard is to use SI units, so this
+        parameter is defined as a float value in seconds.
     :ivar p_2_star_server_max: This is the session value for
-        P2*ServerMax in seconds (per Session Control). The AUTOSAR
-        configuration standard is to use SI units, so this parameter is
-        defined as a float value in seconds.
+        P2*ServerMax in seconds (per Session Control).
+
+        The AUTOSAR configuration standard is to use SI units, so this
+        parameter is defined as a float value in seconds.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -83,7 +88,7 @@ class DiagnosticSession:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

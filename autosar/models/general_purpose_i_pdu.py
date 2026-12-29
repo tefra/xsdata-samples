@@ -41,8 +41,10 @@ class GeneralPurposeIPdu:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -67,8 +69,9 @@ class GeneralPurposeIPdu:
         (containing a dynamical length signal), this value indicates the
         maximum data length. It should be noted that in former AUTOSAR
         releases (Rel 2.1, Rel 3.0, Rel 3.1, Rel 4.0 Rev. 1) this
-        parameter was defined in bits. The Pdu length of zero bytes is
-        allowed.
+        parameter was defined in bits.
+
+        The Pdu length of zero bytes is allowed.
     :ivar meta_data_length: Number of additional bytes of MetaData in
         the PDU data field. The MetaData contains auxiliary information
         for the PDU, e.g. the CAN ID.
@@ -87,7 +90,7 @@ class GeneralPurposeIPdu:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

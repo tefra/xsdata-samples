@@ -49,8 +49,10 @@ class DiagnosticEvent:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -73,9 +75,10 @@ class DiagnosticEvent:
     :ivar associated_event_identification: This attribute represents the
         identification number that is associated with the enclosing
         DiagnosticEvent and allows to identify it when placed into a
-        snapshot record or extended data record storage. This value can
-        be reported as internal data element in snapshot records or
-        extended data records.
+        snapshot record or extended data record storage.
+
+        This value can be reported as internal data element in snapshot
+        records or extended data records.
     :ivar clear_event_allowed_behavior: This attribute defines the
         resulting UDS status byte for the related event, which shall not
         be cleared according to the ClearEventAllowed callback
@@ -108,8 +111,11 @@ class DiagnosticEvent:
         and BSW events.
     :ivar prestorage_freeze_frame: This attribute describes whether the
         Prestorage of FreezeFrames is supported by the assigned event or
-        not. true: Prestorage of FreezeFrames is supported fFalse:
-        Prestorage of FreezeFrames is not supported
+        not.
+
+        true: Prestorage of FreezeFrames is supported
+
+        fFalse: Prestorage of FreezeFrames is not supported
     :ivar prestored_freezeframe_stored_in_nvm: If the Event uses a
         prestored freeze-frame (using the operations PrestoreFreezeFrame
         and ClearPrestoredFreezeFrame of the service interface
@@ -135,7 +141,7 @@ class DiagnosticEvent:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

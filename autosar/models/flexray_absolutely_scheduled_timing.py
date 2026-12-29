@@ -15,8 +15,9 @@ class FlexrayAbsolutelyScheduledTiming:
     Each frame in FlexRay is identified by its slot id and communication
     cycle.
 
-    A description is provided by the usage of AbsolutelyScheduledTiming. In
-    the static segment a frame can be sent multiple times within one
+    A description is provided by the usage of AbsolutelyScheduledTiming.
+
+    In the static segment a frame can be sent multiple times within one
     communication cycle. For describing this case multiple
     AbsolutelyScheduledTimings have to be used. The main use case would be
     that a frame is sent twice within one communication cycle.
@@ -30,7 +31,11 @@ class FlexrayAbsolutelyScheduledTiming:
         part, the slot id is equivalent to a priority. Lower dynamic
         slot ids are all sent until the end of the dynamic segment.
         Higher numbers, which were ignored that time, have to wait one
-        cycle and then shall try again. minValue: 1 maxValue: 2047
+        cycle and then shall try again.
+
+        minValue: 1
+
+        maxValue: 2047
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

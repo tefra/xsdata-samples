@@ -25,14 +25,17 @@ class PhysicalDimension:
 
     If the physical dimension of two units is identical, then a conversion
     between them is possible. The conversion between units is related to
-    the definition of the physical dimension. Note that the equivalence of
-    the exponents does not per se define the convertibility. For example
-    Energy and Torque share the same exponents (Nm). Please note further
-    the value of an exponent does not necessarily have to be an integer
-    number. It is also possible that the value yields a rational number,
-    e.g. to compute the square root of a given physical quantity. In this
-    case the exponent value would be a rational number where the numerator
-    value is 1 and the denominator value is 2.
+    the definition of the physical dimension.
+
+    Note that the equivalence of the exponents does not per se define the
+    convertibility. For example Energy and Torque share the same exponents
+    (Nm).
+
+    Please note further the value of an exponent does not necessarily have
+    to be an integer number. It is also possible that the value yields a
+    rational number, e.g. to compute the square root of a given physical
+    quantity. In this case the exponent value would be a rational number
+    where the numerator value is 1 and the denominator value is 2.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -45,8 +48,10 @@ class PhysicalDimension:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -88,7 +93,7 @@ class PhysicalDimension:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

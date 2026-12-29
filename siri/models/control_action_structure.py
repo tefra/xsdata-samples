@@ -54,8 +54,7 @@ class ControlActionStructure(AbstractControlActionHeaderStructure):
     :ivar message_to_driver: Contains additional information, specific
         for the driver, that can not be expressed in data.
     :ivar choice:
-    :ivar
-        situation_ref_or_situation_description_or_needs_associated_passenger_information:
+    :ivar situation_ref_or_situation_description_or_needs_associated_passenger_information:
     :ivar extensions:
     """
 

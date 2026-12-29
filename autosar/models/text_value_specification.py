@@ -55,11 +55,12 @@ class TextValueSpecification:
         for: SwDataDefPropsContent.invalidValue Not Applicable for:
         UserDefinedEventDeployment.eventReceptionDefaultValue Not
         Applicable for: VariableDataPrototype.initValue
-    :ivar value: This is the value itself. Note that vt uses the |
-        operator to separate the values for the different bitfield masks
-        in case that the semantics of the related DataPrototype is
-        described by means of a BITFIELD_TEXTTABLE in the associated
-        CompuMethod.
+    :ivar value: This is the value itself.
+
+        Note that vt uses the | operator to separate the values for the
+        different bitfield masks in case that the semantics of the
+        related DataPrototype is described by means of a
+        BITFIELD_TEXTTABLE in the associated CompuMethod.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

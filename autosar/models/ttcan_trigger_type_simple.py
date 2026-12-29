@@ -9,8 +9,8 @@ class TtcanTriggerTypeSimple(StrEnum):
     """
     :cvar RX_TRIGGER: Check for message reception
     :cvar TX_REF_TRIGGER: Send reference message in periodic case
-    :cvar TX_REF_TRIGGER_GAP: Send reference message in event-
-        synchronised case
+    :cvar TX_REF_TRIGGER_GAP: Send reference message in
+        event-synchronised case
     :cvar TX_TRIGGER_MERGED: Send message in a merged arbitration window
     :cvar TX_TRIGGER_SINGLE: Send message in an exclusive time window
     :cvar WATCH_TRIGGER: Check for missing reference message in periodic

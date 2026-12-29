@@ -37,8 +37,10 @@ class UcmMasterModuleInstantiation:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -55,9 +57,11 @@ class UcmMasterModuleInstantiation:
     :ivar max_block_size: This attribute denotes the maximum block size
         (unit: bytes) used in the UCM implementation.
     :ivar version: This attribute defines the software version of the
-        UCM on this platform. Note that the definition of the version is
-        required if the ability of the SoftwarePackage to require a
-        minimum version of the UCM is utilized.
+        UCM on this platform.
+
+        Note that the definition of the version is required if the
+        ability of the SoftwarePackage to require a minimum version of
+        the UCM is utilized.
     :ivar block_inconsistent: This attribute defines the retry strategy
         of the UCM Master for the case that the block is inconsistent.
     :ivar service_busy: This attribute defines the retry strategy of the
@@ -81,7 +85,7 @@ class UcmMasterModuleInstantiation:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

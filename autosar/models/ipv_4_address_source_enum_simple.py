@@ -12,8 +12,9 @@ class Ipv4AddressSourceEnumSimple(StrEnum):
     :cvar AUTO_IP_DOIP: Linklocal IPv4 Address Assignment using DoIP
         Parameters
     :cvar AUTO_IPDHCPV_4: This enum literal is deprecated and will be
-        removed in future. Old description: The IpAddress is declared
-        via AutoIp or dhcp.
+        removed in future.
+
+        Old description: The IpAddress is declared via AutoIp or dhcp.
     :cvar DHCPV_4: DHCP is a service for the automatic IP configuration
         of a client.
     :cvar FIXED: The IP Address shall be declared manually.

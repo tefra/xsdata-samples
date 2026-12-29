@@ -31,54 +31,67 @@ class LinTpConnection:
     :ivar ident: This adds the ability to become referrable to
         TpConnection.
     :ivar data_pdu_ref: Reference to an NPdu (Single Frame, First Frame
-        or Consecutive Frame). The Single Frame network protocol data
-        unit (SF N_PDU) shall be sent out by the sending network entity
-        and can be received by one or multiple receiving network
-        entities. The Single Frame (SF N_PDU) shall be sent out to
-        transfer a service data unit that can be transferred via a
-        single service request to the data link layer. This network
-        protocol data unit shall be sent to transfer unsegmented
-        messages. The First Frame network protocol data unit (FF N_PDU)
-        identifies the first network protocol data unit (N_PDU) of a
-        segmented message transmitted by a network sending entity and
-        received by a receiving network entity. The Consecutive Frame
-        network protocol data unit (CF N_PDU) transfers segments
-        (N_Data) of the service data unit message data
-        (&lt;MessageData&gt;). All network protocol data units (N_PDUs)
+        or Consecutive Frame).
+
+        The Single Frame network protocol data unit (SF N_PDU) shall be
+        sent out by the sending network entity and can be received by
+        one or multiple receiving network entities. The Single Frame (SF
+        N_PDU) shall be sent out to transfer a service data unit that
+        can be transferred via a single service request to the data link
+        layer. This network protocol data unit shall be sent to transfer
+        unsegmented messages.
+
+        The First Frame network protocol data unit (FF N_PDU) identifies
+        the first network protocol data unit (N_PDU) of a segmented
+        message transmitted by a network sending entity and received by
+        a receiving network entity.
+
+        The Consecutive Frame network protocol data unit (CF N_PDU)
+        transfers segments (N_Data) of the service data unit message
+        data (<MessageData>). All network protocol data units (N_PDUs)
         transmitted by the sending entity after the First Frame network
         protocol data unit (FF N_PDU) shall be encoded as Consecutive
         Frames network protocol data units (CF N_PDUs).
     :ivar drop_not_requested_nad: Configures if TP Frames of not
-        requested LIN-Slaves are dropped or not. Please note that this
-        attribute is replaced by LinTpNode.dropNotRequestedNad and shall
-        no longer be used.
-    :ivar flow_control_ref: Reference to the  Flow Control NPdu. The
-        Flow Control network protocol data unit (FC N_PDU) is identified
-        by the Flow Control protocol control information (FC N_PCI). The
-        Flow Control network protocol data unit (FC N_PDU) instructs a
-        sending network entity to start, stop or resume transmission of
-        CF N_PDUs. The Flow Control network protocol data unit shall be
-        sent by the receiving network layer entity to the sending
-        network layer entity, when ready to receive more data, after
-        correct reception of: a) First Frame network protocol data unit
-        (FF N_PDU) b) the last Consecutive Frame network protocol data
-        unit (CF N_PDU) of a block of Consecutive Frames (CF N_PDU) if
-        further Consecutive Frame network protocol data unit (CF N_PDU)
-        need(s) to be sent.
+        requested LIN-Slaves are dropped or not.
+
+        Please note that this attribute is replaced by
+        LinTpNode.dropNotRequestedNad and shall no longer be used.
+    :ivar flow_control_ref: Reference to the Flow Control NPdu.
+
+        The Flow Control network protocol data unit (FC N_PDU) is
+        identified by the Flow Control protocol control information (FC
+        N_PCI). The Flow Control network protocol data unit (FC N_PDU)
+        instructs a sending network entity to start, stop or resume
+        transmission of CF N_PDUs. The Flow Control network protocol
+        data unit shall be sent by the receiving network layer entity to
+        the sending network layer entity, when ready to receive more
+        data, after correct reception of:
+
+        a) First Frame network protocol data unit (FF N_PDU)
+
+        b) the last Consecutive Frame network protocol data unit (CF
+        N_PDU) of a block of Consecutive Frames (CF N_PDU) if further
+        Consecutive Frame network protocol data unit (CF N_PDU) need(s)
+        to be sent.
     :ivar lin_tp_n_sdu_ref: Reference to the IPdu that is segmented by
         the Transport Protocol.
     :ivar max_number_of_resp_pending_frames: Configures the maximum
-        number of allowed response pending frames. Please note that this
-        attribute is replaced by LinTpNode.maxNumberOfRespPendingFrames
-        and shall no longer be used.
+        number of allowed response pending frames.
+
+        Please note that this attribute is replaced by
+        LinTpNode.maxNumberOfRespPendingFrames and shall no longer be
+        used.
     :ivar multicast_ref: TP address for 1:n connections.
     :ivar p_2_max: After reception of a response pending frame the P2
-        timeout counter is reloaded with the timeout time P2max. Please
-        note that this attribute is replaced by LinTpNode.p2Max and
-        shall no longer be used.
-    :ivar p_2_timing: P2 timeout observation parameter. Please note that
-        this attribute is replaced by LinTpNode.p2Timing and shall no
-        longer be used.
+        timeout counter is reloaded with the timeout time P2max.
+
+        Please note that this attribute is replaced by LinTpNode.p2Max
+        and shall no longer be used.
+    :ivar p_2_timing: P2 timeout observation parameter.
+
+        Please note that this attribute is replaced by
+        LinTpNode.p2Timing and shall no longer be used.
     :ivar receiver_refs: The target of the TP connection.
     :ivar timeout_as: Time for transmission of the LIN frame (any N-PDU)
         on the sender side. Specified in seconds.

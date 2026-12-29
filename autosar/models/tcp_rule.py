@@ -16,13 +16,13 @@ class TcpRule:
     :ivar checksum_verification: Defines whether checksum verification
         is performed or not.
     :ivar max_destination_port_number: Filter to match packets with the
-        maximum destination UDP/TCP port  number.
+        maximum destination UDP/TCP port number.
     :ivar max_source_port_number: Filter to match packets with the
-        maximum source UDP/TCP port  number.
+        maximum source UDP/TCP port number.
     :ivar min_destination_port_number: Filter to match packets with the
-        minimum destination UDP/TCP port  number.
+        minimum destination UDP/TCP port number.
     :ivar min_source_port_number: Filter to match packets with the
-        minimum source UDP/TCP port  number.
+        minimum source UDP/TCP port number.
     :ivar number_of_parallel_tcp_sessions: This attribute defines the
         maximal number of TCP Sessions that are allowed to be
         established.

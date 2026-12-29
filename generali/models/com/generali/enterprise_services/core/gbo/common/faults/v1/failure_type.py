@@ -14,20 +14,16 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class FailureType:
     """
-    <description xmlns="">A component that describes individual failures
-    within the fault.
+    A component that describes individual failures within the fault.
 
     This component is used to support multiple causes to the fault, i.e.
     where the fault is generated from one or more API calls or one or more
-    validation failures.</description>.
+    validation failures.
 
-    :ivar code: <description xmlns="">The code identifying the specific
-        failure.</description>
-    :ivar text: <description xmlns="">The human-readable text of the
-        specific failure.</description>
-    :ivar data_ref: <description xmlns="">A reference to the specific
-        field or component within the GBO that generated the
-        failure.</description>
+    :ivar code: The code identifying the specific failure.
+    :ivar text: The human-readable text of the specific failure.
+    :ivar data_ref: A reference to the specific field or component
+        within the GBO that generated the failure.
     """
 
     code: str | None = field(

@@ -22,8 +22,10 @@ class ArParameterInImplementationDataInstanceRef:
 
     Note that it shall not be used if the target is the
     ParameterDataPrototype itself (e.g. if the target is a primitive data
-    type). Note that this class follows the pattern of an InstanceRef but
-    is not implemented based on the abstract classes because the
+    type).
+
+    Note that this class follows the pattern of an InstanceRef but is not
+    implemented based on the abstract classes because the
     ImplementationDataType isn't either, especially because
     ImplementationDataTypeElement (intentionally) isn't derived from
     AtpPrototype.

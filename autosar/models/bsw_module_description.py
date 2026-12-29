@@ -49,8 +49,10 @@ class BswModuleDescription:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -72,13 +74,17 @@ class BswModuleDescription:
         blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
-        elements. As of now it is modeled as a String.  In general it
-        should follow the pattern: pattern = (placeholder | namePart)*
-        placeholder = "{" namePart "}" namePart = identifier | "_" This
-        is subject to be refined in subsequent versions. Note that this
-        is marked as obsolete. Use the xml attribute namePattern instead
-        as it applies to Identifier and CIdentifier (shortName, symbol
-        etc.)
+        elements. As of now it is modeled as a String. In general it
+        should follow the pattern:
+
+        pattern = (placeholder | namePart)* placeholder = "{" namePart
+        "}" namePart = identifier | "_"
+
+        This is subject to be refined in subsequent versions.
+
+        Note that this is marked as obsolete. Use the xml attribute
+        namePattern instead as it applies to Identifier and CIdentifier
+        (shortName, symbol etc.)
     :ivar expected_entrys: Indicates an entry which is required by this
         module. Replacement of outgoingCallback / requiredEntry. This
         property was modified due to atpVariation
@@ -114,7 +120,7 @@ class BswModuleDescription:
         ComplexDeviceDriverSwComponentType.
     :ivar required_mode_groups: Specifies that this module or cluster
         depends on a certain mode group. The requiredModeGroup is local
-        to  this context and will be connected to the providedModeGroup
+        to this context and will be connected to the providedModeGroup
         of another module or cluster via the configuration of the
         BswScheduler.
     :ivar released_triggers: A Trigger released by this module or
@@ -142,7 +148,7 @@ class BswModuleDescription:
         of another or the same module via the configuration of the BSW
         Scheduler.
     :ivar provided_datas: Specifies a data prototype provided by this
-        module in order to be read  from another partition or core.The
+        module in order to be read from another partition or core.The
         providedData is declared locally to this context and will be
         connected to the requiredData of another or the same module via
         the configuration of the BSW Scheduler.
@@ -154,7 +160,7 @@ class BswModuleDescription:
     :ivar internal_behaviors: The various BswInternalBehaviors
         associated with a BswModuleDescription can be distributed over
         several physical files. Therefore the aggregation is
-        &lt;&lt;atpSplitable&gt;&gt;.
+        <<atpSplitable>>.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -168,7 +174,7 @@ class BswModuleDescription:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

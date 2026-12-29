@@ -130,8 +130,10 @@ class BswModuleDependency:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -145,14 +147,15 @@ class BswModuleDependency:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar target_module_id: AUTOSAR identifier of the target module of
-        which the dependencies are defined. This information is
-        optional, because the target module may also be identified by
-        targetModuleRef.
+        which the dependencies are defined.
+
+        This information is optional, because the target module may also
+        be identified by targetModuleRef.
     :ivar target_module_refs: Reference to the target module. It is an
-        &lt;&lt;atpUriDef&gt;&gt; because the reference shall be used to
-        identify the target module without actually needing the
-        description of that target module. This property was modified
-        due to atpVariation (DirectedAssociationPattern).
+        <<atpUriDef>> because the reference shall be used to identify
+        the target module without actually needing the description of
+        that target module. This property was modified due to
+        atpVariation (DirectedAssociationPattern).
     :ivar required_entrys: Indicates an entry into another modules which
         is required by this module. This property was modified due to
         atpVariation (DirectedAssociationPattern).
@@ -161,11 +164,14 @@ class BswModuleDependency:
         property was modified due to atpVariation
         (DirectedAssociationPattern).
     :ivar service_items: A single item (example: Nv block) for which the
-        quality of a service is defined. The aggregation is marked as
-        &lt;&lt;atpSplitable&gt;&gt; to allow for extension during the
-        ECU configuration process. This association is deprecated since
-        R4.0.3, since ServiceNeeds shall be associated with the new
-        element BswServiceDependency within the BswInternalBehavior.
+        quality of a service is defined.
+
+        The aggregation is marked as <<atpSplitable>> to allow for
+        extension during the ECU configuration process.
+
+        This association is deprecated since R4.0.3, since ServiceNeeds
+        shall be associated with the new element BswServiceDependency
+        within the BswInternalBehavior.
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for:
         BswModuleDescription.bswModuleDependency
@@ -182,7 +188,7 @@ class BswModuleDependency:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

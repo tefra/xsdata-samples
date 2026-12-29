@@ -23,31 +23,33 @@ class SwAxisGrouped:
 
     :ivar max_gradient: This attribute defines the maximum permissible
         gradient for an adjustable object (curve, map or cuboid) with
-        respect to a specific axis. MaxGrad  =  maximum( absolute((Value
+        respect to a specific axis. MaxGrad = maximum( absolute((Value
         i,k - Value i-1,k)/(Axis Point i - Axis Point i-1)) )
     :ivar monotony: This attribute specifies the monotony constraint for
         an adjustable object (curve, map or cuboid) with respect to a
-        specific axis. This information can be used by MCD  system to
+        specific axis. This information can be used by MCD system to
         verify whether the monotony constraint is fulfilled and to
         prevent from changes violating the constraint.
     :ivar shared_axis_type_ref: This is the datatype of the calibration
         parameter providing the shared axis.
     :ivar sw_axis_index: Describes which axis of the referenced
         calibration parameter provides the values for the group axis.
-        The index satisfies the following convention: * 0 = value axis.
-        in this case, the interpolation result of the referenced
-        parameter is used as a base point index. * The index should only
-        be specified if the parameter under swCalprm contains more than
-        one axis. It is standard practice for the axis index of
-        parameters with more than one axis, to be set to 1, if data has
-        not been assigned to swAxisIndex.
+        The index satisfies the following convention:
+
+        * 0 = value axis. in this case, the interpolation result of the
+          referenced parameter is used as a base point index.
+        * The index should only be specified if the parameter under
+          swCalprm contains more than one axis. It is standard practice
+          for the axis index of parameters with more than one axis, to
+          be set to 1, if data has not been assigned to swAxisIndex.
     :ivar ar_parameter: This represents a Parameter within AUTOSAR. Note
         that the Datatype of the referenced ParameterDataPrototype shall
         be an ApplicationDataType of category VALUE.
     :ivar mc_data_instance_ref: This reference is used in the McSupport
         file to express the final instance of group axis etc. It is not
-        allowed to use this outside of an McDataInstance. The referenced
-        mcDataInstance shall be originated from a
+        allowed to use this outside of an McDataInstance.
+
+        The referenced mcDataInstance shall be originated from a
         ParameterDataPrototype.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if

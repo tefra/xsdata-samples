@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class ConfAcronym:
     """
-    <div> <h3>Conference Acronym</h3> </div>.
+    Conference Acronym.
     """
 
     class Meta:

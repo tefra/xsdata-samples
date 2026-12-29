@@ -12,9 +12,7 @@ class DiagnosticSupportInfoByte:
     """
     This meta-class defines the support information (typically byte A) to
     declare the usability of the DataElements within the so-called packeted
-    PIDs (e.g.
-
-    PID$68).
+    PIDs (e.g. PID$68).
 
     :ivar position: This represents the position of the supportInfo in
         the PID. Unit: byte.

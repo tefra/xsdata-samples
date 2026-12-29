@@ -26,9 +26,10 @@ class ViewMap:
     to any number of elements on the "second" side.
 
     Since the ViewMap does not address a specific mapping use-case the
-    roles "first" and "second" shall imply this generality. This mapping
-    allows to trace transformations of artifacts within the AUTOSAR
-    environment. The references to the mapped elements can be plain
+    roles "first" and "second" shall imply this generality.
+
+    This mapping allows to trace transformations of artifacts within the
+    AUTOSAR environment. The references to the mapped elements can be plain
     references and/or InstanceRefs.
 
     :ivar short_name: This specifies an identifying shortName for the
@@ -42,8 +43,10 @@ class ViewMap:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -57,9 +60,10 @@ class ViewMap:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar role: This attribute is used to describe specific mapping
-        scenarios, e.g. the mappings: *
-        AR_AbstractSystemDescription_SystemDescription *
-        AR_SystemDescription_SystemExtract
+        scenarios, e.g. the mappings:
+
+        * AR_AbstractSystemDescription_SystemDescription
+        * AR_SystemDescription_SystemExtract
     :ivar first_element_refs: Reference to identifiable elements on the
         first "side".
     :ivar second_element_refs: Reference to identifiable elements on the
@@ -85,7 +89,7 @@ class ViewMap:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

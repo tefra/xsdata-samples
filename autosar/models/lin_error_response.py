@@ -22,10 +22,9 @@ class LinErrorResponse:
     signal shall be cleared when the unconditional frame containing the
     response_error signal is successfully transmitted.
 
-    :ivar frame_triggering_ref: Reference to an unconditional frame
-        that transmits the response error. The referenced
-        LinFrameTriggering shall contain a reference to an
-        unconditionalFrame.
+    :ivar frame_triggering_ref: Reference to an unconditional frame that
+        transmits the response error. The referenced LinFrameTriggering
+        shall contain a reference to an unconditionalFrame.
     :ivar response_error_position: Specifies the position of the
         ResponseError bit in the frame. Each slave node shall publish
         one response error in one of its transmitted unconditional

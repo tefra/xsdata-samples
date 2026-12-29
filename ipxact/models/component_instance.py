@@ -28,7 +28,7 @@ class ComponentInstance:
     :ivar short_description:
     :ivar description:
     :ivar component_ref: References a component to be found in an
-        external library.  The four attributes define the VLNV of the
+        external library. The four attributes define the VLNV of the
         referenced element.
     :ivar power_domain_links:
     :ivar vendor_extensions:

@@ -44,8 +44,10 @@ class DiagnosticRequestControlOfOnBoardDevice:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -68,9 +70,11 @@ class DiagnosticRequestControlOfOnBoardDevice:
         referencing DiagnosticServiceInstance..
     :ivar request_control_of_on_board_device_class_ref: This reference
         substantiates that abstract reference in the role serviceClass
-        for this specific concrete class. Thereby, the reference
-        represents the ability to access shared attributes among all
-        DiagnosticRequestControlOfOnBoardDevice in the given context.
+        for this specific concrete class.
+
+        Thereby, the reference represents the ability to access shared
+        attributes among all DiagnosticRequestControlOfOnBoardDevice in
+        the given context.
     :ivar test_id_ref: This represents the test Id for the mode 0x08.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
@@ -85,7 +89,7 @@ class DiagnosticRequestControlOfOnBoardDevice:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

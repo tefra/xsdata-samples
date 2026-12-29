@@ -49,15 +49,15 @@ class ExtendedRecordType:
     :ivar number_of_employees:
     :ivar employee_accuracy:
     :ivar assigned_turnover_tree_below_eur: Turnover value (EUR at
-        today's FX rate?????) assigned by D&amp;B to this legal entity
-        and all entities below in the in the corporate tree. Only
-        available for legal entities that are part of a corporate
-        family, blank for all standalone or unlinked entities
+        today's FX rate?????) assigned by D&B to this legal entity and
+        all entities below in the in the corporate tree. Only available
+        for legal entities that are part of a corporate family, blank
+        for all standalone or unlinked entities
     :ivar assigned_turnover_domestic_group_eur:
     :ivar assigned_turnover_global_group_eur:
     :ivar assigned_number_of_employees_tree_below: Number of employees
-        assigned by D&amp;B to this legal entity and all entities below
-        in the corporate tree.
+        assigned by D&B to this legal entity and all entities below in
+        the corporate tree.
     :ivar assigned_number_of_employees_domestic_group:
     :ivar assigned_number_of_employees_global_group:
     :ivar assigned_sic4_du:
@@ -89,16 +89,15 @@ class ExtendedRecordType:
     :ivar number_of_sites_dugroup_exc_branches:
     :ivar number_of_eusites_gugroup:
     :ivar number_of_eusites_gugroup_exc_branches:
-    :ivar business_lines: <description xmlns="">ID is the business line
-        this legal entity is in use e.g. EAGCS (Europe Assistance - GCS
-        division)</description>
+    :ivar business_lines: ID is the business line this legal entity is
+        in use e.g. EAGCS (Europe Assistance - GCS division)
     :ivar domestic_ultimate:
     :ivar global_ultimate:
     :ivar senders:
     :ivar duplicated_gunsnumbers:
-    :ivar acquired_from_dn_b: <description xmlns=""> The date on which
-        the organisation was incorporated, i.e. registered with the
-        local Companies House or similar. </description>
+    :ivar acquired_from_dn_b: The date on which the organisation was
+        incorporated, i.e. registered with the local Companies House or
+        similar.
     :ivar refreshed_by_dand_b:
     :ivar refresh_count:
     :ivar user_created_by:

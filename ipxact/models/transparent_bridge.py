@@ -15,9 +15,10 @@ class TransparentBridge:
     same component.
 
     It has a initiatorRef attribute which contains the name of the other
-    bus interface. Any target interface can bridge to multiple initiator
-    interfaces, and multiple target interfaces can bridge to the same
-    initiator interface.
+    bus interface.
+
+    Any target interface can bridge to multiple initiator interfaces, and
+    multiple target interfaces can bridge to the same initiator interface.
 
     :ivar vendor_extensions:
     :ivar initiator_ref: The name of the initiator bus interface to

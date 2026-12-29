@@ -21,18 +21,18 @@ class ActionType(StrEnum):
         already existing information. This operation does not allow
         deleting any component values. Updating individual values in
         multi-valued measure, attribute or data-related reference
-        metadata values is not supported either. The complete multi-
-        valued value is to be provided. Only non-dimensional components
-        (measure, attribute or data-related reference metadata values)
-        can be omitted (null or absent) as long as at least one of those
-        components is present. Bulk merges are thus not supported. Only
-        the provided values are merged. Dimension values for higher-
-        level (data-related reference metadata) attributes can be
-        switched-off (using ~) when those are not attached to these
-        dimensions. All observations as well as the sets of data-related
-        reference metadata attributes at specific dimension combinations
-        impacted by the Merge action change their time stamp when used
-        to update an SDMX storage system.
+        metadata values is not supported either. The complete
+        multi-valued value is to be provided. Only non-dimensional
+        components (measure, attribute or data-related reference
+        metadata values) can be omitted (null or absent) as long as at
+        least one of those components is present. Bulk merges are thus
+        not supported. Only the provided values are merged. Dimension
+        values for higher-level (data-related reference metadata)
+        attributes can be switched-off (using ~) when those are not
+        attached to these dimensions. All observations as well as the
+        sets of data-related reference metadata attributes at specific
+        dimension combinations impacted by the Merge action change their
+        time stamp when used to update an SDMX storage system.
     :cvar APPEND: Append - Deprecated. When used to update an SDMX
         storage system, the Merge action is assumed.
     :cvar REPLACE: Replace - Data or data-related reference metadata is
@@ -47,8 +47,8 @@ class ActionType(StrEnum):
         level) are merged (see Merge action). Only non-dimensional
         components (measure, attribute or data-related reference
         metadata values) can be omitted (null or absent). Bulk replacing
-        is thus not supported. Dimension values for higher-level (data-
-        related reference metadata) attributes can be switched-off
+        is thus not supported. Dimension values for higher-level
+        (data-related reference metadata) attributes can be switched-off
         (using ~) when those are not attached to these dimensions.
         Replacing non-existing elements is not resulting in an error.
         All observations as well as the sets of data-related reference
@@ -79,12 +79,12 @@ class ActionType(StrEnum):
         and data-related reference metadata attributes values can be
         deleted. Dimension values for higher-level (data-related
         reference metadata) attributes can be switched-off (using ~)
-        when those are not attached to these dimensions. Deleting non-
-        existing elements or values is not resulting in an error. All
-        observations as well as the sets of attributes and data-related
-        reference metadata at higher partial keys impacted by the Delete
-        action change their time stamp when used to update an SDMX
-        storage system.
+        when those are not attached to these dimensions. Deleting
+        non-existing elements or values is not resulting in an error.
+        All observations as well as the sets of attributes and
+        data-related reference metadata at higher partial keys impacted
+        by the Delete action change their time stamp when used to update
+        an SDMX storage system.
     :cvar INFORMATION: Information - Deprecated. When used to update an
         SDMX storage system, the Merge action is assumed.
     """

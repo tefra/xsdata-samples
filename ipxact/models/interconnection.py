@@ -22,13 +22,15 @@ class Interconnection:
     :ivar short_description:
     :ivar description:
     :ivar active_interface: Describes one interface of the
-        interconnection. The componentInterfaceRef and busRef attributes
-        indicate the instance name and bus interface name of one end of
-        the connection.
-        This interface can be connected to one or more additional active
-        and/or hierarchical interfaces, or to one or more hierarchical
-        interfaces or to one or more monitor interfaces. The connected
-        interfaces are all contained within the choice element below.
+        interconnection.
+
+        The componentInterfaceRef and busRef attributes indicate the
+        instance name and bus interface name of one end of the
+        connection. This interface can be connected to one or more
+        additional active and/or hierarchical interfaces, or to one or
+        more hierarchical interfaces or to one or more monitor
+        interfaces. The connected interfaces are all contained within
+        the choice element below.
     :ivar hier_interface:
     :ivar vendor_extensions:
     :ivar id:

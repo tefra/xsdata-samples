@@ -20,13 +20,12 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class GetProgramGbmresponseType(BaseGbmtype):
     """
-    <description xmlns="">The definition of the response message that
-    supports retrieve of a agreement</description>.
+    The definition of the response message that supports retrieve of a
+    agreement.
 
     :ivar app_data: A component of the GBM that allows application
         specific or pre-processing information to be added.
-    :ivar program_gbo: <description xmlns="">The business object to
-        retrieve</description>
+    :ivar program_gbo: The business object to retrieve
     """
 
     class Meta:

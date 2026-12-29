@@ -45,7 +45,7 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 @dataclass(kw_only=True)
 class CharacteristicValueType(BaseComponentType):
     """
-    <description xmlns="">A value of the characteristic.</description>.
+    A value of the characteristic.
     """
 
     text: TextType | None = field(

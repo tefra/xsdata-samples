@@ -18,7 +18,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class StringName:
     """
-    <div> <h3>Name of Person (Unstructured)</h3> </div>.
+    Name of Person (Unstructured).
     """
 
     class Meta:

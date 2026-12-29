@@ -47,7 +47,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class SupportSource:
     """
-    <div> <h3>Support Source</h3> </div>.
+    Support Source.
     """
 
     class Meta:

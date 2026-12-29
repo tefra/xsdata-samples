@@ -14,12 +14,10 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class QueryResultType(BaseHeaderType):
     """
-    <description xmlns="">A header providing meta-data about the result of
-    a query.</description>.
+    A header providing meta-data about the result of a query.
 
-    :ivar total_count: <description xmlns="">The total number of records
-        matched in the query and possibly returned in the payload of the
-        response message.</description>
+    :ivar total_count: The total number of records matched in the query
+        and possibly returned in the payload of the response message.
     """
 
     total_count: int = field(

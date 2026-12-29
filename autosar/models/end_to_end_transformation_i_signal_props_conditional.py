@@ -36,12 +36,13 @@ class EndToEndTransformationISignalPropsConditional:
     :ivar transformer_ref: Reference to the TransformationTechnology
         description that contains transformer specific and ISignal
         independent configuration properties.
-    :ivar data_ids: This represents a unique numerical identifier. Note:
-        ID is used for protection against masquerading. The details
-        concerning the maximum number of values (this information is
-        specific for each E2E profile) applicable for this attribute are
-        controlled by a semantic constraint that depends on the category
-        of the EndToEndProtection.
+    :ivar data_ids: This represents a unique numerical identifier.
+
+        Note: ID is used for protection against masquerading. The
+        details concerning the maximum number of values (this
+        information is specific for each E2E profile) applicable for
+        this attribute are controlled by a semantic constraint that
+        depends on the category of the EndToEndProtection.
     :ivar data_length: Length of payload and E2E header in bits.
     :ivar max_data_length: Maximum length of payload and E2E header in
         bits.
@@ -50,8 +51,10 @@ class EndToEndTransformationISignalPropsConditional:
     :ivar source_id: This attribute represents a unique numerical
         identifier identifying the source of a certain transmission. In
         case of C/S communication, this ID uniquely identifies the
-        client. Note: ID is used for protection against masquerading.
-        The details concerning the maximum number of values (this
+        client.
+
+        Note: ID is used for protection against masquerading. The
+        details concerning the maximum number of values (this
         information is specific for each E2E profile) applicable for
         this attribute are controlled by a semantic constraint that
         depends on the category of the EndToEndProtection.

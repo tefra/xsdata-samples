@@ -17,9 +17,11 @@ class McDataAccessDetails:
     Use Case: Direct memory access to RTE internal buffers for rapid
     prototyping. In case of implicit communication, the various task local
     buffers need to be identified in relation to RTE events and variable
-    access points. Note that the SwComponentPrototype, the RunnableEntity
-    and the VariableDataPrototype are implicitly given be the referred
-    instances of RTEEvent and VariableAccess.
+    access points.
+
+    Note that the SwComponentPrototype, the RunnableEntity and the
+    VariableDataPrototype are implicitly given be the referred instances of
+    RTEEvent and VariableAccess.
 
     :ivar rte_event_irefs: The RTE event used to receive the data via
         this buffer.

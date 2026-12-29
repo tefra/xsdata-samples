@@ -12,8 +12,8 @@ class Status:
     """
     This tag shows the termination status of this problem, if known.
 
-    The reason for using sub-elements is that &lt;yes/&gt; can optionally
-    be extended by complexity bound information.
+    The reason for using sub-elements is that <yes/> can optionally be
+    extended by complexity bound information.
     """
 
     class Meta:

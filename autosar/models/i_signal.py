@@ -61,14 +61,18 @@ class ISignal:
     Signal of the Interaction Layer.
 
     The RTE supports a "signal fan-out" where the same System Signal is
-    sent in different SignalIPdus to multiple receivers. To support the RTE
-    "signal fan-out" each SignalIPdu contains ISignals. If the same System
-    Signal is to be mapped into several SignalIPdus there is one ISignal
-    needed for each ISignalToIPduMapping. ISignals describe the Interface
-    between the Precompile configured RTE and the potentially Postbuild
-    configured Com Stack (see ECUC Parameter Mapping). In case of the
-    SystemSignalGroup an ISignal shall be created for each SystemSignal
-    contained in the SystemSignalGroup.
+    sent in different SignalIPdus to multiple receivers.
+
+    To support the RTE "signal fan-out" each SignalIPdu contains ISignals.
+    If the same System Signal is to be mapped into several SignalIPdus
+    there is one ISignal needed for each ISignalToIPduMapping.
+
+    ISignals describe the Interface between the Precompile configured RTE
+    and the potentially Postbuild configured Com Stack (see ECUC Parameter
+    Mapping).
+
+    In case of the SystemSignalGroup an ISignal shall be created for each
+    SystemSignal contained in the SystemSignalGroup.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -81,8 +85,10 @@ class ISignal:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -107,13 +113,14 @@ class ISignal:
         representation follows a particular policy. Note that this
         causes some redundancy which is intended and can be used to
         support flexible development methodology as well as subsequent
-        integrity checks. If the policy
-        "networkRepresentationFromComSpec" is chosen the network
-        representation from the ComSpec that is aggregated by the
-        PortPrototype shall be used. If the "override" policy is chosen
-        the requirements specified in the PortInterface and in the
-        ComSpec are not fulfilled by the networkRepresentationProps. In
-        case the System Description doesn't use a complete Software
+        integrity checks.
+
+        If the policy "networkRepresentationFromComSpec" is chosen the
+        network representation from the ComSpec that is aggregated by
+        the PortPrototype shall be used. If the "override" policy is
+        chosen the requirements specified in the PortInterface and in
+        the ComSpec are not fulfilled by the networkRepresentationProps.
+        In case the System Description doesn't use a complete Software
         Component Description (VFB View) the "legacy" policy can be
         chosen.
     :ivar i_signal_props: Additional optional ISignal properties that
@@ -124,43 +131,53 @@ class ISignal:
     :ivar init_value: Optional definition of a ISignal's initValue in
         case the System Description doesn't use a complete Software
         Component Description (VFB View). This supports the inclusion of
-        legacy system signals. This value can be used to configure the
-        Signal's "InitValue". If a full DataMapping exist for the
-        SystemSignal this information may be available from a configured
-        SenderComSpec and ReceiverComSpec. In this case the initvalues
-        in SenderComSpec and/or ReceiverComSpec override this optional
-        value specification. Further restrictions apply from the RTE
+        legacy system signals.
+
+        This value can be used to configure the Signal's "InitValue".
+
+        If a full DataMapping exist for the SystemSignal this
+        information may be available from a configured SenderComSpec and
+        ReceiverComSpec. In this case the initvalues in SenderComSpec
+        and/or ReceiverComSpec override this optional value
+        specification. Further restrictions apply from the RTE
         specification. This aggregation contains a variation point
         although it is not variant. Therefore, this variation point
         shall not exist in models. See constr_2638.
     :ivar length: Size of the signal in bits. The size needs to be
         derived from the mapped VariableDataPrototype according to the
         mapping of primitive DataTypes to BaseTypes as used in the RTE.
-        Indicates maximum size for dynamic length signals. The ISignal
-        length of zero bits is allowed.
+        Indicates maximum size for dynamic length signals.
+
+        The ISignal length of zero bits is allowed.
     :ivar network_representation_props: Specification of the actual
         network representation. The usage of SwDataDefProps for this
         purpose is restricted to the attributes compuMethod and
         baseType. The optional baseType attributes "memAllignment" and
-        "byteOrder" shall not be used. The attribute "dataTypePolicy" in
-        the SystemTemplate element defines whether this network
-        representation shall be ignored and the information shall be
-        taken over from  the network representation of the ComSpec. If
-        "override" is chosen by the system integrator the network
+        "byteOrder" shall not be used.
+
+        The attribute "dataTypePolicy" in the SystemTemplate element
+        defines whether this network representation shall be ignored and
+        the information shall be taken over from the network
+        representation of the ComSpec.
+
+        If "override" is chosen by the system integrator the network
         representation can violate against the requirements defined in
         the PortInterface and in the network representation of the
-        ComSpec. In case that the System Description doesn't use a
-        complete Software Component Description (VFB View) this element
-        is used to configure "ComSignalDataInvalidValue" and the Data
-        Semantics. This aggregation contains a variation point although
-        it is not variant. Therefore, this variation point shall not
-        exist in models. See constr_2638.
+        ComSpec.
+
+        In case that the System Description doesn't use a complete
+        Software Component Description (VFB View) this element is used
+        to configure "ComSignalDataInvalidValue" and the Data Semantics.
+        This aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar reception_default_values: Value used to fill data on the
-        receiver side, if less then expected data is received. The value
-        is expected to cover the entire expected ISignal network
-        payload. This aggregation contains a variation point although it
-        is not variant. Therefore, this variation point shall not exist
-        in models. See constr_2638.
+        receiver side, if less then expected data is received.
+
+        The value is expected to cover the entire expected ISignal
+        network payload. This aggregation contains a variation point
+        although it is not variant. Therefore, this variation point
+        shall not exist in models. See constr_2638.
     :ivar system_signal_ref: Reference to the System Signal that is
         supposed to be transmitted in the ISignal.
     :ivar timeout_substitution_value: Defines and enables the
@@ -187,7 +204,7 @@ class ISignal:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

@@ -8,7 +8,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class IndexTermRangeEnd:
     """
-    <div> <h3>Index Term Range End</h3> </div>.
+    Index Term Range End.
     """
 
     class Meta:

@@ -48,8 +48,10 @@ class IpSecRule:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -78,23 +80,27 @@ class IpSecRule:
         should be identified for authentication.
     :ivar local_ike_pq_preshared_key_support: Post-quantum pre-shared
         key configuration to support IETF RFC 8784 to ensure resistance
-        against post-quantum attacks by combining a post-quantum pre-
-        shared key (PPK) with the exchanged information (via e.g.,
+        against post-quantum attacks by combining a post-quantum
+        pre-shared key (PPK) with the exchanged information (via e.g.,
         DH/ECDH) during key derivation.
     :ivar local_port_range_end: This attribute restricts the traffic
-        monitoring and defines an end value for the local port range. If
-        this attribute is not set then this rule shall be effective for
-        all local ports. Please note that port ranges are currently not
-        supported in the AUTOSAR AP’s operating system backend. If AP
-        systems are involved, each IPsec rule may only contain a single
-        port.
+        monitoring and defines an end value for the local port range.
+
+        If this attribute is not set then this rule shall be effective
+        for all local ports.
+
+        Please note that port ranges are currently not supported in the
+        AUTOSAR AP’s operating system backend. If AP systems are
+        involved, each IPsec rule may only contain a single port.
     :ivar local_port_range_start: This attribute restricts the traffic
         monitoring and defines a start value for the local port range.
+
         If this attribute is not set then this rule shall be effective
-        for all local ports. Please note that port ranges are currently
-        not supported in the AUTOSAR AP’s operating system backend. If
-        AP systems are involved, each IPsec rule may only contain a
-        single port.
+        for all local ports.
+
+        Please note that port ranges are currently not supported in the
+        AUTOSAR AP’s operating system backend. If AP systems are
+        involved, each IPsec rule may only contain a single port.
     :ivar mode: This attribute defines the type of the connection.
     :ivar policy: An IPsec policy defines the rules that determine which
         type of IP traffic needs to be secured using IPsec and how that
@@ -114,18 +120,22 @@ class IpSecRule:
         described on which the traffic is monitored.
     :ivar remote_port_range_end: This attribute restricts the traffic
         monitoring and defines an end value for the remote port range.
+
         If this attribute is not set then this rule shall be effective
-        for all local ports. Please note that port ranges are currently
-        not supported in the AUTOSAR AP’s operating system backend. If
-        AP systems are involved, each IPsec rule may only contain a
-        single port.
+        for all local ports.
+
+        Please note that port ranges are currently not supported in the
+        AUTOSAR AP’s operating system backend. If AP systems are
+        involved, each IPsec rule may only contain a single port.
     :ivar remote_port_range_start: This attribute restricts the traffic
         monitoring and defines a start value for the remote port range.
+
         If this attribute is not set then this rule shall be effective
-        for all local ports. Please note that port ranges are currently
-        not supported in the AUTOSAR AP’s operating system backend. If
-        AP systems are involved, each IPsec rule may only contain a
-        single port.
+        for all local ports.
+
+        Please note that port ranges are currently not supported in the
+        AUTOSAR AP’s operating system backend. If AP systems are
+        involved, each IPsec rule may only contain a single port.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -139,7 +149,7 @@ class IpSecRule:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

@@ -13,8 +13,8 @@ class EthTSynSubTlvConfig:
     Defines the subTLV fields which shall be included in the time sync
     message.
 
-    :ivar ofs_sub_tlv: Defines whether an AUTOSAR Follow_Up TLV OFS Sub-
-        TLV is used.
+    :ivar ofs_sub_tlv: Defines whether an AUTOSAR Follow_Up TLV OFS
+        Sub-TLV is used.
     :ivar status_sub_tlv: Defines whether an AUTOSAR Follow_Up TLV
         Status Sub-TLV is used.
     :ivar time_sub_tlv: Defines whether an AUTOSAR Follow_Up TLV Time

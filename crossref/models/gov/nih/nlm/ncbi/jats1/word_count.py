@@ -8,7 +8,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class WordCount:
     """
-    <div> <h3>Word Count</h3> </div>.
+    Word Count.
     """
 
     class Meta:
