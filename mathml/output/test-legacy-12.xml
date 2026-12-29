@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mrow>
+    <mn>1</mn>
+    <malignmark/>
+  </mrow>
+  <mfenced>
+    <mn>1</mn>
+    <malignmark/>
+  </mfenced>
+  <mtable>
+    <mtr>
+      <mtd>
+        <mn>1</mn>
+        <maligngroup/>
+        <malignmark/>
+      </mtd>
+    </mtr>
+  </mtable>
+</math>

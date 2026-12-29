@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+  <mfrac>
+    <mn>1</mn>
+    <malignmark/>
+  </mfrac>
+  <msup>
+    <mn>1</mn>
+    <malignmark/>
+  </msup>
+  <mn>
+    <malignmark/>
+  </mn>
+  <mtable groupalign="{left}">
+    <mtr groupalign="{left}">
+      <mtd groupalign="left">
+        <mn>1</mn>
+        <maligngroup/>
+        <malignmark/>
+      </mtd>
+      <mtd groupalign="left">
+        <mn>1</mn>
+      </mtd>
+    </mtr>
+  </mtable>
+  <mtable groupalign="{left right} {left right} "/>
+  <mrow>
+    <mi>
+      <mglyph/>
+    </mi>
+    <malignmark/>
+  </mrow>
+</math>
