@@ -1,0 +1,685 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:sld xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main">
+  <p:cSld>
+    <p:spTree>
+      <p:nvGrpSpPr>
+        <p:cNvPr id="1" name=""/>
+        <p:cNvGrpSpPr/>
+        <p:nvPr/>
+      </p:nvGrpSpPr>
+      <p:grpSpPr>
+        <a:xfrm>
+          <a:off x="0" y="0"/>
+          <a:ext cx="0" cy="0"/>
+          <a:chOff x="0" y="0"/>
+          <a:chExt cx="0" cy="0"/>
+        </a:xfrm>
+      </p:grpSpPr>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="24578" name="Rectangle 2"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="1150938" y="617538"/>
+            <a:ext cx="7793037" cy="1143000"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="9525">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="b"/>
+          <a:lstStyle/>
+          <a:p>
+            <a:r>
+              <a:rPr lang="en-US" sz="4000">
+                <a:solidFill>
+                  <a:schemeClr val="tx2"/>
+                </a:solidFill>
+                <a:latin typeface="Tahoma" pitchFamily="34" charset="0"/>
+              </a:rPr>
+              <a:t>Another Common Type of Slide</a:t>
+            </a:r>
+            <a:endParaRPr lang="en-US" sz="4400">
+              <a:solidFill>
+                <a:schemeClr val="tx2"/>
+              </a:solidFill>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="24579" name="Rectangle 3"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="838200" y="2514600"/>
+            <a:ext cx="3276600" cy="1752600"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:gradFill rotWithShape="false">
+            <a:gsLst>
+              <a:gs pos="0">
+                <a:schemeClr val="bg2"/>
+              </a:gs>
+              <a:gs pos="100000">
+                <a:schemeClr val="bg2">
+                  <a:gamma/>
+                  <a:shade val="46275"/>
+                  <a:invGamma/>
+                </a:schemeClr>
+              </a:gs>
+            </a:gsLst>
+            <a:lin ang="5400000" scaled="true"/>
+          </a:gradFill>
+          <a:ln w="9525">
+            <a:solidFill>
+              <a:schemeClr val="tx1"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst>
+            <a:outerShdw dist="107763" dir="2700000" algn="ctr" rotWithShape="false">
+              <a:schemeClr val="tx1"/>
+            </a:outerShdw>
+          </a:effectLst>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr"/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1400" b="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg1"/>
+                </a:solidFill>
+                <a:effectLst>
+                  <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                    <a:srgbClr val="000000"/>
+                  </a:outerShdw>
+                </a:effectLst>
+                <a:latin typeface="Arial" charset="0"/>
+              </a:rPr>
+              <a:t>Executive Information System,</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1400" b="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg1"/>
+                </a:solidFill>
+                <a:effectLst>
+                  <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                    <a:srgbClr val="000000"/>
+                  </a:outerShdw>
+                </a:effectLst>
+                <a:latin typeface="Arial" charset="0"/>
+              </a:rPr>
+              <a:t>Business Management Systems,</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1400" b="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg1"/>
+                </a:solidFill>
+                <a:effectLst>
+                  <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                    <a:srgbClr val="000000"/>
+                  </a:outerShdw>
+                </a:effectLst>
+                <a:latin typeface="Arial" charset="0"/>
+              </a:rPr>
+              <a:t>Accounts Payable, Accounts Receivable,</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1400" b="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg1"/>
+                </a:solidFill>
+                <a:effectLst>
+                  <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                    <a:srgbClr val="000000"/>
+                  </a:outerShdw>
+                </a:effectLst>
+                <a:latin typeface="Arial" charset="0"/>
+              </a:rPr>
+              <a:t>HR Management,  Image Analysis,</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1400" b="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg1"/>
+                </a:solidFill>
+                <a:effectLst>
+                  <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                    <a:srgbClr val="000000"/>
+                  </a:outerShdw>
+                </a:effectLst>
+                <a:latin typeface="Arial" charset="0"/>
+              </a:rPr>
+              <a:t>Retail Management, Electronic Mail,</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1400" b="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg1"/>
+                </a:solidFill>
+                <a:effectLst>
+                  <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                    <a:srgbClr val="000000"/>
+                  </a:outerShdw>
+                </a:effectLst>
+                <a:latin typeface="Arial" charset="0"/>
+              </a:rPr>
+              <a:t>Constructional Loan Application,</a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1400" b="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg1"/>
+                </a:solidFill>
+                <a:effectLst>
+                  <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                    <a:srgbClr val="000000"/>
+                  </a:outerShdw>
+                </a:effectLst>
+                <a:latin typeface="Arial" charset="0"/>
+              </a:rPr>
+              <a:t>Property Management</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="24580" name="Rectangle 4"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="4724400" y="2514600"/>
+            <a:ext cx="3276600" cy="1752600"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:gradFill rotWithShape="false">
+            <a:gsLst>
+              <a:gs pos="0">
+                <a:schemeClr val="bg2"/>
+              </a:gs>
+              <a:gs pos="100000">
+                <a:schemeClr val="bg2">
+                  <a:gamma/>
+                  <a:shade val="46275"/>
+                  <a:invGamma/>
+                </a:schemeClr>
+              </a:gs>
+            </a:gsLst>
+            <a:lin ang="5400000" scaled="true"/>
+          </a:gradFill>
+          <a:ln w="9525">
+            <a:solidFill>
+              <a:schemeClr val="tx1"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst>
+            <a:outerShdw dist="107763" dir="2700000" algn="ctr" rotWithShape="false">
+              <a:schemeClr val="tx1"/>
+            </a:outerShdw>
+          </a:effectLst>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr"/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1400" b="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg1"/>
+                </a:solidFill>
+                <a:effectLst>
+                  <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                    <a:srgbClr val="000000"/>
+                  </a:outerShdw>
+                </a:effectLst>
+                <a:latin typeface="Arial" charset="0"/>
+              </a:rPr>
+              <a:t>Portfolio Management, Foreign Exchange,  Systems Management, Statistical Analysis, Financial Consolidation, General Ledger, CIM, Plant Control,  Billing and Collection Management</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="24581" name="Rectangle 5"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="4724400" y="4724400"/>
+            <a:ext cx="3276600" cy="1752600"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:gradFill rotWithShape="false">
+            <a:gsLst>
+              <a:gs pos="0">
+                <a:schemeClr val="bg2"/>
+              </a:gs>
+              <a:gs pos="100000">
+                <a:schemeClr val="bg2">
+                  <a:gamma/>
+                  <a:shade val="46275"/>
+                  <a:invGamma/>
+                </a:schemeClr>
+              </a:gs>
+            </a:gsLst>
+            <a:lin ang="5400000" scaled="true"/>
+          </a:gradFill>
+          <a:ln w="9525">
+            <a:solidFill>
+              <a:schemeClr val="tx1"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst>
+            <a:outerShdw dist="107763" dir="2700000" algn="ctr" rotWithShape="false">
+              <a:schemeClr val="tx1"/>
+            </a:outerShdw>
+          </a:effectLst>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr"/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1400" b="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg1"/>
+                </a:solidFill>
+                <a:effectLst>
+                  <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                    <a:srgbClr val="000000"/>
+                  </a:outerShdw>
+                </a:effectLst>
+                <a:latin typeface="Arial" charset="0"/>
+              </a:rPr>
+              <a:t>Traders Workstation, Branch Automation , Transaction Monitors, Account Entry Reconciliation, Inventory Management, Maintenance Support, MRP, Sales Force Automation, Point of Sale</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="24582" name="Rectangle 6"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="838200" y="4724400"/>
+            <a:ext cx="3276600" cy="1752600"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:gradFill rotWithShape="false">
+            <a:gsLst>
+              <a:gs pos="0">
+                <a:schemeClr val="bg2"/>
+              </a:gs>
+              <a:gs pos="100000">
+                <a:schemeClr val="bg2">
+                  <a:gamma/>
+                  <a:shade val="46275"/>
+                  <a:invGamma/>
+                </a:schemeClr>
+              </a:gs>
+            </a:gsLst>
+            <a:lin ang="5400000" scaled="true"/>
+          </a:gradFill>
+          <a:ln w="9525">
+            <a:solidFill>
+              <a:schemeClr val="tx1"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst>
+            <a:outerShdw dist="107763" dir="2700000" algn="ctr" rotWithShape="false">
+              <a:schemeClr val="tx1"/>
+            </a:outerShdw>
+          </a:effectLst>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="ctr"/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1400" b="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg1"/>
+                </a:solidFill>
+                <a:effectLst>
+                  <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                    <a:srgbClr val="000000"/>
+                  </a:outerShdw>
+                </a:effectLst>
+                <a:latin typeface="Arial" charset="0"/>
+              </a:rPr>
+              <a:t>Legal Workstation, Single station accounting, Stock Management, Dental Patient tracking,,  Real Estate Office,  Mail Merge, Contact Management, Utility Billing,  Appointment Scheduling, </a:t>
+            </a:r>
+          </a:p>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" sz="1400" b="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg1"/>
+                </a:solidFill>
+                <a:effectLst>
+                  <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                    <a:srgbClr val="000000"/>
+                  </a:outerShdw>
+                </a:effectLst>
+                <a:latin typeface="Arial" charset="0"/>
+              </a:rPr>
+              <a:t> </a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="24583" name="Line 7"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeShapeType="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="838200" y="4495800"/>
+            <a:ext cx="7239000" cy="0"/>
+          </a:xfrm>
+          <a:prstGeom prst="line">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="76200">
+            <a:solidFill>
+              <a:srgbClr val="808080"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none"/>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="24584" name="Line 8"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeShapeType="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="4419600" y="2514600"/>
+            <a:ext cx="0" cy="4114800"/>
+          </a:xfrm>
+          <a:prstGeom prst="line">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="76200">
+            <a:solidFill>
+              <a:srgbClr val="808080"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none"/>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="24585" name="Line 9"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeShapeType="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm flipV="true">
+            <a:off x="762000" y="2362200"/>
+            <a:ext cx="7467600" cy="4191000"/>
+          </a:xfrm>
+          <a:prstGeom prst="line">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="76200">
+            <a:solidFill>
+              <a:schemeClr val="tx2"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd type="triangle" w="med" len="med"/>
+            <a:tailEnd type="triangle" w="med" len="med"/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none"/>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="24586" name="Rectangle 10"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="685800" y="6248400"/>
+            <a:ext cx="1295400" cy="381000"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:solidFill>
+            <a:schemeClr val="accent2"/>
+          </a:solidFill>
+          <a:ln w="9525">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr"/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US">
+                <a:latin typeface="Tahoma" pitchFamily="34" charset="0"/>
+              </a:rPr>
+              <a:t>Small</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="24587" name="Rectangle 11"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="3810000" y="4267200"/>
+            <a:ext cx="1295400" cy="381000"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:solidFill>
+            <a:schemeClr val="accent2"/>
+          </a:solidFill>
+          <a:ln w="9525">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr"/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US">
+                <a:latin typeface="Tahoma" pitchFamily="34" charset="0"/>
+              </a:rPr>
+              <a:t>Medium</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="24588" name="Rectangle 12"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="7239000" y="2286000"/>
+            <a:ext cx="1295400" cy="381000"/>
+          </a:xfrm>
+          <a:prstGeom prst="rect">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:solidFill>
+            <a:schemeClr val="accent2"/>
+          </a:solidFill>
+          <a:ln w="9525">
+            <a:noFill/>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr"/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US">
+                <a:latin typeface="Tahoma" pitchFamily="34" charset="0"/>
+              </a:rPr>
+              <a:t>Large</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+    </p:spTree>
+  </p:cSld>
+  <p:clrMapOvr>
+    <a:masterClrMapping/>
+  </p:clrMapOvr>
+  <p:transition advTm="1184"/>
+</p:sld>

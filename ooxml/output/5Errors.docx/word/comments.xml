@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<w:comments xmlns:ve="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml">
+  <w:comment w:id="0" w:author="Shiguang Dong" w:date="2009-07-22T19:34:00Z" w:initials="sd">
+    <w:p w:rsidR="0066452D" w:rsidRDefault="0066452D">
+      <w:pPr>
+        <w:pStyle w:val="CommentText"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="CommentReference"/>
+        </w:rPr>
+        <w:annotationRef/>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>First Comment</w:t>
+      </w:r>
+    </w:p>
+  </w:comment>
+  <w:comment w:id="11" w:author="Shiguang Dong" w:date="2009-07-22T19:34:00Z" w:initials="sd">
+    <w:p w:rsidR="0066452D" w:rsidRDefault="0066452D">
+      <w:pPr>
+        <w:pStyle w:val="CommentText"/>
+      </w:pPr>
+      <w:r>
+        <w:rPr>
+          <w:rStyle w:val="CommentReference"/>
+        </w:rPr>
+        <w:annotationRef/>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t xml:space="preserve">Second </w:t>
+      </w:r>
+      <w:r>
+        <w:rPr>
+          <w:rFonts w:hint="eastAsia"/>
+        </w:rPr>
+        <w:t>Paragraph</w:t>
+      </w:r>
+    </w:p>
+  </w:comment>
+</w:comments>

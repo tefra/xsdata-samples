@@ -38,6 +38,7 @@ jobs:
           - { name: "NeTEx", id: "netex" }
           - { name: "NF-e", id: "nfe" }
           - { name: "NPO API", id: "npo" }
+          - { name: "Office Open XML", id: "ooxml" }
           - { name: "ReqIF", id: "reqif" }
           - { name: "RPC", id: "rpc" }
           - { name: "Sabre", id: "sabre" }

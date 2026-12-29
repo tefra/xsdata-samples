@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xdr:wsDr xmlns:xdr="http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+  <xdr:twoCellAnchor>
+    <xdr:from>
+      <xdr:col>6</xdr:col>
+      <xdr:colOff>571500</xdr:colOff>
+      <xdr:row>5</xdr:row>
+      <xdr:rowOff>147637</xdr:rowOff>
+    </xdr:from>
+    <xdr:to>
+      <xdr:col>14</xdr:col>
+      <xdr:colOff>266700</xdr:colOff>
+      <xdr:row>20</xdr:row>
+      <xdr:rowOff>33337</xdr:rowOff>
+    </xdr:to>
+    <xdr:graphicFrame macro="">
+      <xdr:nvGraphicFramePr>
+        <xdr:cNvPr id="2" name="Chart 1"/>
+        <xdr:cNvGraphicFramePr/>
+      </xdr:nvGraphicFramePr>
+      <xdr:xfrm>
+        <a:off x="0" y="0"/>
+        <a:ext cx="0" cy="0"/>
+      </xdr:xfrm>
+      <a:graphic>
+        <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/chart">
+          <c:chart r:id="rId1"/>
+        </a:graphicData>
+      </a:graphic>
+    </xdr:graphicFrame>
+    <xdr:clientData/>
+  </xdr:twoCellAnchor>
+  <xdr:oneCellAnchor>
+    <xdr:from>
+      <xdr:col>17</xdr:col>
+      <xdr:colOff>186742</xdr:colOff>
+      <xdr:row>11</xdr:row>
+      <xdr:rowOff>174123</xdr:rowOff>
+    </xdr:from>
+    <xdr:ext cx="3627019" cy="937629"/>
+    <xdr:sp macro="" textlink="">
+      <xdr:nvSpPr>
+        <xdr:cNvPr id="3" name="Rectangle 2"/>
+        <xdr:cNvSpPr/>
+      </xdr:nvSpPr>
+      <xdr:spPr>
+        <a:xfrm rot="1966164">
+          <a:off x="10549942" y="3793623"/>
+          <a:ext cx="3627019" cy="937629"/>
+        </a:xfrm>
+        <a:prstGeom prst="rect">
+          <a:avLst/>
+        </a:prstGeom>
+        <a:noFill/>
+      </xdr:spPr>
+      <xdr:txBody>
+        <a:bodyPr wrap="none" lIns="91440" tIns="45720" rIns="91440" bIns="45720">
+          <a:spAutoFit/>
+        </a:bodyPr>
+        <a:lstStyle/>
+        <a:p>
+          <a:pPr algn="ctr"/>
+          <a:r>
+            <a:rPr lang="en-US" sz="5400" b="true" spc="0">
+              <a:ln w="22225">
+                <a:solidFill>
+                  <a:schemeClr val="accent2"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+              </a:ln>
+              <a:solidFill>
+                <a:schemeClr val="accent2">
+                  <a:lumMod val="40000"/>
+                  <a:lumOff val="60000"/>
+                </a:schemeClr>
+              </a:solidFill>
+              <a:effectLst/>
+            </a:rPr>
+            <a:t>Hello</a:t>
+          </a:r>
+          <a:r>
+            <a:rPr lang="en-US" sz="5400" b="true" spc="0" baseline="0">
+              <a:ln w="22225">
+                <a:solidFill>
+                  <a:schemeClr val="accent2"/>
+                </a:solidFill>
+                <a:prstDash val="solid"/>
+              </a:ln>
+              <a:solidFill>
+                <a:schemeClr val="accent2">
+                  <a:lumMod val="40000"/>
+                  <a:lumOff val="60000"/>
+                </a:schemeClr>
+              </a:solidFill>
+              <a:effectLst/>
+            </a:rPr>
+            <a:t> World</a:t>
+          </a:r>
+          <a:endParaRPr lang="en-US" sz="5400" b="true" spc="0">
+            <a:ln w="22225">
+              <a:solidFill>
+                <a:schemeClr val="accent2"/>
+              </a:solidFill>
+              <a:prstDash val="solid"/>
+            </a:ln>
+            <a:solidFill>
+              <a:schemeClr val="accent2">
+                <a:lumMod val="40000"/>
+                <a:lumOff val="60000"/>
+              </a:schemeClr>
+            </a:solidFill>
+            <a:effectLst/>
+          </a:endParaRPr>
+        </a:p>
+      </xdr:txBody>
+    </xdr:sp>
+    <xdr:clientData/>
+  </xdr:oneCellAnchor>
+</xdr:wsDr>

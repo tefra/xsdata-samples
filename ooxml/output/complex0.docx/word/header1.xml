@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<w:hdr xmlns:ve="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:pic="http://schemas.openxmlformats.org/drawingml/2006/picture">
+  <w:p w:rsidR="00D52991" w:rsidRDefault="00C127DD">
+    <w:pPr>
+      <w:pStyle w:val="Header"/>
+      <w:framePr w:wrap="none" w:hAnchor="page" w:vAnchor="page" w:xAlign="center" w:y="10081"/>
+      <w:jc w:val="center"/>
+    </w:pPr>
+    <w:r>
+      <w:rPr>
+        <w:rFonts w:ascii="Arial Narrow" w:hAnsi="Arial Narrow" w:cs="Arial Narrow"/>
+        <w:b/>
+        <w:bCs/>
+        <w:caps/>
+        <w:noProof/>
+        <w:color w:val="C0C0C0"/>
+        <w:sz w:val="20"/>
+        <w:szCs w:val="20"/>
+        <w:lang w:eastAsia="zh-CN"/>
+      </w:rPr>
+      <w:drawing>
+        <wp:inline distT="0" distB="0" distL="0" distR="0">
+          <wp:extent cx="6943725" cy="752475"/>
+          <wp:effectExtent l="19050" t="0" r="9525" b="0"/>
+          <wp:docPr id="1" name="Picture 1"/>
+          <wp:cNvGraphicFramePr>
+            <a:graphicFrameLocks noChangeAspect="true"/>
+          </wp:cNvGraphicFramePr>
+          <a:graphic>
+            <a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/picture">
+              <pic:pic>
+                <pic:nvPicPr>
+                  <pic:cNvPr id="0" name="Picture 1"/>
+                  <pic:cNvPicPr>
+                    <a:picLocks noChangeAspect="true" noChangeArrowheads="true"/>
+                  </pic:cNvPicPr>
+                </pic:nvPicPr>
+                <pic:blipFill>
+                  <a:blip r:embed="rId1"/>
+                  <a:srcRect/>
+                  <a:stretch>
+                    <a:fillRect/>
+                  </a:stretch>
+                </pic:blipFill>
+                <pic:spPr bwMode="auto">
+                  <a:xfrm>
+                    <a:off x="0" y="0"/>
+                    <a:ext cx="6943725" cy="752475"/>
+                  </a:xfrm>
+                  <a:prstGeom prst="rect">
+                    <a:avLst/>
+                  </a:prstGeom>
+                  <a:noFill/>
+                  <a:ln w="9525">
+                    <a:noFill/>
+                    <a:miter lim="800000"/>
+                    <a:headEnd/>
+                    <a:tailEnd/>
+                  </a:ln>
+                </pic:spPr>
+              </pic:pic>
+            </a:graphicData>
+          </a:graphic>
+        </wp:inline>
+      </w:drawing>
+    </w:r>
+  </w:p>
+  <w:p w:rsidR="00D52991" w:rsidRDefault="00D52991">
+    <w:pPr>
+      <w:pStyle w:val="Header"/>
+      <w:jc w:val="center"/>
+    </w:pPr>
+  </w:p>
+  <w:p w:rsidR="00D52991" w:rsidRDefault="00D52991">
+    <w:pPr>
+      <w:pStyle w:val="Header"/>
+      <w:jc w:val="center"/>
+      <w:rPr>
+        <w:rFonts w:ascii="Arial Narrow" w:hAnsi="Arial Narrow" w:cs="Arial Narrow"/>
+        <w:b/>
+        <w:bCs/>
+        <w:caps/>
+        <w:color w:val="C0C0C0"/>
+        <w:sz w:val="18"/>
+        <w:szCs w:val="18"/>
+      </w:rPr>
+    </w:pPr>
+  </w:p>
+</w:hdr>

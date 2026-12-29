@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties" xmlns:vt="http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes">
+  <Template>C:\Program Files\Microsoft Office\Templates\Presentation Designs\Dad`s Tie.pot</Template>
+  <Company>Microsoft</Company>
+  <Words>400</Words>
+  <PresentationFormat>On-screen Show (4:3)</PresentationFormat>
+  <Paragraphs>133</Paragraphs>
+  <Slides>11</Slides>
+  <Notes>4</Notes>
+  <TotalTime>55</TotalTime>
+  <HiddenSlides>0</HiddenSlides>
+  <MMClips>0</MMClips>
+  <ScaleCrop>false</ScaleCrop>
+  <HeadingPairs>
+    <vt:vector baseType="variant" size="8">
+      <vt:variant>
+        <vt:lpstr>Fonts Used</vt:lpstr>
+      </vt:variant>
+      <vt:variant>
+        <vt:i4>7</vt:i4>
+      </vt:variant>
+      <vt:variant>
+        <vt:lpstr>Theme</vt:lpstr>
+      </vt:variant>
+      <vt:variant>
+        <vt:i4>1</vt:i4>
+      </vt:variant>
+      <vt:variant>
+        <vt:lpstr>Embedded OLE Servers</vt:lpstr>
+      </vt:variant>
+      <vt:variant>
+        <vt:i4>6</vt:i4>
+      </vt:variant>
+      <vt:variant>
+        <vt:lpstr>Slide Titles</vt:lpstr>
+      </vt:variant>
+      <vt:variant>
+        <vt:i4>11</vt:i4>
+      </vt:variant>
+    </vt:vector>
+  </HeadingPairs>
+  <TitlesOfParts>
+    <vt:vector baseType="lpstr" size="25">
+      <vt:lpstr>Times New Roman</vt:lpstr>
+      <vt:lpstr>Arial</vt:lpstr>
+      <vt:lpstr>Wingdings</vt:lpstr>
+      <vt:lpstr>Century</vt:lpstr>
+      <vt:lpstr>Verdana</vt:lpstr>
+      <vt:lpstr>Georgia</vt:lpstr>
+      <vt:lpstr>Tahoma</vt:lpstr>
+      <vt:lpstr>Dad`s Tie</vt:lpstr>
+      <vt:lpstr>Microsoft Graph 2000 Chart</vt:lpstr>
+      <vt:lpstr>WordPad Document</vt:lpstr>
+      <vt:lpstr>Image Document</vt:lpstr>
+      <vt:lpstr>Microsoft Equation 3.0</vt:lpstr>
+      <vt:lpstr>Microsoft PowerPoint Slide</vt:lpstr>
+      <vt:lpstr>Microsoft WordArt 3.2</vt:lpstr>
+      <vt:lpstr>Typical Performance Presentation </vt:lpstr>
+      <vt:lpstr>Text – different font applied to each bullet level</vt:lpstr>
+      <vt:lpstr>Two Charts</vt:lpstr>
+      <vt:lpstr>Inserted Objects</vt:lpstr>
+      <vt:lpstr>Some more text related features…</vt:lpstr>
+      <vt:lpstr>Clipart &amp; Text Placeholder</vt:lpstr>
+      <vt:lpstr>Slide 7</vt:lpstr>
+      <vt:lpstr>Slide 8</vt:lpstr>
+      <vt:lpstr>Tediously Drawn “Network” diagrams  </vt:lpstr>
+      <vt:lpstr>Slide 10</vt:lpstr>
+      <vt:lpstr>Slide 11</vt:lpstr>
+    </vt:vector>
+  </TitlesOfParts>
+  <LinksUpToDate>false</LinksUpToDate>
+  <SharedDoc>false</SharedDoc>
+  <HyperlinksChanged>false</HyperlinksChanged>
+  <Application>Microsoft PowerPoint</Application>
+  <AppVersion>12.0000</AppVersion>
+</Properties>

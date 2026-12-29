@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties" xmlns:vt="http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes">
+  <Template>Normal.dotm</Template>
+  <Company>Microsoft</Company>
+  <Pages>1</Pages>
+  <Words>9</Words>
+  <Characters>56</Characters>
+  <Lines>1</Lines>
+  <Paragraphs>1</Paragraphs>
+  <TotalTime>56</TotalTime>
+  <ScaleCrop>false</ScaleCrop>
+  <HeadingPairs>
+    <vt:vector baseType="variant" size="2">
+      <vt:variant>
+        <vt:lpstr>Title</vt:lpstr>
+      </vt:variant>
+      <vt:variant>
+        <vt:i4>1</vt:i4>
+      </vt:variant>
+    </vt:vector>
+  </HeadingPairs>
+  <TitlesOfParts>
+    <vt:vector baseType="lpstr" size="1">
+      <vt:lpstr/>
+    </vt:vector>
+  </TitlesOfParts>
+  <LinksUpToDate>false</LinksUpToDate>
+  <CharactersWithSpaces>64</CharactersWithSpaces>
+  <SharedDoc>false</SharedDoc>
+  <HyperlinksChanged>false</HyperlinksChanged>
+  <Application>Microsoft Office Word</Application>
+  <AppVersion>12.0000</AppVersion>
+  <DocSecurity>0</DocSecurity>
+</Properties>

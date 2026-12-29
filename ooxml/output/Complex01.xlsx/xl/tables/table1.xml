@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<table xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" id="1" name="Table1" displayName="Table1" ref="A17:C19" totalsRowShown="false">
+  <autoFilter ref="A17:C19"/>
+  <tableColumns count="3">
+    <tableColumn id="1" name="a"/>
+    <tableColumn id="2" name="b"/>
+    <tableColumn id="3" name="c"/>
+  </tableColumns>
+  <tableStyleInfo name="TableStyleMedium2" showFirstColumn="false" showLastColumn="false" showRowStripes="true" showColumnStripes="false"/>
+</table>

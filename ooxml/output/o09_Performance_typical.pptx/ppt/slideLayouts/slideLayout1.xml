@@ -1,0 +1,1952 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:sldLayout xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main" showMasterSp="false" type="title" preserve="true">
+  <p:cSld name="Title Slide">
+    <p:spTree>
+      <p:nvGrpSpPr>
+        <p:cNvPr id="1" name=""/>
+        <p:cNvGrpSpPr/>
+        <p:nvPr/>
+      </p:nvGrpSpPr>
+      <p:grpSpPr>
+        <a:xfrm>
+          <a:off x="0" y="0"/>
+          <a:ext cx="0" cy="0"/>
+          <a:chOff x="0" y="0"/>
+          <a:chExt cx="0" cy="0"/>
+        </a:xfrm>
+      </p:grpSpPr>
+      <p:grpSp>
+        <p:nvGrpSpPr>
+          <p:cNvPr id="7170" name="Group 2"/>
+          <p:cNvGrpSpPr>
+            <a:grpSpLocks/>
+          </p:cNvGrpSpPr>
+          <p:nvPr/>
+        </p:nvGrpSpPr>
+        <p:grpSpPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="-3175" y="2438400"/>
+            <a:ext cx="9147175" cy="1063625"/>
+            <a:chOff x="-2" y="1536"/>
+            <a:chExt cx="5762" cy="670"/>
+          </a:xfrm>
+        </p:grpSpPr>
+        <p:grpSp>
+          <p:nvGrpSpPr>
+            <p:cNvPr id="7171" name="Group 3"/>
+            <p:cNvGrpSpPr>
+              <a:grpSpLocks/>
+            </p:cNvGrpSpPr>
+            <p:nvPr/>
+          </p:nvGrpSpPr>
+          <p:grpSpPr bwMode="auto">
+            <a:xfrm flipH="true">
+              <a:off x="-2" y="1562"/>
+              <a:ext cx="5762" cy="638"/>
+              <a:chOff x="-2" y="1562"/>
+              <a:chExt cx="5762" cy="638"/>
+            </a:xfrm>
+          </p:grpSpPr>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="7172" name="Freeform 4"/>
+              <p:cNvSpPr>
+                <a:spLocks/>
+              </p:cNvSpPr>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr bwMode="ltGray">
+              <a:xfrm rot="-5400000">
+                <a:off x="2559" y="-993"/>
+                <a:ext cx="624" cy="5745"/>
+              </a:xfrm>
+              <a:custGeom>
+                <a:avLst/>
+                <a:gdLst/>
+                <a:ahLst/>
+                <a:cxnLst>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="720"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="1000" y="720"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="1000" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                </a:cxnLst>
+                <a:rect l="0" t="0" r="r" b="b"/>
+                <a:pathLst>
+                  <a:path w="1000" h="720">
+                    <a:moveTo>
+                      <a:pt x="0" y="0"/>
+                    </a:moveTo>
+                    <a:lnTo>
+                      <a:pt x="0" y="720"/>
+                    </a:lnTo>
+                    <a:lnTo>
+                      <a:pt x="1000" y="720"/>
+                    </a:lnTo>
+                    <a:lnTo>
+                      <a:pt x="1000" y="0"/>
+                    </a:lnTo>
+                    <a:lnTo>
+                      <a:pt x="0" y="0"/>
+                    </a:lnTo>
+                    <a:close/>
+                  </a:path>
+                </a:pathLst>
+              </a:custGeom>
+              <a:solidFill>
+                <a:schemeClr val="accent1"/>
+              </a:solidFill>
+              <a:ln w="9525">
+                <a:noFill/>
+                <a:round/>
+                <a:headEnd/>
+                <a:tailEnd/>
+              </a:ln>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="none" anchor="ctr"/>
+              <a:lstStyle/>
+              <a:p>
+                <a:endParaRPr lang="en-US"/>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="7173" name="Freeform 5"/>
+              <p:cNvSpPr>
+                <a:spLocks/>
+              </p:cNvSpPr>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr bwMode="ltGray">
+              <a:xfrm rot="-5400000">
+                <a:off x="1323" y="1669"/>
+                <a:ext cx="624" cy="421"/>
+              </a:xfrm>
+              <a:custGeom>
+                <a:avLst/>
+                <a:gdLst/>
+                <a:ahLst/>
+                <a:cxnLst>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="272"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="272"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                </a:cxnLst>
+                <a:rect l="0" t="0" r="r" b="b"/>
+                <a:pathLst>
+                  <a:path w="624" h="317">
+                    <a:moveTo>
+                      <a:pt x="0" y="0"/>
+                    </a:moveTo>
+                    <a:cubicBezTo>
+                      <a:pt x="0" y="0"/>
+                      <a:pt x="0" y="272"/>
+                      <a:pt x="0" y="272"/>
+                    </a:cubicBezTo>
+                    <a:cubicBezTo>
+                      <a:pt x="432" y="224"/>
+                      <a:pt x="520" y="317"/>
+                      <a:pt x="624" y="272"/>
+                    </a:cubicBezTo>
+                    <a:lnTo>
+                      <a:pt x="624" y="0"/>
+                    </a:lnTo>
+                    <a:lnTo>
+                      <a:pt x="0" y="0"/>
+                    </a:lnTo>
+                    <a:close/>
+                  </a:path>
+                </a:pathLst>
+              </a:custGeom>
+              <a:solidFill>
+                <a:schemeClr val="bg2"/>
+              </a:solidFill>
+              <a:ln w="9525">
+                <a:noFill/>
+                <a:round/>
+                <a:headEnd/>
+                <a:tailEnd/>
+              </a:ln>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="none" anchor="ctr"/>
+              <a:lstStyle/>
+              <a:p>
+                <a:endParaRPr lang="en-US"/>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="7174" name="Freeform 6"/>
+              <p:cNvSpPr>
+                <a:spLocks/>
+              </p:cNvSpPr>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr bwMode="ltGray">
+              <a:xfrm rot="-5400000">
+                <a:off x="982" y="1669"/>
+                <a:ext cx="624" cy="422"/>
+              </a:xfrm>
+              <a:custGeom>
+                <a:avLst/>
+                <a:gdLst/>
+                <a:ahLst/>
+                <a:cxnLst>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="272"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="272"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                </a:cxnLst>
+                <a:rect l="0" t="0" r="r" b="b"/>
+                <a:pathLst>
+                  <a:path w="624" h="317">
+                    <a:moveTo>
+                      <a:pt x="0" y="0"/>
+                    </a:moveTo>
+                    <a:lnTo>
+                      <a:pt x="0" y="272"/>
+                    </a:lnTo>
+                    <a:cubicBezTo>
+                      <a:pt x="104" y="317"/>
+                      <a:pt x="432" y="240"/>
+                      <a:pt x="624" y="272"/>
+                    </a:cubicBezTo>
+                    <a:lnTo>
+                      <a:pt x="624" y="0"/>
+                    </a:lnTo>
+                    <a:lnTo>
+                      <a:pt x="0" y="0"/>
+                    </a:lnTo>
+                    <a:close/>
+                  </a:path>
+                </a:pathLst>
+              </a:custGeom>
+              <a:solidFill>
+                <a:schemeClr val="folHlink"/>
+              </a:solidFill>
+              <a:ln w="9525">
+                <a:noFill/>
+                <a:round/>
+                <a:headEnd/>
+                <a:tailEnd/>
+              </a:ln>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="none" anchor="ctr"/>
+              <a:lstStyle/>
+              <a:p>
+                <a:endParaRPr lang="en-US"/>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="7175" name="Freeform 7"/>
+              <p:cNvSpPr>
+                <a:spLocks/>
+              </p:cNvSpPr>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr bwMode="ltGray">
+              <a:xfrm rot="-5400000">
+                <a:off x="-57" y="1752"/>
+                <a:ext cx="624" cy="255"/>
+              </a:xfrm>
+              <a:custGeom>
+                <a:avLst/>
+                <a:gdLst/>
+                <a:ahLst/>
+                <a:cxnLst>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="53"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="325"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="325"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="53"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="384" y="8"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="53"/>
+                  </a:cxn>
+                </a:cxnLst>
+                <a:rect l="0" t="0" r="r" b="b"/>
+                <a:pathLst>
+                  <a:path w="624" h="370">
+                    <a:moveTo>
+                      <a:pt x="0" y="53"/>
+                    </a:moveTo>
+                    <a:lnTo>
+                      <a:pt x="0" y="325"/>
+                    </a:lnTo>
+                    <a:cubicBezTo>
+                      <a:pt x="104" y="370"/>
+                      <a:pt x="520" y="370"/>
+                      <a:pt x="624" y="325"/>
+                    </a:cubicBezTo>
+                    <a:lnTo>
+                      <a:pt x="624" y="53"/>
+                    </a:lnTo>
+                    <a:cubicBezTo>
+                      <a:pt x="584" y="0"/>
+                      <a:pt x="488" y="8"/>
+                      <a:pt x="384" y="8"/>
+                    </a:cubicBezTo>
+                    <a:cubicBezTo>
+                      <a:pt x="280" y="8"/>
+                      <a:pt x="80" y="44"/>
+                      <a:pt x="0" y="53"/>
+                    </a:cubicBezTo>
+                    <a:close/>
+                  </a:path>
+                </a:pathLst>
+              </a:custGeom>
+              <a:solidFill>
+                <a:schemeClr val="bg2"/>
+              </a:solidFill>
+              <a:ln w="9525">
+                <a:noFill/>
+                <a:round/>
+                <a:headEnd/>
+                <a:tailEnd/>
+              </a:ln>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="none" anchor="ctr"/>
+              <a:lstStyle/>
+              <a:p>
+                <a:endParaRPr lang="en-US"/>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="7176" name="Freeform 8"/>
+              <p:cNvSpPr>
+                <a:spLocks/>
+              </p:cNvSpPr>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr bwMode="ltGray">
+              <a:xfrm rot="-5400000">
+                <a:off x="664" y="1733"/>
+                <a:ext cx="624" cy="294"/>
+              </a:xfrm>
+              <a:custGeom>
+                <a:avLst/>
+                <a:gdLst/>
+                <a:ahLst/>
+                <a:cxnLst>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="272"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="272"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                </a:cxnLst>
+                <a:rect l="0" t="0" r="r" b="b"/>
+                <a:pathLst>
+                  <a:path w="624" h="317">
+                    <a:moveTo>
+                      <a:pt x="0" y="0"/>
+                    </a:moveTo>
+                    <a:lnTo>
+                      <a:pt x="0" y="272"/>
+                    </a:lnTo>
+                    <a:cubicBezTo>
+                      <a:pt x="104" y="317"/>
+                      <a:pt x="520" y="317"/>
+                      <a:pt x="624" y="272"/>
+                    </a:cubicBezTo>
+                    <a:lnTo>
+                      <a:pt x="624" y="0"/>
+                    </a:lnTo>
+                    <a:cubicBezTo>
+                      <a:pt x="240" y="42"/>
+                      <a:pt x="130" y="0"/>
+                      <a:pt x="0" y="0"/>
+                    </a:cubicBezTo>
+                    <a:close/>
+                  </a:path>
+                </a:pathLst>
+              </a:custGeom>
+              <a:solidFill>
+                <a:schemeClr val="tx1"/>
+              </a:solidFill>
+              <a:ln w="9525">
+                <a:noFill/>
+                <a:round/>
+                <a:headEnd/>
+                <a:tailEnd/>
+              </a:ln>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="none" anchor="ctr"/>
+              <a:lstStyle/>
+              <a:p>
+                <a:endParaRPr lang="en-US"/>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="7177" name="Freeform 9"/>
+              <p:cNvSpPr>
+                <a:spLocks/>
+              </p:cNvSpPr>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr bwMode="ltGray">
+              <a:xfrm rot="-5400000">
+                <a:off x="442" y="1699"/>
+                <a:ext cx="624" cy="362"/>
+              </a:xfrm>
+              <a:custGeom>
+                <a:avLst/>
+                <a:gdLst/>
+                <a:ahLst/>
+                <a:cxnLst>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="272"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="240" y="240"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="272"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                </a:cxnLst>
+                <a:rect l="0" t="0" r="r" b="b"/>
+                <a:pathLst>
+                  <a:path w="624" h="272">
+                    <a:moveTo>
+                      <a:pt x="0" y="0"/>
+                    </a:moveTo>
+                    <a:cubicBezTo>
+                      <a:pt x="0" y="0"/>
+                      <a:pt x="0" y="272"/>
+                      <a:pt x="0" y="272"/>
+                    </a:cubicBezTo>
+                    <a:cubicBezTo>
+                      <a:pt x="96" y="240"/>
+                      <a:pt x="136" y="240"/>
+                      <a:pt x="240" y="240"/>
+                    </a:cubicBezTo>
+                    <a:cubicBezTo>
+                      <a:pt x="344" y="240"/>
+                      <a:pt x="528" y="272"/>
+                      <a:pt x="624" y="272"/>
+                    </a:cubicBezTo>
+                    <a:lnTo>
+                      <a:pt x="624" y="0"/>
+                    </a:lnTo>
+                    <a:lnTo>
+                      <a:pt x="0" y="0"/>
+                    </a:lnTo>
+                    <a:close/>
+                  </a:path>
+                </a:pathLst>
+              </a:custGeom>
+              <a:solidFill>
+                <a:schemeClr val="accent2"/>
+              </a:solidFill>
+              <a:ln w="9525">
+                <a:noFill/>
+                <a:round/>
+                <a:headEnd/>
+                <a:tailEnd/>
+              </a:ln>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="none" anchor="ctr"/>
+              <a:lstStyle/>
+              <a:p>
+                <a:endParaRPr lang="en-US"/>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="7178" name="Freeform 10"/>
+              <p:cNvSpPr>
+                <a:spLocks/>
+              </p:cNvSpPr>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr bwMode="ltGray">
+              <a:xfrm rot="-5400000">
+                <a:off x="156" y="1726"/>
+                <a:ext cx="632" cy="315"/>
+              </a:xfrm>
+              <a:custGeom>
+                <a:avLst/>
+                <a:gdLst/>
+                <a:ahLst/>
+                <a:cxnLst>
+                  <a:cxn ang="0">
+                    <a:pos x="8" y="45"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="8" y="317"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="248" y="317"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="632" y="317"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="632" y="45"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="104" y="45"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="8" y="45"/>
+                  </a:cxn>
+                </a:cxnLst>
+                <a:rect l="0" t="0" r="r" b="b"/>
+                <a:pathLst>
+                  <a:path w="632" h="362">
+                    <a:moveTo>
+                      <a:pt x="8" y="45"/>
+                    </a:moveTo>
+                    <a:lnTo>
+                      <a:pt x="8" y="317"/>
+                    </a:lnTo>
+                    <a:cubicBezTo>
+                      <a:pt x="48" y="362"/>
+                      <a:pt x="144" y="317"/>
+                      <a:pt x="248" y="317"/>
+                    </a:cubicBezTo>
+                    <a:cubicBezTo>
+                      <a:pt x="352" y="317"/>
+                      <a:pt x="568" y="362"/>
+                      <a:pt x="632" y="317"/>
+                    </a:cubicBezTo>
+                    <a:lnTo>
+                      <a:pt x="632" y="45"/>
+                    </a:lnTo>
+                    <a:cubicBezTo>
+                      <a:pt x="544" y="0"/>
+                      <a:pt x="208" y="45"/>
+                      <a:pt x="104" y="45"/>
+                    </a:cubicBezTo>
+                    <a:cubicBezTo>
+                      <a:pt x="0" y="45"/>
+                      <a:pt x="28" y="45"/>
+                      <a:pt x="8" y="45"/>
+                    </a:cubicBezTo>
+                    <a:close/>
+                  </a:path>
+                </a:pathLst>
+              </a:custGeom>
+              <a:solidFill>
+                <a:schemeClr val="tx2"/>
+              </a:solidFill>
+              <a:ln w="9525">
+                <a:noFill/>
+                <a:round/>
+                <a:headEnd/>
+                <a:tailEnd/>
+              </a:ln>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="none" anchor="ctr"/>
+              <a:lstStyle/>
+              <a:p>
+                <a:endParaRPr lang="en-US"/>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="7179" name="Freeform 11"/>
+              <p:cNvSpPr>
+                <a:spLocks/>
+              </p:cNvSpPr>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr bwMode="ltGray">
+              <a:xfrm rot="-5400000">
+                <a:off x="3211" y="1664"/>
+                <a:ext cx="624" cy="421"/>
+              </a:xfrm>
+              <a:custGeom>
+                <a:avLst/>
+                <a:gdLst/>
+                <a:ahLst/>
+                <a:cxnLst>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="272"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="272"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                </a:cxnLst>
+                <a:rect l="0" t="0" r="r" b="b"/>
+                <a:pathLst>
+                  <a:path w="624" h="317">
+                    <a:moveTo>
+                      <a:pt x="0" y="0"/>
+                    </a:moveTo>
+                    <a:cubicBezTo>
+                      <a:pt x="0" y="0"/>
+                      <a:pt x="0" y="272"/>
+                      <a:pt x="0" y="272"/>
+                    </a:cubicBezTo>
+                    <a:cubicBezTo>
+                      <a:pt x="432" y="224"/>
+                      <a:pt x="520" y="317"/>
+                      <a:pt x="624" y="272"/>
+                    </a:cubicBezTo>
+                    <a:lnTo>
+                      <a:pt x="624" y="0"/>
+                    </a:lnTo>
+                    <a:lnTo>
+                      <a:pt x="0" y="0"/>
+                    </a:lnTo>
+                    <a:close/>
+                  </a:path>
+                </a:pathLst>
+              </a:custGeom>
+              <a:solidFill>
+                <a:schemeClr val="bg2"/>
+              </a:solidFill>
+              <a:ln w="9525">
+                <a:noFill/>
+                <a:round/>
+                <a:headEnd/>
+                <a:tailEnd/>
+              </a:ln>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="none" anchor="ctr"/>
+              <a:lstStyle/>
+              <a:p>
+                <a:endParaRPr lang="en-US"/>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="7180" name="Freeform 12"/>
+              <p:cNvSpPr>
+                <a:spLocks/>
+              </p:cNvSpPr>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr bwMode="ltGray">
+              <a:xfrm rot="-5400000">
+                <a:off x="2870" y="1664"/>
+                <a:ext cx="624" cy="422"/>
+              </a:xfrm>
+              <a:custGeom>
+                <a:avLst/>
+                <a:gdLst/>
+                <a:ahLst/>
+                <a:cxnLst>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="272"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="272"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                </a:cxnLst>
+                <a:rect l="0" t="0" r="r" b="b"/>
+                <a:pathLst>
+                  <a:path w="624" h="317">
+                    <a:moveTo>
+                      <a:pt x="0" y="0"/>
+                    </a:moveTo>
+                    <a:lnTo>
+                      <a:pt x="0" y="272"/>
+                    </a:lnTo>
+                    <a:cubicBezTo>
+                      <a:pt x="104" y="317"/>
+                      <a:pt x="432" y="240"/>
+                      <a:pt x="624" y="272"/>
+                    </a:cubicBezTo>
+                    <a:lnTo>
+                      <a:pt x="624" y="0"/>
+                    </a:lnTo>
+                    <a:lnTo>
+                      <a:pt x="0" y="0"/>
+                    </a:lnTo>
+                    <a:close/>
+                  </a:path>
+                </a:pathLst>
+              </a:custGeom>
+              <a:solidFill>
+                <a:schemeClr val="tx1"/>
+              </a:solidFill>
+              <a:ln w="9525">
+                <a:noFill/>
+                <a:round/>
+                <a:headEnd/>
+                <a:tailEnd/>
+              </a:ln>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="none" anchor="ctr"/>
+              <a:lstStyle/>
+              <a:p>
+                <a:endParaRPr lang="en-US"/>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="7181" name="Freeform 13"/>
+              <p:cNvSpPr>
+                <a:spLocks/>
+              </p:cNvSpPr>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr bwMode="ltGray">
+              <a:xfrm rot="-5400000">
+                <a:off x="1830" y="1747"/>
+                <a:ext cx="624" cy="255"/>
+              </a:xfrm>
+              <a:custGeom>
+                <a:avLst/>
+                <a:gdLst/>
+                <a:ahLst/>
+                <a:cxnLst>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="53"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="325"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="325"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="53"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="384" y="8"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="53"/>
+                  </a:cxn>
+                </a:cxnLst>
+                <a:rect l="0" t="0" r="r" b="b"/>
+                <a:pathLst>
+                  <a:path w="624" h="370">
+                    <a:moveTo>
+                      <a:pt x="0" y="53"/>
+                    </a:moveTo>
+                    <a:lnTo>
+                      <a:pt x="0" y="325"/>
+                    </a:lnTo>
+                    <a:cubicBezTo>
+                      <a:pt x="104" y="370"/>
+                      <a:pt x="520" y="370"/>
+                      <a:pt x="624" y="325"/>
+                    </a:cubicBezTo>
+                    <a:lnTo>
+                      <a:pt x="624" y="53"/>
+                    </a:lnTo>
+                    <a:cubicBezTo>
+                      <a:pt x="584" y="0"/>
+                      <a:pt x="488" y="8"/>
+                      <a:pt x="384" y="8"/>
+                    </a:cubicBezTo>
+                    <a:cubicBezTo>
+                      <a:pt x="280" y="8"/>
+                      <a:pt x="80" y="44"/>
+                      <a:pt x="0" y="53"/>
+                    </a:cubicBezTo>
+                    <a:close/>
+                  </a:path>
+                </a:pathLst>
+              </a:custGeom>
+              <a:solidFill>
+                <a:schemeClr val="tx2"/>
+              </a:solidFill>
+              <a:ln w="9525">
+                <a:noFill/>
+                <a:round/>
+                <a:headEnd/>
+                <a:tailEnd/>
+              </a:ln>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="none" anchor="ctr"/>
+              <a:lstStyle/>
+              <a:p>
+                <a:endParaRPr lang="en-US"/>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="7182" name="Freeform 14"/>
+              <p:cNvSpPr>
+                <a:spLocks/>
+              </p:cNvSpPr>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr bwMode="ltGray">
+              <a:xfrm rot="-5400000">
+                <a:off x="2551" y="1728"/>
+                <a:ext cx="624" cy="294"/>
+              </a:xfrm>
+              <a:custGeom>
+                <a:avLst/>
+                <a:gdLst/>
+                <a:ahLst/>
+                <a:cxnLst>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="272"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="272"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                </a:cxnLst>
+                <a:rect l="0" t="0" r="r" b="b"/>
+                <a:pathLst>
+                  <a:path w="624" h="317">
+                    <a:moveTo>
+                      <a:pt x="0" y="0"/>
+                    </a:moveTo>
+                    <a:lnTo>
+                      <a:pt x="0" y="272"/>
+                    </a:lnTo>
+                    <a:cubicBezTo>
+                      <a:pt x="104" y="317"/>
+                      <a:pt x="520" y="317"/>
+                      <a:pt x="624" y="272"/>
+                    </a:cubicBezTo>
+                    <a:lnTo>
+                      <a:pt x="624" y="0"/>
+                    </a:lnTo>
+                    <a:cubicBezTo>
+                      <a:pt x="240" y="42"/>
+                      <a:pt x="130" y="0"/>
+                      <a:pt x="0" y="0"/>
+                    </a:cubicBezTo>
+                    <a:close/>
+                  </a:path>
+                </a:pathLst>
+              </a:custGeom>
+              <a:solidFill>
+                <a:schemeClr val="folHlink"/>
+              </a:solidFill>
+              <a:ln w="9525">
+                <a:noFill/>
+                <a:round/>
+                <a:headEnd/>
+                <a:tailEnd/>
+              </a:ln>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="none" anchor="ctr"/>
+              <a:lstStyle/>
+              <a:p>
+                <a:endParaRPr lang="en-US"/>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="7183" name="Freeform 15"/>
+              <p:cNvSpPr>
+                <a:spLocks/>
+              </p:cNvSpPr>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr bwMode="ltGray">
+              <a:xfrm rot="-5400000">
+                <a:off x="2330" y="1694"/>
+                <a:ext cx="624" cy="361"/>
+              </a:xfrm>
+              <a:custGeom>
+                <a:avLst/>
+                <a:gdLst/>
+                <a:ahLst/>
+                <a:cxnLst>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="272"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="240" y="240"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="272"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                </a:cxnLst>
+                <a:rect l="0" t="0" r="r" b="b"/>
+                <a:pathLst>
+                  <a:path w="624" h="272">
+                    <a:moveTo>
+                      <a:pt x="0" y="0"/>
+                    </a:moveTo>
+                    <a:cubicBezTo>
+                      <a:pt x="0" y="0"/>
+                      <a:pt x="0" y="272"/>
+                      <a:pt x="0" y="272"/>
+                    </a:cubicBezTo>
+                    <a:cubicBezTo>
+                      <a:pt x="96" y="240"/>
+                      <a:pt x="136" y="240"/>
+                      <a:pt x="240" y="240"/>
+                    </a:cubicBezTo>
+                    <a:cubicBezTo>
+                      <a:pt x="344" y="240"/>
+                      <a:pt x="528" y="272"/>
+                      <a:pt x="624" y="272"/>
+                    </a:cubicBezTo>
+                    <a:lnTo>
+                      <a:pt x="624" y="0"/>
+                    </a:lnTo>
+                    <a:lnTo>
+                      <a:pt x="0" y="0"/>
+                    </a:lnTo>
+                    <a:close/>
+                  </a:path>
+                </a:pathLst>
+              </a:custGeom>
+              <a:solidFill>
+                <a:schemeClr val="accent2"/>
+              </a:solidFill>
+              <a:ln w="9525">
+                <a:noFill/>
+                <a:round/>
+                <a:headEnd/>
+                <a:tailEnd/>
+              </a:ln>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="none" anchor="ctr"/>
+              <a:lstStyle/>
+              <a:p>
+                <a:endParaRPr lang="en-US"/>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="7184" name="Freeform 16"/>
+              <p:cNvSpPr>
+                <a:spLocks/>
+              </p:cNvSpPr>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr bwMode="ltGray">
+              <a:xfrm rot="-5400000">
+                <a:off x="2043" y="1721"/>
+                <a:ext cx="632" cy="316"/>
+              </a:xfrm>
+              <a:custGeom>
+                <a:avLst/>
+                <a:gdLst/>
+                <a:ahLst/>
+                <a:cxnLst>
+                  <a:cxn ang="0">
+                    <a:pos x="8" y="45"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="8" y="317"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="248" y="317"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="632" y="317"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="632" y="45"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="104" y="45"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="8" y="45"/>
+                  </a:cxn>
+                </a:cxnLst>
+                <a:rect l="0" t="0" r="r" b="b"/>
+                <a:pathLst>
+                  <a:path w="632" h="362">
+                    <a:moveTo>
+                      <a:pt x="8" y="45"/>
+                    </a:moveTo>
+                    <a:lnTo>
+                      <a:pt x="8" y="317"/>
+                    </a:lnTo>
+                    <a:cubicBezTo>
+                      <a:pt x="48" y="362"/>
+                      <a:pt x="144" y="317"/>
+                      <a:pt x="248" y="317"/>
+                    </a:cubicBezTo>
+                    <a:cubicBezTo>
+                      <a:pt x="352" y="317"/>
+                      <a:pt x="568" y="362"/>
+                      <a:pt x="632" y="317"/>
+                    </a:cubicBezTo>
+                    <a:lnTo>
+                      <a:pt x="632" y="45"/>
+                    </a:lnTo>
+                    <a:cubicBezTo>
+                      <a:pt x="544" y="0"/>
+                      <a:pt x="208" y="45"/>
+                      <a:pt x="104" y="45"/>
+                    </a:cubicBezTo>
+                    <a:cubicBezTo>
+                      <a:pt x="0" y="45"/>
+                      <a:pt x="28" y="45"/>
+                      <a:pt x="8" y="45"/>
+                    </a:cubicBezTo>
+                    <a:close/>
+                  </a:path>
+                </a:pathLst>
+              </a:custGeom>
+              <a:solidFill>
+                <a:schemeClr val="hlink"/>
+              </a:solidFill>
+              <a:ln w="9525">
+                <a:noFill/>
+                <a:round/>
+                <a:headEnd/>
+                <a:tailEnd/>
+              </a:ln>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="none" anchor="ctr"/>
+              <a:lstStyle/>
+              <a:p>
+                <a:endParaRPr lang="en-US"/>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="7185" name="Freeform 17"/>
+              <p:cNvSpPr>
+                <a:spLocks/>
+              </p:cNvSpPr>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr bwMode="ltGray">
+              <a:xfrm rot="-5400000">
+                <a:off x="4077" y="1669"/>
+                <a:ext cx="624" cy="421"/>
+              </a:xfrm>
+              <a:custGeom>
+                <a:avLst/>
+                <a:gdLst/>
+                <a:ahLst/>
+                <a:cxnLst>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="272"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="272"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                </a:cxnLst>
+                <a:rect l="0" t="0" r="r" b="b"/>
+                <a:pathLst>
+                  <a:path w="624" h="317">
+                    <a:moveTo>
+                      <a:pt x="0" y="0"/>
+                    </a:moveTo>
+                    <a:cubicBezTo>
+                      <a:pt x="0" y="0"/>
+                      <a:pt x="0" y="272"/>
+                      <a:pt x="0" y="272"/>
+                    </a:cubicBezTo>
+                    <a:cubicBezTo>
+                      <a:pt x="432" y="224"/>
+                      <a:pt x="520" y="317"/>
+                      <a:pt x="624" y="272"/>
+                    </a:cubicBezTo>
+                    <a:lnTo>
+                      <a:pt x="624" y="0"/>
+                    </a:lnTo>
+                    <a:lnTo>
+                      <a:pt x="0" y="0"/>
+                    </a:lnTo>
+                    <a:close/>
+                  </a:path>
+                </a:pathLst>
+              </a:custGeom>
+              <a:solidFill>
+                <a:schemeClr val="hlink"/>
+              </a:solidFill>
+              <a:ln w="9525">
+                <a:noFill/>
+                <a:round/>
+                <a:headEnd/>
+                <a:tailEnd/>
+              </a:ln>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="none" anchor="ctr"/>
+              <a:lstStyle/>
+              <a:p>
+                <a:endParaRPr lang="en-US"/>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="7186" name="Freeform 18"/>
+              <p:cNvSpPr>
+                <a:spLocks/>
+              </p:cNvSpPr>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr bwMode="ltGray">
+              <a:xfrm rot="-5400000">
+                <a:off x="3736" y="1669"/>
+                <a:ext cx="624" cy="422"/>
+              </a:xfrm>
+              <a:custGeom>
+                <a:avLst/>
+                <a:gdLst/>
+                <a:ahLst/>
+                <a:cxnLst>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="272"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="272"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                </a:cxnLst>
+                <a:rect l="0" t="0" r="r" b="b"/>
+                <a:pathLst>
+                  <a:path w="624" h="317">
+                    <a:moveTo>
+                      <a:pt x="0" y="0"/>
+                    </a:moveTo>
+                    <a:lnTo>
+                      <a:pt x="0" y="272"/>
+                    </a:lnTo>
+                    <a:cubicBezTo>
+                      <a:pt x="104" y="317"/>
+                      <a:pt x="432" y="240"/>
+                      <a:pt x="624" y="272"/>
+                    </a:cubicBezTo>
+                    <a:lnTo>
+                      <a:pt x="624" y="0"/>
+                    </a:lnTo>
+                    <a:lnTo>
+                      <a:pt x="0" y="0"/>
+                    </a:lnTo>
+                    <a:close/>
+                  </a:path>
+                </a:pathLst>
+              </a:custGeom>
+              <a:solidFill>
+                <a:schemeClr val="tx2"/>
+              </a:solidFill>
+              <a:ln w="9525">
+                <a:noFill/>
+                <a:round/>
+                <a:headEnd/>
+                <a:tailEnd/>
+              </a:ln>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="none" anchor="ctr"/>
+              <a:lstStyle/>
+              <a:p>
+                <a:endParaRPr lang="en-US"/>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="7187" name="Freeform 19"/>
+              <p:cNvSpPr>
+                <a:spLocks/>
+              </p:cNvSpPr>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr bwMode="ltGray">
+              <a:xfrm rot="-5400000">
+                <a:off x="4584" y="1747"/>
+                <a:ext cx="624" cy="255"/>
+              </a:xfrm>
+              <a:custGeom>
+                <a:avLst/>
+                <a:gdLst/>
+                <a:ahLst/>
+                <a:cxnLst>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="53"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="325"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="325"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="53"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="384" y="8"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="53"/>
+                  </a:cxn>
+                </a:cxnLst>
+                <a:rect l="0" t="0" r="r" b="b"/>
+                <a:pathLst>
+                  <a:path w="624" h="370">
+                    <a:moveTo>
+                      <a:pt x="0" y="53"/>
+                    </a:moveTo>
+                    <a:lnTo>
+                      <a:pt x="0" y="325"/>
+                    </a:lnTo>
+                    <a:cubicBezTo>
+                      <a:pt x="104" y="370"/>
+                      <a:pt x="520" y="370"/>
+                      <a:pt x="624" y="325"/>
+                    </a:cubicBezTo>
+                    <a:lnTo>
+                      <a:pt x="624" y="53"/>
+                    </a:lnTo>
+                    <a:cubicBezTo>
+                      <a:pt x="584" y="0"/>
+                      <a:pt x="488" y="8"/>
+                      <a:pt x="384" y="8"/>
+                    </a:cubicBezTo>
+                    <a:cubicBezTo>
+                      <a:pt x="280" y="8"/>
+                      <a:pt x="80" y="44"/>
+                      <a:pt x="0" y="53"/>
+                    </a:cubicBezTo>
+                    <a:close/>
+                  </a:path>
+                </a:pathLst>
+              </a:custGeom>
+              <a:solidFill>
+                <a:schemeClr val="folHlink"/>
+              </a:solidFill>
+              <a:ln w="9525">
+                <a:noFill/>
+                <a:round/>
+                <a:headEnd/>
+                <a:tailEnd/>
+              </a:ln>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="none" anchor="ctr"/>
+              <a:lstStyle/>
+              <a:p>
+                <a:endParaRPr lang="en-US"/>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="7188" name="Freeform 20"/>
+              <p:cNvSpPr>
+                <a:spLocks/>
+              </p:cNvSpPr>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr bwMode="ltGray">
+              <a:xfrm>
+                <a:off x="5469" y="1562"/>
+                <a:ext cx="291" cy="625"/>
+              </a:xfrm>
+              <a:custGeom>
+                <a:avLst/>
+                <a:gdLst/>
+                <a:ahLst/>
+                <a:cxnLst>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="624"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="291" y="625"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="291" y="6"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="624"/>
+                  </a:cxn>
+                </a:cxnLst>
+                <a:rect l="0" t="0" r="r" b="b"/>
+                <a:pathLst>
+                  <a:path w="291" h="625">
+                    <a:moveTo>
+                      <a:pt x="0" y="624"/>
+                    </a:moveTo>
+                    <a:lnTo>
+                      <a:pt x="291" y="625"/>
+                    </a:lnTo>
+                    <a:lnTo>
+                      <a:pt x="291" y="6"/>
+                    </a:lnTo>
+                    <a:lnTo>
+                      <a:pt x="0" y="0"/>
+                    </a:lnTo>
+                    <a:cubicBezTo>
+                      <a:pt x="39" y="384"/>
+                      <a:pt x="0" y="494"/>
+                      <a:pt x="0" y="624"/>
+                    </a:cubicBezTo>
+                    <a:close/>
+                  </a:path>
+                </a:pathLst>
+              </a:custGeom>
+              <a:solidFill>
+                <a:schemeClr val="tx1"/>
+              </a:solidFill>
+              <a:ln w="9525">
+                <a:noFill/>
+                <a:round/>
+                <a:headEnd/>
+                <a:tailEnd/>
+              </a:ln>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="none" anchor="ctr"/>
+              <a:lstStyle/>
+              <a:p>
+                <a:endParaRPr lang="en-US"/>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="7189" name="Freeform 21"/>
+              <p:cNvSpPr>
+                <a:spLocks/>
+              </p:cNvSpPr>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr bwMode="ltGray">
+              <a:xfrm rot="-5400000">
+                <a:off x="5084" y="1694"/>
+                <a:ext cx="624" cy="361"/>
+              </a:xfrm>
+              <a:custGeom>
+                <a:avLst/>
+                <a:gdLst/>
+                <a:ahLst/>
+                <a:cxnLst>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="272"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="240" y="240"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="272"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="624" y="0"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="0" y="0"/>
+                  </a:cxn>
+                </a:cxnLst>
+                <a:rect l="0" t="0" r="r" b="b"/>
+                <a:pathLst>
+                  <a:path w="624" h="272">
+                    <a:moveTo>
+                      <a:pt x="0" y="0"/>
+                    </a:moveTo>
+                    <a:cubicBezTo>
+                      <a:pt x="0" y="0"/>
+                      <a:pt x="0" y="272"/>
+                      <a:pt x="0" y="272"/>
+                    </a:cubicBezTo>
+                    <a:cubicBezTo>
+                      <a:pt x="96" y="240"/>
+                      <a:pt x="136" y="240"/>
+                      <a:pt x="240" y="240"/>
+                    </a:cubicBezTo>
+                    <a:cubicBezTo>
+                      <a:pt x="344" y="240"/>
+                      <a:pt x="528" y="272"/>
+                      <a:pt x="624" y="272"/>
+                    </a:cubicBezTo>
+                    <a:lnTo>
+                      <a:pt x="624" y="0"/>
+                    </a:lnTo>
+                    <a:lnTo>
+                      <a:pt x="0" y="0"/>
+                    </a:lnTo>
+                    <a:close/>
+                  </a:path>
+                </a:pathLst>
+              </a:custGeom>
+              <a:solidFill>
+                <a:schemeClr val="accent2"/>
+              </a:solidFill>
+              <a:ln w="9525">
+                <a:noFill/>
+                <a:round/>
+                <a:headEnd/>
+                <a:tailEnd/>
+              </a:ln>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="none" anchor="ctr"/>
+              <a:lstStyle/>
+              <a:p>
+                <a:endParaRPr lang="en-US"/>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="7190" name="Freeform 22"/>
+              <p:cNvSpPr>
+                <a:spLocks/>
+              </p:cNvSpPr>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr bwMode="ltGray">
+              <a:xfrm rot="-5400000">
+                <a:off x="4797" y="1721"/>
+                <a:ext cx="632" cy="316"/>
+              </a:xfrm>
+              <a:custGeom>
+                <a:avLst/>
+                <a:gdLst/>
+                <a:ahLst/>
+                <a:cxnLst>
+                  <a:cxn ang="0">
+                    <a:pos x="8" y="45"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="8" y="317"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="248" y="317"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="632" y="317"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="632" y="45"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="104" y="45"/>
+                  </a:cxn>
+                  <a:cxn ang="0">
+                    <a:pos x="8" y="45"/>
+                  </a:cxn>
+                </a:cxnLst>
+                <a:rect l="0" t="0" r="r" b="b"/>
+                <a:pathLst>
+                  <a:path w="632" h="362">
+                    <a:moveTo>
+                      <a:pt x="8" y="45"/>
+                    </a:moveTo>
+                    <a:lnTo>
+                      <a:pt x="8" y="317"/>
+                    </a:lnTo>
+                    <a:cubicBezTo>
+                      <a:pt x="48" y="362"/>
+                      <a:pt x="144" y="317"/>
+                      <a:pt x="248" y="317"/>
+                    </a:cubicBezTo>
+                    <a:cubicBezTo>
+                      <a:pt x="352" y="317"/>
+                      <a:pt x="568" y="362"/>
+                      <a:pt x="632" y="317"/>
+                    </a:cubicBezTo>
+                    <a:lnTo>
+                      <a:pt x="632" y="45"/>
+                    </a:lnTo>
+                    <a:cubicBezTo>
+                      <a:pt x="544" y="0"/>
+                      <a:pt x="208" y="45"/>
+                      <a:pt x="104" y="45"/>
+                    </a:cubicBezTo>
+                    <a:cubicBezTo>
+                      <a:pt x="0" y="45"/>
+                      <a:pt x="28" y="45"/>
+                      <a:pt x="8" y="45"/>
+                    </a:cubicBezTo>
+                    <a:close/>
+                  </a:path>
+                </a:pathLst>
+              </a:custGeom>
+              <a:solidFill>
+                <a:schemeClr val="tx2"/>
+              </a:solidFill>
+              <a:ln w="9525">
+                <a:noFill/>
+                <a:round/>
+                <a:headEnd/>
+                <a:tailEnd/>
+              </a:ln>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="none" anchor="ctr"/>
+              <a:lstStyle/>
+              <a:p>
+                <a:endParaRPr lang="en-US"/>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+        </p:grpSp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="7191" name="Freeform 23"/>
+            <p:cNvSpPr>
+              <a:spLocks/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="ltGray">
+            <a:xfrm flipH="true">
+              <a:off x="-2" y="1536"/>
+              <a:ext cx="5762" cy="412"/>
+            </a:xfrm>
+            <a:custGeom>
+              <a:avLst/>
+              <a:gdLst/>
+              <a:ahLst/>
+              <a:cxnLst>
+                <a:cxn ang="0">
+                  <a:pos x="0" y="196"/>
+                </a:cxn>
+                <a:cxn ang="0">
+                  <a:pos x="5762" y="188"/>
+                </a:cxn>
+                <a:cxn ang="0">
+                  <a:pos x="5762" y="4"/>
+                </a:cxn>
+                <a:cxn ang="0">
+                  <a:pos x="0" y="0"/>
+                </a:cxn>
+                <a:cxn ang="0">
+                  <a:pos x="0" y="196"/>
+                </a:cxn>
+              </a:cxnLst>
+              <a:rect l="0" t="0" r="r" b="b"/>
+              <a:pathLst>
+                <a:path w="5762" h="385">
+                  <a:moveTo>
+                    <a:pt x="0" y="196"/>
+                  </a:moveTo>
+                  <a:cubicBezTo>
+                    <a:pt x="1667" y="385"/>
+                    <a:pt x="2275" y="93"/>
+                    <a:pt x="5762" y="188"/>
+                  </a:cubicBezTo>
+                  <a:lnTo>
+                    <a:pt x="5762" y="4"/>
+                  </a:lnTo>
+                  <a:lnTo>
+                    <a:pt x="0" y="0"/>
+                  </a:lnTo>
+                  <a:lnTo>
+                    <a:pt x="0" y="196"/>
+                  </a:lnTo>
+                  <a:close/>
+                </a:path>
+              </a:pathLst>
+            </a:custGeom>
+            <a:gradFill rotWithShape="false">
+              <a:gsLst>
+                <a:gs pos="0">
+                  <a:schemeClr val="bg1"/>
+                </a:gs>
+                <a:gs pos="100000">
+                  <a:srgbClr val="767676"/>
+                </a:gs>
+              </a:gsLst>
+              <a:lin ang="5400000" scaled="true"/>
+            </a:gradFill>
+            <a:ln w="9525" cap="flat">
+              <a:noFill/>
+              <a:prstDash val="solid"/>
+              <a:miter lim="800000"/>
+              <a:headEnd w="med" len="med"/>
+              <a:tailEnd w="med" len="med"/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="none" anchor="ctr"/>
+            <a:lstStyle/>
+            <a:p>
+              <a:endParaRPr lang="en-US"/>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="7192" name="Freeform 24"/>
+            <p:cNvSpPr>
+              <a:spLocks/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="ltGray">
+            <a:xfrm flipH="true">
+              <a:off x="-2" y="2017"/>
+              <a:ext cx="5761" cy="189"/>
+            </a:xfrm>
+            <a:custGeom>
+              <a:avLst/>
+              <a:gdLst/>
+              <a:ahLst/>
+              <a:cxnLst>
+                <a:cxn ang="0">
+                  <a:pos x="0" y="28"/>
+                </a:cxn>
+                <a:cxn ang="0">
+                  <a:pos x="5761" y="0"/>
+                </a:cxn>
+                <a:cxn ang="0">
+                  <a:pos x="5761" y="189"/>
+                </a:cxn>
+                <a:cxn ang="0">
+                  <a:pos x="1" y="189"/>
+                </a:cxn>
+                <a:cxn ang="0">
+                  <a:pos x="0" y="28"/>
+                </a:cxn>
+              </a:cxnLst>
+              <a:rect l="0" t="0" r="r" b="b"/>
+              <a:pathLst>
+                <a:path w="5761" h="189">
+                  <a:moveTo>
+                    <a:pt x="0" y="28"/>
+                  </a:moveTo>
+                  <a:cubicBezTo>
+                    <a:pt x="961" y="0"/>
+                    <a:pt x="4971" y="161"/>
+                    <a:pt x="5761" y="0"/>
+                  </a:cubicBezTo>
+                  <a:lnTo>
+                    <a:pt x="5761" y="189"/>
+                  </a:lnTo>
+                  <a:lnTo>
+                    <a:pt x="1" y="189"/>
+                  </a:lnTo>
+                  <a:lnTo>
+                    <a:pt x="0" y="28"/>
+                  </a:lnTo>
+                  <a:close/>
+                </a:path>
+              </a:pathLst>
+            </a:custGeom>
+            <a:gradFill rotWithShape="false">
+              <a:gsLst>
+                <a:gs pos="0">
+                  <a:srgbClr val="767676"/>
+                </a:gs>
+                <a:gs pos="100000">
+                  <a:schemeClr val="bg1"/>
+                </a:gs>
+              </a:gsLst>
+              <a:lin ang="5400000" scaled="true"/>
+            </a:gradFill>
+            <a:ln w="9525" cap="flat">
+              <a:noFill/>
+              <a:prstDash val="solid"/>
+              <a:miter lim="800000"/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="none" anchor="ctr"/>
+            <a:lstStyle/>
+            <a:p>
+              <a:endParaRPr lang="en-US"/>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+      </p:grpSp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="7193" name="Rectangle 25"/>
+          <p:cNvSpPr>
+            <a:spLocks noGrp="true" noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr>
+            <p:ph type="ctrTitle"/>
+          </p:nvPr>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="1173163" y="198438"/>
+            <a:ext cx="7772400" cy="2286000"/>
+          </a:xfrm>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr anchor="b">
+            <a:spAutoFit/>
+          </a:bodyPr>
+          <a:lstStyle>
+            <a:lvl1pPr>
+              <a:defRPr sz="7200"/>
+            </a:lvl1pPr>
+          </a:lstStyle>
+          <a:p>
+            <a:r>
+              <a:rPr lang="en-US"/>
+              <a:t>Click to edit Master title style</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="7194" name="Rectangle 26"/>
+          <p:cNvSpPr>
+            <a:spLocks noGrp="true" noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr>
+            <p:ph type="subTitle" idx="1"/>
+          </p:nvPr>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="1166813" y="3886200"/>
+            <a:ext cx="6400800" cy="1752600"/>
+          </a:xfrm>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr/>
+          <a:lstStyle>
+            <a:lvl1pPr marL="0" indent="0">
+              <a:buFont typeface="Wingdings" pitchFamily="2" charset="2"/>
+              <a:buNone/>
+              <a:defRPr sz="4000"/>
+            </a:lvl1pPr>
+          </a:lstStyle>
+          <a:p>
+            <a:r>
+              <a:rPr lang="en-US"/>
+              <a:t>Click to edit Master subtitle style</a:t>
+            </a:r>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="7195" name="Rectangle 27"/>
+          <p:cNvSpPr>
+            <a:spLocks noGrp="true" noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr>
+            <p:ph type="dt" sz="half" idx="2"/>
+          </p:nvPr>
+        </p:nvSpPr>
+        <p:spPr>
+          <a:xfrm>
+            <a:off x="1166813" y="6248400"/>
+            <a:ext cx="1905000" cy="457200"/>
+          </a:xfrm>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr/>
+          <a:lstStyle>
+            <a:lvl1pPr>
+              <a:defRPr>
+                <a:solidFill>
+                  <a:srgbClr val="000000"/>
+                </a:solidFill>
+              </a:defRPr>
+            </a:lvl1pPr>
+          </a:lstStyle>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="7196" name="Rectangle 28"/>
+          <p:cNvSpPr>
+            <a:spLocks noGrp="true" noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr>
+            <p:ph type="ftr" sz="quarter" idx="3"/>
+          </p:nvPr>
+        </p:nvSpPr>
+        <p:spPr/>
+        <p:txBody>
+          <a:bodyPr/>
+          <a:lstStyle>
+            <a:lvl1pPr>
+              <a:defRPr>
+                <a:solidFill>
+                  <a:srgbClr val="000000"/>
+                </a:solidFill>
+              </a:defRPr>
+            </a:lvl1pPr>
+          </a:lstStyle>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="7197" name="Rectangle 29"/>
+          <p:cNvSpPr>
+            <a:spLocks noGrp="true" noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr>
+            <p:ph type="sldNum" sz="quarter" idx="4"/>
+          </p:nvPr>
+        </p:nvSpPr>
+        <p:spPr/>
+        <p:txBody>
+          <a:bodyPr/>
+          <a:lstStyle>
+            <a:lvl1pPr>
+              <a:defRPr>
+                <a:solidFill>
+                  <a:srgbClr val="000000"/>
+                </a:solidFill>
+              </a:defRPr>
+            </a:lvl1pPr>
+          </a:lstStyle>
+          <a:p>
+            <a:fld id="{FC96DA8B-E152-4C28-9503-C3DC380F6FCE}" type="slidenum">
+              <a:rPr lang="en-US"/>
+              <a:pPr/>
+              <a:t>‹#›</a:t>
+            </a:fld>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+    </p:spTree>
+  </p:cSld>
+  <p:clrMapOvr>
+    <a:masterClrMapping/>
+  </p:clrMapOvr>
+</p:sldLayout>

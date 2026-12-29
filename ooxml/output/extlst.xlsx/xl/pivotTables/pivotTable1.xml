@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pivotTableDefinition xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:x14="http://schemas.microsoft.com/office/spreadsheetml/2009/9/main" xmlns:xm="http://schemas.microsoft.com/office/excel/2006/main" name="PivotTable1" cacheId="2" applyNumberFormats="false" applyBorderFormats="false" applyFontFormats="false" applyPatternFormats="false" applyAlignmentFormats="false" applyWidthHeightFormats="true" dataCaption="Values" updatedVersion="4" minRefreshableVersion="3" useAutoFormatting="true" itemPrintTitles="true" createdVersion="4" indent="0" outline="true" outlineData="true" multipleFieldFilters="false">
+  <location ref="A1:C18" firstHeaderRow="1" firstDataRow="1" firstDataCol="0"/>
+  <pivotFields count="2">
+    <pivotField showAll="false"/>
+    <pivotField showAll="false"/>
+  </pivotFields>
+  <pivotTableStyleInfo name="PivotStyleLight16" showRowHeaders="true" showColHeaders="true" showRowStripes="false" showColStripes="false" showLastColumn="true"/>
+  <extLst>
+    <ext uri="{962EF5D1-5CA2-4c93-8EF4-DBF5C05439D2}">
+      <x14:pivotTableDefinition hideValuesRow="1"/>
+    </ext>
+  </extLst>
+</pivotTableDefinition>

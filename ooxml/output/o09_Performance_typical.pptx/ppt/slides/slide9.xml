@@ -1,0 +1,1441 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<p:sld xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:p="http://schemas.openxmlformats.org/presentationml/2006/main">
+  <p:cSld>
+    <p:spTree>
+      <p:nvGrpSpPr>
+        <p:cNvPr id="1" name=""/>
+        <p:cNvGrpSpPr/>
+        <p:nvPr/>
+      </p:nvGrpSpPr>
+      <p:grpSpPr>
+        <a:xfrm>
+          <a:off x="0" y="0"/>
+          <a:ext cx="0" cy="0"/>
+          <a:chOff x="0" y="0"/>
+          <a:chExt cx="0" cy="0"/>
+        </a:xfrm>
+      </p:grpSpPr>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="19458" name="Rectangle 2"/>
+          <p:cNvSpPr>
+            <a:spLocks noGrp="true" noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr>
+            <p:ph type="title"/>
+          </p:nvPr>
+        </p:nvSpPr>
+        <p:spPr/>
+        <p:txBody>
+          <a:bodyPr/>
+          <a:lstStyle/>
+          <a:p>
+            <a:r>
+              <a:rPr lang="en-US">
+                <a:latin typeface="Tahoma" pitchFamily="34" charset="0"/>
+                <a:cs typeface="Tahoma" pitchFamily="34" charset="0"/>
+              </a:rPr>
+              <a:t>Tediously Drawn “Network” diagrams </a:t>
+            </a:r>
+            <a:br>
+              <a:rPr lang="en-US">
+                <a:latin typeface="Tahoma" pitchFamily="34" charset="0"/>
+                <a:cs typeface="Tahoma" pitchFamily="34" charset="0"/>
+              </a:rPr>
+            </a:br>
+            <a:endParaRPr lang="en-US">
+              <a:latin typeface="Tahoma" pitchFamily="34" charset="0"/>
+              <a:cs typeface="Tahoma" pitchFamily="34" charset="0"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="19460" name="Oval 4"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeArrowheads="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="1143000" y="1447800"/>
+            <a:ext cx="7086600" cy="1143000"/>
+          </a:xfrm>
+          <a:prstGeom prst="ellipse">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:gradFill rotWithShape="false">
+            <a:gsLst>
+              <a:gs pos="0">
+                <a:schemeClr val="folHlink">
+                  <a:gamma/>
+                  <a:shade val="46275"/>
+                  <a:invGamma/>
+                </a:schemeClr>
+              </a:gs>
+              <a:gs pos="100000">
+                <a:schemeClr val="folHlink"/>
+              </a:gs>
+            </a:gsLst>
+            <a:lin ang="5400000" scaled="true"/>
+          </a:gradFill>
+          <a:ln w="9525">
+            <a:solidFill>
+              <a:schemeClr val="tx2"/>
+            </a:solidFill>
+            <a:round/>
+            <a:headEnd/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr"/>
+          <a:lstStyle/>
+          <a:p>
+            <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+            <a:r>
+              <a:rPr lang="en-US" b="true">
+                <a:solidFill>
+                  <a:schemeClr val="bg1"/>
+                </a:solidFill>
+                <a:effectLst>
+                  <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                    <a:srgbClr val="000000"/>
+                  </a:outerShdw>
+                </a:effectLst>
+                <a:latin typeface="Arial" charset="0"/>
+              </a:rPr>
+              <a:t>Ovals and rectangles are used the most</a:t>
+            </a:r>
+            <a:endParaRPr lang="en-US" sz="2000" b="true">
+              <a:solidFill>
+                <a:schemeClr val="bg1"/>
+              </a:solidFill>
+              <a:effectLst>
+                <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                  <a:srgbClr val="000000"/>
+                </a:outerShdw>
+              </a:effectLst>
+              <a:latin typeface="Arial" charset="0"/>
+            </a:endParaRPr>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+      <p:grpSp>
+        <p:nvGrpSpPr>
+          <p:cNvPr id="19461" name="Group 5"/>
+          <p:cNvGrpSpPr>
+            <a:grpSpLocks/>
+          </p:cNvGrpSpPr>
+          <p:nvPr/>
+        </p:nvGrpSpPr>
+        <p:grpSpPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="1371600" y="2514600"/>
+            <a:ext cx="6629400" cy="990600"/>
+            <a:chOff x="864" y="1584"/>
+            <a:chExt cx="4176" cy="624"/>
+          </a:xfrm>
+        </p:grpSpPr>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="19462" name="Line 6"/>
+            <p:cNvSpPr>
+              <a:spLocks noChangeShapeType="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="4320" y="1584"/>
+              <a:ext cx="192" cy="240"/>
+            </a:xfrm>
+            <a:prstGeom prst="line">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="31750">
+              <a:solidFill>
+                <a:schemeClr val="tx2"/>
+              </a:solidFill>
+              <a:round/>
+              <a:headEnd type="triangle" w="med" len="med"/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="none" anchor="ctr"/>
+            <a:lstStyle/>
+            <a:p>
+              <a:endParaRPr lang="en-US"/>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:grpSp>
+          <p:nvGrpSpPr>
+            <p:cNvPr id="19463" name="Group 7"/>
+            <p:cNvGrpSpPr>
+              <a:grpSpLocks/>
+            </p:cNvGrpSpPr>
+            <p:nvPr/>
+          </p:nvGrpSpPr>
+          <p:grpSpPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="864" y="1824"/>
+              <a:ext cx="4176" cy="384"/>
+              <a:chOff x="864" y="1824"/>
+              <a:chExt cx="4176" cy="384"/>
+            </a:xfrm>
+          </p:grpSpPr>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="19464" name="Rectangle 8"/>
+              <p:cNvSpPr>
+                <a:spLocks noChangeArrowheads="true"/>
+              </p:cNvSpPr>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr bwMode="auto">
+              <a:xfrm>
+                <a:off x="864" y="1824"/>
+                <a:ext cx="960" cy="384"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:gradFill rotWithShape="false">
+                <a:gsLst>
+                  <a:gs pos="0">
+                    <a:schemeClr val="accent2">
+                      <a:gamma/>
+                      <a:shade val="46275"/>
+                      <a:invGamma/>
+                    </a:schemeClr>
+                  </a:gs>
+                  <a:gs pos="100000">
+                    <a:schemeClr val="accent2"/>
+                  </a:gs>
+                </a:gsLst>
+                <a:lin ang="2700000" scaled="true"/>
+              </a:gradFill>
+              <a:ln w="9525">
+                <a:solidFill>
+                  <a:schemeClr val="tx2"/>
+                </a:solidFill>
+                <a:miter lim="800000"/>
+                <a:headEnd/>
+                <a:tailEnd/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="none" anchor="ctr"/>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+                <a:r>
+                  <a:rPr lang="en-US" sz="1800" b="true">
+                    <a:effectLst>
+                      <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                        <a:srgbClr val="FFFFFF"/>
+                      </a:outerShdw>
+                    </a:effectLst>
+                    <a:latin typeface="Arial" charset="0"/>
+                  </a:rPr>
+                  <a:t>Connector</a:t>
+                </a:r>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="19465" name="Rectangle 9"/>
+              <p:cNvSpPr>
+                <a:spLocks noChangeArrowheads="true"/>
+              </p:cNvSpPr>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr bwMode="auto">
+              <a:xfrm>
+                <a:off x="3024" y="1824"/>
+                <a:ext cx="960" cy="384"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:gradFill rotWithShape="false">
+                <a:gsLst>
+                  <a:gs pos="0">
+                    <a:schemeClr val="accent2">
+                      <a:gamma/>
+                      <a:shade val="46275"/>
+                      <a:invGamma/>
+                    </a:schemeClr>
+                  </a:gs>
+                  <a:gs pos="100000">
+                    <a:schemeClr val="accent2"/>
+                  </a:gs>
+                </a:gsLst>
+                <a:lin ang="2700000" scaled="true"/>
+              </a:gradFill>
+              <a:ln w="9525">
+                <a:solidFill>
+                  <a:schemeClr val="tx2"/>
+                </a:solidFill>
+                <a:miter lim="800000"/>
+                <a:headEnd/>
+                <a:tailEnd/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="none" anchor="ctr"/>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+                <a:r>
+                  <a:rPr lang="en-US" sz="1800" b="true">
+                    <a:effectLst>
+                      <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                        <a:srgbClr val="FFFFFF"/>
+                      </a:outerShdw>
+                    </a:effectLst>
+                    <a:latin typeface="Arial" charset="0"/>
+                  </a:rPr>
+                  <a:t>Popular</a:t>
+                </a:r>
+              </a:p>
+              <a:p>
+                <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+                <a:r>
+                  <a:rPr lang="en-US" sz="1800" b="true">
+                    <a:effectLst>
+                      <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                        <a:srgbClr val="FFFFFF"/>
+                      </a:outerShdw>
+                    </a:effectLst>
+                    <a:latin typeface="Arial" charset="0"/>
+                  </a:rPr>
+                  <a:t>Inside</a:t>
+                </a:r>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="19466" name="Rectangle 10"/>
+              <p:cNvSpPr>
+                <a:spLocks noChangeArrowheads="true"/>
+              </p:cNvSpPr>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr bwMode="auto">
+              <a:xfrm>
+                <a:off x="4080" y="1824"/>
+                <a:ext cx="960" cy="384"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:gradFill rotWithShape="false">
+                <a:gsLst>
+                  <a:gs pos="0">
+                    <a:schemeClr val="accent2">
+                      <a:gamma/>
+                      <a:shade val="46275"/>
+                      <a:invGamma/>
+                    </a:schemeClr>
+                  </a:gs>
+                  <a:gs pos="100000">
+                    <a:schemeClr val="accent2"/>
+                  </a:gs>
+                </a:gsLst>
+                <a:lin ang="2700000" scaled="true"/>
+              </a:gradFill>
+              <a:ln w="9525">
+                <a:solidFill>
+                  <a:schemeClr val="tx2"/>
+                </a:solidFill>
+                <a:miter lim="800000"/>
+                <a:headEnd/>
+                <a:tailEnd/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="none" anchor="ctr"/>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+                <a:r>
+                  <a:rPr lang="en-US" sz="1800" b="true">
+                    <a:effectLst>
+                      <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                        <a:srgbClr val="FFFFFF"/>
+                      </a:outerShdw>
+                    </a:effectLst>
+                    <a:latin typeface="Arial" charset="0"/>
+                  </a:rPr>
+                  <a:t>Shaded </a:t>
+                </a:r>
+              </a:p>
+              <a:p>
+                <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+                <a:r>
+                  <a:rPr lang="en-US" sz="1800" b="true">
+                    <a:effectLst>
+                      <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                        <a:srgbClr val="FFFFFF"/>
+                      </a:outerShdw>
+                    </a:effectLst>
+                    <a:latin typeface="Arial" charset="0"/>
+                  </a:rPr>
+                  <a:t>Boxes</a:t>
+                </a:r>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+          <p:sp>
+            <p:nvSpPr>
+              <p:cNvPr id="19467" name="Rectangle 11"/>
+              <p:cNvSpPr>
+                <a:spLocks noChangeArrowheads="true"/>
+              </p:cNvSpPr>
+              <p:nvPr/>
+            </p:nvSpPr>
+            <p:spPr bwMode="auto">
+              <a:xfrm>
+                <a:off x="1968" y="1824"/>
+                <a:ext cx="960" cy="384"/>
+              </a:xfrm>
+              <a:prstGeom prst="rect">
+                <a:avLst/>
+              </a:prstGeom>
+              <a:gradFill rotWithShape="false">
+                <a:gsLst>
+                  <a:gs pos="0">
+                    <a:schemeClr val="accent2">
+                      <a:gamma/>
+                      <a:shade val="46275"/>
+                      <a:invGamma/>
+                    </a:schemeClr>
+                  </a:gs>
+                  <a:gs pos="100000">
+                    <a:schemeClr val="accent2"/>
+                  </a:gs>
+                </a:gsLst>
+                <a:lin ang="2700000" scaled="true"/>
+              </a:gradFill>
+              <a:ln w="9525">
+                <a:solidFill>
+                  <a:schemeClr val="tx2"/>
+                </a:solidFill>
+                <a:miter lim="800000"/>
+                <a:headEnd/>
+                <a:tailEnd/>
+              </a:ln>
+              <a:effectLst/>
+            </p:spPr>
+            <p:txBody>
+              <a:bodyPr wrap="none" anchor="ctr"/>
+              <a:lstStyle/>
+              <a:p>
+                <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+                <a:r>
+                  <a:rPr lang="en-US" sz="1800" b="true">
+                    <a:effectLst>
+                      <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                        <a:srgbClr val="FFFFFF"/>
+                      </a:outerShdw>
+                    </a:effectLst>
+                    <a:latin typeface="Arial" charset="0"/>
+                  </a:rPr>
+                  <a:t>Shadow</a:t>
+                </a:r>
+              </a:p>
+              <a:p>
+                <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+                <a:r>
+                  <a:rPr lang="en-US" sz="1800" b="true">
+                    <a:effectLst>
+                      <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                        <a:srgbClr val="FFFFFF"/>
+                      </a:outerShdw>
+                    </a:effectLst>
+                    <a:latin typeface="Arial" charset="0"/>
+                  </a:rPr>
+                  <a:t>Text is</a:t>
+                </a:r>
+              </a:p>
+            </p:txBody>
+          </p:sp>
+        </p:grpSp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="19468" name="Line 12"/>
+            <p:cNvSpPr>
+              <a:spLocks noChangeShapeType="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="3360" y="1632"/>
+              <a:ext cx="192" cy="192"/>
+            </a:xfrm>
+            <a:prstGeom prst="line">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="31750">
+              <a:solidFill>
+                <a:schemeClr val="tx2"/>
+              </a:solidFill>
+              <a:round/>
+              <a:headEnd type="triangle" w="med" len="med"/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="none" anchor="ctr"/>
+            <a:lstStyle/>
+            <a:p>
+              <a:endParaRPr lang="en-US"/>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="19469" name="Line 13"/>
+            <p:cNvSpPr>
+              <a:spLocks noChangeShapeType="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm flipH="true">
+              <a:off x="2352" y="1632"/>
+              <a:ext cx="144" cy="192"/>
+            </a:xfrm>
+            <a:prstGeom prst="line">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="31750">
+              <a:solidFill>
+                <a:schemeClr val="tx2"/>
+              </a:solidFill>
+              <a:round/>
+              <a:headEnd type="triangle" w="med" len="med"/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="none" anchor="ctr"/>
+            <a:lstStyle/>
+            <a:p>
+              <a:endParaRPr lang="en-US"/>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+      </p:grpSp>
+      <p:cxnSp>
+        <p:nvCxnSpPr>
+          <p:cNvPr id="19470" name="AutoShape 14"/>
+          <p:cNvCxnSpPr>
+            <a:cxnSpLocks noChangeShapeType="true"/>
+            <a:stCxn id="19464" idx="0"/>
+            <a:endCxn id="19460" idx="2"/>
+          </p:cNvCxnSpPr>
+          <p:nvPr/>
+        </p:nvCxnSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm rot="5400000" flipH="true">
+            <a:off x="1200150" y="1962150"/>
+            <a:ext cx="876300" cy="990600"/>
+          </a:xfrm>
+          <a:prstGeom prst="bentConnector4">
+            <a:avLst>
+              <a:gd name="adj1" fmla="val 17394"/>
+              <a:gd name="adj2" fmla="val 123079"/>
+            </a:avLst>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="9525">
+            <a:solidFill>
+              <a:schemeClr val="tx2"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd type="triangle" w="med" len="med"/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+      </p:cxnSp>
+      <p:cxnSp>
+        <p:nvCxnSpPr>
+          <p:cNvPr id="19471" name="AutoShape 15"/>
+          <p:cNvCxnSpPr>
+            <a:cxnSpLocks noChangeShapeType="true"/>
+            <a:stCxn id="19473" idx="0"/>
+          </p:cNvCxnSpPr>
+          <p:nvPr/>
+        </p:nvCxnSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm flipH="true" flipV="true">
+            <a:off x="5562600" y="3505200"/>
+            <a:ext cx="1041400" cy="898525"/>
+          </a:xfrm>
+          <a:prstGeom prst="straightConnector1">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="25400">
+            <a:solidFill>
+              <a:schemeClr val="tx2"/>
+            </a:solidFill>
+            <a:miter lim="800000"/>
+            <a:headEnd/>
+            <a:tailEnd type="triangle" w="med" len="med"/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+      </p:cxnSp>
+      <p:grpSp>
+        <p:nvGrpSpPr>
+          <p:cNvPr id="19472" name="Group 16"/>
+          <p:cNvGrpSpPr>
+            <a:grpSpLocks/>
+          </p:cNvGrpSpPr>
+          <p:nvPr/>
+        </p:nvGrpSpPr>
+        <p:grpSpPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="4673600" y="3921125"/>
+            <a:ext cx="3732213" cy="2574925"/>
+            <a:chOff x="2944" y="2470"/>
+            <a:chExt cx="2351" cy="1622"/>
+          </a:xfrm>
+        </p:grpSpPr>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="19473" name="Oval 17"/>
+            <p:cNvSpPr>
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="3224" y="2784"/>
+              <a:ext cx="1872" cy="1008"/>
+            </a:xfrm>
+            <a:prstGeom prst="ellipse">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:solidFill>
+              <a:schemeClr val="bg2">
+                <a:alpha val="50000"/>
+              </a:schemeClr>
+            </a:solidFill>
+            <a:ln w="31750">
+              <a:solidFill>
+                <a:schemeClr val="tx2"/>
+              </a:solidFill>
+              <a:round/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="none" anchor="ctr"/>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="2000" b="true">
+                  <a:effectLst>
+                    <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                      <a:srgbClr val="FFFFFF"/>
+                    </a:outerShdw>
+                  </a:effectLst>
+                  <a:latin typeface="Arial" charset="0"/>
+                </a:rPr>
+                <a:t>Workgroup </a:t>
+              </a:r>
+              <a:br>
+                <a:rPr lang="en-US" sz="2000" b="true">
+                  <a:effectLst>
+                    <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                      <a:srgbClr val="FFFFFF"/>
+                    </a:outerShdw>
+                  </a:effectLst>
+                  <a:latin typeface="Arial" charset="0"/>
+                </a:rPr>
+              </a:br>
+              <a:r>
+                <a:rPr lang="en-US" sz="2000" b="true">
+                  <a:effectLst>
+                    <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                      <a:srgbClr val="FFFFFF"/>
+                    </a:outerShdw>
+                  </a:effectLst>
+                  <a:latin typeface="Arial" charset="0"/>
+                </a:rPr>
+                <a:t>Web</a:t>
+              </a:r>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:pic>
+          <p:nvPicPr>
+            <p:cNvPr id="19474" name="Picture 18"/>
+            <p:cNvPicPr>
+              <a:picLocks noChangeAspect="true" noChangeArrowheads="true"/>
+            </p:cNvPicPr>
+            <p:nvPr/>
+          </p:nvPicPr>
+          <p:blipFill>
+            <a:blip r:embed="rId3"/>
+            <a:srcRect/>
+            <a:stretch>
+              <a:fillRect/>
+            </a:stretch>
+          </p:blipFill>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="2944" y="3035"/>
+              <a:ext cx="480" cy="445"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd w="sm" len="sm"/>
+              <a:tailEnd w="sm" len="sm"/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+        </p:pic>
+        <p:pic>
+          <p:nvPicPr>
+            <p:cNvPr id="19475" name="Picture 19"/>
+            <p:cNvPicPr>
+              <a:picLocks noChangeAspect="true" noChangeArrowheads="true"/>
+            </p:cNvPicPr>
+            <p:nvPr/>
+          </p:nvPicPr>
+          <p:blipFill>
+            <a:blip r:embed="rId3"/>
+            <a:srcRect/>
+            <a:stretch>
+              <a:fillRect/>
+            </a:stretch>
+          </p:blipFill>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="3923" y="2470"/>
+              <a:ext cx="480" cy="445"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd w="sm" len="sm"/>
+              <a:tailEnd w="sm" len="sm"/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+        </p:pic>
+        <p:pic>
+          <p:nvPicPr>
+            <p:cNvPr id="19476" name="Picture 20"/>
+            <p:cNvPicPr>
+              <a:picLocks noChangeAspect="true" noChangeArrowheads="true"/>
+            </p:cNvPicPr>
+            <p:nvPr/>
+          </p:nvPicPr>
+          <p:blipFill>
+            <a:blip r:embed="rId4"/>
+            <a:srcRect/>
+            <a:stretch>
+              <a:fillRect/>
+            </a:stretch>
+          </p:blipFill>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="3333" y="2621"/>
+              <a:ext cx="480" cy="445"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd w="sm" len="sm"/>
+              <a:tailEnd w="sm" len="sm"/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+        </p:pic>
+        <p:pic>
+          <p:nvPicPr>
+            <p:cNvPr id="19477" name="Picture 21"/>
+            <p:cNvPicPr>
+              <a:picLocks noChangeAspect="true" noChangeArrowheads="true"/>
+            </p:cNvPicPr>
+            <p:nvPr/>
+          </p:nvPicPr>
+          <p:blipFill>
+            <a:blip r:embed="rId4"/>
+            <a:srcRect/>
+            <a:stretch>
+              <a:fillRect/>
+            </a:stretch>
+          </p:blipFill>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="4455" y="2621"/>
+              <a:ext cx="480" cy="445"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd w="sm" len="sm"/>
+              <a:tailEnd w="sm" len="sm"/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+        </p:pic>
+        <p:pic>
+          <p:nvPicPr>
+            <p:cNvPr id="19478" name="Picture 22"/>
+            <p:cNvPicPr>
+              <a:picLocks noChangeAspect="true" noChangeArrowheads="true"/>
+            </p:cNvPicPr>
+            <p:nvPr/>
+          </p:nvPicPr>
+          <p:blipFill>
+            <a:blip r:embed="rId4"/>
+            <a:srcRect/>
+            <a:stretch>
+              <a:fillRect/>
+            </a:stretch>
+          </p:blipFill>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="3333" y="3450"/>
+              <a:ext cx="480" cy="445"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd w="sm" len="sm"/>
+              <a:tailEnd w="sm" len="sm"/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+        </p:pic>
+        <p:pic>
+          <p:nvPicPr>
+            <p:cNvPr id="19479" name="Picture 23"/>
+            <p:cNvPicPr>
+              <a:picLocks noChangeAspect="true" noChangeArrowheads="true"/>
+            </p:cNvPicPr>
+            <p:nvPr/>
+          </p:nvPicPr>
+          <p:blipFill>
+            <a:blip r:embed="rId4"/>
+            <a:srcRect/>
+            <a:stretch>
+              <a:fillRect/>
+            </a:stretch>
+          </p:blipFill>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="4455" y="3450"/>
+              <a:ext cx="480" cy="445"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd w="sm" len="sm"/>
+              <a:tailEnd w="sm" len="sm"/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+        </p:pic>
+        <p:pic>
+          <p:nvPicPr>
+            <p:cNvPr id="19480" name="Picture 24"/>
+            <p:cNvPicPr>
+              <a:picLocks noChangeAspect="true" noChangeArrowheads="true"/>
+            </p:cNvPicPr>
+            <p:nvPr/>
+          </p:nvPicPr>
+          <p:blipFill>
+            <a:blip r:embed="rId4"/>
+            <a:srcRect/>
+            <a:stretch>
+              <a:fillRect/>
+            </a:stretch>
+          </p:blipFill>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="4815" y="3035"/>
+              <a:ext cx="480" cy="445"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd w="sm" len="sm"/>
+              <a:tailEnd w="sm" len="sm"/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+        </p:pic>
+        <p:pic>
+          <p:nvPicPr>
+            <p:cNvPr id="19481" name="Picture 25"/>
+            <p:cNvPicPr>
+              <a:picLocks noChangeAspect="true" noChangeArrowheads="true"/>
+            </p:cNvPicPr>
+            <p:nvPr/>
+          </p:nvPicPr>
+          <p:blipFill>
+            <a:blip r:embed="rId4"/>
+            <a:srcRect/>
+            <a:stretch>
+              <a:fillRect/>
+            </a:stretch>
+          </p:blipFill>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="3924" y="3647"/>
+              <a:ext cx="480" cy="445"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd w="sm" len="sm"/>
+              <a:tailEnd w="sm" len="sm"/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+        </p:pic>
+      </p:grpSp>
+      <p:grpSp>
+        <p:nvGrpSpPr>
+          <p:cNvPr id="19482" name="Group 26"/>
+          <p:cNvGrpSpPr>
+            <a:grpSpLocks/>
+          </p:cNvGrpSpPr>
+          <p:nvPr/>
+        </p:nvGrpSpPr>
+        <p:grpSpPr bwMode="auto">
+          <a:xfrm>
+            <a:off x="469900" y="3921125"/>
+            <a:ext cx="3732213" cy="2574925"/>
+            <a:chOff x="296" y="2470"/>
+            <a:chExt cx="2351" cy="1622"/>
+          </a:xfrm>
+        </p:grpSpPr>
+        <p:sp>
+          <p:nvSpPr>
+            <p:cNvPr id="19483" name="Oval 27"/>
+            <p:cNvSpPr>
+              <a:spLocks noChangeArrowheads="true"/>
+            </p:cNvSpPr>
+            <p:nvPr/>
+          </p:nvSpPr>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="576" y="2784"/>
+              <a:ext cx="1872" cy="1008"/>
+            </a:xfrm>
+            <a:prstGeom prst="ellipse">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:solidFill>
+              <a:schemeClr val="bg2">
+                <a:alpha val="50000"/>
+              </a:schemeClr>
+            </a:solidFill>
+            <a:ln w="31750">
+              <a:solidFill>
+                <a:schemeClr val="tx2"/>
+              </a:solidFill>
+              <a:round/>
+              <a:headEnd/>
+              <a:tailEnd/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+          <p:txBody>
+            <a:bodyPr wrap="none" anchor="ctr"/>
+            <a:lstStyle/>
+            <a:p>
+              <a:pPr algn="ctr" eaLnBrk="false" hangingPunct="false"/>
+              <a:r>
+                <a:rPr lang="en-US" sz="2000" b="true">
+                  <a:effectLst>
+                    <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                      <a:srgbClr val="FFFFFF"/>
+                    </a:outerShdw>
+                  </a:effectLst>
+                  <a:latin typeface="Arial" charset="0"/>
+                </a:rPr>
+                <a:t>Workgroup </a:t>
+              </a:r>
+              <a:br>
+                <a:rPr lang="en-US" sz="2000" b="true">
+                  <a:effectLst>
+                    <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                      <a:srgbClr val="FFFFFF"/>
+                    </a:outerShdw>
+                  </a:effectLst>
+                  <a:latin typeface="Arial" charset="0"/>
+                </a:rPr>
+              </a:br>
+              <a:r>
+                <a:rPr lang="en-US" sz="2000" b="true">
+                  <a:effectLst>
+                    <a:outerShdw blurRad="38100" dist="38100" dir="2700000" algn="tl">
+                      <a:srgbClr val="FFFFFF"/>
+                    </a:outerShdw>
+                  </a:effectLst>
+                  <a:latin typeface="Arial" charset="0"/>
+                </a:rPr>
+                <a:t>Web</a:t>
+              </a:r>
+            </a:p>
+          </p:txBody>
+        </p:sp>
+        <p:pic>
+          <p:nvPicPr>
+            <p:cNvPr id="19484" name="Picture 28"/>
+            <p:cNvPicPr>
+              <a:picLocks noChangeAspect="true" noChangeArrowheads="true"/>
+            </p:cNvPicPr>
+            <p:nvPr/>
+          </p:nvPicPr>
+          <p:blipFill>
+            <a:blip r:embed="rId3"/>
+            <a:srcRect/>
+            <a:stretch>
+              <a:fillRect/>
+            </a:stretch>
+          </p:blipFill>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="296" y="3035"/>
+              <a:ext cx="480" cy="445"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd w="sm" len="sm"/>
+              <a:tailEnd w="sm" len="sm"/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+        </p:pic>
+        <p:pic>
+          <p:nvPicPr>
+            <p:cNvPr id="19485" name="Picture 29"/>
+            <p:cNvPicPr>
+              <a:picLocks noChangeAspect="true" noChangeArrowheads="true"/>
+            </p:cNvPicPr>
+            <p:nvPr/>
+          </p:nvPicPr>
+          <p:blipFill>
+            <a:blip r:embed="rId3"/>
+            <a:srcRect/>
+            <a:stretch>
+              <a:fillRect/>
+            </a:stretch>
+          </p:blipFill>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="1275" y="2470"/>
+              <a:ext cx="480" cy="445"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd w="sm" len="sm"/>
+              <a:tailEnd w="sm" len="sm"/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+        </p:pic>
+        <p:pic>
+          <p:nvPicPr>
+            <p:cNvPr id="19486" name="Picture 30"/>
+            <p:cNvPicPr>
+              <a:picLocks noChangeAspect="true" noChangeArrowheads="true"/>
+            </p:cNvPicPr>
+            <p:nvPr/>
+          </p:nvPicPr>
+          <p:blipFill>
+            <a:blip r:embed="rId4"/>
+            <a:srcRect/>
+            <a:stretch>
+              <a:fillRect/>
+            </a:stretch>
+          </p:blipFill>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="685" y="2621"/>
+              <a:ext cx="480" cy="445"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd w="sm" len="sm"/>
+              <a:tailEnd w="sm" len="sm"/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+        </p:pic>
+        <p:pic>
+          <p:nvPicPr>
+            <p:cNvPr id="19487" name="Picture 31"/>
+            <p:cNvPicPr>
+              <a:picLocks noChangeAspect="true" noChangeArrowheads="true"/>
+            </p:cNvPicPr>
+            <p:nvPr/>
+          </p:nvPicPr>
+          <p:blipFill>
+            <a:blip r:embed="rId4"/>
+            <a:srcRect/>
+            <a:stretch>
+              <a:fillRect/>
+            </a:stretch>
+          </p:blipFill>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="1807" y="2621"/>
+              <a:ext cx="480" cy="445"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd w="sm" len="sm"/>
+              <a:tailEnd w="sm" len="sm"/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+        </p:pic>
+        <p:pic>
+          <p:nvPicPr>
+            <p:cNvPr id="19488" name="Picture 32"/>
+            <p:cNvPicPr>
+              <a:picLocks noChangeAspect="true" noChangeArrowheads="true"/>
+            </p:cNvPicPr>
+            <p:nvPr/>
+          </p:nvPicPr>
+          <p:blipFill>
+            <a:blip r:embed="rId4"/>
+            <a:srcRect/>
+            <a:stretch>
+              <a:fillRect/>
+            </a:stretch>
+          </p:blipFill>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="685" y="3450"/>
+              <a:ext cx="480" cy="445"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd w="sm" len="sm"/>
+              <a:tailEnd w="sm" len="sm"/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+        </p:pic>
+        <p:pic>
+          <p:nvPicPr>
+            <p:cNvPr id="19489" name="Picture 33"/>
+            <p:cNvPicPr>
+              <a:picLocks noChangeAspect="true" noChangeArrowheads="true"/>
+            </p:cNvPicPr>
+            <p:nvPr/>
+          </p:nvPicPr>
+          <p:blipFill>
+            <a:blip r:embed="rId4"/>
+            <a:srcRect/>
+            <a:stretch>
+              <a:fillRect/>
+            </a:stretch>
+          </p:blipFill>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="1807" y="3450"/>
+              <a:ext cx="480" cy="445"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd w="sm" len="sm"/>
+              <a:tailEnd w="sm" len="sm"/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+        </p:pic>
+        <p:pic>
+          <p:nvPicPr>
+            <p:cNvPr id="19490" name="Picture 34"/>
+            <p:cNvPicPr>
+              <a:picLocks noChangeAspect="true" noChangeArrowheads="true"/>
+            </p:cNvPicPr>
+            <p:nvPr/>
+          </p:nvPicPr>
+          <p:blipFill>
+            <a:blip r:embed="rId4"/>
+            <a:srcRect/>
+            <a:stretch>
+              <a:fillRect/>
+            </a:stretch>
+          </p:blipFill>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="2167" y="3035"/>
+              <a:ext cx="480" cy="445"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd w="sm" len="sm"/>
+              <a:tailEnd w="sm" len="sm"/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+        </p:pic>
+        <p:pic>
+          <p:nvPicPr>
+            <p:cNvPr id="19491" name="Picture 35"/>
+            <p:cNvPicPr>
+              <a:picLocks noChangeAspect="true" noChangeArrowheads="true"/>
+            </p:cNvPicPr>
+            <p:nvPr/>
+          </p:nvPicPr>
+          <p:blipFill>
+            <a:blip r:embed="rId4"/>
+            <a:srcRect/>
+            <a:stretch>
+              <a:fillRect/>
+            </a:stretch>
+          </p:blipFill>
+          <p:spPr bwMode="auto">
+            <a:xfrm>
+              <a:off x="1276" y="3647"/>
+              <a:ext cx="480" cy="445"/>
+            </a:xfrm>
+            <a:prstGeom prst="rect">
+              <a:avLst/>
+            </a:prstGeom>
+            <a:noFill/>
+            <a:ln w="12700">
+              <a:noFill/>
+              <a:miter lim="800000"/>
+              <a:headEnd w="sm" len="sm"/>
+              <a:tailEnd w="sm" len="sm"/>
+            </a:ln>
+            <a:effectLst/>
+          </p:spPr>
+        </p:pic>
+      </p:grpSp>
+      <p:sp>
+        <p:nvSpPr>
+          <p:cNvPr id="19492" name="Line 36"/>
+          <p:cNvSpPr>
+            <a:spLocks noChangeShapeType="true"/>
+          </p:cNvSpPr>
+          <p:nvPr/>
+        </p:nvSpPr>
+        <p:spPr bwMode="auto">
+          <a:xfrm flipH="true">
+            <a:off x="2878138" y="3581400"/>
+            <a:ext cx="550862" cy="879475"/>
+          </a:xfrm>
+          <a:prstGeom prst="line">
+            <a:avLst/>
+          </a:prstGeom>
+          <a:noFill/>
+          <a:ln w="31750">
+            <a:solidFill>
+              <a:schemeClr val="tx2"/>
+            </a:solidFill>
+            <a:round/>
+            <a:headEnd type="triangle" w="med" len="med"/>
+            <a:tailEnd/>
+          </a:ln>
+          <a:effectLst/>
+        </p:spPr>
+        <p:txBody>
+          <a:bodyPr wrap="none" anchor="ctr"/>
+          <a:lstStyle/>
+          <a:p>
+            <a:endParaRPr lang="en-US"/>
+          </a:p>
+        </p:txBody>
+      </p:sp>
+    </p:spTree>
+  </p:cSld>
+  <p:clrMapOvr>
+    <a:masterClrMapping/>
+  </p:clrMapOvr>
+  <p:transition advTm="6656"/>
+  <p:timing>
+    <p:tnLst>
+      <p:par>
+        <p:cTn id="1" dur="indefinite" restart="never" nodeType="tmRoot">
+          <p:childTnLst>
+            <p:seq concurrent="true" nextAc="seek">
+              <p:cTn id="2" dur="indefinite" nodeType="mainSeq">
+                <p:childTnLst>
+                  <p:par>
+                    <p:cTn id="3" fill="hold">
+                      <p:stCondLst>
+                        <p:cond delay="indefinite"/>
+                      </p:stCondLst>
+                      <p:childTnLst>
+                        <p:par>
+                          <p:cTn id="4" fill="hold">
+                            <p:stCondLst>
+                              <p:cond delay="0"/>
+                            </p:stCondLst>
+                            <p:childTnLst>
+                              <p:par>
+                                <p:cTn id="5" presetID="14" presetClass="entr" presetSubtype="10" fill="hold" grpId="0" nodeType="clickEffect">
+                                  <p:stCondLst>
+                                    <p:cond delay="0"/>
+                                  </p:stCondLst>
+                                  <p:childTnLst>
+                                    <p:set>
+                                      <p:cBhvr>
+                                        <p:cTn id="6" dur="1" fill="hold">
+                                          <p:stCondLst>
+                                            <p:cond delay="0"/>
+                                          </p:stCondLst>
+                                        </p:cTn>
+                                        <p:tgtEl>
+                                          <p:spTgt spid="19460"/>
+                                        </p:tgtEl>
+                                        <p:attrNameLst>
+                                          <p:attrName>style.visibility</p:attrName>
+                                        </p:attrNameLst>
+                                      </p:cBhvr>
+                                      <p:to>
+                                        <p:strVal val="visible"/>
+                                      </p:to>
+                                    </p:set>
+                                    <p:animEffect filter="randombar(horizontal)">
+                                      <p:cBhvr>
+                                        <p:cTn id="7" dur="500"/>
+                                        <p:tgtEl>
+                                          <p:spTgt spid="19460"/>
+                                        </p:tgtEl>
+                                      </p:cBhvr>
+                                    </p:animEffect>
+                                  </p:childTnLst>
+                                </p:cTn>
+                              </p:par>
+                            </p:childTnLst>
+                          </p:cTn>
+                        </p:par>
+                      </p:childTnLst>
+                    </p:cTn>
+                  </p:par>
+                </p:childTnLst>
+              </p:cTn>
+              <p:prevCondLst>
+                <p:cond evt="onPrev" delay="0">
+                  <p:tgtEl>
+                    <p:sldTgt/>
+                  </p:tgtEl>
+                </p:cond>
+              </p:prevCondLst>
+              <p:nextCondLst>
+                <p:cond evt="onNext" delay="0">
+                  <p:tgtEl>
+                    <p:sldTgt/>
+                  </p:tgtEl>
+                </p:cond>
+              </p:nextCondLst>
+            </p:seq>
+          </p:childTnLst>
+        </p:cTn>
+      </p:par>
+    </p:tnLst>
+    <p:bldLst>
+      <p:bldP spid="19460" grpId="0" animBg="true" autoUpdateAnimBg="false"/>
+    </p:bldLst>
+  </p:timing>
+</p:sld>

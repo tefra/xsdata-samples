@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<x:table xmlns:x="http://schemas.openxmlformats.org/spreadsheetml/2006/main" id="1" name="Funny" displayName="Funny" ref="A1:C3" totalsRowShown="false">
+  <x:autoFilter ref="A1:C3"/>
+  <x:tableColumns count="3">
+    <x:tableColumn id="1" name="a"/>
+    <x:tableColumn id="2" name="b"/>
+    <x:tableColumn id="3" name="c"/>
+  </x:tableColumns>
+  <x:tableStyleInfo name="TableStyleMedium2" showFirstColumn="false" showLastColumn="false" showRowStripes="true" showColumnStripes="false"/>
+</x:table>

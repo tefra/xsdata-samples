@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<w:document xmlns:ve="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" xmlns:m="http://schemas.openxmlformats.org/officeDocument/2006/math" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:wp="http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing" xmlns:w10="urn:schemas-microsoft-com:office:word" xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:wne="http://schemas.microsoft.com/office/word/2006/wordml">
+  <w:body>
+    <w:p w:rsidR="006E2549" w:rsidRDefault="00E850CC">
+      <w:r>
+        <w:t>This document contains content controls that will be bound to a custom XML part.</w:t>
+      </w:r>
+    </w:p>
+    <w:p w:rsidR="00E850CC" w:rsidRDefault="00E850CC"/>
+    <w:tbl>
+      <w:tblPr>
+        <w:tblStyle w:val="TableGrid"/>
+        <w:tblW w:w="0" w:type="auto"/>
+        <w:tblLook w:val="04A0"/>
+      </w:tblPr>
+      <w:tblGrid>
+        <w:gridCol w:w="1908"/>
+        <w:gridCol w:w="4410"/>
+      </w:tblGrid>
+      <w:tr w:rsidR="00E850CC" w:rsidTr="00E850CC">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1908" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w:rsidR="00E850CC" w:rsidRDefault="00E850CC">
+            <w:r>
+              <w:t>Name</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:sdt>
+          <w:sdtPr>
+            <w:alias w:val="Name"/>
+            <w:tag w:val="Name"/>
+            <w:id w:val="13264407"/>
+            <w:placeholder>
+              <w:docPart w:val="DefaultPlaceholder_22675703"/>
+            </w:placeholder>
+            <w:dataBinding w:xpath="/Root/Name" w:storeItemID="{7776B924-6173-4963-94EF-05AF7A57A4C4}"/>
+            <w:text/>
+          </w:sdtPr>
+          <w:sdtContent>
+            <w:tc>
+              <w:tcPr>
+                <w:tcW w:w="4410" w:type="dxa"/>
+              </w:tcPr>
+              <w:p w:rsidR="00E850CC" w:rsidP="00E850CC" w:rsidRDefault="00A539C5">
+                <w:r>
+                  <w:t>Eric White</w:t>
+                </w:r>
+              </w:p>
+            </w:tc>
+          </w:sdtContent>
+        </w:sdt>
+      </w:tr>
+      <w:tr w:rsidR="00E850CC" w:rsidTr="00E850CC">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1908" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w:rsidR="00E850CC" w:rsidRDefault="00E850CC">
+            <w:r>
+              <w:t>Company</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4410" w:type="dxa"/>
+          </w:tcPr>
+          <w:sdt>
+            <w:sdtPr>
+              <w:alias w:val="Company"/>
+              <w:tag w:val="Company"/>
+              <w:id w:val="13264410"/>
+              <w:placeholder>
+                <w:docPart w:val="DefaultPlaceholder_22675703"/>
+              </w:placeholder>
+              <w:dataBinding w:xpath="/Root/Company" w:storeItemID="{7776B924-6173-4963-94EF-05AF7A57A4C4}"/>
+            </w:sdtPr>
+            <w:sdtContent>
+              <w:p w:rsidR="00E850CC" w:rsidRDefault="00E850CC">
+                <w:r>
+                  <w:t>Microsoft Corporation</w:t>
+                </w:r>
+              </w:p>
+            </w:sdtContent>
+          </w:sdt>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00E850CC" w:rsidTr="00E850CC">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1908" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w:rsidR="00E850CC" w:rsidRDefault="00E850CC">
+            <w:r>
+              <w:t>Address</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4410" w:type="dxa"/>
+          </w:tcPr>
+          <w:sdt>
+            <w:sdtPr>
+              <w:alias w:val="Address"/>
+              <w:tag w:val="Address"/>
+              <w:id w:val="13264411"/>
+              <w:placeholder>
+                <w:docPart w:val="DefaultPlaceholder_22675703"/>
+              </w:placeholder>
+              <w:dataBinding w:xpath="/Root/Address" w:storeItemID="{7776B924-6173-4963-94EF-05AF7A57A4C4}"/>
+              <w:text/>
+            </w:sdtPr>
+            <w:sdtContent>
+              <w:p w:rsidR="00E850CC" w:rsidRDefault="00E850CC">
+                <w:r>
+                  <w:t>One Microsoft Way</w:t>
+                </w:r>
+              </w:p>
+            </w:sdtContent>
+          </w:sdt>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00E850CC" w:rsidTr="00E850CC">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1908" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w:rsidR="00E850CC" w:rsidRDefault="00E850CC">
+            <w:r>
+              <w:t>City</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4410" w:type="dxa"/>
+          </w:tcPr>
+          <w:sdt>
+            <w:sdtPr>
+              <w:alias w:val="City"/>
+              <w:tag w:val="City"/>
+              <w:id w:val="13264412"/>
+              <w:placeholder>
+                <w:docPart w:val="DefaultPlaceholder_22675703"/>
+              </w:placeholder>
+              <w:dataBinding w:xpath="/Root/City" w:storeItemID="{7776B924-6173-4963-94EF-05AF7A57A4C4}"/>
+              <w:text/>
+            </w:sdtPr>
+            <w:sdtContent>
+              <w:p w:rsidR="00E850CC" w:rsidRDefault="00E850CC">
+                <w:r>
+                  <w:t>Redmond</w:t>
+                </w:r>
+              </w:p>
+            </w:sdtContent>
+          </w:sdt>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00E850CC" w:rsidTr="00E850CC">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1908" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w:rsidR="00E850CC" w:rsidRDefault="00E850CC">
+            <w:r>
+              <w:t>State</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4410" w:type="dxa"/>
+          </w:tcPr>
+          <w:sdt>
+            <w:sdtPr>
+              <w:alias w:val="State"/>
+              <w:tag w:val="State"/>
+              <w:id w:val="13264413"/>
+              <w:placeholder>
+                <w:docPart w:val="DefaultPlaceholder_22675703"/>
+              </w:placeholder>
+              <w:dataBinding w:xpath="/Root/State" w:storeItemID="{7776B924-6173-4963-94EF-05AF7A57A4C4}"/>
+              <w:text/>
+            </w:sdtPr>
+            <w:sdtContent>
+              <w:p w:rsidR="00E850CC" w:rsidRDefault="00E850CC">
+                <w:r>
+                  <w:t>WA</w:t>
+                </w:r>
+              </w:p>
+            </w:sdtContent>
+          </w:sdt>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00E850CC" w:rsidTr="00E850CC">
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1908" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w:rsidR="00E850CC" w:rsidRDefault="00E850CC">
+            <w:r>
+              <w:t>Country</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4410" w:type="dxa"/>
+          </w:tcPr>
+          <w:sdt>
+            <w:sdtPr>
+              <w:alias w:val="Country"/>
+              <w:tag w:val="Country"/>
+              <w:id w:val="13264414"/>
+              <w:placeholder>
+                <w:docPart w:val="DefaultPlaceholder_22675703"/>
+              </w:placeholder>
+              <w:dataBinding w:xpath="/Root/Country" w:storeItemID="{7776B924-6173-4963-94EF-05AF7A57A4C4}"/>
+              <w:text/>
+            </w:sdtPr>
+            <w:sdtContent>
+              <w:p w:rsidR="00E850CC" w:rsidRDefault="00E850CC">
+                <w:r>
+                  <w:t>USA</w:t>
+                </w:r>
+              </w:p>
+            </w:sdtContent>
+          </w:sdt>
+        </w:tc>
+      </w:tr>
+      <w:tr w:rsidR="00E850CC" w:rsidTr="00E850CC">
+        <w:trPr>
+          <w:trHeight w:val="188"/>
+        </w:trPr>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="1908" w:type="dxa"/>
+          </w:tcPr>
+          <w:p w:rsidR="00E850CC" w:rsidRDefault="00E850CC">
+            <w:r>
+              <w:t>Postal Code</w:t>
+            </w:r>
+          </w:p>
+        </w:tc>
+        <w:tc>
+          <w:tcPr>
+            <w:tcW w:w="4410" w:type="dxa"/>
+          </w:tcPr>
+          <w:sdt>
+            <w:sdtPr>
+              <w:alias w:val="PostalCode"/>
+              <w:tag w:val="PostalCode"/>
+              <w:id w:val="13264415"/>
+              <w:placeholder>
+                <w:docPart w:val="DefaultPlaceholder_22675703"/>
+              </w:placeholder>
+              <w:dataBinding w:xpath="/Root/PostalCode" w:storeItemID="{7776B924-6173-4963-94EF-05AF7A57A4C4}"/>
+              <w:text/>
+            </w:sdtPr>
+            <w:sdtContent>
+              <w:p w:rsidR="00E850CC" w:rsidRDefault="00E850CC">
+                <w:r>
+                  <w:t>98052</w:t>
+                </w:r>
+              </w:p>
+            </w:sdtContent>
+          </w:sdt>
+        </w:tc>
+      </w:tr>
+    </w:tbl>
+    <w:p w:rsidR="00E850CC" w:rsidRDefault="00E850CC"/>
+    <w:sectPr w:rsidR="00E850CC" w:rsidSect="006E2549">
+      <w:pgSz w:w="12240" w:h="15840"/>
+      <w:pgMar w:top="1440" w:right="1440" w:bottom="1440" w:left="1440" w:header="720" w:footer="720" w:gutter="0"/>
+      <w:cols/>
+      <w:docGrid w:linePitch="360"/>
+    </w:sectPr>
+  </w:body>
+</w:document>

@@ -1,0 +1,43 @@
+from __future__ import annotations
+
+from enum import StrEnum
+
+__NAMESPACE__ = "http://schemas.openxmlformats.org/spreadsheetml/2006/main"
+
+
+class StDynamicFilterType(StrEnum):
+    NULL = "null"
+    ABOVE_AVERAGE = "aboveAverage"
+    BELOW_AVERAGE = "belowAverage"
+    TOMORROW = "tomorrow"
+    TODAY = "today"
+    YESTERDAY = "yesterday"
+    NEXT_WEEK = "nextWeek"
+    THIS_WEEK = "thisWeek"
+    LAST_WEEK = "lastWeek"
+    NEXT_MONTH = "nextMonth"
+    THIS_MONTH = "thisMonth"
+    LAST_MONTH = "lastMonth"
+    NEXT_QUARTER = "nextQuarter"
+    THIS_QUARTER = "thisQuarter"
+    LAST_QUARTER = "lastQuarter"
+    NEXT_YEAR = "nextYear"
+    THIS_YEAR = "thisYear"
+    LAST_YEAR = "lastYear"
+    YEAR_TO_DATE = "yearToDate"
+    Q1 = "Q1"
+    Q2 = "Q2"
+    Q3 = "Q3"
+    Q4 = "Q4"
+    M1 = "M1"
+    M2 = "M2"
+    M3 = "M3"
+    M4 = "M4"
+    M5 = "M5"
+    M6 = "M6"
+    M7 = "M7"
+    M8 = "M8"
+    M9 = "M9"
+    M10 = "M10"
+    M11 = "M11"
+    M12 = "M12"

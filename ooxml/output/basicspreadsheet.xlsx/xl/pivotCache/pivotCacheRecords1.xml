@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<pivotCacheRecords xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships" count="3">
+  <r>
+    <n v="1.0"/>
+    <x v="0"/>
+    <n v="3.0"/>
+  </r>
+  <r>
+    <n v="3.0"/>
+    <x v="1"/>
+    <n v="5.0"/>
+  </r>
+  <r>
+    <n v="8.0"/>
+    <x v="2"/>
+    <n v="6.0"/>
+  </r>
+</pivotCacheRecords>
