@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans:beans xmlns="http://www.springframework.org/schema/integration" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:beans="http://www.springframework.org/schema/beans" xsi:schemaLocation="http://www.springframework.org/schema/beans    https://www.springframework.org/schema/beans/spring-beans.xsd    http://www.springframework.org/schema/integration    https://www.springframework.org/schema/integration/spring-integration.xsd">
+  <channel id="directInput"/>
+  <channel id="output">
+    <queue capacity="1"/>
+  </channel>
+  <object-to-map-transformer output-channel="output" input-channel="directInput"/>
+  <channel id="nestedInput"/>
+  <channel id="nestedOutput">
+    <queue capacity="1"/>
+  </channel>
+  <object-to-map-transformer flatten="false" output-channel="nestedOutput" input-channel="nestedInput"/>
+</beans:beans>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans:beans xmlns="http://www.springframework.org/schema/integration" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:beans="http://www.springframework.org/schema/beans" xmlns:p="http://www.springframework.org/schema/p" xsi:schemaLocation="http://www.springframework.org/schema/beans    https://www.springframework.org/schema/beans/spring-beans.xsd    http://www.springframework.org/schema/integration    https://www.springframework.org/schema/integration/spring-integration.xsd">
+  <channel id="inputA"/>
+  <channel id="outputA">
+    <queue/>
+  </channel>
+  <delayer default-delay="1000" expression="headers.foo" id="delayerWithDefaultScheduler" output-channel="outputA" send-timeout="1000" input-channel="inputA" order="99"/>
+  <channel id="inputB"/>
+  <channel id="outputB"/>
+  <channel id="outputB1">
+    <queue/>
+  </channel>
+  <delayer default-delay="1000" scheduler="multiThreadScheduler" id="delayerWithCustomScheduler" output-channel="outputB" send-timeout="20000" input-channel="inputB"/>
+  <chain output-channel="outputA" input-channel="delayerInsideChain">
+    <transformer expression="payload.toUpperCase()"/>
+    <delayer default-delay="1000" id="delayerInsideChain">
+      <advice-chain>
+        <beans:bean class="org.springframework.integration.config.xml.TestAdviceBean">
+          <beans:constructor-arg value="0"/>
+        </beans:bean>
+      </advice-chain>
+    </delayer>
+    <transformer expression="payload.toLowerCase()"/>
+  </chain>
+  <beans:bean id="multiThreadScheduler" class="org.springframework.scheduling.concurrent.ThreadPoolTaskScheduler" p:poolSize="5" p:phase="1073741823" p:waitForTasksToCompleteOnShutdown="true"/>
+  <service-activator ref="sampleHandler" method="processMessage" output-channel="outputB1" input-channel="outputB"/>
+  <beans:bean id="sampleHandler" class="org.springframework.integration.config.xml.DelayerUsageTests$SampleService"/>
+  <channel id="inputC"/>
+  <channel id="outputC">
+    <queue/>
+  </channel>
+  <beans:bean id="time" class="java.util.Calendar" scope="prototype" factory-method="getInstance"/>
+  <delayer expression="new java.util.Date(@time.timeInMillis + 1000)" id="delayerExpression" output-channel="outputC" input-channel="inputC"/>
+</beans:beans>

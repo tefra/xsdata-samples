@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans:beans xmlns="http://www.springframework.org/schema/integration" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:beans="http://www.springframework.org/schema/beans" xsi:schemaLocation="http://www.springframework.org/schema/beans    https://www.springframework.org/schema/beans/spring-beans.xsd    http://www.springframework.org/schema/integration    https://www.springframework.org/schema/integration/spring-integration.xsd">
+  <channel id="output">
+    <queue capacity="10"/>
+  </channel>
+  <splitter id="splitterAdapterWithRefAndMethod" ref="splitterBean" method="split" output-channel="output" input-channel="splitterAdapterWithRefAndMethodInput"/>
+  <splitter id="splitterAdapterWithRefOnly" ref="splitterBean" output-channel="output" input-channel="splitterAdapterWithRefOnlyInput"/>
+  <splitter id="splitterImplementation" ref="splitterImpl" output-channel="output" input-channel="splitterImplementationInput"/>
+  <splitter id="splitterImplementationRequiresReply" requires-reply="true" output-channel="output" input-channel="requiresReplyInput"/>
+  <splitter id="splitterBeanNoSequence" ref="splitterBean" apply-sequence="false" output-channel="output" input-channel="noSequenceInput"/>
+  <beans:bean id="splitterBean" class="org.springframework.integration.router.config.TestSplitterBean"/>
+  <beans:bean id="splitterImpl" class="org.springframework.integration.router.config.TestSplitterImpl"/>
+</beans:beans>

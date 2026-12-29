@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:int="http://www.springframework.org/schema/integration" xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd   http://www.springframework.org/schema/integration https://www.springframework.org/schema/integration/spring-integration.xsd">
+  <int:gateway id="sampleGateway" service-interface="org.springframework.integration.history.MessageHistoryIntegrationTests.SampleGateway" default-request-channel="bridgeInChannel"/>
+  <int:channel id="bridgeInChannel"/>
+  <int:bridge output-channel="headerEnricherChannel" input-channel="bridgeInChannel" id="testBridge"/>
+  <int:header-enricher id="testHeaderEnricher" output-channel="chainChannel" input-channel="headerEnricherChannel">
+    <int:header value="foo" name="foo"/>
+  </int:header-enricher>
+  <int:chain output-channel="filterChannel" input-channel="chainChannel" id="sampleChain">
+    <int:header-enricher>
+      <int:header value="baz" name="baz"/>
+    </int:header-enricher>
+  </int:chain>
+  <int:filter id="testFilter" expression="payload.equals('hello')" output-channel="splitterChannel" input-channel="filterChannel"/>
+  <int:splitter id="testSplitter" output-channel="aggregatorChannel" input-channel="splitterChannel"/>
+  <int:aggregator id="testAggregator" output-channel="endOfThePipeChannel" input-channel="aggregatorChannel"/>
+  <int:channel id="endOfThePipeChannel"/>
+  <int:message-history/>
+</beans>

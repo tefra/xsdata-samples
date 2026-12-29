@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:int="http://www.springframework.org/schema/integration" xsi:schemaLocation="http://www.springframework.org/schema/integration https://www.springframework.org/schema/integration/spring-integration.xsd   http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd">
+  <int:syslog-to-map-transformer id="toMap" output-channel="out" input-channel="toMapChannel"/>
+  <int:syslog-to-map-transformer id="withPollerContextLoads" output-channel="nullChannel" input-channel="nullChannel">
+    <int:poller fixed-delay="50000"/>
+  </int:syslog-to-map-transformer>
+  <int:chain output-channel="out" input-channel="toMapChannel">
+    <int:syslog-to-map-transformer/>
+  </int:chain>
+  <int:channel id="out">
+    <int:queue/>
+  </int:channel>
+</beans>

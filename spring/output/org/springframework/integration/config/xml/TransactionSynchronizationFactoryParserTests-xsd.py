@@ -1,0 +1,73 @@
+from spring.models.org.springframework.schema.beans import Beans
+from spring.models.org.springframework.schema.integration import TransactionSynchronizationFactory
+
+
+obj = Beans(
+    choice=[
+        TransactionSynchronizationFactory(
+            before_commit=TransactionSynchronizationFactory.BeforeCommit(
+                channel='nullChannel'
+            ),
+            id='a'
+        ),
+        TransactionSynchronizationFactory(
+            after_commit=TransactionSynchronizationFactory.AfterCommit(
+                expression="'foo'"
+            ),
+            id='b'
+        ),
+        TransactionSynchronizationFactory(
+            after_rollback=TransactionSynchronizationFactory.AfterRollback(
+                expression="'f'"
+            ),
+            id='c'
+        ),
+        TransactionSynchronizationFactory(
+            before_commit=TransactionSynchronizationFactory.BeforeCommit(
+                expression="''",
+                channel='nullChannel'
+            ),
+            after_commit=TransactionSynchronizationFactory.AfterCommit(
+                expression="''",
+                channel='nullChannel'
+            ),
+            id='d'
+        ),
+        TransactionSynchronizationFactory(
+            before_commit=TransactionSynchronizationFactory.BeforeCommit(
+                expression="''",
+                channel='nullChannel'
+            ),
+            after_rollback=TransactionSynchronizationFactory.AfterRollback(
+                expression="''",
+                channel='nullChannel'
+            ),
+            id='e'
+        ),
+        TransactionSynchronizationFactory(
+            after_commit=TransactionSynchronizationFactory.AfterCommit(
+                expression="'f'"
+            ),
+            after_rollback=TransactionSynchronizationFactory.AfterRollback(
+                channel='nullChannel'
+            ),
+            id='f'
+        ),
+        TransactionSynchronizationFactory(
+            before_commit=TransactionSynchronizationFactory.BeforeCommit(
+                channel='nullChannel'
+            ),
+            after_commit=TransactionSynchronizationFactory.AfterCommit(
+                expression="'f'"
+            ),
+            after_rollback=TransactionSynchronizationFactory.AfterRollback(
+                expression="''",
+                channel='nullChannel'
+            ),
+            id='g'
+        ),
+    ],
+    other_attributes={
+        '{http://www.w3.org/2001/XMLSchema-instance}schemaLocation': 'http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd   http://www.springframework.org/schema/integration https://www.springframework.org/schema/integration/spring-integration.xsd',
+    }
+)

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:int="http://www.springframework.org/schema/integration" xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd   http://www.springframework.org/schema/integration https://www.springframework.org/schema/integration/spring-integration.xsd">
+  <int:gateway id="gatewayA" service-interface="org.springframework.integration.gateway.MultipleEndpointGatewayTests$SampleGateway" default-request-channel="routingChannel"/>
+  <int:gateway id="gatewayB" service-interface="org.springframework.integration.gateway.MultipleEndpointGatewayTests$SampleGateway" default-request-channel="routingChannel" default-reply-channel="outputChannel"/>
+  <int:publish-subscribe-channel id="outputChannel"/>
+  <int:router expression="payload" input-channel="routingChannel"/>
+  <int:service-activator ref="service" method="echoAsMessage" output-channel="echoAsMessageChannelA" input-channel="echoAsMessageChannel"/>
+  <int:service-activator ref="service" method="echoAsMessage" input-channel="echoAsMessageChannelA"/>
+  <int:service-activator ref="service" method="echoAsMessage" output-channel="echoAsMessageChannelIgnoreDefOutChannelB" input-channel="echoAsMessageChannelIgnoreDefOutChannel"/>
+  <int:service-activator ref="service" method="echoAsMessage" input-channel="echoAsMessageChannelIgnoreDefOutChannelB"/>
+  <int:service-activator ref="service" method="echoAsMessage" output-channel="echoAsMessageChannelDefaultOutputChannelB" input-channel="echoAsMessageChannelDefaultOutputChannel"/>
+  <int:service-activator ref="service" method="echoAsMessage" output-channel="outputChannel" input-channel="echoAsMessageChannelDefaultOutputChannelB"/>
+  <bean id="service" class="org.springframework.integration.gateway.MultipleEndpointGatewayTests$SampleEchoService"/>
+</beans>

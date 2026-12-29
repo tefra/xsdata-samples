@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans:beans xmlns="http://www.springframework.org/schema/integration" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:beans="http://www.springframework.org/schema/beans" xsi:schemaLocation="http://www.springframework.org/schema/beans    https://www.springframework.org/schema/beans/spring-beans.xsd    http://www.springframework.org/schema/integration    https://www.springframework.org/schema/integration/spring-integration.xsd">
+  <transformer expression="payload.thisWillCauseAnException" input-channel="fail"/>
+  <transformer expression="payload.toUpperCase()" input-channel="echo"/>
+  <header-enricher output-channel="echo" input-channel="replyChannelExplicitOverwriteTrueInput">
+    <reply-channel ref="replyChannelExplicitOverwriteTrueOutput" overwrite="true"/>
+  </header-enricher>
+  <channel id="replyChannelExplicitOverwriteTrueOutput">
+    <queue/>
+  </channel>
+  <header-enricher output-channel="echo" input-channel="replyChannelExplicitOverwriteFalseInput">
+    <reply-channel ref="fail" overwrite="false"/>
+  </header-enricher>
+  <header-enricher default-overwrite="true" output-channel="echo" input-channel="replyChannelDefaultOverwriteTrueButExplicitOverwriteFalseInput">
+    <reply-channel ref="fail" overwrite="false"/>
+  </header-enricher>
+  <header-enricher output-channel="echo" input-channel="replyChannelExplicitOverwriteFalseButNoExistingHeaderInput">
+    <reply-channel ref="replyChannelExplicitOverwriteFalseButNoExistingHeaderOutput" overwrite="false"/>
+  </header-enricher>
+  <channel id="replyChannelExplicitOverwriteFalseButNoExistingHeaderOutput">
+    <queue/>
+  </channel>
+  <header-enricher default-overwrite="true" output-channel="echo" input-channel="replyChannelDefaultOverwriteTrueInput">
+    <reply-channel ref="replyChannelDefaultOverwriteTrueOutput"/>
+  </header-enricher>
+  <channel id="replyChannelDefaultOverwriteTrueOutput">
+    <queue/>
+  </channel>
+  <header-enricher default-overwrite="false" output-channel="echo" input-channel="replyChannelDefaultOverwriteFalseInput">
+    <reply-channel ref="fail"/>
+  </header-enricher>
+  <header-enricher default-overwrite="false" output-channel="echo" input-channel="replyChannelDefaultOverwriteFalseButNoExistingHeaderInput">
+    <reply-channel ref="replyChannelDefaultOverwriteFalseButNoExistingHeaderOutput"/>
+  </header-enricher>
+  <channel id="replyChannelDefaultOverwriteFalseButNoExistingHeaderOutput">
+    <queue/>
+  </channel>
+  <header-enricher output-channel="echo" input-channel="priorityExplicitOverwriteTrueInput">
+    <priority overwrite="true" value="42"/>
+  </header-enricher>
+  <header-enricher output-channel="echo" input-channel="priorityExplicitOverwriteFalseInput">
+    <priority overwrite="false" value="9999"/>
+  </header-enricher>
+  <header-enricher output-channel="echo" input-channel="customExplicitOverwriteTrueInput">
+    <header overwrite="true" value="zzz" name="foo"/>
+  </header-enricher>
+  <header-enricher output-channel="echo" input-channel="customExplicitOverwriteFalseInput">
+    <header overwrite="false" value="zzz" name="foo"/>
+  </header-enricher>
+  <header-enricher output-channel="echo" input-channel="customExplicitOverwriteFalseButNoExistingHeaderInput">
+    <header overwrite="false" value="zzz" name="foo"/>
+  </header-enricher>
+  <header-enricher output-channel="echo" input-channel="expressionExplicitOverwriteTrueInput">
+    <header overwrite="true" expression="'123'" name="foo"/>
+  </header-enricher>
+  <header-enricher output-channel="echo" input-channel="expressionExplicitOverwriteFalseInput">
+    <header overwrite="false" expression="'123'" name="foo"/>
+  </header-enricher>
+  <header-enricher output-channel="echo" input-channel="expressionExplicitOverwriteFalseButNoExistingHeaderInput">
+    <header overwrite="false" expression="'123'" name="foo"/>
+  </header-enricher>
+  <header-enricher output-channel="echo" input-channel="beanExplicitOverwriteTrueInput">
+    <header ref="testBean" method="text" overwrite="true" name="foo"/>
+  </header-enricher>
+  <header-enricher output-channel="echo" input-channel="beanExplicitOverwriteFalseInput">
+    <header ref="testBean" method="text" overwrite="false" name="foo"/>
+  </header-enricher>
+  <header-enricher output-channel="echo" input-channel="beanExplicitOverwriteFalseButNoExistingHeaderInput">
+    <header ref="testBean" method="text" overwrite="false" name="foo"/>
+  </header-enricher>
+  <beans:bean id="testBean" class="org.springframework.integration.config.xml.HeaderEnricherOverwriteTests$TestBean">
+    <beans:constructor-arg value="ABC"/>
+  </beans:bean>
+</beans:beans>

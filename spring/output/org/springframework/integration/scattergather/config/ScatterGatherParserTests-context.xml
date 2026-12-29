@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:int="http://www.springframework.org/schema/integration" xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd     http://www.springframework.org/schema/integration https://www.springframework.org/schema/integration/spring-integration.xsd">
+  <int:scatter-gather id="scatterGather1" scatter-channel="scatterChannel" input-channel="input1"/>
+  <bean id="reaper" class="org.springframework.integration.store.MessageGroupStoreReaper">
+    <property name="messageGroupStore" value="#{@'scatterGather1.gatherer'.messageStore}"/>
+  </bean>
+  <bean id="messageStore" class="org.springframework.integration.store.SimpleMessageStore"/>
+  <int:scatter-gather id="scatterGather2" gather-channel="gatherChannel" gather-timeout="100" input-channel="input2">
+    <int:scatterer id="myScatterer">
+      <int:recipient channel="distributionChannel"/>
+    </int:scatterer>
+    <int:gatherer id="myGatherer" message-store="messageStore"/>
+  </int:scatter-gather>
+  <int:channel id="gatherChannel"/>
+  <int:channel id="distributionChannel"/>
+  <int:channel id="scatterChannel"/>
+</beans>

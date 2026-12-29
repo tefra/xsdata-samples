@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans:beans xmlns="http://www.springframework.org/schema/integration" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:beans="http://www.springframework.org/schema/beans" xsi:schemaLocation="http://www.springframework.org/schema/integration https://www.springframework.org/schema/integration/spring-integration.xsd   http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd">
+  <channel id="output">
+    <queue/>
+  </channel>
+  <header-enricher output-channel="output" input-channel="simpleInput">
+    <header expression="2 ^ 3" name="testHeader"/>
+  </header-enricher>
+  <header-enricher output-channel="output" input-channel="beanResolvingInput">
+    <header overwrite="true" expression="headers.num ^ @testBean.value" name="num"/>
+  </header-enricher>
+  <header-enricher output-channel="output" input-channel="expressionNotExecutedInput">
+    <header expression="headers.num / 0" name="num"/>
+  </header-enricher>
+  <header-enricher should-skip-nulls="false" output-channel="output" input-channel="headerNotRemovedInput">
+    <header overwrite="false" expression="null" name="num"/>
+  </header-enricher>
+  <header-enricher default-overwrite="true" should-skip-nulls="false" output-channel="output" input-channel="headerRemovedInput">
+    <header expression="null" name="num"/>
+  </header-enricher>
+  <beans:bean id="testBean" class="org.springframework.integration.transformer.SpelHeaderEnricherIntegrationTests$TestBean"/>
+</beans:beans>

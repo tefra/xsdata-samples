@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:int="http://www.springframework.org/schema/integration" xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd   http://www.springframework.org/schema/integration https://www.springframework.org/schema/integration/spring-integration.xsd">
+  <int:channel id="channelA">
+    <int:queue/>
+  </int:channel>
+  <int:channel id="channelB">
+    <int:queue/>
+  </int:channel>
+  <int:channel id="channelZ">
+    <int:queue/>
+  </int:channel>
+  <int:transformer expression="#xpath(payload, headers.xpath, @testNodeMapper)" output-channel="channelA" input-channel="xpathTransformerInput"/>
+  <int:filter expression="#xpath(payload, '/name', 'boolean')" discard-channel="channelZ" output-channel="channelA" input-channel="xpathFilterInput"/>
+  <int:splitter expression="#xpath(payload, '//book', 'document_list')" output-channel="channelA" input-channel="xpathSplitterInput"/>
+  <int:router default-output-channel="channelZ" resolution-required="false" expression="#xpath(payload, '/name')" input-channel="xpathRouterInput">
+    <int:mapping value="A" channel="channelA"/>
+    <int:mapping value="B" channel="channelB"/>
+  </int:router>
+  <bean id="testNodeMapper" class="org.springframework.integration.xml.xpath.XPathTests$TestNodeMapper"/>
+  <int:recipient-list-router input-channel="xpathRecipientsInput">
+    <int:recipient selector-expression="#xpath(payload, '/passenger/age/text() &lt;= 2', 'boolean')" channel="channelA"/>
+    <int:recipient selector-expression="#xpath(payload, '/passenger/age/text() &gt; 12', 'boolean')" channel="channelB"/>
+  </int:recipient-list-router>
+</beans>

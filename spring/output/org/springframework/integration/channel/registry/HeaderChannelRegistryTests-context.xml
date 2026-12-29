@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:int="http://www.springframework.org/schema/integration" xsi:schemaLocation="http://www.springframework.org/schema/beans https://www.springframework.org/schema/beans/spring-beans.xsd   http://www.springframework.org/schema/integration https://www.springframework.org/schema/integration/spring-integration.xsd">
+  <int:channel id="input"/>
+  <int:header-enricher output-channel="next" input-channel="input">
+    <int:header-channels-to-string/>
+  </int:header-enricher>
+  <int:header-enricher output-channel="next" input-channel="inputTtl">
+    <int:header-channels-to-string time-to-live-expression="120000"/>
+  </int:header-enricher>
+  <int:header-enricher output-channel="next" input-channel="inputCustomTtl">
+    <int:header-channels-to-string time-to-live-expression="headers['channelTTL'] ?: 240000"/>
+  </int:header-enricher>
+  <int:transformer input-channel="next">
+    <bean class="org.springframework.integration.channel.registry.HeaderChannelRegistryTests$Foo"/>
+  </int:transformer>
+  <int:channel id="inputPolled">
+    <int:queue/>
+  </int:channel>
+  <int:header-enricher output-channel="nextPolled" input-channel="inputPolled">
+    <int:header-channels-to-string/>
+    <int:poller fixed-delay="100"/>
+  </int:header-enricher>
+  <int:transformer input-channel="nextPolled">
+    <bean class="org.springframework.integration.channel.registry.HeaderChannelRegistryTests$Foo"/>
+  </int:transformer>
+  <int:channel id="alreadyAString">
+    <int:queue/>
+  </int:channel>
+  <int:channel id="alreadyAnotherString">
+    <int:queue/>
+  </int:channel>
+  <int:gateway id="gatewayNoReplyChannel" service-interface="org.springframework.integration.channel.registry.HeaderChannelRegistryTests$Gateway" default-request-channel="inputGateNoReplyChannel"/>
+  <int:channel id="inputGateNoReplyChannel"/>
+  <int:header-enricher output-channel="nextGateNoReplyChannel" input-channel="inputGateNoReplyChannel">
+    <int:header-channels-to-string/>
+  </int:header-enricher>
+  <int:transformer input-channel="nextGateNoReplyChannel">
+    <bean class="org.springframework.integration.channel.registry.HeaderChannelRegistryTests$Foo"/>
+  </int:transformer>
+  <int:gateway id="gatewayExplicitReplyChannel" service-interface="org.springframework.integration.channel.registry.HeaderChannelRegistryTests$Gateway" default-request-channel="inputGateExplicitReplyChannel" default-reply-channel="reply"/>
+  <int:channel id="inputGateExplicitReplyChannel"/>
+  <int:header-enricher output-channel="nextGateExplicitReplyChannel" input-channel="inputGateExplicitReplyChannel">
+    <int:header-channels-to-string/>
+  </int:header-enricher>
+  <int:transformer output-channel="reply" input-channel="nextGateExplicitReplyChannel">
+    <bean class="org.springframework.integration.channel.registry.HeaderChannelRegistryTests$Foo"/>
+  </int:transformer>
+  <int:channel id="reply"/>
+</beans>
