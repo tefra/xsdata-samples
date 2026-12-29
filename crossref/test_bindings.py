@@ -3,7 +3,7 @@ from pathlib import Path
 import pytest
 import xmlschema
 
-from crossref.models.org.crossref.schema.pkg_5.pkg_5.pkg_0 import DoiBatch
+from crossref.models.org.crossref.schema.pkg_5_5_0 import DoiBatch
 
 here = Path(__file__).parent
 examples = sorted(here.glob("schema/best-practice-examples/*5.5.0*.xml"))
