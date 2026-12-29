@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckPlanAssignmentRefStructure(AssignmentRefStructure):
+    """
+    Type for a reference to a DECK PLAN ASSIGNMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            DeckPlanAssignmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassDeckPlanAssignmentRefStructureType = field(
         default=NameOfClassDeckPlanAssignmentRefStructureType.DECK_PLAN_ASSIGNMENT,
         metadata={

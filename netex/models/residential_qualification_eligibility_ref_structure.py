@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ResidentialQualificationEligibilityRefStructure(
     CustomerEligibilityRefStructure
 ):
+    """
+    Type for Reference to a RESIDENTIAL QUALIFICATION ELIGIBILITY.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ResidentialQualificationEligibilityRefStructure
+    """
+
     name_of_ref_class: NameOfClassResidentialQualificationEligibilityRefStructureType = field(
         default=NameOfClassResidentialQualificationEligibilityRefStructureType.RESIDENTIAL_QUALIFICATION_ELIGIBILITY,
         metadata={

@@ -23,6 +23,28 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EntitlementConstraintStructure:
+    """
+    Entitlement constraints related product or offer. +v1.1.
+
+    Attributes:
+        period_constraint: Constraints on validity period.
+        origin_constraint: Constraints on origin SCHEDULED STOP POINT
+        destination_constraint: Constraints on destination SCHEDULED
+            STOP POINT
+        tariff_zone_constraint: Constraints on TARIFF ZONE.
+        route_constraint: Constraints on ROUTE
+        direction_constraint: Constraints on DIRECTION.
+        operator_constraint: Constraints on OPERATOR.
+        type_of_product_category_constraint: Constraints on TYPE OF
+            PRODUCT CATEGORY
+        class_of_use_constraint: Constraints on CLASS OF USE.
+        type_of_travel_document_constraint: Constraints on TYPE OF
+            TRAVEL DOCUMENT
+        journey_constraint: Constraints on SERVICE JOURNEYs to be used.
+        user_constraint: Constraints on USER. Default is samePerson.
+        specific_to_profiles: USER PROFILEs to which entitlement applies
+    """
+
     period_constraint: SamePeriodEnumeration | None = field(
         default=None,
         metadata={

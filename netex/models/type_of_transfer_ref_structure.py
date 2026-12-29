@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfTransferRefStructure(TypeOfValueRefStructure):
+    """
+    Type for a reference to a TYPE OF TRANSFER.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfTransferRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfTransferRefStructureType = field(
         default=NameOfClassTypeOfTransferRefStructureType.TYPE_OF_TRANSFER,
         metadata={

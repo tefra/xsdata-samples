@@ -9,6 +9,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ControlCentre(ControlCentreVersionStructure):
+    """
+    An ORGANISATION PART for an operational team who are responsible for
+    issuing commands to control the services.
+
+    Attributes:
+        id: Identifier of CONTROL CENTRE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

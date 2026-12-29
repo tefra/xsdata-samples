@@ -10,6 +10,13 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class AbstractServiceRequestStructure(AbstractRequestStructure):
+    """
+    Abstract Service Request for SIRI Service request.
+
+    Attributes:
+        message_identifier: Arbitrary unique reference to this message.
+    """
+
     message_identifier: MessageQualifierStructure | None = field(
         default=None,
         metadata={

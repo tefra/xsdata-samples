@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ComplaintsServiceVersionStructure(CustomerServiceVersionStructure):
+    """
+    Type for a COMPLAINTS SERVICE.
+    """
+
     class Meta:
         name = "ComplaintsService_VersionStructure"

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccessVehicleEquipmentRefStructure(VehicleEquipmentRefStructure):
+    """
+    Type for a reference to an ACCESS VEHICLE EQUIPMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            AccessVehicleEquipmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassAccessVehicleEquipmentRefStructureType = field(
         default=NameOfClassAccessVehicleEquipmentRefStructureType.ACCESS_VEHICLE_EQUIPMENT,
         metadata={

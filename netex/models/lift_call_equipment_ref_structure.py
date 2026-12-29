@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LiftCallEquipmentRefStructure(AccessEquipmentRefStructure):
+    """
+    Type for a reference to an LIFT call EQUIPMENT.
+
+    Attributes:
+        name_of_ref_class: Name of Class of the referenced entity.
+            Allows reflection. Fixed for each entity type.
+    """
+
     name_of_ref_class: NameOfClassAccessEquipmentRefStructureType = field(
         default=NameOfClassAccessEquipmentRefStructureType.LIFT_CALL_EQUIPMENT,
         metadata={

@@ -11,6 +11,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class MeetingPointServiceVersionStructure(CustomerServiceVersionStructure):
+    """
+    Type for a MEETING POINT SERVICE.
+
+    Attributes:
+        meeting_point_service_type: Type of MEETING POINT.
+        label: Label of meeting point.
+    """
+
     class Meta:
         name = "MeetingPointService_VersionStructure"
 

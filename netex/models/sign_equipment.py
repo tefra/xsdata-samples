@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SignEquipment(SignEquipmentVersionStructure):
+    """
+    Specialisation of PLACE EQUIPMENT for signs (heading signs, etc.).
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

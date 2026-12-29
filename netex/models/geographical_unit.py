@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GeographicalUnit(GeographicalUnitVersionStructure):
+    """
+    A factor influencing access rights definition or calculation of prices.
+
+    Attributes:
+        id: Identifier of a GEOGRAPHICAL UNIT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

@@ -9,6 +9,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TravelAgent(TravelAgentVersionStructure):
+    """
+    A travel agent who can retail travel products.
+
+    Attributes:
+        id: Identifier of TRAVEL AGENT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

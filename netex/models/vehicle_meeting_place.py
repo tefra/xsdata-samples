@@ -11,6 +11,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleMeetingPlace(VehicleMeetingPlaceVersionStructure):
+    """
+    A place where vehicles/passengers meet to change mode of
+    transportation, for boarding, alighting, pick-up, drop-off, etc.
+    +v1.2.2.
+
+    Attributes:
+        id: Identifier of ENTITY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

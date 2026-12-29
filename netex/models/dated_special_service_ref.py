@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DatedSpecialServiceRef(DatedSpecialServiceRefStructure):
+    """
+    Reference to a DATED SPECIAL SERVICE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

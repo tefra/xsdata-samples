@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfLine(TypeOfLineValueStructure):
+    """
+    A classification of a LINE according to its functional purpose. +v1.1.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

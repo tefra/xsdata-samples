@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassDefaultDeadRunRunTimeRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    DefaultDeadRunRunTime.
+    """
+
     DEFAULT_DEAD_RUN_RUN_TIME = "DefaultDeadRunRunTime"

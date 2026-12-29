@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleJourneySpotAllocationsRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    Type for a list of VEHICLE JOURNEY SPOT ALLOCATIONs.
+    """
+
     class Meta:
         name = "vehicleJourneySpotAllocations_RelStructure"
 

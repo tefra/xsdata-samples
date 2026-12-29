@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypesOfProofRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of TYPE OF PROOF.
+    """
+
     class Meta:
         name = "typesOfProofRefs_RelStructure"
 

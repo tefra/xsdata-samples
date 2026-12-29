@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class GenderLimitationEnumeration(StrEnum):
+    """
+    Allowed values for GENDER LIMITATION.
+    """
+
     BOTH = "both"
     FEMALE_ONLY = "femaleOnly"
     MALE_ONLY = "maleOnly"

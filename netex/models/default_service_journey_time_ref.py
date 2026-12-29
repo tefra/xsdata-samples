@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DefaultServiceJourneyTimeRef(DefaultServiceJourneyTimeRefStructure):
+    """
+    Reference to a DEFAULT SERVICE JOURNEY TIME.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

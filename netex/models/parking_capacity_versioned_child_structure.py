@@ -23,6 +23,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ParkingCapacityVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for a PARKING CAPACITY.
+
+    Attributes:
+        parking_ref:
+        parent_ref: DEPRECATED As not integrity checked.
+        parking_properties_ref:
+        parking_user_type: Type of users: disabled, all etc.
+        parking_vehicle_type: Type of vehicle that PARKING allows.
+        transport_type_ref_or_vehicle_type_ref_or_train_ref:
+        parking_stay_type: Type of Stay allowed in PARKING.
+        number_of_spaces: Total number of parking places.
+        number_of_spaces_with_recharge_point: Number of parking places
+            with electric chargepoints.
+    """
+
     class Meta:
         name = "ParkingCapacity_VersionedChildStructure"
 

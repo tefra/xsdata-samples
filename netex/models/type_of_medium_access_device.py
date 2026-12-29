@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfMediumAccessDevice(TypeOfMediumAccessDeviceValueStructure):
+    """
+    A classification for a TYPE OF MEDIUM ACCESS DEVICE. +v1.2.2.
+
+    Attributes:
+        id: Identifier of TYPE OF MEDIUM ACCESS DEVICE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

@@ -11,6 +11,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LineNetworksInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of LINE NETWORK.
+
+    Attributes:
+        line_network: A description of the connectivity of a line as a
+            set of LINE SECTIONs. This is sufficient to draw a route map
+            for the whole line including branches.
+    """
+
     class Meta:
         name = "lineNetworksInFrame_RelStructure"
 

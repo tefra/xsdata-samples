@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OperatingPeriodRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to an OPERATING PERIOD.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            OperatingPeriodRefStructure
+    """
+
     name_of_ref_class: NameOfClassOperatingPeriodRefStructureType = field(
         default=NameOfClassOperatingPeriodRefStructureType.OPERATING_PERIOD,
         metadata={

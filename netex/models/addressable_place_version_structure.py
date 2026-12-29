@@ -11,6 +11,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AddressablePlaceVersionStructure(PlaceVersionStructure):
+    """
+    Type for an ADDRESSABLE PLACE.
+
+    Attributes:
+        url: Default URL for ADDRESSABLE PLACE.
+        image: Default image for ADDRESSABLE PLACE.
+        postal_address:
+        road_address: ADDRESS of a numbered building on a named road.
+    """
+
     class Meta:
         name = "AddressablePlace_VersionStructure"
 

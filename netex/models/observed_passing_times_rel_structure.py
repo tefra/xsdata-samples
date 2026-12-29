@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ObservedPassingTimesRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of OBSERVED PASSING TIME.
+    """
+
     class Meta:
         name = "observedPassingTimes_RelStructure"
 

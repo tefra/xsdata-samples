@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FlexibleServicePropertiesRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for containment in frame of FLEXIBLE SERVICE PROPERTies.
+    """
+
     class Meta:
         name = "flexibleServiceProperties_RelStructure"
 

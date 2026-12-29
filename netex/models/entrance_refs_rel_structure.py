@@ -21,6 +21,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EntranceRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a collection of one or more ENTRANCEs.
+    """
+
     class Meta:
         name = "entranceRefs_RelStructure"
 

@@ -15,6 +15,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class GroupOfServicesMembersRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of Member of GROUP OF SERVICE Member.
+
+    Attributes:
+        group_of_services_member: Member of GROUP OF SERVICE.
+    """
+
     class Meta:
         name = "groupOfServicesMembers_RelStructure"
 

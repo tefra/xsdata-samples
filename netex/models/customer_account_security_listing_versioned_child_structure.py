@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class CustomerAccountSecurityListingVersionedChildStructure(
     SecurityListingVersionedChildStructure
 ):
+    """
+    Type for CUSTOMER ACCOUNT SECURITY LISTING.
+    """
+
     class Meta:
         name = "CustomerAccountSecurityListing_VersionedChildStructure"
 

@@ -11,6 +11,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SaleDiscountRight(SaleDiscountRightVersionStructure):
+    """
+    A FARE PRODUCT allowing a customer to benefit from discounts when
+    purchasing SALES OFFER PACKAGEs.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

@@ -13,6 +13,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CompatibleEquipmentRefsRelStructure(ContainmentAggregationStructure):
+    """
+    List of VEHICLE Charging or REFUELLING EQUIPMENT with which it is
+    compatible.
+    """
+
     class Meta:
         name = "compatibleEquipmentRefs_RelStructure"
 

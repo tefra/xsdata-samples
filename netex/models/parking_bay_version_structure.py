@@ -31,6 +31,31 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ParkingBayVersionStructure(ParkingComponentVersionStructure):
+    """
+    Type for a PARKING BAY.
+
+    Attributes:
+        parking_area_ref:
+        parking_user_types: Type of users: disabled, all etc. +v1.2.2
+        parking_vehicle_type: Type of vehicle in PARKING BAY.
+        transport_type_ref_or_vehicle_type_ref_or_train_ref:
+        parking_stay_list: Nature of stay in PARKING.
+        maximum_stay: Maximum allowed Stay as Duration.
+        secure_parking: Whether Parking is secured by surveillance and
+            other measures.surveillance.
+        bay_geometry: Relative positioning of Parking bays. +v1.2.2
+        parking_visibility: Visible Indication of parking area. +v1.2.2
+        monitored_bays: Whether real-time availability data is normally
+            available for any of the individual BAYs of the PARKING or
+            PARKING AREA.
+        length: Length of PARKING BAY.
+        width: Width of PARKING BAY.
+        height: Height of PARKING BAY.
+        weight: Maximum Weight allowed in PARKING BAY. +v1.1
+        recharging_available: Whether power for recharging. See
+            Equipment for details.
+    """
+
     class Meta:
         name = "ParkingBay_VersionStructure"
 

@@ -12,6 +12,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TaxiRankVersionStructure(StopPlaceVersionStructure):
+    """
+    Type for TAXI RANK.
+
+    Attributes:
+        maximum_standing_duration: Maximum time for a vehicle standing
+            in the spot
+        taxi_stands: Taxi stands in RANK. NB This is a work around as
+            cannot get TAXI STAND to be a Substitution Group for a QUAY.
+            +v1.2.2
+    """
+
     class Meta:
         name = "TaxiRank_VersionStructure"
 

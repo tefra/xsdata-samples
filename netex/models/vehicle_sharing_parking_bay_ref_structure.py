@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleSharingParkingBayRefStructure(ParkingBayRefStructure):
+    """
+    Type for a reference to a VEHICLE SHARING PARKING BAY.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            VehicleSharingParkingBayRefStructure
+    """
+
     name_of_ref_class: NameOfClassVehicleSharingParkingBayRefStructureType = field(
         default=NameOfClassVehicleSharingParkingBayRefStructureType.VEHICLE_SHARING_PARKING_BAY,
         metadata={

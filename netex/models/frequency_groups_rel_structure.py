@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FrequencyGroupsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of a VEHICLE JOURNEY FREQUENCies.
+    """
+
     class Meta:
         name = "frequencyGroups_RelStructure"
 

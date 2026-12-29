@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FrequencyOfUseRef(FrequencyOfUseRefStructure):
+    """
+    Reference to a FREQUENCY OF USE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

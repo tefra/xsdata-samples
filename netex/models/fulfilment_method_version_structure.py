@@ -16,6 +16,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FulfilmentMethodVersionStructure(PriceableObjectVersionStructure):
+    """
+    Type for FULFILMENT METHOD.
+
+    Attributes:
+        fulfilment_method_type: Classification of fulfilment method.
+        requires_card: Whether use of of the method requires a credit or
+            debit card.
+        requires_booking_reference: Whether use of of the method
+            requires a booking reference.
+        types_of_travel_document: TYPES OF TRAVEL DOCUMENT associated
+            with method.
+        prices: Prices for FULFILMENT METHOD.
+    """
+
     class Meta:
         name = "FulfilmentMethod_VersionStructure"
 

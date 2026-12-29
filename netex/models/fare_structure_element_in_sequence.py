@@ -14,6 +14,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class FareStructureElementInSequence(
     FareStructureElementInSequenceVersionedChildStructure
 ):
+    """
+    A FARE STRUCTURE ELEMENT as a part of a VALIDABLE ELEMENT, including
+    its possible order in the sequence of FARE STRUCTURE ELEMENTs forming
+    that VALIDABLE ELEMENT, and its possible quantitative limitation.
+
+    Attributes:
+        validity_conditions_or_valid_between:
+        alternative_texts: Additional Translations of text elements.
+        id:
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

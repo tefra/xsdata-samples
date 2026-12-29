@@ -27,19 +27,21 @@ class Crossmark:
     """
     Container element for CrossMark data.
 
-    :ivar crossmark_version:
-    :ivar crossmark_policy:
-    :ivar crossmark_domains:
-    :ivar crossmark_domain_exclusive: Some publishers encourage broad
-        third party hosting of the publisher's content. Other publishers
-        do not. And still others vary their policy depending on whether
-        a particular article has been published under an OA policy or
-        not. This boolean flag allows the publisher to indicate whether
-        the Crossmarked content will only legitimately be updated on the
-        Crossmark domain (true) or whether the publisher encourages
-        updating the content on other sites as well (false).
-    :ivar updates:
-    :ivar custom_metadata:
+    Attributes:
+        crossmark_version:
+        crossmark_policy:
+        crossmark_domains:
+        crossmark_domain_exclusive: Some publishers encourage broad
+            third party hosting of the publisher's content. Other
+            publishers do not. And still others vary their policy
+            depending on whether a particular article has been published
+            under an OA policy or not. This boolean flag allows the
+            publisher to indicate whether the Crossmarked content will
+            only legitimately be updated on the Crossmark domain (true)
+            or whether the publisher encourages updating the content on
+            other sites as well (false).
+        updates:
+        custom_metadata:
     """
 
     class Meta:

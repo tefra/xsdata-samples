@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ValidityTriggerRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    A collection of one or more VALIDITY TRIGGERs.
+    """
+
     class Meta:
         name = "validityTriggerRefs_RelStructure"
 

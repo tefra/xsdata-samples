@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassUsageDiscountRightRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    UsageDiscountRight.
+    """
+
     USAGE_DISCOUNT_RIGHT = "UsageDiscountRight"

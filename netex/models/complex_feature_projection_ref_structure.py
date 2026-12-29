@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ComplexFeatureProjectionRefStructure(ProjectionRefStructure):
+    """
+    Type for a reference to a COMPLEX FEATURE PROJECTION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ComplexFeatureProjectionRefStructure
+    """
+
     name_of_ref_class: NameOfClassComplexFeatureProjectionRefStructureType = field(
         default=NameOfClassComplexFeatureProjectionRefStructureType.COMPLEX_FEATURE_PROJECTION,
         metadata={

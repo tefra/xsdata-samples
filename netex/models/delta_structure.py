@@ -14,6 +14,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeltaStructure:
+    """
+    Type for a DELTA.
+
+    Attributes:
+        simple_object_ref:
+        from_version_ref: Base version against which DELTA is made.
+        to_version_ref: Version being compared against baseline by
+            DELTA.
+        modification: Nature of change.
+        delta_values: Values for changes to ENTITY.
+        id: Identifier of DELTA.
+        created: Date reference was first created.
+    """
+
     simple_object_ref: SimpleObjectRef | None = field(
         default=None,
         metadata={

@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class AudioTriggerMethodEnumeration(StrEnum):
+    """
+    Allowed values for AudioTriggersMethod.
+    """
+
     PRESENCE_DETECTOR = "presenceDetector"
     MOBILE_APP = "mobileApp"
     INTERNET_PAGE = "internetPage"

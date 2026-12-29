@@ -19,6 +19,32 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceCalendarVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a SERVICE CALENDAR.
+
+    Attributes:
+        name: Name of SERVICE CALENDAR.
+        short_name: Short Name of SERVICE CALENDAR.
+        from_date: Start date of Calendar.
+        to_date: End date of SERVICE CALENDAR. Date is INCLUSIVE.
+        earliest_time: Earliest time that day starts. Default is 00:00
+        day_length: Length of day. Used to work out latest time that day
+            runs to. Default is 24hourse.
+        day_types: Reusable DAY TYPE used in calendar.
+        timebands: Reusable Time bands used in calendar.
+        operating_days: Days found in Calendar between start and end
+            date. Dates must fall between the start and end date of the
+            calendar. There is a day for every date in the calendar
+            validity period. Days do not have to be explicitly declared
+            if there is no additional information.
+        operating_periods: OPERATING PERIODs belonging to calendar.
+            Named periods. Must fall within the overall validity period
+            of the calendar.
+        day_type_assignments: Assignments of DAY TYPEs to specific
+            OPERATING DAYs. The same DAY TYPE may be assigned to
+            multiple Operating dates, and vice versa.
+    """
+
     class Meta:
         name = "ServiceCalendar_VersionStructure"
 

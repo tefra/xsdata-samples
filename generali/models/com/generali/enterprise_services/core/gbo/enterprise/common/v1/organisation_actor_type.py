@@ -21,15 +21,6 @@ __NAMESPACE__ = (
 class OrganisationActorType(BaseComponentType):
     """
     The definition of an Organisation parties basic details.
-
-    :ivar legal_name: The legal name of the Organisation
-    :ivar gunsnumber: The Generali Universal Numbering System,
-        abbreviated as GUNS, is the unique identifier assigned by
-        Generali to a single business entity held in the Business
-        Partner Repository (BPR).
-    :ivar dunsnumber: The D&B Universal Numbering System, abbreviated as
-        DUNS, is the unique identifier assigned by D&B.
-    :ivar national_id:
     """
 
     legal_name: TextType = field(
@@ -37,6 +28,7 @@ class OrganisationActorType(BaseComponentType):
             "name": "LegalName",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "The legal name of the Organisation",
         }
     )
     gunsnumber: str = field(
@@ -46,6 +38,12 @@ class OrganisationActorType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
             "length": 10,
             "pattern": r"^(?:G([0-9]{9}))$",
+            "doc": (
+                "The Generali Universal Numbering System, abbreviated as GUNS,"
+                " is the unique identifier assigned by Generali to a single "
+                "business entity held in the Business Partner Repository "
+                "(BPR)."
+            ),
         }
     )
     dunsnumber: str = field(
@@ -55,6 +53,10 @@ class OrganisationActorType(BaseComponentType):
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
             "length": 9,
             "pattern": r"^(?:([0-9]{9}))$",
+            "doc": (
+                "The D&B Universal Numbering System, abbreviated as DUNS, is "
+                "the unique identifier assigned by D&B."
+            ),
         }
     )
     national_id: Idtype = field(

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimeIntervalRefStructure(FareIntervalRefStructure):
+    """
+    Type for Reference to a TIME INTERVAL.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TimeIntervalRefStructure
+    """
+
     name_of_ref_class: NameOfClassTimeIntervalRefStructureType = field(
         default=NameOfClassTimeIntervalRefStructureType.TIME_INTERVAL,
         metadata={

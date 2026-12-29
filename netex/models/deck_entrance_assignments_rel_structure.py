@@ -28,6 +28,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckEntranceAssignmentsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of DECK ENTRANCE ASSIGNMENTs.
+    """
+
     class Meta:
         name = "deckEntranceAssignments_RelStructure"
 
@@ -46,6 +50,24 @@ class DeckEntranceAssignmentsRelStructure(ContainmentAggregationStructure):
 class PassengerBoardingPositionAssignmentVersionStructure(
     StopAssignmentVersionStructure
 ):
+    """
+    Type for a PASSENGER BOARDING POSITION ASSIGNMENT.
+
+    Attributes:
+        vehicle_journey_stop_assignment_ref_or_passenger_stop_assignment_ref:
+        train_ref:
+        train_component_ref_or_train_component_view:
+        position_of_train_element: Relative position of TRAIN ELEMENT.
+        boarding_position_ref: BOARDING POSITION to which TRAIN
+            COMPONENT at SCHEDULED STOP POINT is to be assigned.
+        is_allowed: Whether assignment permits or forbids any use of
+            TRAIN COMPONENT at specified stop. Default is true. +V2.0
+        entrance_to_vehicle: Text description of A specific ENTRANCE to
+            the VEHICLE. E.g. Front, rear. NB DECK ENTRANCE ASSIGNMENT
+            can be used to make structured reference.
+        deck_entrance_assignments: DECK ENTRANCE assigned. +v2.0
+    """
+
     class Meta:
         name = "PassengerBoardingPositionAssignment_VersionStructure"
 
@@ -169,6 +191,17 @@ class PassengerBoardingPositionAssignmentVersionStructure(
 class DeckEntranceAssignmentVersionStructure(
     PassengerBoardingPositionAssignmentVersionStructure
 ):
+    """
+    Type for a DECK ENTRANCE ASSIGNMENT.
+
+    Attributes:
+        deck_entrance_ref:
+        entrance_setting: Default setting for doors when while at stop -
+            are the doors held open, shut or locked shut.
+        start_spot: Start of range of LOCATABLE SPOTs.
+        end_spot: End of range of LOCATABLE SPOTs.
+    """
+
     class Meta:
         name = "DeckEntranceAssignment_VersionStructure"
 
@@ -224,5 +257,13 @@ class DeckEntranceAssignmentVersionStructure(
 
 @dataclass(kw_only=True)
 class DeckEntranceAssignment(DeckEntranceAssignmentVersionStructure):
+    """
+    The association of a DECK ENTRANCE of a VEHICLE's DECK PLAN with a
+    TRAIN and TRAIN COMPONENT and a specific STOP PLACE, QUAY and possibly
+    BOARDING POSITION.
+
+    NOTE: may indicate which side of VEHICLE door is. +v2.0.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

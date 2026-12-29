@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PointOnLinkRef(PointOnLinkRefStructure):
+    """
+    Reference to a POINT ON LINK.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

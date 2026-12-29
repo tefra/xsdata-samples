@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class UsageValidityPeriodRefStructure(UsageParameterRefStructure):
+    """
+    Type for Reference to a USAGE VALIDITY PERIOD.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            UsageValidityPeriodRefStructure
+    """
+
     name_of_ref_class: NameOfClassUsageValidityPeriodRefStructureType = field(
         default=NameOfClassUsageValidityPeriodRefStructureType.USAGE_VALIDITY_PERIOD,
         metadata={

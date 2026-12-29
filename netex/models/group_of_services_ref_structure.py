@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfServicesRefStructure(GroupOfEntitiesRefStructure):
+    """
+    Type for a reference to a GROUP OF SERVICEs.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            GroupOfServicesRefStructure
+    """
+
     name_of_ref_class: NameOfClassGroupOfServicesRefStructureType = field(
         default=NameOfClassGroupOfServicesRefStructureType.GROUP_OF_SERVICES,
         metadata={

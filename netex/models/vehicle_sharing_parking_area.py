@@ -11,6 +11,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleSharingParkingArea(VehicleSharingParkingAreaVersionStructure):
+    """
+    A dedicated part of the PARKING AREA for vehicle sharing or rental
+    which is composed of one or more VEHICLE SHARING PARKING BAYs. +v1.2.2.
+
+    Attributes:
+        id: Identifier of VEHICLE SHARING PARKING AREA.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

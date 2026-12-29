@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AcceptedDriverPermitsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of ACCEPTED DRIVER PERMITs.
+    """
+
     class Meta:
         name = "acceptedDriverPermits_RelStructure"
 
@@ -29,6 +33,16 @@ class AcceptedDriverPermitsRelStructure(ContainmentAggregationStructure):
 
 @dataclass(kw_only=True)
 class AcceptedDriverPermitVersionStructure(DataManagedObjectStructure):
+    """
+    Type for an ACCEPTED DRIVER PERMIT.
+
+    Attributes:
+        name: Name of ACCEPTED DRIVER PERMIT.
+        type_of_driver_permit_ref:
+        accepted_driver_permits: Types of Driver Licence that are
+            accepted for Simple Vehicle Type. +v2.0
+    """
+
     class Meta:
         name = "AcceptedDriverPermit_VersionStructure"
 
@@ -60,6 +74,13 @@ class AcceptedDriverPermitVersionStructure(DataManagedObjectStructure):
 
 @dataclass(kw_only=True)
 class AcceptedDriverPermit(AcceptedDriverPermitVersionStructure):
+    """
+    Accepted TYPE OF DRIVER PERMIT for a given SIMPLE VEHICLE TYPE. +v2.0.
+
+    Attributes:
+        id: Identifier of ACCEPTED DRIVER PERMIT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SeriesConstraintRefStructure(SeriesConstraintRefStructureDummy):
+    """
+    Type for Reference to a SERIES CONSTRAINT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SeriesConstraintRefStructure
+    """
+
     name_of_ref_class: NameOfClassSeriesConstraintRefStructureType = field(
         default=NameOfClassSeriesConstraintRefStructureType.SERIES_CONSTRAINT,
         metadata={

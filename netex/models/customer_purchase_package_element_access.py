@@ -14,6 +14,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class CustomerPurchasePackageElementAccess(
     CustomerPurchasePackageElementAccessVersionedChildStructure
 ):
+    """
+    Access to a VALIDABLE ELEMENT by a specific CUSTOMER PURCHASE PACKAGE
+    through use of CUSTOMER PURCHASE PACKAGE.
+
+    This is needed for validation of complex SALES OFFER PACKAGEs
+    containing tariffs structures that have FARE STRUCTURE ELEMENTs IN
+    SEQUENCE, in such a case a given SALES PACKAGE ELEMENT may have
+    multiple VALIDABLE ELEMENTs associated with it, each of which can be
+    separately validated and marked. +v1.1.
+
+    Attributes:
+        validity_conditions_or_valid_between:
+        alternative_texts: Additional Translations of text elements.
+        id:
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

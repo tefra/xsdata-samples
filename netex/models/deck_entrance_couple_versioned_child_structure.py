@@ -11,6 +11,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckEntranceCoupleVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for a DECK ENTRANCE COUPLE.
+
+    Attributes:
+        name: Name of DECK ENTRANCE COUPLE.
+        from_deck_entrance_ref: DECK ENTRANCE from which couple links..
+        to_deck_entrance_ref: DECK ENTRANCE to which couple links..
+    """
+
     class Meta:
         name = "DeckEntranceCouple_VersionedChildStructure"
 

@@ -9,6 +9,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TransferDurationStructure:
+    """
+    Type for TRANSFER DURATION.
+
+    Attributes:
+        default_duration: Default time needed for a traveller to make a
+            TRANSFER.
+        frequent_traveller_duration: Time for a traveller familiar with
+            the journey to make transfer.
+        occasional_traveller_duration: Time for an Occasional Traveller
+            to make a TRANSFER.
+        mobility_restricted_traveller_duration: Time for a Mobility
+            Restricted traveller to make a TRANSFER.
+    """
+
     default_duration: XmlDuration | None = field(
         default=None,
         metadata={

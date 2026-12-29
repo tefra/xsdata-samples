@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BookingPolicyVersionStructure(UsageParameterVersionStructure):
+    """
+    Type for BOOKING POLICY.
+
+    Attributes:
+        booking_methods: Booking methods allowed. +v1.2.2
+    """
+
     class Meta:
         name = "BookingPolicy_VersionStructure"
 

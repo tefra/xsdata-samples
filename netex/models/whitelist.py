@@ -9,6 +9,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class Whitelist(WhitelistVersionStructure):
+    """
+    A list of items (TRAVEL DOCUMENTs, CONTRACTs, etc) explicitly approved
+    for processing.+v1.1.
+
+    Attributes:
+        id: Identifier of ENTITY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

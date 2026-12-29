@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TypeOfAccessRightAssignmentVersionStructure(
     TypeOfEntityVersionStructure
 ):
+    """
+    Type for TYPE OF ACCESS RIGHT ASSIGNMENT.
+    """
+
     class Meta:
         name = "TypeOfAccessRightAssignment_VersionStructure"

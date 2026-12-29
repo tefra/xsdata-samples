@@ -20,6 +20,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class FareStructureElementInSequenceVersionedChildStructure(
     FareElementInSequenceVersionedChildStructure
 ):
+    """
+    Type for FARE STRUCTURE ELEMENT IN SEQUENCE.
+    """
+
     class Meta:
         name = "FareStructureElementInSequence_VersionedChildStructure"
 

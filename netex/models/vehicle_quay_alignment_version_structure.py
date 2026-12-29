@@ -12,6 +12,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleQuayAlignmentVersionStructure(VersionedChildStructure):
+    """
+    Type for a VEHICLE QUAY ALIGNMENT.
+
+    Attributes:
+        vehicle_stopping_place_ref:
+        quay_ref:
+        order: Order of element. -v2.0
+    """
+
     class Meta:
         name = "VehicleQuayAlignment_VersionStructure"
 

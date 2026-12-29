@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FlexibleAreasRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of FLEXIBLE AREAs.
+    """
+
     class Meta:
         name = "flexibleAreas_RelStructure"
 

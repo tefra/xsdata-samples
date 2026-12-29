@@ -65,6 +65,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfEntityRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of references to a TYPE OF VALUE.
+    """
+
     class Meta:
         name = "typeOfEntityRefs_RelStructure"
 

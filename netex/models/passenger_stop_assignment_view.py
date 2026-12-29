@@ -12,6 +12,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassengerStopAssignmentView(PassengerStopAssignmentDerivedViewStructure):
+    """
+    View of an assignment of a SCHEDULED STOP POINT to a STOP PLACE and
+    quay. etc.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

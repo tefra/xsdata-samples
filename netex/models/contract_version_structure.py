@@ -14,6 +14,26 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ContractVersionStructure(DataManagedObjectStructure):
+    """
+    Type for an Contract.
+
+    Attributes:
+        name: The name of the ORGANISATION.
+        description: Description of ORGANISATION.
+        contract_type: formal informal written oral plainUnderstood
+        legal_status: binding nonBinding
+        contract_governing_law: Legal jurisdiction covering the
+            CONTRACT.
+        contractees: The contractee ORGANISATION is the party that is
+            the recipient of agreed services or goods provided by the
+            contractor according to the conditions in a CONTRACT.
+        contractors: The contractor is the party that provides agreed
+            services or goods to the contractee according to the
+            conditions in a CONTRACT.
+        contract_documents: External documents (hyperlinks) can be
+            referenced from external archives, such as PDF's.
+    """
+
     class Meta:
         name = "Contract_VersionStructure"
 

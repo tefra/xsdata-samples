@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceExclusionRefStructure(AssignmentRefStructure):
+    """
+    Type for a reference to a SERVICE EXCLUSION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ServiceExclusionRefStructure
+    """
+
     name_of_ref_class: NameOfClassServiceExclusionRefStructureType = field(
         default=NameOfClassServiceExclusionRefStructureType.SERVICE_EXCLUSION,
         metadata={

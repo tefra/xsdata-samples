@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LinkRefByValue(LinkRefByValueStructure):
+    """
+    Reference to a LINK using its end values.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OnlineServiceOperatorRefStructure(OrganisationRefStructure):
+    """
+    Type for a reference to an ONLINE SERVICE OPERATOR.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            OnlineServiceOperatorRefStructure
+    """
+
     name_of_ref_class: NameOfClassOnlineServiceOperatorRefStructureType = field(
         default=NameOfClassOnlineServiceOperatorRefStructureType.ONLINE_SERVICE_OPERATOR,
         metadata={

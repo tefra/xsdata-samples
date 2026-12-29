@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ShelterEquipmentVersionStructure(WaitingEquipmentVersionStructure):
+    """
+    Type for a SHELTER EQUIPMENT.
+
+    Attributes:
+        enclosed: Whether shelter is enclosed.
+        distance_from_nearest_kerb: Distance from Kerb / boarding point.
+    """
+
     class Meta:
         name = "ShelterEquipment_VersionStructure"
 

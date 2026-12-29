@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class InfrastructureLinkRestriction(
     InfrastructureLinkRestrictionVersionStructure
 ):
+    """
+    A NETWORK RESTRICTION on movement between any two network links.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

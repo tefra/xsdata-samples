@@ -17,6 +17,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PassengerBeaconEquipmentVersionStructure(
     PassengerEquipmentVersionStructure
 ):
+    """
+    Type for a BEACON EQUIPMENT.
+
+    Attributes:
+        accessibility_assessment:
+        beacon_type: The type of the beacon
+        beacon_direction: If the Beacon is unidirectional or
+            bidirectional
+        beacon_protocol: The relevant Beacon Protocol used.
+        beacon_backend_url: The to reach the back end system for the
+            usage of the beacon.
+    """
+
     class Meta:
         name = "PassengerBeaconEquipment_VersionStructure"
 

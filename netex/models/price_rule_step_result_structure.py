@@ -36,6 +36,30 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PriceRuleStepResultStructure:
+    """
+    Type for FARE STEP RESULT.
+
+    Attributes:
+        fare_price_ref:
+        amount: PRICE amount. in specified currency.
+        currency: Currency of Price ISO 4217.
+        price_unit_ref:
+        units: Other units for PRICE (If not in a currency).
+        rate_used: Discount rate used .
+        adjustment_amount: Step calculation amount, in same currency as
+            STEP RESULT Amount. ( i.e. difference between Base Amount
+            and result Amount. PRICE) +v1.1
+        adjustment_units: Step calculation Units, in same PRICE UNIT as
+            STEP RESULT Amount. ( i.e. difference between base Units and
+            Result Units. +v1.1
+        discounting_rule_ref_or_pricing_rule_ref:
+        rounding_ref:
+        rounding_step_ref:
+        narrative: Explanation of calculation step as text. +v1.1
+        id: Identifier of PriceRuleStepResult
+        order: Order of step. -v2.0
+    """
+
     fare_price_ref: (
         CustomerPurchasePackagePriceRef
         | ParkingPriceRef

@@ -19,6 +19,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrainComponentDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for TRAIN COMPONENT VIEW.
+
+    Attributes:
+        train_component_ref:
+        label: Label for TRAIN COMPONENT.
+        description: Description of TRAIN COMPONENT.
+        trailing_element_type_ref_or_tractive_element_type_ref_or_train_element_ref:
+        fare_classes:
+        train_element_type_type_or_train_element_type:
+        order: Order of TRAIN COMPONENT within TRAIN. -v2.0
+    """
+
     class Meta:
         name = "TrainComponent_DerivedViewStructure"
 

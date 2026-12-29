@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class StaffingEnumeration(StrEnum):
+    """
+    Allowed values for Staffing.
+    """
+
     FULL_TIME = "fullTime"
     PART_TIME = "partTime"
     UNMANNED = "unmanned"

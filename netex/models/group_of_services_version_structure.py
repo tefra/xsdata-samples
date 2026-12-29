@@ -26,6 +26,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfServicesVersionStructure(GroupOfEntitiesVersionStructure):
+    """
+    Type for a GROUP OF SERVICEs.
+
+    Attributes:
+        day_types: The DAY TYPEs of all the services in this group.
+        direction_type:
+        direction_ref_or_direction_view:
+        origin: Origin associated with this GROUP OF SERVICEs.
+        destination: Destination associated with this GROUP OF SERVICEs.
+        destination_displays: Destinations associated with this GROUP OF
+            SERVICEs, including via points.
+        members: Services in GROUP.
+        notice_assignments: NOTICEs relevant for the whole GROUP OF
+            SERVICEs.
+    """
+
     class Meta:
         name = "GroupOfServices_VersionStructure"
 
@@ -107,6 +123,12 @@ class GroupOfServicesVersionStructure(GroupOfEntitiesVersionStructure):
 
     @dataclass(kw_only=True)
     class DayTypes:
+        """
+        Attributes:
+            day_type_ref: The DAY TYPE of all the services in this
+                group.
+        """
+
         day_type_ref: Sequence[DayTypeRefStructure] = field(
             default_factory=list,
             metadata={

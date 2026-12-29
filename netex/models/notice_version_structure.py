@@ -14,6 +14,24 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class NoticeVersionStructure(DataManagedObjectStructure):
+    """
+    Type for NOTICE.
+
+    Attributes:
+        name: Name of Notice. Use Text for content.
+        short_name: Short Name of Notice. Use Text for content. +v1.1.
+        text: Text content of NOTICE.
+        public_code: Alternative code associated with Notice.
+        short_code: Alternative short code associated with Notice.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        type_of_notice_ref:
+        can_be_advertised: Whether NOTICE is advertised to public. This
+            may be overridden on an assignment.
+        driver_display_text: Text to show to Driver or Staff for the
+            Notice.
+        variants: Variations on NOTICE for different media.
+    """
+
     class Meta:
         name = "Notice_VersionStructure"
 

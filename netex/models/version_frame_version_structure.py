@@ -21,6 +21,31 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VersionFrameVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a VERSION FRAME.
+
+    Attributes:
+        name: Name of VERSION FRAME.
+        description: Description of VERSION FRAME.
+        type_of_frame_ref: Reference to a TYPE OF VERSION FRAME.
+        baseline_version_frame_ref: DEPRECATED: Prerequisite Baseline
+            VERSION FRAME that all objects in this VERSION require.
+            -v2.0
+        codespaces: CODE SPACES used in this frame. Normally there will
+            be at least one. A default may be specified in the Frame
+            defaults.
+        frame_defaults: Default values to use on elements in the frame
+            that do not explicitly state a value.
+        versions: DEPRECATED: Formal definitions of VERSIONs included in
+            frame. -v2.0
+        prerequisites: Prerequisite VERSION FRAMEs containing elements
+            that this frame depends on. +v1.1
+        traces: TRACEs recording changes to ENTITIES in FRAME.
+        content_validity_conditions: Common VALIDITY CONDITIONs used by
+            elements in frame.
+        layers: layers included in frame
+    """
+
     class Meta:
         name = "VersionFrame_VersionStructure"
 

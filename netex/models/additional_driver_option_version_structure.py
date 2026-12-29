@@ -11,6 +11,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AdditionalDriverOptionVersionStructure(RentalOptionVersionStructure):
+    """
+    Type for ADDITIONAL DRIVER OPTION.
+
+    Attributes:
+        additional_driver: Additional driver options.
+        driver_fee_basis: Additional driver options.
+        number_ofdrivers: Maximum number of drivers allowed.
+    """
+
     class Meta:
         name = "AdditionalDriverOption_VersionStructure"
 

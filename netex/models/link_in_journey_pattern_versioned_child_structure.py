@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class LinkInJourneyPatternVersionedChildStructure(
     LinkInLinkSequenceVersionedChildStructure
 ):
+    """
+    Type for LINK IN JOURNEY PATTERN.
+    """
+
     class Meta:
         name = "LinkInJourneyPattern_VersionedChildStructure"
 

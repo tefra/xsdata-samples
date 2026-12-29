@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class NavigationPathsInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of NAVIGATION PATHs.
+    """
+
     class Meta:
         name = "navigationPathsInFrame_RelStructure"
 

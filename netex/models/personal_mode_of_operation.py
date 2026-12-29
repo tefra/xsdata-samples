@@ -11,6 +11,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PersonalModeOfOperation(PersonalModeOfOperationValueStructure):
+    """
+    A non-advertised mode of operation of vehicles by persons using their
+    own vehicle. +v1.2.2.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

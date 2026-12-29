@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class ContactTypeEnumeration(StrEnum):
+    """
+    Allowed values for CONTACT role. +v1.2.2.
+    """
+
     ANY = "any"
     INFORMATION = "information"
     RESERVATIONS = "reservations"

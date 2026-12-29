@@ -32,6 +32,43 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyMeetingDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for JOURNEY MEETING VIEW.
+
+    Attributes:
+        journey_meeting_ref:
+        description: Description of JOURNEY MEETING.
+        earliest_time: Earliest time for JOURNEY MEETING.
+        earliest_time_day_offset: Earliest time Day Offset from start of
+            FROM JOURNEY.
+        latest_time: Latest time for JOURNEY MEETING.
+        latest_time_day_offset: Latest time Day Offset from start of
+            FROM JOURNEY.
+        reason: Reason for JOURNEY MEETING.
+        maximum_wait_time: Maximum wait time for JOURNEY MEETING.
+        connection_ref: Reference to CONNECTION at which JOURNEY MEETING
+            takes place.
+        connecting_stop_point_ref: SCHEDULED STOP POINT to which JOURNEY
+            MEETING connects if different from current stop interchange.
+        connecting_stop_point_name: Name of CONNECTING STOP POINT.
+        choice:
+        flexible_line_ref_or_line_ref_or_connecting_line_view:
+        stay_seated: Whether the passenger can remain in vehicle (i.e.
+            block linking). Default is false: the passenger must change
+            vehicles for this INTERCHANGE. Default is false.
+        cross_border: Whether INTERCHANGE involves crossing an
+            international border. Default is false.
+        planned: Whether INTERCHANGE is planned in a timetable. Default
+            is true.
+        guaranteed: Whether INTERCHANGE is guaranteed. Default is false.
+        advertised: Whether INTERCHANGE is advertised as an interchange.
+            Default is true.
+        controlled: Whether INTERCHANGE is controlled in real-time.
+            Default is true.
+        connection_certainty: Nature of guarantee to connection.
+        transfer_duration: Timings for the transfer.
+    """
+
     class Meta:
         name = "JourneyMeeting_DerivedViewStructure"
 

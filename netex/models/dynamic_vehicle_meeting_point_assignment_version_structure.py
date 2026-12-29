@@ -19,6 +19,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class DynamicVehicleMeetingPointAssignmentVersionStructure(
     VehicleMeetingPointAssignmentVersionStructure
 ):
+    """
+    Type for DYNAMIC VEHICLE MEETING POINT ASSIGNMENT restricts id.
+    """
+
     class Meta:
         name = "DynamicVehicleMeetingPointAssignment_VersionStructure"
 

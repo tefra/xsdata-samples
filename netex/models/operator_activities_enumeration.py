@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class OperatorActivitiesEnumeration(StrEnum):
+    """
+    Allowed values for Operator Activities.
+    """
+
     PASSENGER = "passenger"
     FREIGHT = "freight"
     INFRASTRUCTURE = "infrastructure"

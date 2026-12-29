@@ -6,5 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassBookingPolicyRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    BookingPolicy.
+    """
+
     CANCELLING = "Cancelling"
     RESERVING = "Reserving"

@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class QueueManagementEnumeration(StrEnum):
+    """
+    Allowed value for Queue Management.
+    """
+
     NONE = "none"
     MAZE = "maze"
     SEPARATE_LINES = "separateLines"

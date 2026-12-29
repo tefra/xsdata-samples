@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyHeadwaysRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of JOURNEY HEADWAY Interval.
+    """
+
     class Meta:
         name = "journeyHeadways_RelStructure"
 

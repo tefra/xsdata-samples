@@ -23,6 +23,23 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class RechargingEquipmentProfileVersionStructure(
     VehicleEquipmentProfileVersionStructure
 ):
+    """
+    Type for a RECHARGING EQUIPMENT PROFILE.
+
+    Attributes:
+        power_coupling_type: Type of coupling. See allowed values.
+        plug_type: Type of Plug. See allowed values.
+        type_of_plug_ref:
+        current_type: Type of current. See allowed values.
+        charging_voltage: Charging voltage in volts.
+        maximum_charging_power: Maximum charging power in watts,
+            determining how long charging will take.
+        preparation_duration: Typical time period needed to set up the
+            charging process.
+        finalisation_duration: Normal time to decouple after charging.
+        compatible_with: Compatible equipment. +V2.0
+    """
+
     class Meta:
         name = "RechargingEquipmentProfile_VersionStructure"
 

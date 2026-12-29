@@ -10,6 +10,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ReliefPointVersionStructure(TimingPointVersionStructure):
+    """
+    Type for RELIEF POINT.
+    """
+
     class Meta:
         name = "ReliefPoint_VersionStructure"
 

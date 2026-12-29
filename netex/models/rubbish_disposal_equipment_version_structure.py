@@ -13,6 +13,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class RubbishDisposalEquipmentVersionStructure(
     PassengerEquipmentVersionStructure
 ):
+    """
+    Type for RUBBISH DISPOSAL EQUIPMENT.
+
+    Attributes:
+        sharps_disposal: Whether there are disposal facilities for
+            needles or medical sharps.
+        recycling: Whether there is separation for recycling.
+    """
+
     class Meta:
         name = "RubbishDisposalEquipment_VersionStructure"
 

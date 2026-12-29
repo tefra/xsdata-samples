@@ -11,6 +11,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccessEndStructure:
+    """
+    Type for ACCESS link end.
+
+    Attributes:
+        transport_mode: Identifier of MODE of end point of ACCESS link.
+            Default is all modes.
+        place_ref: Identifier of a PLACE at end point of ACCESS link.
+        point_ref: Identifier of end point of ACCESS link.
+    """
+
     transport_mode: AllModesEnumeration | None = field(
         default=None,
         metadata={

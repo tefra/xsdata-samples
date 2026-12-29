@@ -6,6 +6,21 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class BookingMethodEnumeration(StrEnum):
+    """
+    Allowed values for Flexible Booking method.
+
+    Attributes:
+        CALL_DRIVER:
+        CALL_OFFICE:
+        ONLINE:
+        OTHER:
+        PHONE_AT_STOP:
+        TEXT:
+        MOBILE_APP: +v1.2.2
+        AT_OFFICE: +v1.2.2
+        NONE:
+    """
+
     CALL_DRIVER = "callDriver"
     CALL_OFFICE = "callOffice"
     ONLINE = "online"

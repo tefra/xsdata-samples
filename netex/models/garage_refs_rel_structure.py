@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GarageRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of references to a GARAGE.
+    """
+
     class Meta:
         name = "garageRefs_RelStructure"
 

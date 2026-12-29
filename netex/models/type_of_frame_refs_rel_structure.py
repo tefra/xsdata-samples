@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfFrameRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    A collection of one or more TYPEs OF VERSION FRAME.
+    """
+
     class Meta:
         name = "typeOfFrameRefs_RelStructure"
 

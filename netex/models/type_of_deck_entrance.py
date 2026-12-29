@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfDeckEntrance(TypeOfDeckEntranceValueStructure):
+    """
+    Classification for TYPE OF DECK ENTRANCE . +v2.0.
+
+    Attributes:
+        id: Identifier of TYPE OF DECK ENTRANCE,
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

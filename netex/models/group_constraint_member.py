@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupConstraintMember(GroupConstraintMemberVersionedChildStructure):
+    """
+    Specifies a member of a set.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

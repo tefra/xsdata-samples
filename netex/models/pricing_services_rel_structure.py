@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PricingServicesRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for containment in frame of FARE DYNAMIC PRICING SERVICEs.
+    """
+
     class Meta:
         name = "pricingServices_RelStructure"
 

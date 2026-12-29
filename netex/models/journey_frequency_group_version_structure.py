@@ -19,6 +19,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyFrequencyGroupVersionStructure(GroupOfEntitiesVersionStructure):
+    """
+    Type for JOURNEY FREQUENCY GROUP.
+
+    Attributes:
+        choice:
+        time_demand_types: TIME DEMAND TYPES associated with JOURNEY
+            FREQUENCY GROUP.
+        journeys: TIME DEMAND TYPES associated with JOURNEY FREQUENCY
+            GROUP.
+    """
+
     class Meta:
         name = "JourneyFrequencyGroup_VersionStructure"
 

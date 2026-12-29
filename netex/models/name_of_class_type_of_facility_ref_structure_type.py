@@ -6,5 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassTypeOfFacilityRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    TypeOfFacility.
+    """
+
     TYPE_OF_ENTITY = "TypeOfEntity"
     TYPE_OF_FACILITY = "TypeOfFacility"

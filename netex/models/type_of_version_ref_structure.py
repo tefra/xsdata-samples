@@ -12,6 +12,24 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfVersionRefStructure:
+    """
+    Type for a TYPE OF VERSION.
+
+    Attributes:
+        value:
+        name_of_ref_class: Name of Class of the referenced entity.
+            Allows reflection. Fixed for each entity type.
+        created: Date reference was first created.
+        changed: Date reference was last changed.
+        version: Version number of referenced entity.
+        modification: Nature of last modification: new, revise, delete,
+            unchanged.
+        ref: Identifier of referenced entity.
+        version_ref: Identifier of version of referenced entity. For use
+            when reference is External and a specific version is
+            required. Mutually exclusive with version
+    """
+
     value: str = field()
     name_of_ref_class: NameOfClass = field(
         default=NameOfClass.TYPE_OF_VERSION,

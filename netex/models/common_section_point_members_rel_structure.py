@@ -16,6 +16,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class CommonSectionPointMembersRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    DEPRECATED - Type for a list of COMMON SECTION POINT MEMBERs.
+    """
+
     class Meta:
         name = "commonSectionPointMembers_RelStructure"
 

@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class VehicleCollectionEnumeration(StrEnum):
+    """
+    Allowed values for VEHICLE RENTAL COLLECTION. +v1.2.2.
+    """
+
     ON_SITE = "onSite"
     OFF_SITE_SHUTTLE = "offSiteShuttle"
     OFF_SITE = "offSite"

@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class SanitaryFacilityEnumeration(StrEnum):
+    """
+    Allowed values for Sanitary Facility Type.
+    """
+
     NONE = "none"
     TOILET = "toilet"
     WASHBASIN = "washbasin"

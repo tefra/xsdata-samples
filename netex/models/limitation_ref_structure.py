@@ -9,4 +9,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LimitationRefStructure(VersionOfObjectRefStructure):
-    pass
+    """
+    Type for reference to an ACCESSIBILITY LIMITATION.
+    """

@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LuggageSpotEquipmentRef(LuggageSpotEquipmentRefStructure):
+    """
+    Identifier of a LUGGAGE SPOT EQUIPMENT. +v2.0.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GenericNavigationPathVersionStructure(LinkSequenceVersionStructure):
+    """
+    Type for NAVIGATION.
+    """
+
     class Meta:
         name = "GenericNavigationPath_VersionStructure"

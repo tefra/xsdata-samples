@@ -12,6 +12,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AmountOfPriceUnitProductVersionStructure(FareProductVersionStructure):
+    """
+    Type for AMOUNT OF PRICE UNIT PRODUCT.
+
+    Attributes:
+        product_type: Classification of PREASSIGNED FARE PRODUCT. +v1.1
+        price_unit_ref:
+        amount: Number of units. If only one. Otherwise use TARIFF with
+            FARE QUALITY FACTOR to specify a range
+    """
+
     class Meta:
         name = "AmountOfPriceUnitProduct_VersionStructure"
 

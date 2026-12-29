@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassengerSpotAllocationRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for Reference to a PASSENGER SPOT ALLOCATION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            PassengerSpotAllocationRefStructure
+    """
+
     name_of_ref_class: NameOfClassPassengerSpotAllocationRefStructureType = field(
         default=NameOfClassPassengerSpotAllocationRefStructureType.PASSENGER_SPOT_ALLOCATION,
         metadata={

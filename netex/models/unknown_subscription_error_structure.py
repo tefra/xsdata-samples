@@ -10,6 +10,14 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class UnknownSubscriptionErrorStructure(ErrorCodeStructure):
+    """
+    Type for Error: Subscription not found.
+
+    Attributes:
+        subscription_code: Ubscription code that could not be found. +
+            SIRI v2.0
+    """
+
     subscription_code: SubscriptionQualifierStructure | None = field(
         default=None,
         metadata={

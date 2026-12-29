@@ -93,6 +93,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypesOfValueRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of TYPEs OF VALUE.
+    """
+
     class Meta:
         name = "typesOfValue_RelStructure"
 

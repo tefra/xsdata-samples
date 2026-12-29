@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfPointRefStructure(TypeOfValueRefStructure):
+    """
+    Type for a reference to a TYPE OF POINT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfPointRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfPointRefStructureType = field(
         default=NameOfClassTypeOfPointRefStructureType.TYPE_OF_POINT,
         metadata={

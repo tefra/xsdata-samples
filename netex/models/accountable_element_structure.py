@@ -13,6 +13,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccountableElementStructure(DataManagedObjectStructure):
+    """
+    Type for ACCOUNTABLE ELEMENT.
+
+    Attributes:
+        description: Description of ACCOUNTABLE ELEMENT.
+        accounting_time: How long a time should be used for the the
+            ACCOUNTABLE ELEMENT.
+        accounting_factor: Accounting Factor to use for the the
+            ACCOUNTABLE ELEMENT.
+        preparation_duration: Time to prepare ACCOUNTABLE ELEMENT.
+        finishing_duration: Time to complete ACCOUNTABLE ELEMENT.
+    """
+
     description: MultilingualString | None = field(
         default=None,
         metadata={

@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CustomerEligibilityDummy(VersionedChildStructure):
+    """
+    Dummy Type for Customer Eligibility.
+    """
+
     class Meta:
         name = "CustomerEligibility_Dummy"
         namespace = "http://www.netex.org.uk/netex"

@@ -13,6 +13,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TraceStructure:
+    """
+    Type for a TYPE OF TRACE.
+
+    Attributes:
+        object_ref: Identifier of ENTITY IN VERSION that has been
+            created or modified.
+        changed_at: Timestamp of when ENTITY IN VERSION was Changed.
+        changed_by: Who made change.
+        description: Description of change.
+        delta:
+        id: Identifier of TRACE.
+        created: Date TRACE was first created.
+    """
+
     object_ref: VersionOfObjectRefStructure | None = field(
         default=None,
         metadata={

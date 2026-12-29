@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SpotSensorVersionStructure(SensorEquipmentVersionStructure):
+    """
+    Type for a SPOT SENSOR.
+    """
+
     class Meta:
         name = "SpotSensor_VersionStructure"

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfUsageParameterRefStructure(TypeOfValueRefStructure):
+    """
+    Type for Reference to a TYPE OF USAGE PARAMETER.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfUsageParameterRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfUsageParameterRefStructureType = field(
         default=NameOfClassTypeOfUsageParameterRefStructureType.TYPE_OF_USAGE_PARAMETER,
         metadata={

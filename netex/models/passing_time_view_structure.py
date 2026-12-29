@@ -9,6 +9,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassingTimeViewStructure(DataManagedObjectViewStructure):
+    """
+    Type for Simplified TARGET PASSING TIME.
+
+    Attributes:
+        day_offset: Number of days after the starting departure time of
+            the journey if not same calendar day. Default is 0 for same
+            day.
+    """
+
     class Meta:
         name = "PassingTime_ViewStructure"
 

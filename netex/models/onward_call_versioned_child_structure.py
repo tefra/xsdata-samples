@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OnwardCallVersionedChildStructure(CallVersionedChildStructure):
+    """
+    Data type for Onward CALL.
+    """
+
     class Meta:
         name = "OnwardCall_VersionedChildStructure"
 

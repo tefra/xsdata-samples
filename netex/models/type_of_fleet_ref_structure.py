@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfFleetRefStructure(TypeOfValueRefStructure):
+    """
+    Type for a reference to a TYPE OF FLEET.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfFleetRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfFleetRefStructureType = field(
         default=NameOfClassTypeOfFleetRefStructureType.TYPE_OF_FLEET,
         metadata={

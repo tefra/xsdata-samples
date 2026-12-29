@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RoadElementVersionStructure(InfrastructureLinkVersionStructure):
+    """
+    Type for ROAD ELEMENT.
+
+    Attributes:
+        from_point_ref: Identifier of POINT from which Link starts.
+        to_point_ref: Identifier of POINT at which Link ends.
+    """
+
     class Meta:
         name = "RoadElement_VersionStructure"
 

@@ -24,6 +24,28 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceCalendarFrameVersionFrameStructure(CommonVersionFrameStructure):
+    """
+    Type for a SERVICE CALENDAR.
+
+    Attributes:
+        service_calendar:
+        day_types: Reusable DAY TYPE in SERVICE CALENDAR FRAME.
+        timebands: Reusable TIMEBANDs used in SERVICE CALENDAR FRAME.
+        group_of_timebands: GROUPs OF TIMEBANDs in SERVICE CALENDAR
+            FRAME.
+        operating_days: Days found in Calendar between start and end
+            date. Dates must fall between the start and end date of the
+            calendar. There is a day for every date in the calendar
+            validity period. Days do not have to be explicitly declared
+            if there is no additional information.
+        operating_periods: OPERATING PERIODs belonging to calendar.
+            Named periods. Must fall within the overall validity period
+            of the calendar.
+        day_type_assignments: Assignments of DAY TYPEs to specific
+            OPERATING DAYs. The same DAY TYPE may be assigned to
+            multiple Operating dates, and vice versa.
+    """
+
     class Meta:
         name = "ServiceCalendarFrame_VersionFrameStructure"
 

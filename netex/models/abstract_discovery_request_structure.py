@@ -11,6 +11,17 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class AbstractDiscoveryRequestStructure(AuthenticatedRequestStructure):
+    """
+    Requests for stop reference data for use in service requests.
+
+    Attributes:
+        address: Address to which response is to be sent. This may also
+            be determined from RequestorRef and preconfigured data.
+        requestor_ref:
+        message_identifier: Arbitrary unique identifier that can be used
+            to reference this message in subsequent interactions.
+    """
+
     address: str | None = field(
         default=None,
         metadata={

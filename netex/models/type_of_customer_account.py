@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfCustomerAccount(TypeOfCustomerAccountVersionStructure):
+    """
+    A classification of a CUSTOMER ACCOUNT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SiteNavigationPathRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of references to a SITE NAVIGATION PATH.
+    """
+
     class Meta:
         name = "siteNavigationPathRefs_RelStructure"
 

@@ -10,6 +10,13 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class AbstractRequiredReferencingItemStructure(AbstractItemStructure):
+    """
+    Type for an Activity that references a previous Activity.
+
+    Attributes:
+        item_ref: Reference to an Activity Element of a delivery.
+    """
+
     item_ref: ItemRefStructure = field(
         metadata={
             "name": "ItemRef",

@@ -26,6 +26,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FlexiblePointPropertiesVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for FLEXIBLE POINT PROPERTies.
+
+    Attributes:
+        choice:
+        may_be_skipped: Whether the POINT may be skipped.
+        on_main_route: Whether the POINT is on the main ROUTE.
+        point_standing_for_azone: Whether the POINT represents a
+            FLEXIBLE ZONE.
+        zone_containing_stops: Whether the ZONE is defined by a GROUP of
+            POINT (true) or a geographical zone defined by its boundary.
+    """
+
     class Meta:
         name = "FlexiblePointProperties_VersionedChildStructure"
 

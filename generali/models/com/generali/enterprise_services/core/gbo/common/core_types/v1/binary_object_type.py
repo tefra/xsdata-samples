@@ -17,41 +17,6 @@ class BinaryObjectType:
     - Definition: A set of finite-length sequences of binary octets.
     - PrimaryRepresentationTerm: Binary Object
     - PrimitiveType: binary
-
-    :ivar value:
-    :ivar format:
-
-        - Name: Binary Object. Format. Text
-        - Definition: The format of the binary content.
-        - PrimitiveType: string
-    :ivar mime_code:
-
-        - Name: Binary Object. Mime. Code
-        - Definition: The mime type of the binary object.
-        - PrimitiveType: string
-    :ivar encoding_code:
-
-        - Name: Binary Object. Encoding. Code
-        - Definition: Specifies the decoding algorithm of the binary
-          object.
-        - PrimitiveType: string
-    :ivar character_set_code:
-
-        - Name: Binary Object. Character Set. Code
-        - Definition: The character set of the binary object if the mime
-          type is text.
-        - PrimitiveType: string
-    :ivar uri:
-
-        - Name: Binary Object. Uniform Resource. Identifier
-        - Definition: The Uniform Resource Identifier that identifies
-          where the binary object is located.
-        - PrimitiveType: string
-    :ivar file_name:
-
-        - Name: Binary Object. File. Name
-        - Definition: The filename of the binary object.
-        - PrimitiveType: string
     """
 
     value: bytes = field(
@@ -63,6 +28,10 @@ class BinaryObjectType:
         default=None,
         metadata={
             "type": "Attribute",
+            "doc": (
+                "- Name: Binary Object. Format. Text\n- Definition: The format"
+                " of the binary content.\n- PrimitiveType: string"
+            ),
         },
     )
     mime_code: str | None = field(
@@ -70,6 +39,10 @@ class BinaryObjectType:
         metadata={
             "name": "mimeCode",
             "type": "Attribute",
+            "doc": (
+                "- Name: Binary Object. Mime. Code\n- Definition: The mime "
+                "type of the binary object.\n- PrimitiveType: string"
+            ),
         },
     )
     encoding_code: str | None = field(
@@ -77,6 +50,11 @@ class BinaryObjectType:
         metadata={
             "name": "encodingCode",
             "type": "Attribute",
+            "doc": (
+                "- Name: Binary Object. Encoding. Code\n- Definition: "
+                "Specifies the decoding algorithm of the binary object.\n- "
+                "PrimitiveType: string"
+            ),
         },
     )
     character_set_code: str | None = field(
@@ -84,12 +62,22 @@ class BinaryObjectType:
         metadata={
             "name": "characterSetCode",
             "type": "Attribute",
+            "doc": (
+                "- Name: Binary Object. Character Set. Code\n- Definition: The"
+                " character set of the binary object if the mime type is "
+                "text.\n- PrimitiveType: string"
+            ),
         },
     )
     uri: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",
+            "doc": (
+                "- Name: Binary Object. Uniform Resource. Identifier\n- "
+                "Definition: The Uniform Resource Identifier that identifies "
+                "where the binary object is located.\n- PrimitiveType: string"
+            ),
         },
     )
     file_name: str | None = field(
@@ -97,5 +85,9 @@ class BinaryObjectType:
         metadata={
             "name": "fileName",
             "type": "Attribute",
+            "doc": (
+                "- Name: Binary Object. File. Name\n- Definition: The filename"
+                " of the binary object.\n- PrimitiveType: string"
+            ),
         },
     )

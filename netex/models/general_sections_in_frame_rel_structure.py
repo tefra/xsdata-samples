@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GeneralSectionsInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of GENERAL SECTION.
+    """
+
     class Meta:
         name = "generalSectionsInFrame_RelStructure"
 

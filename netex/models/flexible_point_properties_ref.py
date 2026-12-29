@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FlexiblePointPropertiesRef(FlexiblePointPropertiesRefStructure):
+    """
+    Reference to a FLEXIBLE POINT PROPERTies.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

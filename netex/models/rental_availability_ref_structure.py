@@ -10,6 +10,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RentalAvailabilityRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a RENTAL AVAILABILITY.
+
+    Attributes:
+        name_of_ref_class: Name of Class of the referenced entity.
+            Allows reflection. Fixed for each entity type.
+    """
+
     name_of_ref_class: NameOfClass = field(
         default=NameOfClass.RENTAL_AVAILABILITY,
         metadata={

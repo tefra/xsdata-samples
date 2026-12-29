@@ -31,6 +31,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PointOnRouteVersionedChildStructure(
     PointInLinkSequenceVersionedChildStructure
 ):
+    """
+    Type for a POINT ON ROUTE.
+
+    Attributes:
+        choice_1:
+        onward_route_link_ref: Optional Reference to onward link to use
+            - can be used to disambiguate where there are multiple links
+            between the same point.
+        route_instructions: Instructions for following a route. +v1.1
+    """
+
     class Meta:
         name = "PointOnRoute_VersionedChildStructure"
 

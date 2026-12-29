@@ -15,6 +15,23 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PassengerCarryingRequirementVersionStructure(
     VehicleRequirementVersionStructure
 ):
+    """
+    Type for a PASSENGER CARRYING REQUIREMENT.
+
+    Attributes:
+        passenger_capacity:
+        low_floor: Whether Vehicle is low floor to facilitate access by
+            the mobility impaired.
+        has_lift_or_ramp: Whether vehicle has lift or ramp to facilitate
+            wheelchair access.
+        has_hoist: Whether vehicle has hoist for wheelchair access.
+        hoist_operating_radius: Distance from VEHICLE needed to operate
+            hoist.
+        boarding_height: Maximum step height to board. +v1.1
+        gap_to_platform: Expected maximal gap between VEHICLE and
+            platform. +v1.1
+    """
+
     class Meta:
         name = "PassengerCarryingRequirement_VersionStructure"
 

@@ -16,6 +16,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ScheduledModeOfOperationValueStructure(
     ConventionalModeOfOperationValueStructure
 ):
+    """
+    Type for a SCHEDULED MODE OF OPERATION.
+
+    Attributes:
+        scheduled_operation_type: Allowed values for SCHEDULED MODE OF
+            OPERATION.
+    """
+
     class Meta:
         name = "ScheduledModeOfOperation_ValueStructure"
 

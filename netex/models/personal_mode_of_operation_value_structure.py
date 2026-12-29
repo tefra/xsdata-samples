@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PersonalModeOfOperationValueStructure(ModeOfOperationValueStructure):
+    """
+    Type for a PERSONAL MODE OF OPERATION.
+
+    Attributes:
+        personal_operation_type: Allowed values for PERSONAL MODE OF
+            OPERATION.
+    """
+
     class Meta:
         name = "PersonalModeOfOperation_ValueStructure"
 

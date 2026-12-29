@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfModeOfOperationRefStructure(TypeOfValueRefStructure):
+    """
+    Type for a reference to a TYPE OF MODE OF OPERATION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfModeOfOperationRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfModeOfOperationRefStructureType = field(
         default=NameOfClassTypeOfModeOfOperationRefStructureType.TYPE_OF_MODE_OF_OPERATION,
         metadata={

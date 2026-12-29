@@ -11,4 +11,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class GroupOfDistanceMatrixElementsRefStructureElement(
     GroupOfEntitiesRefStructure
 ):
-    pass
+    """
+    Type for Reference to a GROUP OF DISTANCE MATRIX ELEMENTs.
+    """

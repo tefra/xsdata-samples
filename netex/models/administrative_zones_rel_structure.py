@@ -31,6 +31,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AdministrativeZonesRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of ADMINISTRATIVE ZONEs.
+    """
+
     class Meta:
         name = "administrativeZones_RelStructure"
 
@@ -66,6 +70,21 @@ class AdministrativeZonesRelStructure(ContainmentAggregationStructure):
 
 @dataclass(kw_only=True)
 class AdministrativeZoneVersionStructure(ZoneVersionStructure):
+    """
+    Type for an ADMINISTRATIVE ZONE.
+
+    Attributes:
+        public_code: Public Code associated with ADMINISTRATIVE ZONE.
+        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref:
+        responsibilities: RESPONSIBILITY SETs allocated to
+            ADMINISTRATIVE ZONE.
+        codespace_assignments: CODESPACEs belonging to ADMINISTRATIVE
+            ZONE.
+        subzones: Subzones of ADMINISTRATIVE Zone; ie. strict subzones
+            that are administrative subdivisions of the parent. These
+            should not contradict Parent ZONE references..
+    """
+
     class Meta:
         name = "AdministrativeZone_VersionStructure"
 
@@ -173,6 +192,12 @@ class AdministrativeZoneVersionStructure(ZoneVersionStructure):
 
 @dataclass(kw_only=True)
 class AdministrativeZone(AdministrativeZoneVersionStructure):
+    """
+    A ZONE relating to the management responsibilities of an ORGANISATION.
+
+    For example to allocate bus stop identifiers for a region.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -187,6 +212,14 @@ class AdministrativeZone(AdministrativeZoneVersionStructure):
 class TransportAdministrativeZoneVersionStructure(
     AdministrativeZoneVersionStructure
 ):
+    """
+    Type for an TRANSPORT ADMINISTRATIVE ZONE.
+
+    Attributes:
+        vehicle_modes: PUBLIC TRANSPORT MODEs for which this zone
+            applies. Default is all.
+    """
+
     class Meta:
         name = "TransportAdministrativeZone_VersionStructure"
 
@@ -204,6 +237,15 @@ class TransportAdministrativeZoneVersionStructure(
 
 @dataclass(kw_only=True)
 class TransportAdministrativeZone(TransportAdministrativeZoneVersionStructure):
+    """
+    A ZONE relating to the management responsibilities of an ORGANISATION.
+
+    For example to allocate bus stop identifiers for a region.
+
+    Attributes:
+        id: Identifier of TRANSPORT ADMINISTRATIVE ZONE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

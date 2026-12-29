@@ -28,6 +28,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ComplexFeatureProjectionVersionStructure(ProjectionVersionStructure):
+    """
+    Type for a COMPLEX FEATURE PROJECTION.
+
+    Attributes:
+        projected_feature_ref: COMPLEX FEATURE which is being projected.
+        onto_feature_ref: COMPLEX FEATURE onto which projection is being
+            made.
+        choice:
+        features: COMPLEX FEATURES in PROJECTION.
+    """
+
     class Meta:
         name = "ComplexFeatureProjection_VersionStructure"
 

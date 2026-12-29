@@ -15,6 +15,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimeIntervalVersionStructure(FareIntervalVersionStructure):
+    """
+    Type for TIME INTERVAL.
+
+    Attributes:
+        start_time: Start time for TIME INTERVAL if restricted to a
+            specific time.
+        end_time: End value for TIME INTERVAL.
+        day_offset: Day Offset for end time from start time. 0= same
+            day.
+        duration: MaximumDuration for TIME INTERVAL.
+        minimum_duration: Minimum Duration for TIME INTERVAL. +v1.1
+        prices: PRICEs of TIME INTERVAL.
+        time_structure_factors: TIME STRUCTURE FACTORs associated with
+            this element.
+    """
+
     class Meta:
         name = "TimeInterval_VersionStructure"
 

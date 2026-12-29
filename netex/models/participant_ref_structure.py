@@ -7,4 +7,8 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class ParticipantRefStructure:
+    """
+    Reference to Unique identifier of participant.
+    """
+
     value: str = field()

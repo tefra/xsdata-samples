@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrainStopAssignment(TrainStopAssignmentVersionStructure):
+    """
+    DEPRECATED - Use PASSENGER BOARDING POSITION ASSIGNMENT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

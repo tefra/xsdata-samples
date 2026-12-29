@@ -10,6 +10,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SpotRowVersionStructure(VersionedChildStructure):
+    """
+    Type for a SPOT ROW.
+
+    Attributes:
+        label: Name of SPOT ROW.
+        numbering_from_front: Whether number of ROW starts at front.
+            Default is true.
+    """
+
     class Meta:
         name = "SpotRow_VersionStructure"
 

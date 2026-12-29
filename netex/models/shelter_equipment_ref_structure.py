@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ShelterEquipmentRefStructure(SiteEquipmentRefStructure):
+    """
+    Type for a reference to an SHELTER EQUIPMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ShelterEquipmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassShelterEquipmentRefStructureType = field(
         default=NameOfClassShelterEquipmentRefStructureType.SHELTER_EQUIPMENT,
         metadata={

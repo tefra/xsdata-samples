@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ValidableElementPriceRef(ValidableElementPriceRefStructure):
+    """
+    Reference to a VALIDABLE ELEMENT PRICE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

@@ -16,6 +16,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class QualityStructureFactorVersionStructure(
     FareStructureFactorVersionStructure
 ):
+    """
+    Type for QUALITY STRUCTURE FACTOR.
+
+    Attributes:
+        value: Value associated with QUALITY STRUCTURE FACTOR.
+        prices: PRICEs for QUALITY STRUCTURE FACTOR.
+    """
+
     class Meta:
         name = "QualityStructureFactor_VersionStructure"
 

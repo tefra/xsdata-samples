@@ -14,6 +14,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ReliefOpportunityVersionStructure(DataManagedObjectStructure):
+    """
+    Type for RELIEF OPPORTUNITY.
+
+    Attributes:
+        name: Name of RELIEF OPPORTUNITY.
+        description: Description of RELIEF OPPORTUNITY.
+        time: Time at which RELIEF OPPORTUNITY occurs.
+        day_offset: Day offset of time from current OPERATING DAY.
+        block_ref:
+    """
+
     class Meta:
         name = "ReliefOpportunity_VersionStructure"
 

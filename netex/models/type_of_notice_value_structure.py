@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfNoticeValueStructure(TypeOfEntityVersionStructure):
+    """
+    Type for a TYPE OF NOTICE.
+    """
+
     class Meta:
         name = "TypeOfNotice_ValueStructure"

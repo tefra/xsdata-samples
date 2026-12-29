@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class TrainRestrictionsEnumeration(StrEnum):
+    """
+    Allowed values for TRAIN RESTRICTIONs.
+    """
+
     ANY_TRAIN = "anyTrain"
     RESTRICTED = "restricted"
     SPECIFIED_TRAIN_ONLY = "specifiedTrainOnly"

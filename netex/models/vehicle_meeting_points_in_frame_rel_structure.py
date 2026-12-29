@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleMeetingPointsInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of references to a VEHICLE MEETING POINTs. in Frame.
+    """
+
     class Meta:
         name = "vehicleMeetingPointsInFrame_RelStructure"
 

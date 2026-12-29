@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfOperation(TypeOfOperationValueStructure):
+    """
+    Classification of an OPERATION.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

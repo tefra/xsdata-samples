@@ -9,6 +9,18 @@ __NAMESPACE__ = (
 
 @dataclass(frozen=True, kw_only=True)
 class ExtensionContentType:
+    """
+    Parameters
+    ----------
+    other_element
+        Any element in any namespace other than the UBL extension namespace
+        is allowed to be the apex element of an extension. Only those
+        elements found in the UBL schemas and in the trees of schemas
+        imported in this module are validated. Any element for which there
+        is no schema declaration in any of the trees of schemas passes
+        validation and is not treated as a schema constraint violation.
+    """
+
     other_element: object | None = field(
         default=None,
         metadata={

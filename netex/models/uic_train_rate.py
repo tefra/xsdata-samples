@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class UicTrainRate:
+    """
+    Classification of UIC Rate Type FACILITY type - UIC 5163 Code list.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

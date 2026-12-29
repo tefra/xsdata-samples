@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BlockPartRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for Reference to a BLOCK PART.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            BlockPartRefStructure
+    """
+
     name_of_ref_class: NameOfClassBlockPartRefStructureType = field(
         default=NameOfClassBlockPartRefStructureType.BLOCK_PART,
         metadata={

@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class VehiclePoolingTypeEnumeration(StrEnum):
+    """
+    Allowed values for VehiclePoolingModeOfOperation.
+    """
+
     TAXI = "taxi"
     APP_BOOKED_TAXI = "appBookedTaxi"
     SHARED_TAXI = "sharedTaxi"

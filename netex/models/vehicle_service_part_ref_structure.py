@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleServicePartRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for Reference to a VEHICLE SERVICE PART.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            VehicleServicePartRefStructure
+    """
+
     name_of_ref_class: NameOfClassVehicleServicePartRefStructureType = field(
         default=NameOfClassVehicleServicePartRefStructureType.VEHICLE_SERVICE_PART,
         metadata={

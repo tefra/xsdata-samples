@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfFareStructureFactorRefStructure(TypeOfValueRefStructure):
+    """
+    Type for a TYPE OF TARIFF.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfFareStructureFactorRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfFareStructureFactorRefStructureType = field(
         default=NameOfClassTypeOfFareStructureFactorRefStructureType.TYPE_OF_FARE_STRUCTURE_FACTOR,
         metadata={

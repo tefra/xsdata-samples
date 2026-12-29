@@ -21,6 +21,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleStoppingPlaceVersionStructure(StopPlaceSpaceVersionStructure):
+    """
+    Type for a VEHICLE STOPPING PLACE.
+
+    Attributes:
+        infrastructure_link_ref:
+        infrastructure_point_ref:
+        vehicle_stopping_positions: Designated Positions within a
+            VEHICLE STOPPING PLACE for a VEHICLE to stop.
+        quay_alignments: QUAYs with which the VEHICLE STOPPING PLACE
+            aligns.
+    """
+
     class Meta:
         name = "VehicleStoppingPlace_VersionStructure"
 

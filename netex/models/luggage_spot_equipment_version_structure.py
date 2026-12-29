@@ -11,6 +11,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LuggageSpotEquipmentVersionStructure(SpotEquipmentVersionStructure):
+    """
+    Type for a LUGGAGE SPOT EQUIPMENT.
+
+    Attributes:
+        luggage_spot_type: TYPE OF LUGGAGE SPOT
+        headroom_for_luggage: Height available for LUGGAGE
+        is_lockable: Whether LUGGAGE SPOT is lockable.
+        has_door: Whether LUGGAGE SPOT is has a door.
+    """
+
     class Meta:
         name = "LuggageSpotEquipment_VersionStructure"
 

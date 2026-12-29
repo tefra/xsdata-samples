@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LinksInJourneyPatternRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for LINK IN JOURNEY PATTERN.
+    """
+
     class Meta:
         name = "linksInJourneyPattern_RelStructure"
 

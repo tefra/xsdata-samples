@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class ParkingBayStatusEnumeration(StrEnum):
+    """
+    Allowed values for PARKING BAY STATUS.
+    """
+
     AVAILABLE = "available"
     IN_USE = "inUse"
     OUT_OF_SERVICE = "outOfService"

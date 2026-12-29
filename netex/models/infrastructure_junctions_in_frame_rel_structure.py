@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class InfrastructureJunctionsInFrameRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    Type for containment in frame of INFRASTRUCTURE POINTs.
+    """
+
     class Meta:
         name = "infrastructureJunctionsInFrame_RelStructure"
 

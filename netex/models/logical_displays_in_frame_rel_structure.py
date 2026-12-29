@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LogicalDisplaysInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of LOGICAL DISPLAY.
+    """
+
     class Meta:
         name = "logicalDisplaysInFrame_RelStructure"
 

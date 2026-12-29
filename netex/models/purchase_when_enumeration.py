@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class PurchaseWhenEnumeration(StrEnum):
+    """
+    Allowed values for Purchase when.
+    """
+
     ADVANCE_ONLY = "advanceOnly"
     UNTIL_PREVIOUS_DAY = "untilPreviousDay"
     DAY_OF_TRAVEL_ONLY = "dayOfTravelOnly"

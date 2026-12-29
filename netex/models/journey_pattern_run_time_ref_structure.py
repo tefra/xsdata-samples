@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyPatternRunTimeRefStructure(JourneyTimingRefStructure):
+    """
+    Type for a reference to a JOURNEY PATTERN RUN TIME.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            JourneyPatternRunTimeRefStructure
+    """
+
     name_of_ref_class: NameOfClassJourneyPatternRunTimeRefStructureType = field(
         default=NameOfClassJourneyPatternRunTimeRefStructureType.JOURNEY_PATTERN_RUN_TIME,
         metadata={

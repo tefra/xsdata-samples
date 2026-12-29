@@ -12,6 +12,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfTimebandsVersionedChildStructure(GroupOfEntitiesVersionStructure):
+    """
+    Type for a GROUP OF TIMEBANDS.
+
+    Attributes:
+        timebands: The (inclusive) start time.
+    """
+
     class Meta:
         name = "GroupOfTimebands_VersionedChildStructure"
 

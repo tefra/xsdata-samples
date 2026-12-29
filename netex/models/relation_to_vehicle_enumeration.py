@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class RelationToVehicleEnumeration(StrEnum):
+    """
+    Allowed values for Relation to vehicle.
+    """
+
     FRONT_LEFT = "frontLeft"
     FRONT_RIGHT = "frontRight"
     BACK_RIGHT = "backRight"

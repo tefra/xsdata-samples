@@ -10,6 +10,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrainBlockVersionStructure(BlockVersionStructure):
+    """
+    Type for TRAIN BLOCK.
+
+    Attributes:
+        coupled_journeys: JOURNEYS making up BLOCK.
+    """
+
     class Meta:
         name = "TrainBlock_VersionStructure"
 

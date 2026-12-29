@@ -15,6 +15,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LinkVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a LINK.
+
+    Attributes:
+        name: Name of LINK.
+        distance: Length of LINK.
+        types: Types of LINK.
+        line_string:
+        projections: PROJECTIONs of the LINK.
+        passing_through: POINTs through which LINK passes.
+    """
+
     class Meta:
         name = "Link_VersionStructure"
 

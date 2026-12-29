@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfCustomerAccountRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of TYPEs OF CUSTOMER ACCOUNT .
+    """
+
     class Meta:
         name = "typeOfCustomerAccountRefs_RelStructure"
 

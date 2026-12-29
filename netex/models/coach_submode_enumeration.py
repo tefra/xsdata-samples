@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class CoachSubmodeEnumeration(StrEnum):
+    """
+    Values for Coach MODEs of TRANSPORT: TPEG pti_table_03.
+    """
+
     UNKNOWN = "unknown"
     UNDEFINED = "undefined"
     INTERNATIONAL_COACH = "internationalCoach"

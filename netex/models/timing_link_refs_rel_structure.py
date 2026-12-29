@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimingLinkRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of references to TIMING LINKs.
+    """
+
     class Meta:
         name = "timingLinkRefs_RelStructure"
 

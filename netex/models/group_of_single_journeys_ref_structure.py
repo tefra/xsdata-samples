@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfSingleJourneysRefStructure(GroupOfEntitiesRefStructure):
+    """
+    Type for a reference to a GROUP OF SINGLE JOURNEYs.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            GroupOfSingleJourneysRefStructure
+    """
+
     name_of_ref_class: NameOfClassGroupOfSingleJourneysRefStructureType = field(
         default=NameOfClassGroupOfSingleJourneysRefStructureType.GROUP_OF_SINGLE_JOURNEYS,
         metadata={

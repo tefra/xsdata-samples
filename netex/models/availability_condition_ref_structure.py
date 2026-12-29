@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AvailabilityConditionRefStructure(ValidityConditionRefStructure):
+    """
+    Type for a reference to an AVAILABILITY CONDITION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            AvailabilityConditionRefStructure
+    """
+
     name_of_ref_class: NameOfClassAvailabilityConditionRefStructureType = field(
         default=NameOfClassAvailabilityConditionRefStructureType.AVAILABILITY_CONDITION,
         metadata={

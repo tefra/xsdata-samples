@@ -15,30 +15,6 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/enterprise/org
 
 @dataclass(kw_only=True)
 class GlobalUltimateInfoType:
-    """
-    :ivar gunsnumber_gu:
-    :ivar full_name_gu:
-    :ivar dunsnumber_gu:
-    :ivar country_code_gu:
-    :ivar assigned_turnover_global_group:
-    :ivar assigned_number_of_employees_global_group:
-    :ivar assigned_sicgu:
-    :ivar assigned_sicname_gu:
-    :ivar assigned_sicguproportion_code:
-    :ivar number_of_level_in_corporate_tree:
-    :ivar number_of_countries_in_group: Number of countries in the
-        corporate tree. Blank if this is a standalone company or no data
-        is available
-    :ivar is_multinational:
-    :ivar is_multinational_exc_branches:
-    :ivar number_of_sites_gugroup:
-    :ivar number_of_sites_gugroup_exc_branches:
-    :ivar number_of_sites_gugroup_in_this_country:
-    :ivar number_of_sites_gugroup_in_this_country_exc_branches:
-    :ivar number_of_eusites_gugroup:
-    :ivar number_of_eusites_gugroup_exc_branches:
-    """
-
     gunsnumber_gu: str | None = field(
         default=None,
         metadata={
@@ -131,6 +107,10 @@ class GlobalUltimateInfoType:
             "name": "NumberOfCountriesInGroup",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/organisation/v2",
+            "doc": (
+                "Number of countries in the corporate tree. Blank if this is a"
+                " standalone company or no data is available"
+            ),
         },
     )
     is_multinational: bool | None = field(

@@ -9,6 +9,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassengerSpace(PassengerSpaceVersionStructure):
+    """
+    A specialisation of DECK SPACE defining an area within a VEHICLE (i.e.
+    bus, boat, coach, car) or TRAIN ELEMENT for use by passengers. +v2.0.
+
+    Attributes:
+        id: Identifier of PASSENGER SPACE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

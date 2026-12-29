@@ -103,6 +103,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfEntitiesInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of GROUP OF ENTITIes.
+    """
+
     class Meta:
         name = "groupOfEntitiesInFrame_RelStructure"
 

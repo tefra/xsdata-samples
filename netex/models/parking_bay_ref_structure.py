@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ParkingBayRefStructure(SiteComponentRefStructure):
+    """
+    Type for a reference to a PARKING BAY.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ParkingBayRefStructure
+    """
+
     name_of_ref_class: NameOfClassParkingBayRefStructureType = field(
         default=NameOfClassParkingBayRefStructureType.PARKING_BAY,
         metadata={

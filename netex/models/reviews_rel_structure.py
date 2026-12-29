@@ -10,6 +10,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ReviewsRelStructure:
+    """
+    Type for collection of reviews.
+    """
+
     class Meta:
         name = "reviews_RelStructure"
 

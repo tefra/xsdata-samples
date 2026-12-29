@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareDayTypeRefStructure(DayTypeRefStructure):
+    """
+    Type for Reference to a FARE DAY TYPE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            FareDayTypeRefStructure
+    """
+
     name_of_ref_class: NameOfClassFareDayTypeRefStructureType = field(
         default=NameOfClassFareDayTypeRefStructureType.FARE_DAY_TYPE,
         metadata={

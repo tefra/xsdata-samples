@@ -16,6 +16,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TrainComponentStopAssignmentRefStructure(
     PassengerBoardingPositionAssignmentRefStructure
 ):
+    """
+    Type for a reference to a TRAIN COMPONENT STOP ASSIGNMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TrainComponentStopAssignmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassTrainComponentStopAssignmentRefStructureType = field(
         default=NameOfClassTrainComponentStopAssignmentRefStructureType.TRAIN_COMPONENT_STOP_ASSIGNMENT,
         metadata={

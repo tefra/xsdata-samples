@@ -9,4 +9,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AllOrganisationsRefStructure(VersionOfObjectRefStructure):
-    pass
+    """
+    Type for a reference to all ORGANISATIONs.
+    """

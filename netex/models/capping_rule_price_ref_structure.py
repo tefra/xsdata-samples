@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CappingRulePriceRefStructure(FarePriceRefStructure):
+    """
+    Type for Reference to a CAPPING RULE PRICE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            CappingRulePriceRefStructure
+    """
+
     name_of_ref_class: NameOfClassCappingRulePriceRefStructureType = field(
         default=NameOfClassCappingRulePriceRefStructureType.CAPPING_RULE_PRICE,
         metadata={

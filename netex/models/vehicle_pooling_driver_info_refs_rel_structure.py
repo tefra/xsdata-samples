@@ -10,6 +10,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehiclePoolingDriverInfoRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of VEHICLE POOLING DRIVER INFOs.
+    """
+
     class Meta:
         name = "vehiclePoolingDriverInfoRefs_RelStructure"
 

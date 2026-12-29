@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckPlanRef(DeckPlanRefStructure):
+    """
+    Reference to a DECK PLAN. +v2.0.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

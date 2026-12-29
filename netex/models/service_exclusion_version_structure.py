@@ -14,6 +14,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceExclusionVersionStructure(AssignmentVersionStructure):
+    """
+    Type for SERVICE EXCLUSION.
+
+    Attributes:
+        excluding_journey_pattern_ref: JOURNEY PATTERN to which
+            exclusion applies.
+        start_point_ref: Starting stop point within JOURNEY PATTERN for
+            exclusion.
+        end_point_ref: Ending stop point within JOURNEY PATTERN for
+            exclusion.
+        excluded_journey_pattern_refs: Excluded other JOURNEY PATTERNs.
+        line_ref:
+    """
+
     class Meta:
         name = "ServiceExclusion_VersionStructure"
 

@@ -9,4 +9,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassengerInformationRequestRefStructure(VersionOfObjectRefStructure):
-    pass
+    """
+    Type for Reference to a PASSENGER INFORMATION REQUEST.
+    """

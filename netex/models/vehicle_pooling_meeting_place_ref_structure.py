@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehiclePoolingMeetingPlaceRefStructure(VehicleMeetingPlaceRefStructure):
+    """
+    Type for a reference to a VEHICLE POOLING MEETING PLACE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            VehiclePoolingMeetingPlaceRefStructure
+    """
+
     name_of_ref_class: NameOfClassVehiclePoolingMeetingPlaceRefStructureType = field(
         default=NameOfClassVehiclePoolingMeetingPlaceRefStructureType.VEHICLE_POOLING_MEETING_PLACE,
         metadata={

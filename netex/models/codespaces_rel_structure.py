@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CodespacesRelStructure(OneToManyRelationshipStructure):
+    """
+    A collection of one or more CODESPACEs.
+    """
+
     class Meta:
         name = "codespaces_RelStructure"
 

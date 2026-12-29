@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ThirdPartyProductVersionStructure(FareProductVersionStructure):
+    """
+    Type for THIRD PARTY PRODUCT.
+    """
+
     class Meta:
         name = "ThirdPartyProduct_VersionStructure"
 

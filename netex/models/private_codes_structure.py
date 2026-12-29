@@ -10,6 +10,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PrivateCodesStructure:
+    """
+    Type for Private Codes.
+    """
+
     private_code: Sequence[PrivateCode] = field(
         default_factory=list,
         metadata={

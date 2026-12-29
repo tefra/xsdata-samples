@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FlexiblePointPropertiesRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of FLEXIBLE POINT PROPERTies.
+    """
+
     class Meta:
         name = "flexiblePointProperties_RelStructure"
 

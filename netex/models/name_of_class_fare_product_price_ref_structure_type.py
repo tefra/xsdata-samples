@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassFareProductPriceRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    FareProductPrice.
+    """
+
     FARE_PRODUCT_PRICE = "FareProductPrice"

@@ -16,6 +16,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ControllableElementInSequenceRefStructure(
     FareElementInSequenceRefStructure
 ):
+    """
+    Type for Reference to an CONTROLLABLE ELEMENT IN SEQUENCE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ControllableElementInSequenceRefStructure
+    """
+
     name_of_ref_class: NameOfClassControllableElementInSequenceRefStructureType = field(
         default=NameOfClassControllableElementInSequenceRefStructureType.CONTROLLABLE_ELEMENT_IN_SEQUENCE,
         metadata={

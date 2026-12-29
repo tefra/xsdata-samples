@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EntitlementRequiredRefStructure(UsageParameterRefStructure):
+    """
+    Type for Reference to a ENTITLEMENT REQUIRED PARAMETER.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            EntitlementRequiredRefStructure
+    """
+
     name_of_ref_class: NameOfClassEntitlementRequiredRefStructureType = field(
         default=NameOfClassEntitlementRequiredRefStructureType.ENTITLEMENT_REQUIRED,
         metadata={

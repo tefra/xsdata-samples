@@ -12,6 +12,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DisplayAssignmentRefStructure(AssignmentRefStructure):
+    """
+    Type for a reference to a DISPLAY ASSIGNMENT.
+
+    Attributes:
+        order: Relative oOrder of ASSIGNMENT.
+        name_of_ref_class: Automatic reference class for
+            DisplayAssignmentRefStructure
+    """
+
     order: int = field(
         default=1,
         metadata={

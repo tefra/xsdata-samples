@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfServices(GroupOfServicesVersionStructure):
+    """
+    A group of SERVICEs, often known to its users by a name or a number.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

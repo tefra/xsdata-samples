@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class DirectionTypeEnumeration(StrEnum):
+    """
+    Allowed values for DIRECTION.
+    """
+
     INBOUND = "inbound"
     OUTBOUND = "outbound"
     CLOCKWISE = "clockwise"

@@ -11,6 +11,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AddressVersionStructure(PlaceVersionStructure):
+    """
+    Type for an ADDRESS.
+
+    Attributes:
+        country_ref:
+        country_name: Name of Country, derivable from CountryRef.
+    """
+
     class Meta:
         name = "Address_VersionStructure"
 

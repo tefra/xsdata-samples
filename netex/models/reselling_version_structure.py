@@ -23,6 +23,38 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ResellingVersionStructure(UsageParameterVersionStructure):
+    """
+    Type for RESELLING.
+
+    Attributes:
+        allowed: Whether ticket can be resold (ie refunded or exchanged
+            respectively)
+        can_change_class: Whether transaction to change class of ticket
+            is allowed.
+        unused_tickets_only: Whether only full tickets can be resold.
+        only_at_certain_distribution_points: Whether reselling can only
+            be done in certain places.
+        resell_when: Event marking when there is resell status of the
+            ticket changes.
+        exchangable_from_any_time_or_exchangable_from_duration_or_exchangable_from_percent_use:
+        exchangable_from_interval_ref: Reference to arbitrary
+            TimeInterval determining period from which reselling can be
+            done relative to trigger point.
+        exchangable_until_any_time_or_exchangable_until_duration_or_exchangable_until_percent_use:
+        exchangable_until_interval_ref: Reference to arbitrary
+            TimeInterval determining period up until which reselling can
+            be done relative to trigger point.
+        effective_from: Constraint on when change can be made +v1.1
+        notification_period: Notice period needed before transaction can
+            be made. + v1.1
+        has_fee: Whether these is a fee for a resale.
+        refund_basis: Basis on which resale is made.
+        payment_methods: PAYMENT METHODs allowed to pay fee or to make
+            refund.
+        types_of_payment_method_ref: Other PAYMENT METHODs allowed to
+            pay fee or to make refund.
+    """
+
     class Meta:
         name = "Reselling_VersionStructure"
 

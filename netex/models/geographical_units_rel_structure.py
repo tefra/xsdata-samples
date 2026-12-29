@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GeographicalUnitsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of GEOGRAPHICAL UNITs.
+    """
+
     class Meta:
         name = "geographicalUnits_RelStructure"
 

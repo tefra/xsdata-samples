@@ -15,6 +15,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccessibilityAssessmentVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for ACCESSIBILITY ASSESSMENT.
+
+    Attributes:
+        mobility_impaired_access: Summary indication as to whether the
+            component is considered to be accessible or not.
+        limitations: The ACCESSIBILITY LIMITATION that apply to
+            component.
+        suitabilities: The SUITABILITY of the component to meet specific
+            user needs.
+        comment: Comment on accessibility.
+    """
+
     class Meta:
         name = "AccessibilityAssessment_VersionedChildStructure"
 

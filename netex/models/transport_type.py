@@ -9,6 +9,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TransportType(TransportTypeVersionStructure):
+    """
+    A classification of any type of VEHICLE according to its properties.
+
+    Attributes:
+        id: Identifier of TRANSPORT TYPE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RechargingBayVersionStructure(ParkingBayVersionStructure):
+    """
+    Type for a RECHARGING BAY.
+    """
+
     class Meta:
         name = "RechargingBay_VersionStructure"

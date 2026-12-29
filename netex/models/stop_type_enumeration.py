@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class StopTypeEnumeration(StrEnum):
+    """
+    Types of STOP PLACE.
+    """
+
     ONSTREET_BUS = "onstreetBus"
     ONSTREET_TRAM = "onstreetTram"
     AIRPORT = "airport"

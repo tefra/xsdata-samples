@@ -13,6 +13,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class RestrictedServiceFacilitySet(
     RestrictedServiceFacilitySetVersionStructure
 ):
+    """
+    Restricted Service FACILITY.
+
+    The restriction can be an AvailabilityCondition and/or a From - To
+    relation. +v2.0.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

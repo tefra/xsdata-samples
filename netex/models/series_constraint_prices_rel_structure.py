@@ -19,6 +19,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class SeriesConstraintPricesRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of SERIES CONSTRAINT PRICEs.
+    """
+
     class Meta:
         name = "seriesConstraintPrices_RelStructure"
 

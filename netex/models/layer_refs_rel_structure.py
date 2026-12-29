@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LayerRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of references to a LAYER.
+    """
+
     class Meta:
         name = "layerRefs_RelStructure"
 

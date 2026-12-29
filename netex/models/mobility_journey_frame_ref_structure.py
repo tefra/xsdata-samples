@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class MobilityJourneyFrameRefStructure(VersionFrameRefStructure):
+    """
+    Type for a reference to a MOBILITY JOURNEY FRAME.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            MobilityJourneyFrameRefStructure
+    """
+
     name_of_ref_class: NameOfClassMobilityJourneyFrameRefStructureType = field(
         default=NameOfClassMobilityJourneyFrameRefStructureType.MOBILITY_JOURNEY_FRAME,
         metadata={

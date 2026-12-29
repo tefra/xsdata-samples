@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OccupancyViewRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to an OCCUPANCY.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            OccupancyViewRefStructure
+    """
+
     name_of_ref_class: NameOfClassOccupancyViewRefStructureType = field(
         default=NameOfClassOccupancyViewRefStructureType.OCCUPANCY_VIEW,
         metadata={

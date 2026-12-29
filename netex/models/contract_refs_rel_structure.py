@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ContractRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of references to FARE CONTRACT.
+    """
+
     class Meta:
         name = "contractRefs_RelStructure"
 

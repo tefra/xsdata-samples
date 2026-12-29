@@ -19,6 +19,23 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class HeadingSignStructure(SignEquipmentVersionStructure):
+    """
+    Type for a HEADING SIGN.
+
+    Attributes:
+        place_name: Name of the destination.
+        line_ref:
+        line_name: Content of Stop.
+        transport_mode: Description of MODE of LINE.
+        transport_submode:
+        line_map: Graphic or sign for schematic map of lien from STOP
+            PLACE.
+        direction_ref:
+        direction_name: Content of Stop.
+        destination_display_ref:
+        line_public_code: Public Code for LINE.
+    """
+
     place_name: MultilingualString | None = field(
         default=None,
         metadata={

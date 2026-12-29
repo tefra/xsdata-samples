@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class AdditionalDriverTypeEnumeration(StrEnum):
+    """
+    Allowed values for ADDITIONAL DRIVER Type.
+    """
+
     NONE = "none"
     NAMED = "named"
     ANY = "any"

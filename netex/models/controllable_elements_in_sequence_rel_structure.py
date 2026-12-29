@@ -18,6 +18,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ControllableElementsInSequenceRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of CONTROLLABLE ELEMENT IN SEQUENCEs.
+    """
+
     class Meta:
         name = "controllableElementsInSequence_RelStructure"
 

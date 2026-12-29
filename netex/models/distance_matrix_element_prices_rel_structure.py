@@ -17,6 +17,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class DistanceMatrixElementPricesRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of DISTANCE MATRIX ELEMENT PRICEs.
+    """
+
     class Meta:
         name = "distanceMatrixElementPrices_RelStructure"
 

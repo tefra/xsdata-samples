@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GaragePointRefStructure(ParkingPointRefStructure):
+    """
+    Type for a reference to a GARAGE POINT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            GaragePointRefStructure
+    """
+
     name_of_ref_class: NameOfClassGaragePointRefStructureType = field(
         default=NameOfClassGaragePointRefStructureType.GARAGE_POINT,
         metadata={

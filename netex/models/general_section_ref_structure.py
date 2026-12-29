@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GeneralSectionRefStructure(SectionRefStructure):
+    """
+    Type for a reference to a GENERAL SECTION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            GeneralSectionRefStructure
+    """
+
     name_of_ref_class: NameOfClassGeneralSectionRefStructureType = field(
         default=NameOfClassGeneralSectionRefStructureType.GENERAL_SECTION,
         metadata={

@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfTariffValueStructure(TypeOfEntityVersionStructure):
+    """
+    Type for a TYPE OF TARIFF.
+    """
+
     class Meta:
         name = "TypeOfTariff_ValueStructure"

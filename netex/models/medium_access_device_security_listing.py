@@ -13,6 +13,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class MediumAccessDeviceSecurityListing(
     MediumAccessDeviceSecurityListingVersionedChildStructure
 ):
+    """
+    A listing of a MEDIUM ACCESS DEVICE on a SECURITY LIST. +v1.2.2.
+
+    Attributes:
+        id: Identifier of ENTITY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

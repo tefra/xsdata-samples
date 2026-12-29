@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfPaymentMethod(TypeOfPaymentMethodValueStructure):
+    """
+    Defines an open classification payment methods. + v1.1.
+
+    Attributes:
+        id: Identifier of TYPE OF PAYMENT METHOD.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

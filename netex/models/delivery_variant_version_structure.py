@@ -13,6 +13,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeliveryVariantVersionStructure(DataManagedObjectStructure):
+    """
+    Type for DELIVERY VARIANT.
+
+    Attributes:
+        parent_ref: Parent of DELIVERY VARIANT.
+        delivery_variant_media_type: Type of DELIVERY VARIANT.
+        type_of_delivery_variant_ref:
+        variant_text: NOTICE variant text.
+        order: Presentation Order of variant. -v2.0
+    """
+
     class Meta:
         name = "DeliveryVariant_VersionStructure"
 

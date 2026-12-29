@@ -14,6 +14,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SchematicMapVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a SCHEMATIC MAP.
+
+    Attributes:
+        name: Name of SCHEMATIC MAP.
+        short_name: Short Name.
+        image_uri: image for map.
+        depicted_object_ref: Parent Entity for map that is depicted by
+            it , e.g. a Station, Site,o, Line or Line group.
+        members: Elements found in SCHEMATIC MAP.
+    """
+
     class Meta:
         name = "SchematicMap_VersionStructure"
 

@@ -16,6 +16,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class UserProfileEligibilityVersionedChildStructure(
     CustomerEligibilityVersionedChildStructure
 ):
+    """
+    Type for USER PROFILE ELIGIBILITY.
+    """
+
     class Meta:
         name = "UserProfileEligibility_VersionedChildStructure"
 

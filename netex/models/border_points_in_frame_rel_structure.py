@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BorderPointsInFrameRelStructure(FrameContainmentStructure):
+    """
+    Type for containment in frame of BORDER POINT.
+    """
+
     class Meta:
         name = "borderPointsInFrame_RelStructure"
 

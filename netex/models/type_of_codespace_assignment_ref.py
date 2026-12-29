@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfCodespaceAssignmentRef(TypeOfCodespaceAssignmentRefStructure):
+    """
+    Reference to a TYPE OF CODESPACE ASSIGNMENT. +v1.1.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

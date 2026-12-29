@@ -12,6 +12,26 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CarModelProfileVersionStructure(VehicleModelProfileVersionStructure):
+    """
+    Type for a CAR MODEL PROFILE.
+
+    Attributes:
+        seats: Number of seats.
+        doors: Number of doors on VEHICLE of VEHICLE MODEL.
+        transmission: Type of gear transmission
+        cruise_control: Whether there is cruise-control
+        sat_nav: Whether VEHICLE has satellite navigation.
+        air_conditioning: Whether VEHICLE has removable chains.
+        convertible: Whether vehicle is convertible
+        usb_power_sockets: Whether VEHICLE has UsbPowerSockets.
+        winter_tyres: Whether VEHICLE has winter tyres.
+        chains: Whether vehicle has removable chains.
+        trailer_hitch: Whether VEHICLE has a trailer hitch.
+        roof_rack: Whether VEHICLE has a roof rack.
+        cycle_rack: Whether VEHICLE has a cycle rack.
+        ski_rack: Whether VEHICLE has a ski rack.
+    """
+
     class Meta:
         name = "CarModelProfile_VersionStructure"
 

@@ -11,4 +11,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehiclePoolingServiceRefStructure(CommonVehicleServiceRefStructure):
-    pass
+    """
+    Type for a reference to an VEHICLE POOLING SERVICE.
+    """

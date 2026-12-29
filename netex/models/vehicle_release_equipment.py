@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleReleaseEquipment(VehicleReleaseEquipmentVersionStructure):
+    """
+    Specialisation of PLACE EQUIPMENT for VEHICLE RELEASE. +v1.2.2.
+
+    Attributes:
+        id: Identifier of ENTITY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

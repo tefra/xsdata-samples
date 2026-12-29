@@ -13,5 +13,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class StopPointInJourneyPatternView(
     StopPointInJourneyPatternDerivedViewStructure
 ):
+    """
+    Simplified STOP POINT IN JOURNEY PATTERN.
+
+    Assumes single time demand.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

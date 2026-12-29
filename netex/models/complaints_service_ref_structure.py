@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ComplaintsServiceRefStructure(LocalServiceRefStructure):
+    """
+    Type for a reference to an COMPLAINTS SERVICE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ComplaintsServiceRefStructure
+    """
+
     name_of_ref_class: NameOfClassComplaintsServiceRefStructureType = field(
         default=NameOfClassComplaintsServiceRefStructureType.COMPLAINTS_SERVICE,
         metadata={

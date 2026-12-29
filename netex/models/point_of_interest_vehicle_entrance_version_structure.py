@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PointOfInterestVehicleEntranceVersionStructure(
     SiteEntranceVersionStructure
 ):
+    """
+    Type for a POINT OF INTEREST VEHICLE ENTRANCE.
+    """
+
     class Meta:
         name = "PointOfInterestVehicleEntrance_VersionStructure"

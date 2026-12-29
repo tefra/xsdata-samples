@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FrequencyGroupsInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of JOURNEY FREQUENCY GROUPs.
+    """
+
     class Meta:
         name = "frequencyGroupsInFrame_RelStructure"
 

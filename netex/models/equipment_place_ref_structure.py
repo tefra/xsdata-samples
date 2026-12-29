@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EquipmentPlaceRefStructure(PlaceRefStructure):
+    """
+    Type for a reference to an EQUIPMENT PLACE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            EquipmentPlaceRefStructure
+    """
+
     name_of_ref_class: NameOfClassEquipmentPlaceRefStructureType = field(
         default=NameOfClassEquipmentPlaceRefStructureType.EQUIPMENT_PLACE,
         metadata={

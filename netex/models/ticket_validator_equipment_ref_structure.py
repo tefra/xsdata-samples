@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TicketValidatorEquipmentRefStructure(EquipmentRefStructure):
+    """
+    Type for a reference to a TICKET VALIDATOR.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TicketValidatorEquipmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassTicketValidatorEquipmentRefStructureType = field(
         default=NameOfClassTicketValidatorEquipmentRefStructureType.TICKET_VALIDATOR_EQUIPMENT,
         metadata={

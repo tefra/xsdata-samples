@@ -14,6 +14,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ResponsibilitySetVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a set of RESPONSIBILITY ROLEs that can be associated with a
+    DATA MANAGED OBJECT.
+
+    A Child ENTITY has the same responsibilities as its parent.
+
+    Attributes:
+        name: Explanation of RESPONSIBILITY SET.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        roles: Roles defined by this RESPONSIBILITY SET.
+    """
+
     class Meta:
         name = "ResponsibilitySet_VersionStructure"
 

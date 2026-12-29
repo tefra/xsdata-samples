@@ -9,4 +9,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SingleTripFareRequestRefStructure(FareRequestRefStructure):
-    pass
+    """
+    Type for Reference to a SINGLE TRIP FARE REQUEST.
+    """

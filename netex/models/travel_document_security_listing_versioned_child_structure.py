@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TravelDocumentSecurityListingVersionedChildStructure(
     SecurityListingVersionedChildStructure
 ):
+    """
+    Type for TRAVEL DOCUMENT SECURITY LISTING.
+    """
+
     class Meta:
         name = "TravelDocumentSecurityListing_VersionedChildStructure"
 

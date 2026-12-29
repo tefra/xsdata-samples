@@ -24,6 +24,6 @@ class OwnerTypeEnum(StrEnum):
 
 OwnerTypeEnum.INHERITED.__doc__ = (
     "The value is inherited from the parent object. E.g. the target group of a"
-    " broadcast is inherited\nfrom the series/season if it doesn't itself have"
-    " target group.\nSince 8.10."
+    " broadcast is inherited from the series/season if it doesn't itself have "
+    "target group. Since 8.10."
 )

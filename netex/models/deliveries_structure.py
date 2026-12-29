@@ -10,6 +10,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeliveriesStructure:
+    """
+    Type for Deliveries for Service.
+
+    Attributes:
+        data_object_delivery: Delivery for Stop Event service.
+    """
+
     data_object_delivery: Sequence[DataObjectDelivery] = field(
         default_factory=list,
         metadata={

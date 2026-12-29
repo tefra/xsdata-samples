@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfCodespaceAssignmentValueStructure(TypeOfValueVersionStructure):
+    """
+    Type for a TYPE OF CODESPACE ASSIGNMENT.
+    """
+
     class Meta:
         name = "TypeOfCodespaceAssignment_ValueStructure"

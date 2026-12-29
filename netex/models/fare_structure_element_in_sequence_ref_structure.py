@@ -16,6 +16,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class FareStructureElementInSequenceRefStructure(
     FareElementInSequenceRefStructure
 ):
+    """
+    Type for Reference to a FARE STRUCTURE ELEMENT IN SEQUENCE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            FareStructureElementInSequenceRefStructure
+    """
+
     name_of_ref_class: NameOfClassFareStructureElementInSequenceRefStructureType = field(
         default=NameOfClassFareStructureElementInSequenceRefStructureType.FARE_STRUCTURE_ELEMENT_IN_SEQUENCE,
         metadata={

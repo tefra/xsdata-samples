@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TravelSpecificationRefStructure(FareContractEntryRefStructure):
+    """
+    Type for Reference to a TRAVEL SPECIFICATION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TravelSpecificationRefStructure
+    """
+
     name_of_ref_class: NameOfClassTravelSpecificationRefStructureType = field(
         default=NameOfClassTravelSpecificationRefStructureType.TRAVEL_SPECIFICATION,
         metadata={

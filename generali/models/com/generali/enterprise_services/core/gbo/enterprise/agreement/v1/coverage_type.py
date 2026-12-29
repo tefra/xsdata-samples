@@ -61,22 +61,6 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class CoverageType:
-    """
-    :ivar limits:
-    :ivar deductibles:
-    :ivar exposures:
-    :ivar premium:
-    :ivar coverage_code: The coverage code will be mapped in the
-        reference data, no need to have an enum in the ServiceModel
-    :ivar clauses:
-    :ivar effective_date:
-    :ivar end_date:
-    :ivar retroactive_date:
-    :ivar term_date:
-    :ivar geographical_scope:
-    :ivar claims_trigger:
-    """
-
     limits: LimitsType | None = field(
         default=None,
         metadata={
@@ -114,6 +98,10 @@ class CoverageType:
             "name": "CoverageCode",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
+            "doc": (
+                "The coverage code will be mapped in the reference data, no "
+                "need to have an enum in the ServiceModel"
+            ),
         }
     )
     clauses: ClausesType | None = field(

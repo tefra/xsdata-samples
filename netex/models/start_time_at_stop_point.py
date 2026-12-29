@@ -12,6 +12,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StartTimeAtStopPoint(StartTimeAtStopPointVersionedChildStructure):
+    """
+    A time at which a Fare demand time band ( peak, off peak, etc ) is
+    deemed to begin or end for trips at a particular SCHEDULED STOP POINT.
+
+    Attributes:
+        validity_conditions_or_valid_between:
+        alternative_texts: Additional Translations of text elements.
+        id:
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

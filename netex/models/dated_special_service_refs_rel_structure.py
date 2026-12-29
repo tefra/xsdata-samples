@@ -10,6 +10,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DatedSpecialServiceRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list references to a DATED SPECIAL SERVICE.
+    """
+
     class Meta:
         name = "DatedSpecialServiceRefs_RelStructure"
 

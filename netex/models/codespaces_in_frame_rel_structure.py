@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CodespacesInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of CODESPACEs.
+    """
+
     class Meta:
         name = "codespacesInFrame_RelStructure"
 

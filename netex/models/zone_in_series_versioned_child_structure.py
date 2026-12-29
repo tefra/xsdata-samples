@@ -11,6 +11,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ZoneInSeriesVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for a ZONE IN SERIES.
+
+    Attributes:
+        tariff_zone_ref_dummy:
+        interchange_allowed: Whether interchange is allowed in a zone.
+        order: -v2.0
+    """
+
     class Meta:
         name = "ZoneInSeries_VersionedChildStructure"
 

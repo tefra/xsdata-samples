@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TurnaroundTimeLimitTimeRef(TurnaroundTimeLimitTimeRefStructure):
+    """
+    Reference to a TURNAROUND TIME LIMIT TIME.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

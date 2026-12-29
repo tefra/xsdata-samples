@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class InfrastructurePointRefStructure(PointRefStructure):
+    """
+    Type for Reference to an INFRASTRUCTURE POINT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            InfrastructurePointRefStructure
+    """
+
     name_of_ref_class: (
         NameOfClassInfrastructurePointRefStructureType | None
     ) = field(

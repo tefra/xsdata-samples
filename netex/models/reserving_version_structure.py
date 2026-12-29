@@ -20,6 +20,31 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ReservingVersionStructure(BookingPolicyVersionStructure):
+    """
+    Type for RESERVING.
+
+    Attributes:
+        reserving_requirements: Nature of reservation required.
+        minimum_number_to_reserve: Minimum number of passengers required
+            to be able to make a reservation.
+        maximum_number_to_reserve: Minimum number of passengers required
+            to be able to make a reservation.
+        must_reserve_whole_compartment: Must Reserve a whole
+            compartment. Default is 'false'.
+        reservation_charge_type: Nature of reservation fee.
+        fee_basis: Whether there is a fee for reselling.
+        has_free_connecting_reservations: Whether there is an additional
+            fee for connecting reservations.
+        number_of_free_connecting_reservations: Whether there is an
+            additional fee for connecting reservations.
+        is_fee_refundable: Whether reservation fees is refundable. +v1.1
+        booking_arrangements_or_booking_arrangements:
+        seat_allocation_method: Method of Seat allocation that is used.
+            +V1.1
+        reservation_expiry_period: Period after which reservation
+            without payment will expire if not paid for. +v1.1
+    """
+
     class Meta:
         name = "Reserving_VersionStructure"
 

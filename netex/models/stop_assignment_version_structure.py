@@ -13,6 +13,30 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StopAssignmentVersionStructure(AssignmentVersionStructure):
+    """
+    Type for a STOP ASSIGNMENT.
+
+    Attributes:
+        boarding_use: Whether alignment is for boarding use. Default is
+            'true'.
+        alighting_use: Whether alignment is for alighting use. Default
+            is 'true'.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        fare_scheduled_stop_point_ref_or_scheduled_stop_point_ref_or_scheduled_stop_point:
+        arrives_forwards: Whether VEHICLE or TRAIN arrives at stop
+            travelling in a forwards direction, i.e. operational
+            orientation. Default is true. +v2.0
+        departs_forwards: Whether VEHICLE or TRAIN departs from stop
+            travelling in a forwards direction, i.e. operational
+            orientation. Default is true.. Default is true. +v2.0
+        arrives_from_left: Whether VEHICLE or TRAIN is expected to
+            arrive at the QUAY from the left of a bystander facing the
+            track edge of the platform. Default is true. +v2.0
+        departs_to_right: Whether VEHICLE or TRAIN is expected to depart
+            from the QUAY to the right of a bystander facing the track
+            edge of the platform. Default is true. +v2.0
+    """
+
     class Meta:
         name = "StopAssignment_VersionStructure"
 

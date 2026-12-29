@@ -19,6 +19,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrainInCompoundTrainVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for a TRAIN IN COMPOUND TRAIN.
+
+    Attributes:
+        description: Description of TRAIN IN COMPOUND TRAIN.
+        compound_train_ref: Reference to a TRAIN ELEMENT.
+        choice:
+        label: Label for TRAIN IN COMPOUND TRAIN.
+        operational_orientation: Orientation of the TRAIN IN COMPOUND
+            TRAIN
+        reversed_orientation: Whether the component order of the TRAIN
+            IN COMPOUND TRAIN is reversed compared to the order in the
+            TRAIN.
+        order: Order of TRAIN IN COMPOUND TRAIN within TRAIN. -v2.0
+    """
+
     class Meta:
         name = "TrainInCompoundTrain_VersionedChildStructure"
 

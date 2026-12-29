@@ -10,6 +10,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SingleJourneyRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of SINGLE JOURNEYs.
+    """
+
     class Meta:
         name = "singleJourneyRefs_RelStructure"
 

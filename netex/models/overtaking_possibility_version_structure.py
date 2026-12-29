@@ -17,6 +17,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class OvertakingPossibilityVersionStructure(
     NetworkRestrictionVersionStructure
 ):
+    """
+    Type for an OVERTAKING POSSIBILITY.
+
+    Attributes:
+        overtaking_width: Width at overtaking point.
+        overtaking_on_link_ref: Identifier of an INFRASTRUCTURE LINK
+            over which two vehicles of the specified VEHICLE TYPE may
+            pass in the directions of the link.
+        overtaking_at_point_ref: Identifier of a point at which two
+            vehicles of the specified VEHICLE TYPE may overtake or not
+            overtake.
+        overtaking_vehicle_type_ref: TYPE OF VEHICLE that may overtake.
+        overtaken_vehicle_type_ref: TYPE OF VEHICLE that may be
+            overtaken.
+    """
+
     class Meta:
         name = "OvertakingPossibility_VersionStructure"
 

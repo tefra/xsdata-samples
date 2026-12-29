@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ControllableElementsInFrameRelStructure(FrameContainmentStructure):
+    """
+    Type for containment in frame of CONTROLLABLE ELEMENTs.
+    """
+
     class Meta:
         name = "controllableElementsInFrame_RelStructure"
 

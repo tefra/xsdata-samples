@@ -10,6 +10,14 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class UnknownParticipantErrorStructure(ErrorCodeStructure):
+    """
+    Type for Error: Unknown Participant. +SIRI v2.0.
+
+    Attributes:
+        participant_ref: Reference to Participant who is unknown. + SIRI
+            v2.0
+    """
+
     participant_ref: ParticipantRefStructure | None = field(
         default=None,
         metadata={

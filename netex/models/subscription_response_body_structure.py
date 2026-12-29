@@ -12,6 +12,21 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class SubscriptionResponseBodyStructure:
+    """
+    Type for Body of Subscription Response.
+
+    Used in WSDL.
+
+    Attributes:
+        response_status:
+        subscription_manager_address: Endpoint address of subscription
+            manager if different from that of the Producer or known
+            default.
+        service_started_time: Time at which service providing the
+            subscription was last started. Can be used to detect
+            restarts. If absent, unknown.
+    """
+
     response_status: Sequence[ResponseStatus] = field(
         default_factory=list,
         metadata={

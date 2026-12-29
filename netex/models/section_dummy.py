@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SectionDummy(LinkSequenceVersionStructure):
+    """
+    Dummy Supertype for SECTION +v1.1.
+    """
+
     class Meta:
         name = "Section_Dummy"
         namespace = "http://www.netex.org.uk/netex"

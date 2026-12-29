@@ -15,6 +15,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ParkingAreaVersionStructure(ParkingComponentVersionStructure):
+    """
+    Type for a PARKING AREA.
+
+    Attributes:
+        total_capacity: Total number of parking places in PARKING AREA.
+        number_of_bays_with_recharging: Total number of parking places
+            supporting electric car recharging in PARKING AREA.
+        parking_properties_or_parking_properties:
+        bays: Bays within PARKING AREA.
+        entrances: ENTRANCEs to PARKING AREA.
+    """
+
     class Meta:
         name = "ParkingArea_VersionStructure"
 

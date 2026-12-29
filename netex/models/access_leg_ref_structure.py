@@ -9,4 +9,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccessLegRefStructure(TransferLegRefStructure):
-    pass
+    """
+    Type for Reference to a ACCESS LEG.
+    """

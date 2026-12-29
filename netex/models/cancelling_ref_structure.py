@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CancellingRefStructure(BookingPolicyRefStructure):
+    """
+    Type for Reference to a CANCELLING USAGE PARAMETER.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            CancellingRefStructure
+    """
+
     name_of_ref_class: NameOfClassCancellingRefStructureType = field(
         default=NameOfClassCancellingRefStructureType.CANCELLING,
         metadata={

@@ -10,6 +10,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RouteLinkRefByValueStructure(LinkRefByValueStructure):
+    """
+    Type for a reference to a ROUTE LINK BY VALUE.
+
+    Attributes:
+        name_of_point_ref_class: Class of POINT referenced by LINK.
+    """
+
     name_of_point_ref_class: NameOfClass = field(
         init=False,
         default=NameOfClass.ROUTE_POINT,

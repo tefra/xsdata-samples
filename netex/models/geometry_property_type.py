@@ -13,6 +13,18 @@ __NAMESPACE__ = "http://www.opengis.net/gml/3.2"
 
 @dataclass(kw_only=True)
 class GeometryPropertyType:
+    """
+    A geometric property may either be any geometry element encapsulated in
+    an element of this type or an XLink reference to a remote geometry
+    element (where remote includes geometry elements located elsewhere in
+    the same or another document).
+
+    Note that either the reference or the contained element shall be given,
+    but not both or none. If a feature has a property that takes a geometry
+    element as its value, this is called a geometry property. A generic
+    type for such a geometry property is GeometryPropertyType.
+    """
+
     choice: MultiSurface | Polygon | LineString | Point1 | None = field(
         default=None,
         metadata={

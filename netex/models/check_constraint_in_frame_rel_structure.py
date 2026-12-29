@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CheckConstraintInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of CHECK CONSTRAINTs.
+    """
+
     class Meta:
         name = "checkConstraintInFrame_RelStructure"
 

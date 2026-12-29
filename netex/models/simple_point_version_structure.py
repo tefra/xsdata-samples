@@ -11,6 +11,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SimplePointVersionStructure(EntityInVersionStructure):
+    """
+    Type for a Simple POINT.
+
+    Attributes:
+        name: Name of POINT.
+        location: The position of a POINT with a reference to a given
+            LOCATING SYSTEM (e. g. coordinates).
+    """
+
     class Meta:
         name = "SimplePoint_VersionStructure"
 

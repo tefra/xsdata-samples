@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassHailAndRideAreaRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    HailAndRideArea.
+    """
+
     HAIL_AND_RIDE_AREA = "HailAndRideArea"

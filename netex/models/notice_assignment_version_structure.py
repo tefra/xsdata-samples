@@ -46,6 +46,26 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class NoticeAssignmentVersionStructure(AssignmentVersionStructure):
+    """
+    Type for NOTICE ASSIGNMENT.
+
+    Attributes:
+        notice_ref_or_group_of_notices_ref_or_notice:
+        noticed_object_ref: Object with which NOTICE is associated. If
+            given by context can be omitted.
+        choice:
+        section_ref_or_general_section_ref:
+        start_point_in_pattern_ref: POINT at which applicability of
+            NOTICE starts.
+        end_point_in_pattern_ref: POINT at which applicability of NOTICE
+            ends. If absent same as Start Point.
+        mark: Mark associated with NOTICE.
+        mark_url: URL for image associated with NOTICE.
+        publicity_channel: How NOTICE is to be publicised. Default is
+            all.
+        advertised: Whether NOTICE is advertised to public.
+    """
+
     class Meta:
         name = "NoticeAssignment_VersionStructure"
 

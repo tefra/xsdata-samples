@@ -48,6 +48,28 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SalesTransactionFrameVersionFrameStructure(CommonVersionFrameStructure):
+    """
+    Type for a SALES TRANSACTION FRAME.
+
+    Attributes:
+        types_of_retail_device: TYPES OF RETAIL DEVICE in FRAME +v2.0
+        retail_consortiums: RETAIL CONSORTIUMs in FRAME.
+        retail_devices: RETAIL DEVICEs in FRAME.
+        customers: CUSTOMERs in FRAME.
+        customer_accounts: CUSTOMER ACCOUNTs in FRAME.
+        fare_contracts: FARE CONTRACTs in FRAME.
+        medium_access_devices: MEDIUM ACCESS DEVICES s in FRAME.
+        blacklists: BLACK LISTs in FRAME.
+        whitelists: WHITE LISTs in FRAME.
+        travel_specifications: SALES TRANSACTIONs in FRAME.
+        sales_transactions: SALES TRANSACTIONs in FRAME.
+        types_of_travel_documents: TYPE OF TRAVEL DOCUMENTs in FRAME.
+        travel_documents: TRAVEL DOCUMENTs in FRAME.
+        customer_purchase_packages: CUSTOMER PURCHASE PACKAGEs in FRAME.
+        vehicle_journey_spot_allocations: VEHICLE JOURNEY SPOT
+            ALLOCATIONs In frame +v2.0
+    """
+
     class Meta:
         name = "SalesTransactionFrame_VersionFrameStructure"
 

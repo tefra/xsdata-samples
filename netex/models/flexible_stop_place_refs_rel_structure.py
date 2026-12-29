@@ -11,6 +11,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FlexibleStopPlaceRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a collection of one or more references to a FLEXIBLE STOP
+    PLACE.
+    """
+
     class Meta:
         name = "flexibleStopPlaceRefs_RelStructure"
 

@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleTypeZoneRestrictionRef(VehicleTypeZoneRestrictionRefStructure):
+    """
+    Reference to an VEHICLE TYPE ZONE RESTRICTION. +v1.2.2.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

@@ -52,6 +52,46 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class AccessRightParameterAssignmentVersionStructure(
     AssignmentVersionStructure
 ):
+    """
+    Type for ACCESS RIGHT PARAMETER ASSIGNMENT.
+
+    Attributes:
+        is_allowed: Whether values are allowed or forbidden. Default is
+            allowed.
+        type_of_access_right_assignment_ref:
+        charging_basis: Whether ACCESS RIGHT ASSIGNMENT is chargeable or
+            not.
+        validable_element_ref:
+        controllable_element_ref:
+        preassigned_fare_product_ref_or_fare_product_ref_or_sale_discount_right_ref:
+        tariff_ref:
+        fare_structure_element_ref:
+        fare_element_in_sequence_ref:
+        distance_matrix_element_ref_or_dynamic_distance_matrix_element:
+        distance_matrix_element_inverse_ref:
+        distance_matrix_element_view:
+        sales_offer_package_ref:
+        group_of_distance_matrix_elements_ref:
+        group_of_sales_offer_packages_ref:
+        limitation_grouping_type: Operator for Grouping Scope Elements:
+            logical OR, AND, NOT. Default is AND.
+        limitation_set_selection_type: Where parameter is a group (GROUP
+            of xxx), operator for distinguishing between whole set and
+            item interpretation of elements which are sets of elements.
+        limitations:
+        validity_parameter_assignment_type: Comparison operator for
+            comparing Validity element values. Default is EQ.
+        validity_parameter_grouping_type: Operator for Grouping Scope
+            Elements: logical OR, AND, NOT. Default is AND.
+        validity_parameter_set_selection_type: Where one or more
+            parameter is a group containing multiple elements, (GROUP OF
+            xxx), set operator for distinguishing between whole set and
+            item interpretation of elements which are sets of elements.
+        temporal_validity_parameters: Temporal Validity parameters for
+            the assignment.
+        validity_parameters: Validity parameters for the assignment.
+    """
+
     class Meta:
         name = "AccessRightParameterAssignment_VersionStructure"
 

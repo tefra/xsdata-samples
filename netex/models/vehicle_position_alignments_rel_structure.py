@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehiclePositionAlignmentsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of VEHICLE POSITION ALIGNMENTs.
+    """
+
     class Meta:
         name = "vehiclePositionAlignments_RelStructure"
 

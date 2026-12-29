@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StartTimeAtStopPointsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of START TIME AT STOP POINT.
+    """
+
     class Meta:
         name = "startTimeAtStopPoints_RelStructure"
 

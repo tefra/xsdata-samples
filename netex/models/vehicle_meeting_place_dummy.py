@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleMeetingPlaceDummy(AddressablePlaceVersionStructure):
+    """
+    DUMMY type to workaround SG limitation.
+    """
+
     class Meta:
         name = "VehicleMeetingPlace_Dummy"
         namespace = "http://www.netex.org.uk/netex"

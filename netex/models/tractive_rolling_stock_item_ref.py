@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TractiveRollingStockItemRef(TractiveRollingStockItemRefStructure):
+    """
+    Reference to a TRACTIVE ROLLING STOCK ITEM. +v2.0.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

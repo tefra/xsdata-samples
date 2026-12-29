@@ -12,6 +12,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SecurityListingVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for SECURITY LISTING.
+
+    Attributes:
+        name: Name of SECURITY LISTING.
+        security_list_ref:
+        order: order within list -v2.0
+    """
+
     class Meta:
         name = "SecurityListing_VersionedChildStructure"
 

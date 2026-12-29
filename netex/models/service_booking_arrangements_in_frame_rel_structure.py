@@ -13,6 +13,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ServiceBookingArrangementsInFrameRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    Type for containment in frame of SERVICE BOOKING ARRANGEMENTs.
+
+    Attributes:
+        service_booking_arrangement: Information on booking rules and
+            additional data allowing the user to take the decision to
+            book a service and to undertake the booking of a LOCAL
+            SERVICE.
+    """
+
     class Meta:
         name = "serviceBookingArrangementsInFrame_RelStructure"
 

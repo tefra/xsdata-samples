@@ -16,6 +16,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SiteComponentVersionStructure(SiteElementVersionStructure):
+    """
+    A component of a SITE COMPONENT.
+
+    Attributes:
+        site_ref: Reference to parent of SITE, if any.
+        level_ref:
+        class_of_use_ref:
+        check_constraints: Impediments to navigation from processes or
+            barriers. For example security, check in etc.
+        equipment_places: EQUIPMENT PLACEs within SITE COMPONENT.
+        place_equipments: Items of fixed EQUIPMENT that may be located
+            in places within the SITE ELEMENT.
+        local_services: LOCAL SERVICEs that may be located in PLACEs
+            within the SITE ELEMENT.
+    """
+
     class Meta:
         name = "SiteComponent_VersionStructure"
 

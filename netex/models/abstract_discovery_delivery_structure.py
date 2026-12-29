@@ -15,6 +15,17 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class AbstractDiscoveryDeliveryStructure(ResponseStructure):
+    """
+    Abstract supertype fro discovery responses.
+
+    Attributes:
+        status:
+        error_condition: Description of any error or warning condition.
+        valid_until: End of data horizon of the data producer.
+        shortest_possible_cycle: Minimum interval at which updates can
+            be sent.
+    """
+
     status: Status | None = field(
         default=None,
         metadata={

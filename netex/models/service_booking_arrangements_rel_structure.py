@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceBookingArrangementsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of BookingArrangements.
+    """
+
     class Meta:
         name = "serviceBookingArrangements_RelStructure"
 

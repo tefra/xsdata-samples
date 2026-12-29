@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CommercialProfileRefStructure(UsageParameterRefStructure):
+    """
+    Type for Reference to a COMMERCIAL PROFILE usage parameter.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            CommercialProfileRefStructure
+    """
+
     name_of_ref_class: NameOfClassCommercialProfileRefStructureType = field(
         default=NameOfClassCommercialProfileRefStructureType.COMMERCIAL_PROFILE,
         metadata={

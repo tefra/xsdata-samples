@@ -12,6 +12,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CommercialProfileVersionStructure(UsageParameterVersionStructure):
+    """
+    Type for COMMERCIAL PROFILE.
+
+    Attributes:
+        type_of_concession_ref:
+        consumption_amount: Financial Factor.
+        consumption_units: Consumption Factor.
+        general_group_of_entities_ref:
+    """
+
     class Meta:
         name = "CommercialProfile_VersionStructure"
 

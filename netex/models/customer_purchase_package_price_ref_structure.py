@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CustomerPurchasePackagePriceRefStructure(FarePriceRefStructure):
+    """
+    Type for Reference to a CUSTOMER PURCHASE PACKAGE PRICE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            CustomerPurchasePackagePriceRefStructure
+    """
+
     name_of_ref_class: NameOfClassCustomerPurchasePackagePriceRefStructureType = field(
         default=NameOfClassCustomerPurchasePackagePriceRefStructureType.CUSTOMER_PURCHASE_PACKAGE_PRICE,
         metadata={

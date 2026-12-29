@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DatedVehicleJourneyRef(VehicleJourneyRefStructure):
+    """
+    Reference to a DATED VEHICLE JOURNEY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

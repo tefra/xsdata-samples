@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EntranceSensorVersionStructure(SensorEquipmentVersionStructure):
+    """
+    Type for a ENTRANCE SENSOR.
+    """
+
     class Meta:
         name = "EntranceSensor_VersionStructure"

@@ -7,6 +7,25 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class CapabilityGeneralInteractionStructure:
+    """
+    Type for Common Request Policy capabilities.
+
+    Attributes:
+        interaction: Interaction capabilities.
+        delivery: Delivery capabilities.
+        multipart_despatch: Whether the service supports multiple part
+            despatch with MoreData flag. Default is 'true'.
+        multiple_subscriber_filter: Whether the service supports
+            multiple Subscriber Filters. Default is ' false'.
+        has_confirm_delivery: Whether the service supports Delivery
+            confirm.
+        has_heartbeat: Whether the service has a heartbeat message.
+            Default is 'false'.
+        visit_numberis_order: Whether VisitNumber can be used as a
+            strict order number within JOURNEY PATTERN. Default is
+            'false'.
+    """
+
     interaction: CapabilityGeneralInteractionStructure.Interaction = field(
         metadata={
             "name": "Interaction",
@@ -65,6 +84,14 @@ class CapabilityGeneralInteractionStructure:
 
     @dataclass(kw_only=True)
     class Interaction:
+        """
+        Attributes:
+            request_response: Whether the service supports Request
+                Response Interaction. Default is 'true'.
+            publish_subscribe: Whether the service supports Publish
+                Subscribe Interaction. Default is 'true'.
+        """
+
         request_response: bool = field(
             default=True,
             metadata={
@@ -84,6 +111,14 @@ class CapabilityGeneralInteractionStructure:
 
     @dataclass(kw_only=True)
     class Delivery:
+        """
+        Attributes:
+            direct_delivery: Whether the service supports Direct
+                delivery.
+            fetched_delivery: Whether the service supports Fetched
+                delivery (VDV Style)
+        """
+
         direct_delivery: bool = field(
             metadata={
                 "name": "DirectDelivery",

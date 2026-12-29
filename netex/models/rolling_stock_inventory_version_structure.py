@@ -13,6 +13,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RollingStockInventoryVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a ROLLING STOCK INVENTORY.
+
+    Attributes:
+        name: Name of ROLLING STOCK INVENTORY
+        transport_organisation_ref:
+        rolling_stock_items: Facilities found in ROLLING STOCK ITEM.
+    """
+
     class Meta:
         name = "RollingStockInventory_VersionStructure"
 

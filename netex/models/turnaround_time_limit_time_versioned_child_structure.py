@@ -15,6 +15,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TurnaroundTimeLimitTimeVersionedChildStructure(
     JourneyTimingVersionedChildStructure
 ):
+    """
+    Type for TURNAROUND TIME LIMIT.
+
+    Attributes:
+        minimum_duration: Minimum turnaround time as an interval.
+        maximum_duration: Maximum turnaround time as an interval.
+    """
+
     class Meta:
         name = "TurnaroundTimeLimitTime_VersionedChildStructure"
 

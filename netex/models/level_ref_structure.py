@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LevelRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a LEVEL.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            LevelRefStructure
+    """
+
     name_of_ref_class: NameOfClassLevelRefStructureType = field(
         default=NameOfClassLevelRefStructureType.LEVEL,
         metadata={

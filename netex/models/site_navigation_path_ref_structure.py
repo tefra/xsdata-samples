@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SiteNavigationPathRefStructure(GenericNavigationPathRefStructure):
+    """
+    Type for reference to a SITE NAVIGATION PATH.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SiteNavigationPathRefStructure
+    """
+
     name_of_ref_class: NameOfClassSiteNavigationPathRefStructureType = field(
         default=NameOfClassSiteNavigationPathRefStructureType.SITE_NAVIGATION_PATH,
         metadata={

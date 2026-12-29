@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class MediumAccessDeviceRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a MEDIUM ACCESS DEVICE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            MediumAccessDeviceRefStructure
+    """
+
     name_of_ref_class: NameOfClassMediumAccessDeviceRefStructureType = field(
         default=NameOfClassMediumAccessDeviceRefStructureType.MEDIUM_ACCESS_DEVICE,
         metadata={

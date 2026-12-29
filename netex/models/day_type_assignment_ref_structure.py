@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DayTypeAssignmentRefStructure(AssignmentRefStructure):
+    """
+    Type for a reference to a DAY TYPE ASSIGNMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            DayTypeAssignmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassDayTypeAssignmentRefStructureType = field(
         default=NameOfClassDayTypeAssignmentRefStructureType.DAY_TYPE_ASSIGNMENT,
         metadata={

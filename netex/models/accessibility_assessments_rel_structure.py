@@ -15,6 +15,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class AccessibilityAssessmentsRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of ACCESSIBILITY ASSESSMENTs.
+
+    Attributes:
+        accessibility_assessment: Assessment of the accessibility of a
+            SITE.
+    """
+
     class Meta:
         name = "accessibilityAssessments_RelStructure"
 

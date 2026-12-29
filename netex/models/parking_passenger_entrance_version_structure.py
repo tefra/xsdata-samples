@@ -10,6 +10,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ParkingPassengerEntranceVersionStructure(SiteEntranceVersionStructure):
+    """
+    Type for a PARKING PASSENGER ENTRANCE.
+
+    Attributes:
+        areas: PARKING AREA to which properties apply +v1.1.
+    """
+
     class Meta:
         name = "ParkingPassengerEntrance_VersionStructure"
 

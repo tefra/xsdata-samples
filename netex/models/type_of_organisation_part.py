@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfOrganisationPart(TypeOfOrganisationPartValueStructure):
+    """
+    Classification of an ORGANISATION PART.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

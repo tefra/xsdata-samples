@@ -80,6 +80,45 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TariffVersionStructure(DataManagedObjectStructure):
+    """
+    Type for TARIFF.
+
+    Attributes:
+        name: Name of TARIFF.
+        alternative_names: ALTERNATIVE NAMEs for TARIFF.
+        description: Description of TARIFF.
+        notice_assignments: NOTICE explaining TARIFF.
+        document_links: Timetable documents associated with the Tariff
+            e.g pdf files +v1.1
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        choice:
+        line_ref_or_group_of_lines_ref:
+        choice_1:
+        type_of_tariff_ref:
+        tariff_basis: Classification of TariffBasis. Default is Route
+            (Tap TSI).
+        return_fare_twice_single: Whether return fare is normally twice
+            single fare. Default is true.
+        geographical_unit_ref:
+        geographical_intervals: GEOGRAPHICAL INTERVALs making up TARIFF.
+        geographical_structure_factors: GEOGRAPHICAL STRUCTURE FACTORs
+            making up TARIFF.
+        time_unit_ref:
+        time_intervals: VALIDITY PARAMETER ASSIGNMENTs making up TARIFF.
+        time_structure_factors: TIME STRUCTURE FACTORs making up TARIFF.
+        quality_structure_factors: QUALITY STRUCTURE ELEMENTs making up
+            TARIFF.
+        fare_structure_elements: FARE STRUCTURE ELEMENTs making up
+            TARIFF.
+        distance_matrix_elements: DISTANCE MATRIX ELEMENTs making up
+            TARIFF.
+        groups_of_distance_matrix_elements: GROUPs of DISTANCE MATRIX
+            ELEMENTs making up TARIFF.
+        price_unit_ref:
+        price_groups: QUALITY STRUCTURE ELEMENTs making up TARIFF.
+        fare_tables: QUALITY STRUCTURE ELEMENTs making up TARIFF.
+    """
+
     class Meta:
         name = "Tariff_VersionStructure"
 

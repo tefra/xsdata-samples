@@ -13,6 +13,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckPlacesInSequenceRelStructure(StrictContainmentAggregationStructure):
+    """
+    A collection of one or more PLACEs in SEQUENCE.
+
+    Attributes:
+        deck_place_in_sequence: Deck place traversed by a DECK
+            NAVIGATION PATH in sequence. May be a DECK PLACE, PATH
+            JUNCTION or POINT.
+    """
+
     class Meta:
         name = "deckPlacesInSequence_RelStructure"
 

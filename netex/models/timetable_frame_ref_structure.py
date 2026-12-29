@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimetableFrameRefStructure(VersionFrameRefStructure):
+    """
+    Type for Reference to a TIMETABLE FRAME.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TimetableFrameRefStructure
+    """
+
     name_of_ref_class: NameOfClassTimetableFrameRefStructureType = field(
         default=NameOfClassTimetableFrameRefStructureType.TIMETABLE_FRAME,
         metadata={

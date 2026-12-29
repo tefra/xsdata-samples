@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypesOfEquipmentRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of TYPE OF Equipment.
+    """
+
     class Meta:
         name = "typesOfEquipment_RelStructure"
 

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehiclePositionAlignmentRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for reference to a VEHICLE POSITION ALIGNMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            VehiclePositionAlignmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassVehiclePositionAlignmentRefStructureType = field(
         default=NameOfClassVehiclePositionAlignmentRefStructureType.VEHICLE_POSITION_ALIGNMENT,
         metadata={

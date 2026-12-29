@@ -18,6 +18,29 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class QuayVersionStructure(StopPlaceSpaceVersionStructure):
+    """
+    Type for QUAY.
+
+    Attributes:
+        public_code: Pubic identifier code of QUAY.
+        plate_code: Plate number for QUAY. An arbitrary asset number
+            that may be placed on stop to identify it.
+        short_code: A 20 bit number used for wireless cleardown of stop
+            displays by some AVL systems.
+        destinations: Default Destination headings for QUAY.
+        compass_bearing: Heading of QUAY relative to street.
+        compass_octant: Heading of QUAY relative to street in Octants.
+        quay_type: Type of QUAY.
+        platform_height: Height of the platform relative to the ground
+            (bus) or the rail track.
+        edge_to_track_center_distance: Distance between the track centre
+            and the platform edge parallel to the running plane (bq), as
+            defined in chapter 13 of EN 15273-3:2013.
+        parent_quay_ref: if QUAY is a subzone of another QUAY,
+            identifies parent.
+        boarding_positions: BOARDING POSITIONs within QUAY.
+    """
+
     class Meta:
         name = "Quay_VersionStructure"
 

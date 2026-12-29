@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AllowedLineDirectionRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of references to an ALLOWED LINE DIRECTION.
+    """
+
     class Meta:
         name = "allowedLineDirectionRefs_RelStructure"
 

@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class InterchangeRuleFilter(InterchangeRuleParameterStructure):
+    """
+    Filter for INTERCHANGE RULE Filter.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

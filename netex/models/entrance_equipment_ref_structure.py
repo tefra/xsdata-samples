@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EntranceEquipmentRefStructure(AccessEquipmentRefStructure):
+    """
+    Type for a reference to an ENTRANCE EQUIPMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            EntranceEquipmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassEntranceEquipmentRefStructureType = field(
         default=NameOfClassEntranceEquipmentRefStructureType.ENTRANCE_EQUIPMENT,
         metadata={

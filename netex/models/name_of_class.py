@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClass(StrEnum):
+    """
+    Type for name of all classes within NeTEx.
+    """
+
     ABBREVIATION = "Abbreviation"
     ABRIDGEMENT_RANKING = "AbridgementRanking"
     ABSTRACT_GROUP_MEMBER = "AbstractGroupMember"

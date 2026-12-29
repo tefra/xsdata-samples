@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccommodationFacility:
+    """
+    Classification of ACCOMMODATION FACILITY type - TPEG pti23.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

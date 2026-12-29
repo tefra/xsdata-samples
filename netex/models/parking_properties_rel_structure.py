@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ParkingPropertiesRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of PARKING PROPERTies.
+    """
+
     class Meta:
         name = "parkingProperties_RelStructure"
 

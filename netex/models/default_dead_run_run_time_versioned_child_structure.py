@@ -16,6 +16,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class DefaultDeadRunRunTimeVersionedChildStructure(
     JourneyTimingVersionedChildStructure
 ):
+    """
+    Type for DEFAULT DEAD RUN / RUN TIME.
+
+    Attributes:
+        run_time: Run time as interval.
+        dead_run_ref:
+    """
+
     class Meta:
         name = "DefaultDeadRunRunTime_VersionedChildStructure"
 

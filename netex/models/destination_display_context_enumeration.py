@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class DestinationDisplayContextEnumeration(StrEnum):
+    """
+    Allowed values for DestinationDisplayContext. +v1.1.
+    """
+
     ANY = "any"
     CONTINUE_TO = "continueTo"
     ENDS_AT = "endsAt"

@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ModeRefStructure(SubmodeRefStructure):
+    """
+    Type for a reference to a MODE and SUBMODE.
+    """
+
     mode: AllPublicTransportModesEnumeration = field(
         metadata={
             "type": "Attribute",

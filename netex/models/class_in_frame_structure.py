@@ -15,6 +15,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ClassInFrameStructure:
+    """
+    Type for CLASS IN FRAME.
+
+    Attributes:
+        class_ref_type: Nature of reference: Members | Member References
+            | All.
+        type_of_frame_ref: Type of Frame containing Class.
+        mandatory: Whether element is required, optional or not allowed.
+        attributes: Requirements for attributes in class.
+        relationships: Requirements for attributes in class.
+        name_of_class: Name of ENTITY CLASS i.e. TYPE.
+    """
+
     class_ref_type: ClassRefTypeEnumeration | None = field(
         default=None,
         metadata={
@@ -65,6 +78,14 @@ class ClassInFrameStructure:
 
     @dataclass(kw_only=True)
     class Attributes:
+        """
+        Attributes:
+            class_attribute_in_frame: Attribute of Class of ENTITY. This
+                is a metaclass that allows services to specify whether
+                an attribute for a class must be present in a given
+                frame.
+        """
+
         class_attribute_in_frame: Sequence[ClassAttributeInFrame] = field(
             default_factory=list,
             metadata={
@@ -77,6 +98,14 @@ class ClassInFrameStructure:
 
     @dataclass(kw_only=True)
     class Relationships:
+        """
+        Attributes:
+            class_relationship_in_frame: Attribute of Class of ENTITY.
+                This is a metaclass that allows services to specify
+                whether an attribute for a class must be present in a
+                given frame.
+        """
+
         class_relationship_in_frame: Sequence[ClassRelationshipInFrame] = (
             field(
                 default_factory=list,

@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfUsageParameterVersionStructure(TypeOfValueVersionStructure):
+    """
+    Type for TYPE OF USAGE PARAMETER.
+    """
+
     class Meta:
         name = "TypeOfUsageParameter_VersionStructure"

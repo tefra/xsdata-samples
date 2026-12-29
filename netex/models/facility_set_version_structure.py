@@ -40,6 +40,41 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FacilitySetVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a FACILITY.
+
+    Attributes:
+        provided_by_ref: Provider of FACILITY SET.
+        description: Description of FACILITY SET.
+        type_of_facility_ref:
+        other_facilities: Arbitrary user defined Facility.
+        accessibility_info_facility_list: List of ACCESSIBILITY
+            INFORMATION FACILITies.
+        assistance_facility_list: List of ASSISTANCE FACILITies.
+        accessibility_tool_list: List of TYPEs of ACCESSIBILITY TOOLs.
+        car_service_facility_list:
+        catering_facility_list:
+        climate_control_list: +v2.0
+        family_facility_list:
+        fare_classes: List of Fare Classes.
+        gender_limitation:
+        lighting_control_facility_list: +v2.0
+        meal_facility_list:
+        medical_facility_list:
+        mobility_facility_list:
+        nuisance_facility_list:
+        passenger_comms_facility_list:
+        passenger_information_equipment_list: List of PASSENGER
+            INFORMATION Equipments.
+        passenger_information_facility_list: List of PASSENGER
+            INFORMATION FACILITies.
+        retail_facility_list:
+        safety_facility_list:
+        sanitary_facility_list:
+        ticketing_facility_list:
+        ticketing_service_facility_list:
+    """
+
     class Meta:
         name = "FacilitySet_VersionStructure"
 

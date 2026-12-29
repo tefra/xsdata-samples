@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class InterchangeRulesRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of INTERCHANGE RULEs.
+    """
+
     class Meta:
         name = "interchangeRules_RelStructure"
 

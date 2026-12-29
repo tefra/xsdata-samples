@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ActivationPointRef(ActivationPointRefStructure):
+    """
+    Reference to an ACTIVATION POINT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

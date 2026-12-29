@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class InterchangeRuleRefStructure(InterchangeRefStructure):
+    """
+    Type for a reference to an INTERCHANGE RULE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            InterchangeRuleRefStructure
+    """
+
     name_of_ref_class: NameOfClassInterchangeRuleRefStructureType = field(
         default=NameOfClassInterchangeRuleRefStructureType.INTERCHANGE_RULE,
         metadata={

@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DistributionChannelsInFrameRelStructure(FrameContainmentStructure):
+    """
+    Type for containment in frame of DISTRIBUTION CHANNEL.
+    """
+
     class Meta:
         name = "distributionChannelsInFrame_RelStructure"
 

@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CateringServiceRef(CateringServiceRefStructure):
+    """
+    Identifier of an CATERING SERVICE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AmountOfPriceUnitProductRef(AmountOfPriceUnitProductRefStructure):
+    """
+    Reference to a AMOUNT OF PRICE UNIT PRODUCT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

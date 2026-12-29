@@ -13,6 +13,15 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class TerminateSubscriptionResponseStructure(ResponseEndpointStructure):
+    """
+    Type for Response to a request to terminate a subscription or
+    subscriptions.
+
+    Attributes:
+        termination_response_status: Status of each subscription
+            termnination response.
+    """
+
     termination_response_status: Sequence[
         TerminationResponseStatusStructure
     ] = field(

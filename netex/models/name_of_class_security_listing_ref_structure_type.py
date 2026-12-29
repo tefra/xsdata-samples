@@ -6,6 +6,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassSecurityListingRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    SecurityListing.
+    """
+
     CUSTOMER_ACCOUNT_SECURITY_LISTING = "CustomerAccountSecurityListing"
     CUSTOMER_SECURITY_LISTING = "CustomerSecurityListing"
     FARE_CONTRACT_SECURITY_LISTING = "FareContractSecurityListing"

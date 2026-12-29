@@ -16,6 +16,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TravelSpecificationJourneyRefsRelStructure(
     OneToManyRelationshipStructure
 ):
+    """
+    Type for a list of JOURNEYs.
+    """
+
     class Meta:
         name = "travelSpecificationJourneyRefs_RelStructure"
 

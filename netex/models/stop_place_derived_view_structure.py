@@ -18,6 +18,21 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StopPlaceDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for STOP PLACE VIEW.
+
+    Attributes:
+        stop_place_ref:
+        name: Name of STOP PLACE.
+        place_types: Classification of PLACE.
+        short_name: Name of STOP PLACE.
+        public_code: Short public code for passengers to use when
+            uniquely identifying the stop by SMS and other self-service
+            channels.
+        stop_place_type: Type of STOP PLACE.
+        transport_mode: Primary PT MODE.
+    """
+
     class Meta:
         name = "StopPlace_DerivedViewStructure"
 

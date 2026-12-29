@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PassengerBoardingPositionAssignmentRef(
     PassengerBoardingPositionAssignmentRefStructure
 ):
+    """
+    Reference to a PASSENGER BOARDING POSITION ASSIGNMENT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

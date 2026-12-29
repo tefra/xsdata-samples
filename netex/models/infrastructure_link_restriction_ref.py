@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class InfrastructureLinkRestrictionRef(
     InfrastructureLinkRestrictionRefStructure
 ):
+    """
+    Reference to an INFRASTRUCTURE LINK RESTRICTION.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimetabledPassingTimeRefStructure(PassingTimeRefStructure):
+    """
+    Type for a reference to a TIMETABLED PASSING TIME.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TimetabledPassingTimeRefStructure
+    """
+
     name_of_ref_class: NameOfClassTimetabledPassingTimeRefStructureType = field(
         default=NameOfClassTimetabledPassingTimeRefStructureType.TIMETABLED_PASSING_TIME,
         metadata={

@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassGarageRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    Garage.
+    """
+
     GARAGE = "Garage"

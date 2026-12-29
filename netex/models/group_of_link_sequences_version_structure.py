@@ -12,6 +12,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfLinkSequencesVersionStructure(GroupOfEntitiesVersionStructure):
+    """
+    Type for GROUP OF LINK SEQUENCEs.
+
+    Attributes:
+        members: LINK SEQUENCEs in GROUP OF LINK SEQUENCEs.
+    """
+
     class Meta:
         name = "GroupOfLinkSequences_VersionStructure"
 

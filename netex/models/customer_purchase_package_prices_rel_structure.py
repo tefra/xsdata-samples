@@ -21,6 +21,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class CustomerPurchasePackagePricesRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of CUSTOMER PURCHASE PACKAGE PRICEs.
+    """
+
     class Meta:
         name = "customerPurchasePackagePrices_RelStructure"
 

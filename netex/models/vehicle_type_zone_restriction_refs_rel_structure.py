@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleTypeZoneRestrictionRefsRelStructure(
     OneToManyRelationshipStructure
 ):
+    """
+    Type for a list of VEHICLE TYPE ZONE RESTRICTIONs.
+    """
+
     class Meta:
         name = "vehicleTypeZoneRestrictionRefs_RelStructure"
 

@@ -11,5 +11,10 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class ServiceNotAvailableError(ServiceNotAvailableErrorStructure):
+    """
+    Error: Functional service is not available to use (but it is still
+    capable of giving this response).
+    """
+
     class Meta:
         namespace = "http://www.siri.org.uk/siri"

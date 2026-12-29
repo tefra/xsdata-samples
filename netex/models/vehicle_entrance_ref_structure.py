@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleEntranceRefStructure(EntranceRefStructure):
+    """
+    Type for a reference to identifier of an VEHICLE ENTRANCE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            VehicleEntranceRefStructure
+    """
+
     name_of_ref_class: NameOfClassVehicleEntranceRefStructureType | None = (
         field(
             default=None,

@@ -13,12 +13,6 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class OrganisationReferencesType:
-    """
-    :ivar organisation_reference: The ID of the organisation in external
-        system, could be the Company VAT Number, the SiretNumber, could
-        be D&B number
-    """
-
     organisation_reference: list[OrganisationReferenceType] = field(
         default_factory=list,
         metadata={
@@ -26,5 +20,9 @@ class OrganisationReferencesType:
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
             "min_occurs": 1,
+            "doc": (
+                "The ID of the organisation in external system, could be the "
+                "Company VAT Number, the SiretNumber, could be D&B number"
+            ),
         },
     )

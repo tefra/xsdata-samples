@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BlockPart(BlockPartVersionStructure):
+    """
+    A part of a BLOCK.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

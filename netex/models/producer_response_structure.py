@@ -12,6 +12,27 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class ProducerResponseStructure(ResponseStructure):
+    """
+    Type for General SIRI Producer Response.
+
+    Attributes:
+        producer_ref: Unique identifier of Producer - Participant
+            reference.
+        address: Endpoint Address to which acknowledgements to confirm
+            delivery are to be sent.
+        response_message_identifier: An arbitrary unique reference
+            associated with the response which may be used to reference
+            it.
+        request_message_ref: Reference to an arbitrary unique identifier
+            associated with the request which gave rise to this
+            response.
+        delegator_address: Address of original Consumer, i.e. requesting
+            system to which delegating response is to be returned. +SIRI
+            2.0
+        delegator_ref: Identifier of delegating system that originated
+            message. +SIRI 2.0
+    """
+
     producer_ref: ParticipantRefStructure | None = field(
         default=None,
         metadata={

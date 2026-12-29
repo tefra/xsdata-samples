@@ -12,6 +12,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class MinimumStayVersionStructure(UsageParameterVersionStructure):
+    """
+    Type for MINIMUM STAY.
+
+    Attributes:
+        minimum_stay_type: Nature of minimum stay requirement.
+        requires_nights_away: Days of Week that must be away.
+        minimum_number_of_nights_away: Minimum number of nights away
+            that must be spent.
+        maximum_number_of_nights_away: Minimum number of nights that can
+            be spent away on trip.
+    """
+
     class Meta:
         name = "MinimumStay_VersionStructure"
 

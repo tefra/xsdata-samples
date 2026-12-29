@@ -13,6 +13,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TemplateVehicleJourneyVersionStructure(JourneyVersionStructure):
+    """
+    Type for TEMPLATE VEHICLE JOURNEY.
+
+    Attributes:
+        template_vehicle_journey_type: Type of TEMPLATE VEHICLE JOURNEY.
+        frequency_groups: frequency groups defining Template journey.
+            Can only be of one type.
+    """
+
     class Meta:
         name = "TemplateVehicleJourney_VersionStructure"
 

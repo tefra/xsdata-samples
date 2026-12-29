@@ -19,6 +19,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class GeographicalIntervalPricesRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of GEOGRAPHICAL INTERVAL PRICEs.
+    """
+
     class Meta:
         name = "geographicalIntervalPrices_RelStructure"
 

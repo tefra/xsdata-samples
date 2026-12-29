@@ -20,6 +20,44 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceJourneyInterchangeDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for SERVICE JOURNEY INTERCHANGE VIEW.
+
+    Attributes:
+        service_journey_interchange_ref:
+        description: Description of SCHEDULED STOP POINT feeding
+            INTERCHANGE.
+        stay_seated: Whether the passenger can remain in vehicle (i.e.
+            block linking). Default is false: the passenger must change
+            vehicles for this INTERCHANGE. Default is false.
+        cross_border: Whether INTERCHANGE involves crossing an
+            international border. Default is false.
+        planned: Whether INTERCHANGE is planned in a timetable. Default
+            is true.
+        guaranteed: Whether INTERCHANGE is guaranteed. Default is false.
+        advertised: Whether INTERCHANGE is advertised as an interchange.
+            Default is true.
+        controlled: Whether INTERCHANGE is controlled in real-time.
+            Default is true.
+        connection_certainty: Nature of guarantee to connection.
+        notice_assignments: NOTICEs of an interchange.
+        choice:
+        connecting_line_view: Simplified view of connecting LINE.
+        standard_wait_time: Standard wait time for INTERCHANGE.
+        maximum_wait_time: Maximum wait time for INTERCHANGE.
+        maximum_automatic_wait_time: Maximum automatic wait time for
+            INTERCHANGE.
+        standard_transfer_time: Standard transfer duration for
+            INTERCHANGE.
+        minimum_transfer_time: Maximum transfer duration for
+            INTERCHANGE.
+        maximum_transfer_time: Maximum transfer duration for
+            INTERCHANGE.
+        control_centre_notify_threshold: Interval before CONTROL CENTRE
+            should be notified associated with SERVICE JOURNEY
+            INTERCHANGE.
+    """
+
     class Meta:
         name = "ServiceJourneyInterchange_DerivedViewStructure"
 

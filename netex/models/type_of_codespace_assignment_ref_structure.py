@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfCodespaceAssignmentRefStructure(TypeOfValueRefStructure):
+    """
+    Type for Reference to an CODESPACE ASSIGNMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfCodespaceAssignmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfCodespaceAssignmentRefStructureType = field(
         default=NameOfClassTypeOfCodespaceAssignmentRefStructureType.TYPE_OF_CODESPACE_ASSIGNMENT,
         metadata={

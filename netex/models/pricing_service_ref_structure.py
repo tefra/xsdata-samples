@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PricingServiceRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for Reference to a PRICING SERVICE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            PricingServiceRefStructure
+    """
+
     name_of_ref_class: NameOfClassPricingServiceRefStructureType = field(
         default=NameOfClassPricingServiceRefStructureType.PRICING_SERVICE,
         metadata={

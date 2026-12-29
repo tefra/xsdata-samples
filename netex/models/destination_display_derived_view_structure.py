@@ -14,6 +14,26 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DestinationDisplayDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for Simplified DESTINATION DISPLAY.
+
+    Attributes:
+        key_list: A list of alternative Key values for an element.
+        destination_display_ref:
+        name: Name of destination on DESTINATION DISPLAY.
+        short_name: Short Name on DESTINATION DISPLAY.
+        side_text: Name of destination to show on side of VEHICLE.
+        front_text: Name of destination to show on front of VEHICLE.
+        driver_display_text: Text to show to Driver or Staff for the
+            DESTINATION DISPLAY.
+        short_code: Short code associated with Destination display used
+            vehicle display controller which describes the format of the
+            destination text in the front and side display in the
+            vehicle. (VDV).
+        public_code: Public code to show for Destination.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+    """
+
     class Meta:
         name = "DestinationDisplay_DerivedViewStructure"
 

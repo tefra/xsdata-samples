@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StopAreaRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of STOP AREAs.
+
+    Attributes:
+        stop_area_ref: Reference to the identifier of a stop area.
+    """
+
     class Meta:
         name = "stopAreaRefs_RelStructure"
 

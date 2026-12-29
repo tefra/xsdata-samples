@@ -9,6 +9,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class Vehicle(VehicleVersionStructure):
+    """
+    A public transport vehicle used for carrying passengers.
+
+    Attributes:
+        id: Identifier of VEHICLE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

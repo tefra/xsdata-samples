@@ -12,6 +12,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TicketingServiceFacilityList:
+    """
+    List of TICKETING SERVICE FACILITies, e.g. purchase, collection. top
+    up.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

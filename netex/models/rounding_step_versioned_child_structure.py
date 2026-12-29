@@ -11,6 +11,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RoundingStepVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for ROUNDING STEP.
+
+    Attributes:
+        rounding_step_ref:
+        round_if_greater_than: Rounding Step Threshold.
+        round_to: Amount to which to round.
+    """
+
     class Meta:
         name = "RoundingStep_VersionedChildStructure"
 

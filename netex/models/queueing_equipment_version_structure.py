@@ -9,6 +9,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class QueueingEquipmentVersionStructure(AccessEquipmentVersionStructure):
+    """
+    Type for a QUEUEING EQUIPMENT.
+
+    Attributes:
+        number_of_servers: Number of queue server points.
+        railed_queue: Whether queueing are is controlled by cattle bars.
+        ticketed_queue: Whether queue is controlled by numbered tickets.
+        disabled_priority: Whether there is priority access for disabled
+            (no-queue).+v1.1
+        queuing_seated_possible: Whether queuing may be done
+            seated.+v1.1
+    """
+
     class Meta:
         name = "QueueingEquipment_VersionStructure"
 

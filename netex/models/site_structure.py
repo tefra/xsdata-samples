@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SiteStructure(SiteStructureVersionStructure):
+    """
+    A building or a separate part thereof within a SITE. +v2.0.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

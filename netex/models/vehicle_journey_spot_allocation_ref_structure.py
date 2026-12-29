@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleJourneySpotAllocationRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for Reference to a VEHICLE JOURNEY SPOT ALLOCATION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            VehicleJourneySpotAllocationRefStructure
+    """
+
     name_of_ref_class: NameOfClassVehicleJourneySpotAllocationRefStructureType = field(
         default=NameOfClassVehicleJourneySpotAllocationRefStructureType.VEHICLE_JOURNEY_SPOT_ALLOCATION,
         metadata={

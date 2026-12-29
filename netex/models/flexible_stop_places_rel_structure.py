@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FlexibleStopPlacesRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of FLEXIBLE STOP PLACEs.
+    """
+
     class Meta:
         name = "flexibleStopPlaces_RelStructure"
 

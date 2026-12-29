@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TurnaroundTimeLimitTimesRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of properties of TURNAROUND TIME LIMIT.
+    """
+
     class Meta:
         name = "turnaroundTimeLimitTimes_RelStructure"
 

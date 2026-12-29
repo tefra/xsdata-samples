@@ -735,6 +735,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GeneralVersionFrameStructure(CommonVersionFrameStructure):
+    """
+    Type for a GENERAL FRAME.
+
+    Attributes:
+        members: Entities in GENERAL FRAME.
+    """
+
     class Meta:
         name = "General_VersionFrameStructure"
 
@@ -749,6 +756,10 @@ class GeneralVersionFrameStructure(CommonVersionFrameStructure):
 
 @dataclass(kw_only=True)
 class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in ENTITY of ENTITY In VERSION.
+    """
+
     class Meta:
         name = "entitiesInVersion_RelStructure"
 
@@ -4852,6 +4863,10 @@ class EntitiesInVersionRelStructure(ContainmentAggregationStructure):
 
 @dataclass(kw_only=True)
 class FramesRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a collection of FRAMEs.
+    """
+
     class Meta:
         name = "frames_RelStructure"
 
@@ -4953,6 +4968,13 @@ class FramesRelStructure(ContainmentAggregationStructure):
 
 @dataclass(kw_only=True)
 class CompositeVersionFrameStructure(CommonVersionFrameStructure):
+    """
+    Type for a COMPOSITE FRAME.
+
+    Attributes:
+        frames: Content frames in COMPOSITE FRAME.
+    """
+
     class Meta:
         name = "Composite_VersionFrameStructure"
 
@@ -4967,6 +4989,17 @@ class CompositeVersionFrameStructure(CommonVersionFrameStructure):
 
 @dataclass(kw_only=True)
 class EntityEntityStructure(EntityStructure):
+    """
+    Type for a ENTITY.
+
+    Will contain one or more versions of the appropriate ENTITY IN VERSION.
+
+    Attributes:
+        versions: Versions of theENTITY.
+        created: Date ENTITY was first created.
+        changed: Date ENTITY or version was last changed.
+    """
+
     class Meta:
         name = "Entity_EntityStructure"
 
@@ -4992,6 +5025,12 @@ class EntityEntityStructure(EntityStructure):
 
 @dataclass(kw_only=True)
 class GeneralFrame(GeneralVersionFrameStructure):
+    """
+    A General purpose frame that can be used to exchange any NeTEx element.
+
+    Does not impose any structure.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -5004,6 +5043,14 @@ class GeneralFrame(GeneralVersionFrameStructure):
 
 @dataclass(kw_only=True)
 class CompositeFrame(CompositeVersionFrameStructure):
+    """
+    A container VERSION FRAME that groups a set of content VERSION FRAMsE
+    to which the same VALIDITY CONDITIONs have been assigned.
+
+    Attributes:
+        id: identifier of Frame.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -5016,6 +5063,12 @@ class CompositeFrame(CompositeVersionFrameStructure):
 
 @dataclass(kw_only=True)
 class EntityEntity(EntityEntityStructure):
+    """
+    ENTITY.
+
+    Will contain one or more ENTITY IN VERSIONs.
+    """
+
     class Meta:
         name = "Entity_Entity"
         namespace = "http://www.netex.org.uk/netex"
@@ -5023,6 +5076,10 @@ class EntityEntity(EntityEntityStructure):
 
 @dataclass(kw_only=True)
 class GeneralFrameMembersRelStructure(ContainmentAggregationStructure):
+    """
+    A collection of one or more VERSION FRAME MEMBERS.
+    """
+
     class Meta:
         name = "generalFrameMembers_RelStructure"
 

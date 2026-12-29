@@ -15,6 +15,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class JourneyHeadwayVersionedChildStructure(
     JourneyTimingVersionedChildStructure
 ):
+    """
+    Type for a JOURNEY HEADWAY Interval.
+
+    Attributes:
+        scheduled_headway_interval: Scheduled normal headway interval.
+        minimum_headway_interval: Minimum headway interval.
+        maximum_headway_interval: Maximum headway interval.
+    """
+
     class Meta:
         name = "JourneyHeadway_VersionedChildStructure"
 

@@ -12,6 +12,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SpotAffinityVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a SPOT AFFINITY.
+
+    Attributes:
+        name: Name of SPOT AFFINITY..
+        description: Description of SPOT AFFINITY.
+        spot_affinity_type: Type of SPotAFfinity
+        maximum_spots: Maximum number of spots in affinity
+        members: Locatable SPOTs for element.
+    """
+
     class Meta:
         name = "SpotAffinity_VersionStructure"
 

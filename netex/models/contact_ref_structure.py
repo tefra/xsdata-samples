@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ContactRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for Reference to a CONTACT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ContactRefStructure
+    """
+
     name_of_ref_class: NameOfClassContactRefStructureType = field(
         default=NameOfClassContactRefStructureType.CONTACT,
         metadata={

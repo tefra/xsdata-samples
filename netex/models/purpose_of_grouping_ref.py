@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PurposeOfGroupingRef(PurposeOfGroupingRefStructure):
+    """
+    Reference to a PURPOSE OF GROUPING.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

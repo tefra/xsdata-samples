@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RetailConsortiumsInFrameRelStructure(FrameContainmentStructure):
+    """
+    Type for containment in frame of RETAIL CONSORTIUMs.
+    """
+
     class Meta:
         name = "retailConsortiumsInFrame_RelStructure"
 

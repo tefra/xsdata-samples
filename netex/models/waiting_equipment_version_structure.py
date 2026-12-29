@@ -10,6 +10,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class WaitingEquipmentVersionStructure(SiteEquipmentVersionStructure):
+    """
+    Type for Waiting EQUIPMENT.
+
+    Attributes:
+        seats: Number of seats in Area.
+        width: Width of area.
+        length: Length of Area.
+        height: Height of Area.
+        step_free: Whether area is step free.
+        wheelchair_area_width: Width of Wheelchair Area.
+        wheelchair_area_length: Width of Wheelchair Area.
+        smoking_allowed: Whether smoking is allowed in area.
+        heated: Whether shelter has heating.
+        air_conditioned: Whether shelter has air conditioning.
+    """
+
     class Meta:
         name = "WaitingEquipment_VersionStructure"
 

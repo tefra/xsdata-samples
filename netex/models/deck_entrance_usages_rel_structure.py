@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckEntranceUsagesRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of DECK ENTRANCE USAGEs.
+    """
+
     class Meta:
         name = "deckEntranceUsages_RelStructure"
 

@@ -21,6 +21,25 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckSpaceVersionStructure(DeckComponentVersionStructure):
+    """
+    Type for a DECK SPACE.
+
+    Attributes:
+        covered: Whether DECK SPACE is indoors, outdoors, or covered.
+            Default is indoors.
+        air_conditioned: Whether DECK SPACE is airconditioned.
+        smoking_allowed: Whether smoking is allowed in DECK SPACE.
+            Default is false.
+        type_of_deck_space_ref:
+        parent_deck_space_ref: Deck space containing this deck space
+        deck_entrances: DECK ENTRANCEs to DECK SPACE.
+        deck_entrance_couples: DECK ENTRANCE COUPLEs for DECK SPACE.
+        deck_entrance_usages: DECK ENTRANCE USAGEs for DECK SPACE.
+        deck_windows: DECK WINDOWs on DECK SPACE.
+        total_capacity: The total capacity of people for the DECK SPACE.
+        deck_space_capacities: Capacities of DECK SPACE.
+    """
+
     class Meta:
         name = "DeckSpace_VersionStructure"
 

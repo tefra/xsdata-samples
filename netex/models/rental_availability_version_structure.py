@@ -11,6 +11,26 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RentalAvailabilityVersionStructure(LogEntryVersionStructure):
+    """
+    Type for a RENTAL AVAILABILITY.
+
+    Attributes:
+        parking_ref:
+        is_operational: Whether the parking is currently operational.
+        is_renting: Whether the parking is currently renting out
+            vehicles.
+        is_accepting_returns: Whether the parking is currently accepting
+            returned vehicles.
+        available_vehicles: Number of vehicles available for rental at
+            the site.
+        disabled_vehicles: Number of disabled vehicles not available for
+            rental at the site.
+        available_docks: Number of docks available to accept vehicle
+            returns.
+        disabled_docks: Number of empty but disabled dock points at the
+            site.
+    """
+
     class Meta:
         name = "RentalAvailability_VersionStructure"
 

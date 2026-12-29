@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ServiceLinksInJourneyPatternRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of SERVICE LINKs IN JOURNEY PATTERN.
+    """
+
     class Meta:
         name = "serviceLinksInJourneyPattern_RelStructure"
 

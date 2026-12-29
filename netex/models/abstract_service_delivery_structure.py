@@ -20,6 +20,25 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class AbstractServiceDeliveryStructure(ResponseStructure):
+    """
+    Type for Common elementd for a SIRI service delivery of the Form
+    xxxDelivery.
+
+    Attributes:
+        choice:
+        delegator_address: Address of original Consumer, i.e. requesting
+            system to which delegating response is to be returned. +SIRI
+            2.0
+        delegator_ref: Identifier of delegating system that originated
+            message. +SIRI 2.0
+        status:
+        error_condition: Description of any error or warning condition.
+        valid_until: End of data horizon of the data producer.
+        shortest_possible_cycle: Minimum interval at which updates can
+            be sent.
+        default_language: Default language for text elements.
+    """
+
     choice: Sequence[
         MessageQualifierStructure
         | ParticipantRefStructure

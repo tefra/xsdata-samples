@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SpotAllocationMethodRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of TYPEs OF SPOT ALLOCATION METHOD.
+    """
+
     class Meta:
         name = "spotAllocationMethodRefs_RelStructure"
 

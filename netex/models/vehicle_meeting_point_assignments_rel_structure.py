@@ -19,6 +19,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleMeetingPointAssignmentsRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    Type for a list of references to a VEHICLE MEETING POINT ASSIGNMENT.
+    """
+
     class Meta:
         name = "vehicleMeetingPointAssignments_RelStructure"
 

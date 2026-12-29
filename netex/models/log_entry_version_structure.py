@@ -12,6 +12,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LogEntryVersionStructure(DataManagedObjectStructure):
+    """
+    Type for LOG ENTRY.
+
+    Attributes:
+        name: Name of LOG ENTRY.
+        description: Description of LOG ENTRY.
+        date: Timestamp of LOG ENTRY.
+    """
+
     class Meta:
         name = "LogEntry_VersionStructure"
 

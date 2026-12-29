@@ -17,13 +17,6 @@ class SortExpressionType:
     """
     A component holding the specification of the sorting required on the
     query.
-
-    :ivar path_text: The path by which to sort the result set returned
-        from the query.
-    :ivar sort_order_code: The direction by which to sort a set of
-        values.
-    :ivar collation_algorithm_code: The collation (sort) algorithm to
-        use in the sorting to the result set
     """
 
     path_text: list[str] = field(
@@ -33,6 +26,10 @@ class SortExpressionType:
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
             "min_occurs": 1,
+            "doc": (
+                "The path by which to sort the result set returned from the "
+                "query."
+            ),
         },
     )
     sort_order_code: SortOrderCodeType | None = field(
@@ -40,6 +37,7 @@ class SortExpressionType:
         metadata={
             "name": "sortOrderCode",
             "type": "Attribute",
+            "doc": "The direction by which to sort a set of values.",
         },
     )
     collation_algorithm_code: CollationAlgorithmCodeType | None = field(
@@ -47,5 +45,9 @@ class SortExpressionType:
         metadata={
             "name": "collationAlgorithmCode",
             "type": "Attribute",
+            "doc": (
+                "The collation (sort) algorithm to use in the sorting to the "
+                "result set"
+            ),
         },
     )

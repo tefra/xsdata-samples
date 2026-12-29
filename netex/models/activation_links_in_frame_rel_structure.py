@@ -11,6 +11,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ActivationLinksInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of ACTIVATION LINKs.
+
+    Attributes:
+        activation_link: A LINK where a control process is activated
+            when a vehicle passes it. Activation links are directional -
+            there will be separate links for each direction of a route.
+    """
+
     class Meta:
         name = "activationLinksInFrame_RelStructure"
 

@@ -6,6 +6,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassSitePathLinkRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    SitePathLink.
+    """
+
     DECK_PATH_LINK = "DeckPathLink"
     OFF_SITE_PATH_LINK = "OffSitePathLink"
     PATH_LINK = "PathLink"

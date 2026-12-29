@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SanitaryEquipmentRefStructure(PassengerEquipmentRefStructure):
+    """
+    Type for a reference to an SANITARY FACILITY EQUIPMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SanitaryEquipmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassSanitaryEquipmentRefStructureType = field(
         default=NameOfClassSanitaryEquipmentRefStructureType.SANITARY_EQUIPMENT,
         metadata={

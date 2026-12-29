@@ -19,30 +19,6 @@ class QuantityType:
       fractions.
     - PrimaryRepresentationTerm: Quantity
     - PrimitiveType: decimal
-
-    :ivar value:
-    :ivar unit_code:
-
-        - Name: Quantity. Unit. Code
-        - Definition: The unit of the quantity
-        - PrimitiveType: string
-    :ivar unit_code_list_id:
-
-        - Name: Quantity Unit. Code List. Identifier
-        - Definition: The quantity unit code list.
-        - PrimitiveType: string
-    :ivar unit_code_list_agency_id:
-
-        - Name: Quantity Unit. Code List Agency. Identifier
-        - Definition: The identification of the agency that maintains
-          the quantity unit code list
-        - PrimitiveType: string
-    :ivar unit_code_list_agency_name:
-
-        - Name: Quantity Unit. Code List Agency. Name
-        - Definition: The name of the agency which maintains the
-          quantity unit code list.
-        - PrimitiveType: string
     """
 
     value: Decimal = field()
@@ -51,6 +27,10 @@ class QuantityType:
         metadata={
             "name": "unitCode",
             "type": "Attribute",
+            "doc": (
+                "- Name: Quantity. Unit. Code\n- Definition: The unit of the "
+                "quantity\n- PrimitiveType: string"
+            ),
         },
     )
     unit_code_list_id: str | None = field(
@@ -58,6 +38,10 @@ class QuantityType:
         metadata={
             "name": "unitCodeListID",
             "type": "Attribute",
+            "doc": (
+                "- Name: Quantity Unit. Code List. Identifier\n- Definition: "
+                "The quantity unit code list.\n- PrimitiveType: string"
+            ),
         },
     )
     unit_code_list_agency_id: str | None = field(
@@ -65,6 +49,11 @@ class QuantityType:
         metadata={
             "name": "unitCodeListAgencyID",
             "type": "Attribute",
+            "doc": (
+                "- Name: Quantity Unit. Code List Agency. Identifier\n- "
+                "Definition: The identification of the agency that maintains "
+                "the quantity unit code list\n- PrimitiveType: string"
+            ),
         },
     )
     unit_code_list_agency_name: str | None = field(
@@ -72,5 +61,10 @@ class QuantityType:
         metadata={
             "name": "unitCodeListAgencyName",
             "type": "Attribute",
+            "doc": (
+                "- Name: Quantity Unit. Code List Agency. Name\n- Definition: "
+                "The name of the agency which maintains the quantity unit code"
+                " list.\n- PrimitiveType: string"
+            ),
         },
     )

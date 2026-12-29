@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LocatableSpotRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of references to LOCATABLE SPOTs.
+    """
+
     class Meta:
         name = "locatableSpotRefs_RelStructure"
 

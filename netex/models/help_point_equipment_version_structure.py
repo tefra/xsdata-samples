@@ -15,6 +15,23 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class HelpPointEquipmentVersionStructure(PassengerEquipmentVersionStructure):
+    """
+    Type for a HELP POINT EQUIPMENT.
+
+    Attributes:
+        accessibility_assessment:
+        height_from_ground: Height of HELP POINT from ground.
+        phone: Whether help point is a phone.
+        induction_loop: Whether there is an induction loop.
+        induction_loop_sign: Whether there is an indication that there
+            is an induction loop.
+        stop_request_button: Whether there is a button to request a
+            vehicle to stop.
+        stop_request_timeout: Timeout for a stop request. After this
+            interval after pressing request button a request will be
+            ignored and a new request must be made.
+    """
+
     class Meta:
         name = "HelpPointEquipment_VersionStructure"
 

@@ -38,6 +38,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TransportOrganisationVersionStructure(OrganisationVersionStructure):
+    """
+    Type for an TRANSPORT ORGANISATION.
+
+    Attributes:
+        country_ref:
+        address:
+        primary_mode: Primary MODE of TRANSPORT ORGANISATION
+        choice:
+        mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref:
+        operator_activities: Activities undertaken by OPERATOR.
+        customer_service_contact_details: Contact details for Customer
+            service use.
+        departments: Departments of OPERATOR.
+        other_modes: Additional transport MODEs for OPERATOR.
+    """
+
     class Meta:
         name = "TransportOrganisation_VersionStructure"
 
@@ -251,6 +267,19 @@ class TransportOrganisationVersionStructure(OrganisationVersionStructure):
 
     @dataclass(kw_only=True)
     class Address(PostalAddressVersionStructure):
+        """
+        Attributes:
+            members: POINTs in GROUP OF POINTs.
+            key_list: A list of alternative Key values for an element.
+            private_codes: A list of private codes that uniquely
+                identify the element. May be used for inter-operating
+                with other (legacy) systems. +v2.0
+            extensions:
+            branding_ref:
+            validity_conditions_or_valid_between:
+            alternative_texts: Additional Translations of text elements.
+        """
+
         members: Any = field(
             init=False,
             default=None,

@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccessSpacesRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of ACCESS SPACEs.
+    """
+
     class Meta:
         name = "accessSpaces_RelStructure"
 

@@ -36,6 +36,44 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SpecialServiceVersionStructure(JourneyVersionStructure):
+    """
+    Type for SPECIAL SERVICE.
+
+    Attributes:
+        departure_time: Time of departure.
+        departure_day_offset: Day offset if day of departure time of
+            VEHICLE JOURNEY differs from the current OPERATING DAY.
+        frequency: Frequency of Journey.
+        journey_duration: Total length of Journey. Can be computed from
+            individual times. Add to Departure time to obtain JOURNEY
+            arrival time.
+        client: Client of Special Service.
+        day_types: DAY TYPEs for Journey.
+        journey_pattern_ref:
+        vehicle_type_ref_or_train_ref:
+        origin: Origin for JOURNEY.
+        destination: Destination for JOURNEY.
+        print: Whether the journey is included in printed media. Default
+            is true.
+        dynamic: When SERVICE JOURNEY is to be publicised in dynamic
+            media. Default is always.
+        type_of_flexible_service_ref:
+        flexible_service_type: Flexible service type is
+            FixedPassingTimes/DynamicPassingTimes/FixedHeadwayFrequency
+            (in the last value, this provides a maximum waiting time,
+            but no passing time is defined, all is done dynamically
+            depending on the demand). A NotFlexible value is probably
+            also required to clearly state that a Stop (i.e. Point in
+            JP) is not flexible when others are.
+        cancellation_possible: Whether cancellation is always possible
+            (meaning the Operator can decided to cancel, usually because
+            there are not enough people, or they are too busy to run
+            service).
+        change_of_time_possible: Whether the time of the service may be
+            altered.
+        choice:
+    """
+
     class Meta:
         name = "SpecialService_VersionStructure"
 

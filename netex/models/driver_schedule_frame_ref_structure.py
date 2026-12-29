@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DriverScheduleFrameRefStructure(VersionFrameRefStructure):
+    """
+    Type for Reference to a DRIVER SCHEDULE FRAME.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            DriverScheduleFrameRefStructure
+    """
+
     name_of_ref_class: NameOfClassDriverScheduleFrameRefStructureType = field(
         default=NameOfClassDriverScheduleFrameRefStructureType.DRIVER_SCHEDULE_FRAME,
         metadata={

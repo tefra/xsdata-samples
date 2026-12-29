@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class DayEventEnumeration(StrEnum):
+    """
+    Allowed values for DAY EVENT.
+    """
+
     ANY_DAY = "anyDay"
     NORMAL_DAY = "normalDay"
     MARKET_DAY = "marketDay"

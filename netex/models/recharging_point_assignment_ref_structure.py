@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RechargingPointAssignmentRefStructure(AssignmentRefStructure):
+    """
+    Type for reference to a RECHARGING POINT ASSIGNMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            RechargingPointAssignmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassRechargingPointAssignmentRefStructureType = field(
         default=NameOfClassRechargingPointAssignmentRefStructureType.RECHARGING_POINT_ASSIGNMENT,
         metadata={

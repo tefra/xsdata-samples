@@ -23,6 +23,26 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccommodationVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for allowed combinations of ACCOMMODATION.
+
+    Attributes:
+        name: Name of Accommodation +v1.1
+        service_facility_set_ref:
+        fare_class: Fare class of ACCOMMODATION.
+        class_of_use_ref:
+        accommodation_facility: Type of ACCOMMODATION. . Default is
+            seating.
+        couchette_facility: Type of Couchette.
+        maximum_number_of_berths:
+        berth_facility: Classification of BERTH FACILITY.
+        shower_facility:
+        toilet_facility: Toilet facilities for ACCOMMODATION.
+        gender_limitation:
+        nuisance_facility_list:
+        passenger_comms_facility_list:
+    """
+
     class Meta:
         name = "Accommodation_VersionedChildStructure"
 

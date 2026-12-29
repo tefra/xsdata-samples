@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LuggageSpotsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of LUGGAGE SPOTs.
+    """
+
     class Meta:
         name = "luggageSpots_RelStructure"
 

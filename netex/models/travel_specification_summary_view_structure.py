@@ -59,6 +59,48 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TravelSpecificationSummaryViewStructure:
+    """
+    Summary of key aspects of TRAVEL SPECIFICATION. +V1.1.
+
+    This data should all be derivable from the detailed specification.
+    v+1.1.
+
+    Attributes:
+        origin: Origin of Travel. Note that for a point-to-point TARIFF
+            the origin is assigned with a DISTANCE MATRIX ELEMENT.
+        destination: Destination of Travel. Note that for a
+            point-to-point TARIFF the origin is assigned with a DISTANCE
+            MATRIX ELEMENT.
+        start: Start time for trip or pass.
+        end: End time for trip or pass.
+        duration: Duration for trip or pass
+        journeys: Specified journeys for trip.
+        series_constraints: Routing for trip
+        authority_ref_or_operator_ref_or_group_of_operators_ref:
+        type_of_product_category_ref:
+        type_of_fare_product_ref:
+        fare_class:
+        class_of_use_ref:
+        user_profile_ref:
+        group_ticket_ref:
+        maximum_number_of_users: Maximum number of users on a GROUP
+            TICKET.
+        train_element_ref:
+        train_element_type_ref:
+        train_component_label_assignment_ref:
+        deck_ref:
+        deck_space_ref:
+        locatable_spot_ref:
+        label: Label of SPOT
+        description: Description of PASSENGER SPOT ALLOCATION.
+        service_facility_set_ref_or_facility_set_ref:
+        passenger_seat_ref:
+        service_facility_set:
+        seat_equipments: Equipments associated with Seat
+        mobility_service_ref_or_common_vehicle_service_ref_or_vehicle_pooling_service_ref:
+        condition_summary:
+    """
+
     origin: TravelSpecificationSummaryEndpointStructure | None = field(
         default=None,
         metadata={

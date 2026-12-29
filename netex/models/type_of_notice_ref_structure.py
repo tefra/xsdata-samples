@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfNoticeRefStructure(TypeOfValueRefStructure):
+    """
+    Type for a reference to a TYPE OF NOTICE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfNoticeRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfNoticeRefStructureType = field(
         default=NameOfClassTypeOfNoticeRefStructureType.TYPE_OF_NOTICE,
         metadata={

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ManagementAgentRefStructure(OtherOrganisationRefStructure):
+    """
+    Type for a reference to a MANAGEMENT AGENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ManagementAgentRefStructure
+    """
+
     name_of_ref_class: NameOfClassManagementAgentRefStructureType = field(
         default=NameOfClassManagementAgentRefStructureType.MANAGEMENT_AGENT,
         metadata={

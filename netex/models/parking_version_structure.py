@@ -36,6 +36,58 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ParkingVersionStructure(SiteVersionStructure):
+    """
+    Type for a PARKING.
+
+    Attributes:
+        path_links: PATH LINKs for SITE.
+        path_junctions: PATH JUNCTIONs within the SITE and or between
+            the SITE elsewhere.
+        accesses: ACCESS links for SITE.
+        navigation_paths: NAVIGATION PATHs within the SITE and or
+            between the SITE elsewhere.
+        public_code: Short public code for passengers to use when
+            uniquely identifying the stop by SMS and other self-service
+            channels.
+        label: Additional Label of PARKING.
+        parking_type: Type of PARKING.
+        type_of_parking_ref: Reference to a TYPE OF PARKING. +v1.2.2
+        parking_vehicle_types: Types of Vehicle allowed in PARKING.
+        vehicle_types: TRANSPORT TYPEs that may use PARKING - open
+            codes. +v1.2.2
+        parking_layout: Format of building.
+        number_of_parking_levels: Total number of levels.
+        principal_capacity: Number of parking places normally available
+            excluding special spaces, reserved spaces etc.
+        total_capacity: Total number of parking places including
+            disabled spaces etc.
+        overnight_parking_permitted: Whether Overnight Parking is
+            permitted.
+        prohibited_for_hazardous_materials: Whether parking of vehicles
+            containing hazardous materials is prohibited. Default is
+            true.
+        recharging_available: Whether car park has recharging points.
+        maximum_power_available: Maximum power available at Parking
+            bays. +v2.0
+        secure: Whether Parking is offered as secure.
+        real_time_occupancy_available: Whether Real-time occupancy data
+            is normally available.
+        parking_payment_process: Payment Process for use of PARKING.
+        payment_methods: Method of Payment for use of PARKING.
+        types_of_payment_method: Method of Payment - open values. =V1.1
+        default_currency: Default Currency for payment.
+        currencies_accepted: Currencies accepted.
+        cards_accepted: Cards accepted.
+        parking_reservation: Reservation facilities for PARKING.
+        booking_url: URL to make booking.
+        payment_by_mobile: How to make payment by phone.
+        free_parking_out_of_hours: Whether there is free parking out of
+            hours.
+        parking_properties: Properties of PARKING.
+        parking_areas: PARKING AREAs within PARKING.
+        vehicle_entrances: VEHICLE ENTRANCEs within PARKING.
+    """
+
     class Meta:
         name = "Parking_VersionStructure"
 

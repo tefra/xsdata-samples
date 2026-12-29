@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TravelAgentRef(TravelAgentRefStructure):
+    """
+    Reference to a TRAVEL AGENT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

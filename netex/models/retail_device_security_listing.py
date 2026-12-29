@@ -13,6 +13,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class RetailDeviceSecurityListing(
     RetailDeviceSecurityListingVersionedChildStructure
 ):
+    """
+    A listing of a RETAIL DEVICE on a sSECURITY LIST.
+
+    Attributes:
+        id: Identifier of RETAIL DEVICE SECURITY LISTING.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

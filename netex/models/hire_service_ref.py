@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class HireServiceRef(HireServiceRefStructure):
+    """
+    Identifier of an HIRE SERVICE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

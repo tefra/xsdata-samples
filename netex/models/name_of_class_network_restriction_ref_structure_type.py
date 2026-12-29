@@ -6,6 +6,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassNetworkRestrictionRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    NetworkRestriction.
+    """
+
     MEETING_RESTRICTION = "MeetingRestriction"
     OVERTAKING_POSSIBILITY = "OvertakingPossibility"
     RESTRICTED_MANOEUVRE = "RestrictedManoeuvre"

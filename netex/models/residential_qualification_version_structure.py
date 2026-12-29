@@ -15,6 +15,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ResidentialQualificationVersionStructure(VersionedChildStructure):
+    """
+    Type for RESIDENTIAL QUALIFICATION.
+
+    Attributes:
+        name: Name of RESIDENTIAL QUALIFICATION.
+        description: Description of RESIDENTIAL QUALIFICATION.
+        parent_ref: Parent USER PROFILE or GROUP TICKET for which this
+            specifies the member rules.
+        must_reside: Whether the user must reside or must not reside in
+            given place.
+        topographic_place_ref:
+        residence_type: Classification of type of residence required,
+            e.g. live, work, study.
+        minimum_duration: Minimum period of residency needed to qualify.
+    """
+
     class Meta:
         name = "ResidentialQualification_VersionStructure"
 

@@ -21,6 +21,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FlexibleLineVersionStructure(LineVersionStructure):
+    """
+    Type for FLEXIBLE LINE.
+
+    Attributes:
+        flexible_line_type: Type of FLEXIBLE LINE is DEPRECATED: please
+            use Type of LINE. -v2.0
+        choice:
+    """
+
     class Meta:
         name = "FlexibleLine_VersionStructure"
 

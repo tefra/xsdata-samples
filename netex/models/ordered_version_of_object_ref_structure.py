@@ -9,6 +9,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OrderedVersionOfObjectRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a versioned reference to a NeTEx Object. -v2.0.
+
+    Attributes:
+        order: Order of element. -v2.0
+    """
+
     order: int | None = field(
         default=None,
         metadata={

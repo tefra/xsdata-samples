@@ -38,6 +38,34 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SiteVersionStructure(SiteElementVersionStructure):
+    """
+    Type for an identified and data managed element making up a STOP PLACE.
+
+    Attributes:
+        topographic_place_ref_or_topographic_place_view:
+        additional_topographic_places: Additional Topographic Places in
+            which SITE is located.
+        site_type: Type of SITE.
+        at_centre: Whether SITE is at centre of TOPOGRAPHIC PLACE.
+        locale:
+        choice:
+        parent_site_ref: Reference to another SITE of which this SITE is
+            deemed to be a subzone.
+        adjacent_sites: Any references to another SITE of which this
+            STOP PLACE is deemed to be a nearby but distinct.
+        contained_in_place_ref: Most specific TOPOGRAPHIC PLACE within
+            which the SITE lies. The TOPOGRAPHIC model can be used to
+            determine what other places this also implies.
+        levels: LEVELs found within SITE.
+        entrances: ENTRANCEs to and within SITE.
+        site_structures: SITE STRUCTUREs within SITE. +v2.0
+        equipment_places: EQUIPMENT PLACEs within SITE COMPONENT.
+        place_equipments: Items of fixed EQUIPMENT that may be located
+            in places within the SITE ELEMENT.
+        local_services: LOCAL SERVICEs that may be located in PLACEs
+            within the SITE ELEMENT.
+    """
+
     class Meta:
         name = "Site_VersionStructure"
 

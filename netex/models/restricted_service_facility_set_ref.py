@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class RestrictedServiceFacilitySetRef(
     RestrictedServiceFacilitySetRefStructure
 ):
+    """
+    Reference to a restricted SERVICE FACILITY SET.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

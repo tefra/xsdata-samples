@@ -12,6 +12,21 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class LocationStructure1:
+    """
+    Type for gepspatial Position of a point.
+
+    May be expressed in concrete WGS 84 Coordinates or any gml compatible
+    point coordinates format.
+
+    Attributes:
+        longitude_or_latitude_or_coordinates:
+        precision: Precision for point measurement. In meters.
+        id: Identifier of POINT.
+        srs_name: identifier of data reference system for geocodes if
+            point is specified as gml compatible Coordinates. A gml
+            value. If not specified taken from system configuration.
+    """
+
     class Meta:
         name = "LocationStructure"
 

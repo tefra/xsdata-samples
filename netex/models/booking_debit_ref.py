@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BookingDebitRef(BookingDebitRefStructure):
+    """
+    Reference to a BOOKING DEBIT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

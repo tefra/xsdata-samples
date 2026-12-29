@@ -13,6 +13,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class UsageParameterVersionStructure(PriceableObjectVersionStructure):
+    """
+    Type for USAGE PARAMETER.
+
+    Attributes:
+        type_of_usage_parameter_ref:
+        prices: Prices associated with USAGE PARAMETER.
+    """
+
     class Meta:
         name = "UsageParameter_VersionStructure"
 

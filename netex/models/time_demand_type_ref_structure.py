@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimeDemandTypeRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a TIME DEMAND TYPE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TimeDemandTypeRefStructure
+    """
+
     name_of_ref_class: NameOfClassTimeDemandTypeRefStructureType = field(
         default=NameOfClassTimeDemandTypeRefStructureType.TIME_DEMAND_TYPE,
         metadata={

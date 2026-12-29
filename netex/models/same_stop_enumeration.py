@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class SameStopEnumeration(StrEnum):
+    """
+    Allowed values for Stop ENTITLEMENT CONSTRAINT.
+    """
+
     ANY = "any"
     SAME_AS_ORIGIN = "sameAsOrigin"
     SAME_AS_DESTINATION = "sameAsDestination"

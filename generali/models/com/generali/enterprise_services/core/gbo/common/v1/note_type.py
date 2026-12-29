@@ -22,10 +22,6 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 class NoteType(BaseSimpleComponentType):
     """
     Notes related to the entity.
-
-    :ivar text: Textual content of the Note
-    :ivar last_modified_date_time: Last Modified time of the notes
-    :ivar agent_id: Agent or user who updated or created the notes
     """
 
     text: TextType = field(
@@ -33,6 +29,7 @@ class NoteType(BaseSimpleComponentType):
             "name": "Text",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": "Textual content of the Note",
         }
     )
     last_modified_date_time: DateTimeType | None = field(
@@ -41,6 +38,7 @@ class NoteType(BaseSimpleComponentType):
             "name": "LastModifiedDateTime",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": "Last Modified time of the notes",
         },
     )
     agent_id: Idtype | None = field(
@@ -49,5 +47,6 @@ class NoteType(BaseSimpleComponentType):
             "name": "AgentID",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": "Agent or user who updated or created the notes",
         },
     )

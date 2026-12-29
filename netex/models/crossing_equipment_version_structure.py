@@ -14,6 +14,41 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CrossingEquipmentVersionStructure(AccessEquipmentVersionStructure):
+    """
+    Type for a CROSSING EQUIPMENT.
+
+    Attributes:
+        crossing_type: Type of CROSSING.
+        zebra_crossing: Whether CROSSING is marked as Zebra.
+        pedestrian_lights: Whether there are lights for pedestrians to
+            cross by.
+        acoustic_device_sensors: Whether crossing has Acoustic Device
+            sensors.
+        acoustic_crossing_aids: Whether crossing has Acoustic Crossing
+            aids.
+        tactile_guidance_strips: Whether crossing has tactile guidance
+            strips.
+        tactile_warning_strip: Whether crossing has tactile warning
+            strip. +v1.1
+        visual_guidance_bands: Whether crossing has visual guidance
+            bands or guidance strips.
+        dropped_kerb: Whether crossing has dropped Kerb.
+        suitable_for_cycles: Whether equipment is suitable for cycles.
+        marking_status: Status of the ground marking of the crossing.
+        vibrating_crossing_aids: Indicates the presence of a device
+            delivering vibrations to facilitate the crossing of visually
+            impaired people.
+        bump_crossing: Indicates whether the pedestrian crossing is
+            convex, curved (it goes up then down).
+        visual_obstacle: Indicates the presence and type of visual
+            obstacle to visibility. The visual obstacle is an element,
+            positioned up to 5 metres upstream of the crossing, and
+            which hinders the pedestrian from seeing and being seen when
+            crossing.
+        bollard_crossing: Indicates the presence of bollards intended to
+            protect pedestrians.
+    """
+
     class Meta:
         name = "CrossingEquipment_VersionStructure"
 

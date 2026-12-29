@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BlacklistRefStructure(SecurityListRefStructure):
+    """
+    Type for Reference to a BLACKLIST.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            BlacklistRefStructure
+    """
+
     name_of_ref_class: NameOfClassBlacklistRefStructureType = field(
         default=NameOfClassBlacklistRefStructureType.BLACKLIST,
         metadata={

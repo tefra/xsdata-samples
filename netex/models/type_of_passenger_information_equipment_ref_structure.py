@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfPassengerInformationEquipmentRefStructure(TypeOfValueRefStructure):
+    """
+    Type for a reference to a TYPE OF PASSENGER INFORMATION EQUIPMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfPassengerInformationEquipmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfPassengerInformationEquipmentRefStructureType = field(
         default=NameOfClassTypeOfPassengerInformationEquipmentRefStructureType.TYPE_OF_PASSENGER_INFORMATION_EQUIPMENT,
         metadata={

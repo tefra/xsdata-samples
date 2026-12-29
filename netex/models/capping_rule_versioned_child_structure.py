@@ -22,6 +22,21 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CappingRuleVersionedChildStructure(PriceableObjectVersionStructure):
+    """
+    Type for CAPPING RULE.
+
+    Attributes:
+        maximum_distance: Maximum Distance for distance based Capping.
+        capping_period: Period with which capping accumulation is done.
+            Default is 'day'. A USAGE VALIDITY PERIOD parameter can be
+            used to add a more specific definition.
+        capped_discount_right_ref:
+        preassigned_fare_product_ref:
+        validable_element_ref:
+        validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context:
+        prices: Maximum fare to charge.
+    """
+
     class Meta:
         name = "CappingRule_VersionedChildStructure"
 

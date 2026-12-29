@@ -17,6 +17,31 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TimetabledPassingTimeVersionedChildStructure(
     PassingTimeVersionedChildStructure
 ):
+    """
+    Type for TIMETABLED PASSING TIME.
+
+    Attributes:
+        arrival_time: Timetabled arrival time.
+        arrival_day_offset: Number of days after the starting time of
+            the journey if not same calendar day. Default is 0 for same
+            day.
+        departure_time: Timetabled departure time.
+        departure_day_offset: Number of days after the starting time of
+            the journey if not same calendar day. Default is 0 for same
+            day.
+        waiting_time: Timetabled waiting interval.
+        headway: Frequency of service.
+        latest_arrival_time: Latest Arrival Time.
+        latest_arrival_day_offset: Number of days after the starting
+            time of the journey if not same calendar day. Default is 0
+            for same day.
+        earliest_departure_time: Earliest Timetabled departure time.
+        earliest_departure_day_offset: Number of days after the starting
+            time of the journey if not same calendar day. Default is 0
+            for same day.
+        occupancies: OCCUPANCYs associated with this journey. +v2.0
+    """
+
     class Meta:
         name = "TimetabledPassingTime_VersionedChildStructure"
 

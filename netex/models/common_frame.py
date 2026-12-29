@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CommonFrame(CommonVersionFrameStructure):
+    """
+    Abstract supertype for explicit VERSION FRAMEs.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

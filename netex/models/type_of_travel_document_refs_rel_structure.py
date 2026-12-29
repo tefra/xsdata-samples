@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfTravelDocumentRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of TYPEs OF TRAVEL DOCUMENT.
+    """
+
     class Meta:
         name = "TypeOfTravelDocumentRefs_RelStructure"
 

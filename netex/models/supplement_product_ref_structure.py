@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SupplementProductRefStructure(PreassignedFareProductRefStructure):
+    """
+    Type for Reference to a SUPPLEMENT PRODUCT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SupplementProductRefStructure
+    """
+
     name_of_ref_class: NameOfClassSupplementProductRefStructureType = field(
         default=NameOfClassSupplementProductRefStructureType.SUPPLEMENT_PRODUCT,
         metadata={

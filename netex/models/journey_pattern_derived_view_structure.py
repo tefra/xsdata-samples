@@ -25,6 +25,24 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyPatternDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for JOURNEY PATTERN VIEW.
+
+    Attributes:
+        journey_pattern_ref:
+        route_ref_or_route_view:
+        direction_type: DIRECTION of JOURNEY PATTERN. Should be same as
+            for ROUTE on which PATTERN is based.
+        direction_ref_or_direction_view:
+        destination_display_ref_or_destination_display_view:
+        type_of_journey_pattern_ref:
+        operational_context_ref:
+        timing_pattern_ref: Reference to a TIMING PATTERN.
+        booking_arrangements: Booking Arrangements for JOURNEY PATTERN
+            Points
+        notice_assignments: Notices for JOURNEY PATTERN Points may be
+    """
+
     class Meta:
         name = "JourneyPattern_DerivedViewStructure"
 

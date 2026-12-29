@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DutyPartsInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of DUTY PARTs.
+    """
+
     class Meta:
         name = "dutyPartsInFrame_RelStructure"
 

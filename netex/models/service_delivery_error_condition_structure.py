@@ -28,6 +28,14 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class ServiceDeliveryErrorConditionStructure:
+    """
+    Type for Standard ErrorConditiosn for Service request.
+
+    Attributes:
+        choice:
+        description: Text description of error.
+    """
+
     choice: (
         UnapprovedKeyAccessError
         | UnknownParticipantError

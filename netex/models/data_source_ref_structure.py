@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DataSourceRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a Reference to a DATA SOURCE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            DataSourceRefStructure
+    """
+
     name_of_ref_class: NameOfClassDataSourceRefStructureType = field(
         default=NameOfClassDataSourceRefStructureType.DATA_SOURCE,
         metadata={

@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TransportOrganisationRef(TransportOrganisationRefStructure):
+    """
+    Reference to a TRANSPORT ORGANISATION.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

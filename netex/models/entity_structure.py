@@ -9,6 +9,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EntityStructure:
+    """
+    Type for ENTITY.
+
+    Attributes:
+        name_of_class_attribute: Name of Class of the ENTITY. Allows
+            reflection. Fixed for each ENTITY type.
+        id: Identifier of ENTITY.
+    """
+
     name_of_class_attribute: NameOfClass | None = field(
         default=None,
         metadata={

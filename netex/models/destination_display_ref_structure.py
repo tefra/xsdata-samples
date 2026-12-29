@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DestinationDisplayRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a DESTINATION DISPLAY.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            DestinationDisplayRefStructure
+    """
+
     name_of_ref_class: NameOfClassDestinationDisplayRefStructureType = field(
         default=NameOfClassDestinationDisplayRefStructureType.DESTINATION_DISPLAY,
         metadata={

@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareScheduledStopPointsInFrameRelStructure(FrameContainmentStructure):
+    """
+    Type for containment in frame of FARE SCHEDULED STOP POINT.
+    """
+
     class Meta:
         name = "fareScheduledStopPointsInFrame_RelStructure"
 

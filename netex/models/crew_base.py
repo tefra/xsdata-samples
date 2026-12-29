@@ -9,6 +9,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CrewBase(CrewBaseVersionStructure):
+    """
+    A place where operating EMPLOYEEs (e.g. drivers) report on and register
+    their worK.
+
+    Attributes:
+        id: Identifier of a CREW BASE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

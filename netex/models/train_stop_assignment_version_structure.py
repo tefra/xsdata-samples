@@ -24,6 +24,24 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrainStopAssignmentVersionStructure(StopAssignmentVersionStructure):
+    """
+    DEPRECATED - Use PASSENGER BOARDING POSITION ASSIGNMENT.
+
+    Attributes:
+        vehicle_journey_stop_assignment_ref_or_passenger_stop_assignment_ref:
+        train_ref:
+        train_component_ref_or_train_component_view:
+        position_of_train_element: Relative position of TRAIN ELEMENT.
+        boarding_position_ref: BOARDING POSITION to which TRAIN
+            COMPONENT at SCHEDULED STOP POINT is to be assigned.
+        is_allowed: Whether assignment permits or forbids any use of
+            TRAIN COMPONENT at specified stop. Default is true. +V2.0
+        entrance_to_vehicle: Text description of A specific ENTRANCE to
+            the VEHICLE. E.g. Front, rear. NB DECK ENTRANCE ASSIGNMENT
+            can be used to make structured reference.
+        deck_entrance_assignments: DECK ENTRANCE assigned. +v2.0
+    """
+
     class Meta:
         name = "TrainStopAssignment_VersionStructure"
 

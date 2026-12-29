@@ -12,6 +12,25 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class ProducerResponseEndpointStructure(ResponseStructure):
+    """
+    Type for Unique reference to reponse from producer.
+
+    May be used to reference request in subsequent interactions. Used for
+    WSDL.
+
+    Attributes:
+        producer_ref: Unique identifier of Producer - Participant
+            reference.
+        address: Endpoint Address to which acknowledgements to confirm
+            delivery are to be sent.
+        response_message_identifier: An arbitrary unique reference
+            associated with the response which may be used to reference
+            it.
+        request_message_ref: Reference to an arbitrary unique identifier
+            associated with the request which gave rise to this
+            response.
+    """
+
     producer_ref: ParticipantRefStructure | None = field(
         default=None,
         metadata={

@@ -12,6 +12,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DirectionValueStructure(TypeOfValueVersionStructure):
+    """
+    Type for DIRECTION.
+
+    Attributes:
+        external_direction_ref: An alternative code that uniquely
+            identifies the DIRECTION specifically for use in AVMS
+            systems. For VDV compatibility. DEPRECATED - use
+            privateCodes. -v2.0
+        direction_type:
+        opposite_direction_ref: Opposite Direction to this direction.
+    """
+
     class Meta:
         name = "Direction_ValueStructure"
 

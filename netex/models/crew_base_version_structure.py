@@ -15,6 +15,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CrewBaseVersionStructure(GroupOfEntitiesVersionStructure):
+    """
+    Type for CREW BASE.
+
+    Attributes:
+        parking_point_ref_or_relief_point_ref:
+        garages: garages associated with CREW BASE.
+    """
+
     class Meta:
         name = "CrewBase_VersionStructure"
 

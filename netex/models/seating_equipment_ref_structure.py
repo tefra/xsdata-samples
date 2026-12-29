@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SeatingEquipmentRefStructure(SiteEquipmentRefStructure):
+    """
+    Type for a reference to an SEATING EQUIPMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SeatingEquipmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassSeatingEquipmentRefStructureType = field(
         default=NameOfClassSeatingEquipmentRefStructureType.SEATING_EQUIPMENT,
         metadata={

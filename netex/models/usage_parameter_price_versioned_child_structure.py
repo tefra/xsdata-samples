@@ -52,6 +52,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class UsageParameterPriceVersionedChildStructure(
     FarePriceVersionedChildStructure
 ):
+    """
+    Type for a USAGE PARAMETER PRICE.
+    """
+
     class Meta:
         name = "UsageParameterPrice_VersionedChildStructure"
 

@@ -38,6 +38,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SiteConnectionEndStructure:
+    """
+    Type for a SITE CONNECTION End.
+
+    Attributes:
+        transport_mode: PT MODE of end point of TRANSFER . Default is
+            all modes, i.e. all modes of referenced stop place and or
+            stop point.
+        stop_area_ref: Identifier of a Place at end point of transfer.
+        scheduled_stop_point_ref_or_vehicle_meeting_point_ref:
+        choice:
+        authority_ref_or_operator_ref_or_operator_view:
+        label: Label at end of site connection.
+    """
+
     transport_mode: AllPublicTransportModesEnumeration | None = field(
         default=None,
         metadata={

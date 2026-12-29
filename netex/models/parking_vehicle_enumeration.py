@@ -6,6 +6,54 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class ParkingVehicleEnumeration(StrEnum):
+    """
+    Allowed values for PARKING VEHICLE types.
+
+    Attributes:
+        CYCLE: +v1.2.2
+        PEDAL_CYCLE:
+        E_CYCLE: +v1.2.2
+        MOPED:
+        MOTORCYCLE:
+        MOTORCYCLE_WITH_SIDECAR:
+        MOTOR_SCOOTER:
+        TWO_WHEELED_VEHICLE:
+        THREE_WHEELED_VEHICLE:
+        CAR:
+        MICRO_CAR: +v1.2.2
+        MINI_CAR: +v1.2.2
+        SMALL_CAR:
+        PASSENGER_CAR:
+        LARGE_CAR:
+        FOUR_WHEEL_DRIVE:
+        TAXI:
+        CAMPER_CAR:
+        CAR_WITH_TRAILER:
+        CAR_WITH_CARAVAN:
+        MINIBUS:
+        MINIVAN: +v1.2.2
+        BUS:
+        VAN:
+        TRANSPORTER: +v1.2.2
+        LARGE_VAN:
+        HIGH_SIDED_VEHICLE:
+        LIGHT_GOODS_VEHICLE:
+        HEAVY_GOODS_VEHICLE:
+        AGRICULTURAL_VEHICLE:
+        TANKER:
+        TRUCK:
+        TRAM:
+        ARTICULATED_VEHICLE:
+        VEHICLE_WITH_TRAILER:
+        LIGHT_GOODS_VEHICLE_WITH_TRAILER:
+        HEAVY_GOODS_VEHICLE_WITH_TRAILER:
+        SNOWMOBILE: +v1.2.2
+        UNDEFINED:
+        OTHER:
+        ALL_PASSENGER_VEHICLES:
+        ALL:
+    """
+
     CYCLE = "cycle"
     PEDAL_CYCLE = "pedalCycle"
     E_CYCLE = "eCycle"

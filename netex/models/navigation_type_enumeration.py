@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NavigationTypeEnumeration(StrEnum):
+    """
+    Allowed values for Navigation type.
+    """
+
     HALL_TO_QUAY = "hallToQuay"
     HALL_TO_STREET = "hallToStreet"
     QUAY_TO_HALL = "quayToHall"

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FlexibleStopPlaceRefStructure(PlaceRefStructure):
+    """
+    Type for a reference to a FLEXIBLE STOP PLACE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            FlexibleStopPlaceRefStructure
+    """
+
     name_of_ref_class: NameOfClassFlexibleStopPlaceRefStructureType = field(
         default=NameOfClassFlexibleStopPlaceRefStructureType.FLEXIBLE_STOP_PLACE,
         metadata={

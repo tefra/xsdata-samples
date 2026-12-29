@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleEquipmentProfilesInFrameRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    Type for containment in frame of VEHICLE EQUIPMENT PROFILEs.
+    """
+
     class Meta:
         name = "vehicleEquipmentProfilesInFrame_RelStructure"
 

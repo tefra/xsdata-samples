@@ -13,6 +13,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PointOfInterestClassification(
     PointOfInterestClassificationVersionStructure
 ):
+    """
+    Classification of a POINT OF INTEREST.
+
+    Attributes:
+        id: Identifier of a POINT OF INTEREST CLASSIFICATION.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

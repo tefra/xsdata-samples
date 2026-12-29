@@ -9,6 +9,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LuggageSpot(LuggageSpotVersionStructure):
+    """
+    A designated space to stow a passenger's luggage onboard.+v2.0.
+
+    Attributes:
+        id: Identifier of LUGGAGE SPOT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

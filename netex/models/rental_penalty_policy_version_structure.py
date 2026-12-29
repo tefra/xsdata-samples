@@ -12,6 +12,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RentalPenaltyPolicyVersionStructure(UsageParameterVersionStructure):
+    """
+    Type for RENTAL PENALTY POLICY.
+
+    Attributes:
+        rental_penalty_policy_type: Type of RENTAL PENALTY POLICY type.
+        penalty_fee: Transgression results in penalty fee.
+        immobilisation: Transgression results in Immobilisation.
+        disbarring: Transgression results in loss of membership.
+        suspension: Transgression results in suspension of membership.
+    """
+
     class Meta:
         name = "RentalPenaltyPolicy_VersionStructure"
 

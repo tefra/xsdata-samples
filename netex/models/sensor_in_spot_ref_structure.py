@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SensorInSpotRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a SENSOR IN SPOT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SensorInSpotRefStructure
+    """
+
     name_of_ref_class: NameOfClassSensorInSpotRefStructureType = field(
         default=NameOfClassSensorInSpotRefStructureType.SENSOR_IN_SPOT,
         metadata={

@@ -11,6 +11,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleRental(VehicleRentalModeOfOperationValueStructure):
+    """
+    An ALTERNATIVE MODE OF OPERATION of a vehicle, part of a FLEET (in
+    general privately owned), available for use for a certain period of
+    time and fee, with the constraint to bring it back at specified
+    agencies. +v1.2.2.
+
+    Attributes:
+        id: Identifier of VEHICLE RENTAL MODE OF OPERATION.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

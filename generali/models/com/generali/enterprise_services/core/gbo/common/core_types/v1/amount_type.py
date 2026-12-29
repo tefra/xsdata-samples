@@ -19,23 +19,6 @@ class AmountType:
       the unit of the currency is explicit or implied.
     - PrimaryRepresentationTerm: Amount
     - PrimitiveType: decimal
-
-    :ivar value:
-    :ivar currency_id:
-
-        - Name: Amount. Currency. Identifier
-        - Definition: The currency of the amount.
-        - PrimitiveType: string
-    :ivar currency_code_list_version_id:
-
-        - Name: Amount Currency. Code List Version. Identifier
-        - Definition: The VersionID of the UN/ECE Rec9 code list.
-        - PrimitiveType: string
-    :ivar unit_code:
-
-        - Name: Amount. Unit Code
-        - Definition: The unit of the amount.
-        - PrimitiveType: string
     """
 
     value: Decimal | None = field(
@@ -48,6 +31,10 @@ class AmountType:
         metadata={
             "name": "currencyID",
             "type": "Attribute",
+            "doc": (
+                "- Name: Amount. Currency. Identifier\n- Definition: The "
+                "currency of the amount.\n- PrimitiveType: string"
+            ),
         },
     )
     currency_code_list_version_id: str | None = field(
@@ -55,6 +42,11 @@ class AmountType:
         metadata={
             "name": "currencyCodeListVersionID",
             "type": "Attribute",
+            "doc": (
+                "- Name: Amount Currency. Code List Version. Identifier\n- "
+                "Definition: The VersionID of the UN/ECE Rec9 code list.\n- "
+                "PrimitiveType: string"
+            ),
         },
     )
     unit_code: str | None = field(
@@ -62,5 +54,9 @@ class AmountType:
         metadata={
             "name": "unitCode",
             "type": "Attribute",
+            "doc": (
+                "- Name: Amount. Unit Code\n- Definition: The unit of the "
+                "amount.\n- PrimitiveType: string"
+            ),
         },
     )

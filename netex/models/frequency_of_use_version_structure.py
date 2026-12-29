@@ -14,6 +14,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FrequencyOfUseVersionStructure(UsageParameterVersionStructure):
+    """
+    Type for FREQUENCY OF USE.
+
+    Attributes:
+        frequency_of_use_type: Nature of FREQUENCY OF USE Transfers.
+        minimal_frequency: Minimum number of times product can be used.
+        maximal_frequency: Maximum number of times product can be used.
+        frequency_interval: Interval within which frequency is measured.
+            If absent forever.
+        time_interval_ref:
+        discount_basis: Nature of discount for this profile.
+    """
+
     class Meta:
         name = "FrequencyOfUse_VersionStructure"
 

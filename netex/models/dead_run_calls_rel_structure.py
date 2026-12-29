@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeadRunCallsRelStructure(StrictContainmentAggregationStructure):
+    """
+    DEAD RUN CALLs associated with entity.
+    """
+
     class Meta:
         name = "deadRunCalls_RelStructure"
 

@@ -55,6 +55,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PurposeOfGroupingValueStructure(TypeOfValueVersionStructure):
+    """
+    Type for a PURPOSE OF GROUPING.
+
+    Attributes:
+        classes: Allowed class types for grouping.
+        type_of_entity:
+    """
+
     class Meta:
         name = "PurposeOfGrouping_ValueStructure"
 

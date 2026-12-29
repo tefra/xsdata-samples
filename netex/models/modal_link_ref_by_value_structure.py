@@ -10,6 +10,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ModalLinkRefByValueStructure(LinkRefByValueStructure):
+    """
+    Type for a reference to a LINK.
+    """
+
     vehicle_mode: VehicleMode | None = field(
         default=None,
         metadata={

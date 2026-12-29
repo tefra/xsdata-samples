@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PathInstructionsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of PATH INSTRUCTIONs.
+
+    Attributes:
+        path_instruction: PATH INSTRUCTION for a PATH LINK.
+    """
+
     class Meta:
         name = "pathInstructions_RelStructure"
 

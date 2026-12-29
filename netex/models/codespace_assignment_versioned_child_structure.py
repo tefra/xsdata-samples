@@ -19,6 +19,28 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CodespaceAssignmentVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for a CODESPACE ASSIGNMENT.
+
+    Attributes:
+        codespace_ref_or_codespace:
+        administrative_zone_ref:
+        start_date: Start date for effectiveness of CODESPACE
+            ASSIGNMENT.
+        end_date: End date for effectiveness of CODESPACE ASSIGNMENT.
+            Date is INCLUSIVE.
+        name_of_class: Name of class whose names are being assigned.
+        code_prefix: Code prefix assigned uniquely to zone. Used to
+            allocate new ids If CODESPACE also specified, used within
+            CODESPACE. Only this ADMINISTRATIVE ZONE may allocate codes
+            beginning with these prefixes.
+        start_value_or_end_value:
+        maximum_length: Maximum Length for code. +V1.1
+        description: Description of CODESPACE ASSIGNMENT.
+        type_of_codespace_assignment_ref: Reference to a TYPE OF
+            CODESPACE ASSIGNMENT. +v1.1
+    """
+
     class Meta:
         name = "CodespaceAssignment_VersionedChildStructure"
 

@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassTimeUnitPriceRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    TimeUnitPrice.
+    """
+
     TIME_UNIT_PRICE = "TimeUnitPrice"

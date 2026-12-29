@@ -9,4 +9,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StopPlaceSpaceRefStructure(SiteComponentRefStructure):
-    pass
+    """
+    Type for reference a STOP PLACE SPACE.
+    """

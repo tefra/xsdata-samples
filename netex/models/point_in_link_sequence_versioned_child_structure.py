@@ -34,6 +34,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PointInLinkSequenceVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for a POINT IN LINK SEQUENCE i.e. a Node of a graph.
+
+    Attributes:
+        choice:
+        projections: PROJECTIONs of POINT.
+        description: Further Description of a POINT IN LINK SEQUENCE
+        order: Order of POINT within parent. -v2.0
+    """
+
     class Meta:
         name = "PointInLinkSequence_VersionedChildStructure"
 

@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PathLinksInSequenceRelStructure(StrictContainmentAggregationStructure):
+    """
+    A collection of one or more PATH LINKs in SEQUENCE.
+    """
+
     class Meta:
         name = "pathLinksInSequence_RelStructure"
 

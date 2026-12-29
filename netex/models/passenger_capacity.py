@@ -9,6 +9,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassengerCapacity(PassengerCapacityStructure):
+    """
+    Total number of passengers that can be carried by a VEHICLE of this
+    type.
+
+    Attributes:
+        id: Identifier of PASSENGER CAPACITY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

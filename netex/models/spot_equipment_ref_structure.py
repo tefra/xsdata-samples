@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SpotEquipmentRefStructure(InstalledEquipmentRefStructure):
+    """
+    Type for a reference to a SPOT EQUIPMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SpotEquipmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassSpotEquipmentRefStructureType = field(
         default=NameOfClassSpotEquipmentRefStructureType.SPOT_EQUIPMENT,
         metadata={

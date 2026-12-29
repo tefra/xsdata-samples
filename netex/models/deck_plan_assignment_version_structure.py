@@ -33,6 +33,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckPlanAssignmentVersionStructure(AssignmentVersionStructure):
+    """
+    Type for a DECK PLAN ASSIGNMENT.
+
+    Attributes:
+        deck_plan_ref:
+        transport_type_ref_or_vehicle_type_ref_or_train_ref:
+        train_component_ref:
+        train_element_type_ref:
+        choice:
+        journey_part_ref:
+        configuration_conditions: Validity conditions in effect for
+            JOURNEY or JOURNEY PART.
+    """
+
     class Meta:
         name = "DeckPlanAssignment_VersionStructure"
 

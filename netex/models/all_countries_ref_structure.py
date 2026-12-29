@@ -9,6 +9,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AllCountriesRefStructure(TypeOfValueRefStructure):
+    """
+    Type for a reference All Countries.
+
+    Attributes:
+        ref: ISO 3166-1 Two Character country code.
+    """
+
     ref: str = field(
         init=False,
         default="All",

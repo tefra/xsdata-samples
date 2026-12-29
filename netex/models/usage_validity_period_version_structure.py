@@ -22,6 +22,31 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class UsageValidityPeriodVersionStructure(UsageParameterVersionStructure):
+    """
+    Type for USAGE VALIDITY PERIOD.
+
+    Attributes:
+        validity_period_type: Nature of USAGE VALIDITY PERIOD.
+        usage_trigger: Event triggering usage period.
+        usage_end: Event triggering end of usage period.
+        standard_duration: Duration of USAGE VALIDITY PERIOD.
+        activation_means: Means of activating start of period.
+        start_date: Start date of USAGE VALIDITY PERIOD.
+        start_time: Start time of USAGE VALIDITY PERIOD.
+        end_date: End Date of USAGE VALIDITY PERIOD.
+        end_time: End time of USAGE VALIDITY PERIOD.
+        usage_start_constraint_type: Whether start type of trip or pass
+            is variable or fixed. +v1.1
+        start_only_on: If UsageStartConstraintType is "fixed", then
+            allowed days to start on can be indicated by a DAY TYPE, for
+            example Monday, 1st of Month, Start of Quarter, etc.
+            (Applies mainly to Passes.)
+        fixed_start_window: If UsageStartConstraintType is "fixedWindow"
+            , then can specify a window relative to booked train for
+            alternative services that may be used. +v1.1
+        blackout_use: Interaction with blackout periods.
+    """
+
     class Meta:
         name = "UsageValidityPeriod_VersionStructure"
 

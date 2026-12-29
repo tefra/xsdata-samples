@@ -19,6 +19,25 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BookingArrangementVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a BOOKING ARRANGEMENT.
+
+    Attributes:
+        booking_contact: Contact for Booking. +v1.1
+        booking_methods: Allowed Ways of Making a BOOKING.
+        booking_access: Who can make a booking. Default is public.
+        book_when: When Booking can be made. +V1.1
+        buy_when: When purchase can be made. +V1.1
+        latest_booking_time: Latest time in day that booking can be
+            made.
+        minimum_booking_period: Minimum interval in advance of departure
+            day or time that Service may be ordered.
+        maximum_booking_period: Maximum interval in advance of departure
+            day or time that Service may be ordered. +V1.2.2
+        booking_url: URL for booking. +V1.1
+        booking_note: Note about booking the FLEXIBLE LINE.
+    """
+
     class Meta:
         name = "BookingArrangement_VersionStructure"
 

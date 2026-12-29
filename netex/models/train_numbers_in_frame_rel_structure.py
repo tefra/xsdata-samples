@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrainNumbersInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of TRAIN NUMBERs.
+    """
+
     class Meta:
         name = "trainNumbersInFrame_RelStructure"
 

@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DistributionAssignmentsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of DISTRIBUTION ASSIGNMENTs.
+    """
+
     class Meta:
         name = "distributionAssignments_RelStructure"
 

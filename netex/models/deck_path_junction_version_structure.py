@@ -29,6 +29,28 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckPathJunctionVersionStructure(GenericPathJunctionVersionStructure):
+    """
+    Type for a DECK PATH JUNCTION.
+
+    Attributes:
+        public_use: Whether the component is available for public use or
+            is restricted.
+        covered: Whether the component is Indoors or outdoors. Default
+            is Indoors.
+        gated: Whether the component is within a gated area or freely
+            accessible without a pass or ticket.
+        lighting: Whether the component is lit or not. Default is well
+            Lit.
+        all_areas_wheelchair_accessible: Whether all areas of the
+            component are wheelchair accessible.
+        person_capacity: Total number of people that component can
+            contain.
+        presentation: Presentation defaults for DECK ELEMENT. +V2.0
+        facilities: Facilities available at SITE.
+        label: Additional Label of DECK PATH JUNCTION.
+        choice:
+    """
+
     class Meta:
         name = "DeckPathJunction_VersionStructure"
 

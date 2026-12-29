@@ -6,6 +6,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class AccessFacilityEnumeration(StrEnum):
+    """
+    Allowed values for Site Access Facility.
+
+    NB. These are the properties of access to a fixed SITE, not to a
+    VEHICLE.
+    """
+
     UNKNOWN = "unknown"
     LIFT = "lift"
     WHEELCHAIR_LIFT = "wheelchairLift"

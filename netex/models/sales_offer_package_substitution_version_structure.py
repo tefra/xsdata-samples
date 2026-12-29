@@ -13,6 +13,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class SalesOfferPackageSubstitutionVersionStructure(
     AssignmentVersionStructure
 ):
+    """
+    Type for SALES OFFER PACKAGE SUBSTITUTION.
+
+    Attributes:
+        sales_offer_package_ref:
+        with_sales_offer_package_ref: SALES OFFER PACKAGE that may be
+            used to substitute base SALES OFFER PACKAGE.
+    """
+
     class Meta:
         name = "SalesOfferPackageSubstitution_VersionStructure"
 

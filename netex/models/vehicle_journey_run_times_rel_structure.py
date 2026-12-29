@@ -15,6 +15,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleJourneyRunTimesRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of VEHICLE JOURNEY RUN TIMEs.
+
+    Attributes:
+        vehicle_journey_run_time: VEHICLE JOURNEY RUN TIME for a
+            specified TIME DEMAND TYPE.
+    """
+
     class Meta:
         name = "vehicleJourneyRunTimes_RelStructure"
 

@@ -12,6 +12,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleStoppingPosition(VehicleStoppingPositionVersionStructure):
+    """
+    Designated Position within a VEHICLE STOPPING PLACE for a Vehicle to
+    stop.
+
+    Attributes:
+        url: Default URL for ADDRESSABLE PLACE.
+        image: Default image for ADDRESSABLE PLACE.
+        postal_address:
+        road_address: ADDRESS of a numbered building on a named road.
+        members: POINTs in GROUP OF POINTs.
+        id: Identifier of VEHICLE STOPPING POSITION.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

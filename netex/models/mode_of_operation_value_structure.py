@@ -11,6 +11,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ModeOfOperationValueStructure(TypeOfValueVersionStructure):
+    """
+    Type for a MODE OF OPERATION.
+
+    Attributes:
+        type_of_mode_of_operation_ref:
+        submodes: SUBMODEs associated with MODE OF OPERATION.
+    """
+
     class Meta:
         name = "ModeOfOperation_ValueStructure"
 

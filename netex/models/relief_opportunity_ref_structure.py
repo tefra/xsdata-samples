@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ReliefOpportunityRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for Reference to a RELIEF OPPORTUNITY.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ReliefOpportunityRefStructure
+    """
+
     name_of_ref_class: NameOfClassReliefOpportunityRefStructureType = field(
         default=NameOfClassReliefOpportunityRefStructureType.RELIEF_OPPORTUNITY,
         metadata={

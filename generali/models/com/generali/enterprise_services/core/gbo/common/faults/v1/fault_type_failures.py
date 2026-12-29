@@ -13,13 +13,6 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class FaultTypeFailures:
-    """
-    :ivar failure: A component that describes individual failures within
-        the fault. This component is used to support multiple causes to
-        the fault, i.e. where the fault is generated from one or more
-        API calls or one or more validation failures.
-    """
-
     class Meta:
         global_type = False
 
@@ -30,5 +23,11 @@ class FaultTypeFailures:
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/faults/v1",
             "min_occurs": 1,
+            "doc": (
+                "A component that describes individual failures within the "
+                "fault. This component is used to support multiple causes to "
+                "the fault, i.e. where the fault is generated from one or more"
+                " API calls or one or more validation failures."
+            ),
         },
     )

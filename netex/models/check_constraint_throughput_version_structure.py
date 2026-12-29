@@ -12,6 +12,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CheckConstraintThroughputVersionStructure(AssignmentVersionStructure):
+    """
+    Type for a CHECK CONSTRAINT THROUGHPUT.
+
+    Attributes:
+        check_constraint_ref:
+        period: Interval for measurement.
+        maximum_passengers: Maximum number of passengers.
+        average_passengers: Average number of passengers.
+        wheelchair_passengers: Maximum number of wheelchair passengers.
+    """
+
     class Meta:
         name = "CheckConstraintThroughput_VersionStructure"
 

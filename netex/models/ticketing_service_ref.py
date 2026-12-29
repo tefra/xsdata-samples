@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TicketingServiceRef(TicketingServiceRefStructure):
+    """
+    Identifier of an TICKETING SERVICE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

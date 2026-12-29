@@ -11,6 +11,14 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class ServiceNotAvailableErrorStructure(ErrorCodeStructure):
+    """
+    Type for Service Not Available error.
+
+    Attributes:
+        expected_restart_time: Expected time for reavailability of
+            service. +SIRI v2.0
+    """
+
     expected_restart_time: XmlDateTime | None = field(
         default=None,
         metadata={

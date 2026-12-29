@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class MobilityServiceFrameRef(MobilityServiceFrameRefStructure):
+    """
+    Reference to a MOBILITY SERVICE FRAME.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

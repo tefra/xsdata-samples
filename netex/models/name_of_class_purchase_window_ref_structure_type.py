@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassPurchaseWindowRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    PurchaseWindow.
+    """
+
     PURCHASE_WINDOW = "PurchaseWindow"

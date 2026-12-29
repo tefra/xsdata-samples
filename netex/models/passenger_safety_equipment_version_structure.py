@@ -19,6 +19,28 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PassengerSafetyEquipmentVersionStructure(
     PassengerEquipmentVersionStructure
 ):
+    """
+    Type for a PASSENGER SAFETY EQUIPMENT.
+
+    Attributes:
+        cctv: Whether there is CCTV.
+        mobile_phone_coverage: Whether lift there is mobile phone
+            coverage.
+        panic_button: Whether there is a panic button.
+        sos_panel: Whether there is an SOS panel.
+        height_of_sos_panel: Height of SOS panel.
+        lighting: Type of Lighting in area.
+        audio_announcements: Whether there are Audio Announcements.
+            +v1.1
+        acoustic_announcements: DEPRECATED - Renamed to
+            AudioAnnouncements for consistency. Old value kept for
+            backwards compatibility - will be dropped in future release.
+        audio_announcement_type: Triggering type for Audio
+            Announcements. +v1.1
+        audio_announcements_trigger: How to trigger Acoustic
+            Announcements. +v1.1
+    """
+
     class Meta:
         name = "PassengerSafetyEquipment_VersionStructure"
 

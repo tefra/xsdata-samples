@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class JourneyPatternHeadwaysRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of JOURNEY PATTERN HEADWAYs.
+    """
+
     class Meta:
         name = "journeyPatternHeadways_RelStructure"
 

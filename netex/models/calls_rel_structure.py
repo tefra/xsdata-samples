@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CallsRelStructure(StrictContainmentAggregationStructure):
+    """
+    CALLs associated with entity.
+    """
+
     class Meta:
         name = "calls_RelStructure"
 

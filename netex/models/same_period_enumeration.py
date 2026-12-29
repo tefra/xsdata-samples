@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class SamePeriodEnumeration(StrEnum):
+    """
+    Allowed values for Period ENTITLEMENT CONSTRAINT.
+    """
+
     ANY = "any"
     SAME_PERIOD = "samePeriod"
     WITHIN_SAME_PERIOD = "withinSamePeriod"

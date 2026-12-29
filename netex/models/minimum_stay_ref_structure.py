@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class MinimumStayRefStructure(UsageParameterRefStructure):
+    """
+    Type for Reference to a MINIMUM STAY PARAMETER.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            MinimumStayRefStructure
+    """
+
     name_of_ref_class: NameOfClassMinimumStayRefStructureType = field(
         default=NameOfClassMinimumStayRefStructureType.MINIMUM_STAY,
         metadata={

@@ -13,6 +13,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TimingLinkInJourneyPattern(
     TimingLinkInJourneyPatternVersionedChildStructure
 ):
+    """
+    The position of a TIMING LINK in a JOURNEY PATTERN.
+
+    This ENTITY is needed if a TIMING LINK is repeated in the same JOURNEY
+    PATTERN, and separate information is to be stored about each iteration
+    of the TIMING LINK.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

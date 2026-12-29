@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ResponsibilitySetsInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of RESPONSIBILITY SETs.
+    """
+
     class Meta:
         name = "responsibilitySetsInFrame_RelStructure"
 

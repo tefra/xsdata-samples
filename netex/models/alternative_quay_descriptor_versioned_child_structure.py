@@ -14,6 +14,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class AlternativeQuayDescriptorVersionedChildStructure(
     AlternativeNameVersionedChildStructure
 ):
+    """
+    Type for a STOP PLACE COMPONENT.
+
+    Attributes:
+        cross_road: Name of a Road that crosses the Road the street near
+            the SITE ELEMENT that can be used to describe its relative
+            location.
+        landmark: Name of a Landmark near the SITE ELEMENT that can be
+            used to describe its relative location.
+    """
+
     class Meta:
         name = "AlternativeQuayDescriptor_VersionedChildStructure"
 

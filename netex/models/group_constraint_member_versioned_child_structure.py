@@ -12,6 +12,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupConstraintMemberVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for a Group of Entities Constraint Member.
+
+    Specifies an allowed class to include in a group.
+
+    Attributes:
+        purpose_of_grouping_ref: Reference to a PURPOSE OF GROUPING to
+            which this member belongs. If given by context, it does not
+            need to be specified.
+        member_class_ref: Allowed Class of Entity.
+        member_type_of_value_ref: Allowed type of Entity.
+    """
+
     class Meta:
         name = "GroupConstraintMember_VersionedChildStructure"
 

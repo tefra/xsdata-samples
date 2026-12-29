@@ -16,6 +16,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class DeckEntranceAssignmentRefStructure(
     PassengerBoardingPositionAssignmentRefStructure
 ):
+    """
+    Type for a reference to a DECK ENTRANCE ASSIGNMENT.
+
+    Attributes:
+        name_of_ref_class: Name of Class of the referenced entity.
+            Allows reflection. Fixed for each entity type.
+    """
+
     class Meta:
         name = "deckEntranceAssignmentRefStructure"
 

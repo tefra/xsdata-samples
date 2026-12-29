@@ -7,4 +7,8 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DataObjectServicePermissionStructure:
+    """
+    Type for Monitoring Service Permission.
+    """
+
     value: float = field()

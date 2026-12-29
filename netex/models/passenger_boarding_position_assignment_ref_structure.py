@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PassengerBoardingPositionAssignmentRefStructure(
     StopAssignmentRefStructure
 ):
+    """
+    Type for a reference to a PASSENGER BOARDING POSITION ASSIGNMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            PassengerBoardingPositionAssignmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassPassengerBoardingPositionAssignmentRefStructureType = field(
         default=NameOfClassPassengerBoardingPositionAssignmentRefStructureType.PASSENGER_BOARDING_POSITION_ASSIGNMENT,
         metadata={

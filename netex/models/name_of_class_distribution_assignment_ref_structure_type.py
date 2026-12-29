@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassDistributionAssignmentRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    DistributionAssignment.
+    """
+
     DISTRIBUTION_ASSIGNMENT = "DistributionAssignment"

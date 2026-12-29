@@ -11,6 +11,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GeneralSignStructure(SignEquipmentVersionStructure):
+    """
+    Type for an GENERAL SIGN.
+
+    Attributes:
+        content: Content of Sign.
+        sign_content_type: Classification of content as standard
+            category.
+    """
+
     content: MultilingualString | None = field(
         default=None,
         metadata={

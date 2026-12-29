@@ -17,6 +17,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TopographicPlaceDescriptorsRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for containment of TOPOGRAPHIC PLACE DESCRIPTORs.
+    """
+
     class Meta:
         name = "topographicPlaceDescriptors_RelStructure"
 

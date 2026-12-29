@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class ParkingStayEnumeration(StrEnum):
+    """
+    Allowed values for PARKING Stay Term types.
+    """
+
     SHORT_STAY = "shortStay"
     MID_TERM = "midTerm"
     LONG_TERM = "longTerm"

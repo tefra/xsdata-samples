@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleSharingParkingAreaVersionStructure(ParkingAreaVersionStructure):
+    """
+    Type for VEHICLE SHARING PARKING AREA.
+    """
+
     class Meta:
         name = "VehicleSharingParkingArea_VersionStructure"

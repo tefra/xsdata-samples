@@ -11,6 +11,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PointOfInterestEntrance(PointOfInterestEntranceVersionStructure):
+    """
+    Specialisation of ENTRANCE of ENTRANCE for a passenger to a POINT OF
+    INTEREST.
+
+    Attributes:
+        id: Identifier of POINT OF INTEREST ENTRANCE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

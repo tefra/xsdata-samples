@@ -12,6 +12,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleAccessCredentialsAssignmentRefStructure(AssignmentRefStructure):
+    """
+    Type for a reference to a VEHICLE ACCESS CREDENTIALS ASSIGNMENT.
+    +v1.2.2.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            VehicleAccessCredentialsAssignmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassVehicleAccessCredentialsAssignmentRefStructureType = field(
         default=NameOfClassVehicleAccessCredentialsAssignmentRefStructureType.VEHICLE_ACCESS_CREDENTIALS_ASSIGNMENT,
         metadata={

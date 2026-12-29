@@ -10,6 +10,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RechargingStationVersionStructure(ParkingVersionStructure):
+    """
+    Type for a RECHARGING Station.
+
+    Attributes:
+        total_power: Total power available to all bays in station.
+    """
+
     class Meta:
         name = "RechargingStation_VersionStructure"
 

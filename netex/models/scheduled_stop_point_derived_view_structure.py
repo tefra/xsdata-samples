@@ -19,6 +19,38 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ScheduledStopPointDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for SCHEDULED STOP POINT VIEW.
+
+    Attributes:
+        scheduled_stop_point_ref:
+        name: Name of Stop Point.
+        type_of_point_ref:
+        short_name: Short Name of SCHEDULED STOP POINT.
+        name_suffix: Optional suffix for Name of SCHEDULED STOP POINT.
+        description: Further description of SCHEDULED STOP POINT.
+        label: Label of SCHEDULED STOP POINT.
+        short_stop_code: An alternative short code that t identifies the
+            STOP POINT.
+        public_code: A PUBLIC code that uniquely identifies the STOP
+            POINT.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        external_stop_point_ref: An alternative code that uniquely
+            identifies the STOP POINT. Specifically for use in AVMS
+            systems that require an alias, introduced for VDV
+            compatibility. DEPRECATED - use privateCodes. -v2.0
+        url: URL for SCHEDULED STOP POINT.
+        stop_type: Categorisation of SCHEDULED STOP POINT.
+        compass_bearing: Heading of STOP relative to street. Degrees
+            from North. This should be considered as a derived value
+            that can be used for presentation purposes when information
+            about the physical stop is not available. . The definitive
+            value is the compass bearing found on the QUAY (i.e.
+            physical stop) to which a SCHEDULED STOP POINT is assigned.
+        presentation: Presentation values to use when rendering STOP
+            POINT such as a colour. and font.
+    """
+
     class Meta:
         name = "ScheduledStopPoint_DerivedViewStructure"
 

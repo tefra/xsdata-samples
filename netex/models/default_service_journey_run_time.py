@@ -13,6 +13,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class DefaultServiceJourneyRunTime(
     DefaultServiceJourneyRunTimeVersionedChildStructure
 ):
+    """
+    The default time taken by a vehicle to traverse a TIMING LINK during a
+    SERVICE JOURNEY, for a specified TIME DEMAND TYPE.
+
+    This time may be superseded by the JOURNEY PATTERN RUN TIME or VEHICLE
+    JOURNEY RUN TIME if these exist.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

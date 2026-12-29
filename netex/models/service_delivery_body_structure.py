@@ -13,6 +13,25 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class ServiceDeliveryBodyStructure:
+    """
+    Type for SIRI Service Delivery type.
+
+    Attributes:
+        status: Whether the complerte request could be processed
+            successfully or not. Default is 'true'. If any of the
+            individual requests within the delivery failed, should be
+            set to ' false'.
+        error_condition: Description of any error or warning conditions
+            that appluy to the overall request. More Specific error
+            conditions should be included on each request that fails.
+        more_data: Whether there is a further delvery message with more
+            current updates that follows this one. Default is 'false'.
+        data_object_delivery:
+        srs_name: Default gml coordinate format for eny location
+            elements in response; applies if Coordinates element is used
+            to specify points. May be overridden on individual points.
+    """
+
     status: bool | None = field(
         default=None,
         metadata={
@@ -60,6 +79,12 @@ class ServiceDeliveryBodyStructure:
 
     @dataclass(kw_only=True)
     class ErrorCondition:
+        """
+        Attributes:
+            capability_not_supported_error_or_other_error:
+            description: Text description of error.
+        """
+
         capability_not_supported_error_or_other_error: (
             CapabilityNotSupportedError | OtherError
         ) = field(

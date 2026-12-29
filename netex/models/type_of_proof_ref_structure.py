@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfProofRefStructure(TypeOfValueRefStructure):
+    """
+    Type for a reference to a TYPE OF PROOF.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfProofRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfProofRefStructureType = field(
         default=NameOfClassTypeOfProofRefStructureType.TYPE_OF_PROOF,
         metadata={

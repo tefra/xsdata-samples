@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassAllowedLineDirectionRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    AllowedLineDirection.
+    """
+
     ALLOWED_LINE_DIRECTION = "AllowedLineDirection"

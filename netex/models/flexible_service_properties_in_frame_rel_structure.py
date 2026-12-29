@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class FlexibleServicePropertiesInFrameRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    Type for containment in frame of FLEXIBLE SERVICE PROPERTies.
+    """
+
     class Meta:
         name = "flexibleServicePropertiesInFrame_RelStructure"
 

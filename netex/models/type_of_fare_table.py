@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfFareTable(TypeOfFareTableVersionStructure):
+    """
+    Category of FARE TABLE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

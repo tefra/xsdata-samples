@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RoutePointRefStructure(PointRefStructure):
+    """
+    Type for a reference to a ROUTE POINT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            RoutePointRefStructure
+    """
+
     name_of_ref_class: NameOfClassRoutePointRefStructureType = field(
         default=NameOfClassRoutePointRefStructureType.ROUTE_POINT,
         metadata={

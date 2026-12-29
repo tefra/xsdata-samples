@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareSectionsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of FARE SECTIONs.
+    """
+
     class Meta:
         name = "fareSections_RelStructure"
 

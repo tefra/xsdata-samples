@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleStoppingPlaceRefStructure(StopPlaceSpaceRefStructure):
+    """
+    Type for reference to a VEHICLE STOPPING PLACE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            VehicleStoppingPlaceRefStructure
+    """
+
     name_of_ref_class: NameOfClassVehicleStoppingPlaceRefStructureType = field(
         default=NameOfClassVehicleStoppingPlaceRefStructureType.VEHICLE_STOPPING_PLACE,
         metadata={

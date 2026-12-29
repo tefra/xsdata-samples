@@ -14,6 +14,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TravelDocumentVersionStructure(DataManagedObjectStructure):
+    """
+    Type for TRAVEL DOCUMENT.
+
+    Attributes:
+        name: Name of TRAVEL DOCUMENT.
+        description: Description of TRAVEL DOCUMENT.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        type_of_travel_document_ref:
+        customer_purchase_package_ref:
+        marked_as: Usage status of the TRAVEL DOCUMENT+v1.1
+    """
+
     class Meta:
         name = "TravelDocument_VersionStructure"
 

@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimeDemandTypesInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of TIME DEMAND TYPE.
+    """
+
     class Meta:
         name = "timeDemandTypesInFrame_RelStructure"
 

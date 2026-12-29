@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AudibleSignalsAvailable:
+    """
+    Whether a PLACE has audible signals for the visually impaired.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

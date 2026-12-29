@@ -14,6 +14,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckVehicleEntranceVersionStructure(DeckEntranceVersionStructure):
+    """
+    Type for a DECK VEHICLE ENTRANCE.
+
+    Attributes:
+        vehicle_types: TYPES OF VEHICLE that may use VEHICLE ENTRANCE.
+        vehicle_categories: Vehicle categories that may use VEHICLE
+            ENTRANCE.
+    """
+
     class Meta:
         name = "DeckVehicleEntrance_VersionStructure"
 

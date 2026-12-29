@@ -17,6 +17,21 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SiteFacilitySetStructure(FacilitySetVersionStructure):
+    """
+    Type for a SITEFACILITY.
+
+    Attributes:
+        access_facility_list: List of ACCESS FACILITies. + v1.1
+        emergency_service_list: List of EMERGENCY SERVICE FACILITies.
+        hire_facility_list: List of HIRE FACILITies.
+        luggage_locker_facility_list: List of LUGGAGE LOCKER FACILITies.
+        luggage_service_facility_list: List of LUGGAGE SERVICE
+            FACILITies.
+        money_facility_list: List of MONEY FACILITies.
+        parking_facility_list: List of PARKING FACILITies.
+        staffing: Classification of STAFFING.
+    """
+
     access_facility_list: AccessFacilityList | None = field(
         default=None,
         metadata={

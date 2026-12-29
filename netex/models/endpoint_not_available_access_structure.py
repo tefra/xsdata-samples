@@ -9,6 +9,13 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class EndpointNotAvailableAccessStructure(ErrorCodeStructure):
+    """
+    Type for Error: EndpointNotAvailable +SIRI v2.0.
+
+    Attributes:
+        endpoint: Endpoint that is noit available. + SIRI v2.0
+    """
+
     endpoint: str | None = field(
         default=None,
         metadata={

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrailingRollingStockItemRefStructure(RollingStockItemRefStructure):
+    """
+    Type for a reference to a TRAILING ROLLING STOCK ITEM.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TrailingRollingStockItemRefStructure
+    """
+
     name_of_ref_class: NameOfClassTrailingRollingStockItemRefStructureType = field(
         default=NameOfClassTrailingRollingStockItemRefStructureType.TRAILING_ROLLING_STOCK_ITEM,
         metadata={

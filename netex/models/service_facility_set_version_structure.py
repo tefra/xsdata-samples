@@ -22,6 +22,26 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceFacilitySetVersionStructure(FacilitySetVersionStructure):
+    """
+    Type for a SERVICE FACILITY.
+
+    Attributes:
+        vehicle_access_facility_list: List of Vehicle Access FACILITies.
+            +v1.1
+        accommodation_access_list: List of ACCOMMODATION Access rights.
+        accommodation_facility_list: List of Accommodation FACILITies.
+        boarding_permission:
+        booking_process_facility_list:
+        couchette_facility_list:
+        group_booking_facility:
+        luggage_carriage_facility_list:
+        service_reservation_facility_list:
+        uic_product_characteristic_list:
+        uic_train_rate:
+        accommodations: Accommodation available on service.
+        onboard_stays: Permission to stay on board the service.
+    """
+
     class Meta:
         name = "ServiceFacilitySet_VersionStructure"
 

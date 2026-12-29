@@ -30,6 +30,35 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a VEHICLE.
+
+    Attributes:
+        name: Name of VEHICLE.
+        short_name: Short Name of VEHICLE or item
+        description: Description +V1.2.2
+        build_date: Build date _V2.0
+        chassis_number: Chassis number +V2.0
+        registration_number: Registration number of VEHICLE.
+        registration_date: Date of registration or commissioning - may
+            be used to determine the age of a vehicle.
+        operational_number: Operational number of VEHICLE.
+        private_code: Private code of the vehicle. DEPRECATED - use
+            privateCodes. -v2.0
+        transport_organisation_ref:
+        contact_ref:
+        transport_type_ref_or_vehicle_type_ref_or_train_ref:
+        vehicle_model_ref:
+        equipment_profiles: Equipment profiles associated with model.
+            +v1.2.2
+        vehicle_model_profile_ref:
+        actual_vehicle_equipments: ACTUAL EQUIPMENT found in VEHICLE.
+        monitored: Whether real-time data is available for the VEHICLE
+            (this can be the vehicle position, but also the speed,
+            charging level, passenger counting, etc.). Overrides the
+            corresponding value in VehicleType.
+    """
+
     class Meta:
         name = "Vehicle_VersionStructure"
 

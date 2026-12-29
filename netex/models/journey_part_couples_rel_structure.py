@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyPartCouplesRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of JOURNEY PART COUPLEs.
+    """
+
     class Meta:
         name = "journeyPartCouples_RelStructure"
 

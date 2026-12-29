@@ -20,6 +20,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class QualityStructureFactorsRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of QUALITY STRUCTURE FACTOR.
+    """
+
     class Meta:
         name = "qualityStructureFactors_RelStructure"
 

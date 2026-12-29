@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class LicenceRequirementsEnumeration(StrEnum):
+    """
+    Allowed values for licence requirements.
+    """
+
     FULL = "full"
     PROVISIONAL = "provisional"
     ADDITIONAL = "additional"

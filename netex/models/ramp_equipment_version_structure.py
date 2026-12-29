@@ -16,6 +16,42 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RampEquipmentVersionStructure(AccessEquipmentVersionStructure):
+    """
+    Type for a RAMP EQUIPMENT.
+
+    Attributes:
+        length: Length of ramp in metres. In the case of a mobile ramp
+            associated with a vehicle this element is used to convey the
+            length the ramp needs to be extended from the vehicle. This
+            indicates the minimally necessary width of the Quay.
+        maximum_load: Maximum load in kilograms. Mainly used for mobile
+            ramps.
+        gradient: Gradient of ramp in degrees.
+        gradient_type: Gradient of ramp fixed values.+v1.1
+        pedestal: Whether ramp is on a pedestal.
+        handrail_type: Type of handrail.
+        handrail_height: Height of handrail.
+        lower_handrail_height: Height of any additional lower handrail.
+        tactile_writing: Indicates the presence of signage that can be
+            read tactilely (in Braille for example) on the handrail.
+        tactile_guidance_strips: Whether ramp has tactile guidance
+            strips.
+        visual_guidance_bands: Whether ramp has visual guidance bands or
+            guidance strips.
+        temporary: Whether ramp is temporary or permanent.
+        suitable_for_cycles: Whether equipment is suitable for cycles.
+        rest_stop_distance: The maximum distance between two resting
+            levels, in metres rounded to the nearest cm. It is
+            recommended to install a rest platform at the bottom and top
+            of each ramp, as well as every 10 metres in the case of a
+            long ramp.
+        safety_edge: Whether there is a wheel guard (side border
+            intended to block the wheel of the wheelchair to prevent
+            falls).
+        turning_space: Position of the manoeuvring space (for
+            wheelchairs).
+    """
+
     class Meta:
         name = "RampEquipment_VersionStructure"
 

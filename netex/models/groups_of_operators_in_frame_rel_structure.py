@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupsOfOperatorsInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of GROUP OF OPERATORs.
+    """
+
     class Meta:
         name = "groupsOfOperatorsInFrame_RelStructure"
 

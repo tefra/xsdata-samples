@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class SupplementProductEnumeration(StrEnum):
+    """
+    Allowed values for SUPPLEMENT PRODUCT enumeration +v1.1.
+    """
+
     SEAT_RESERVATION = "seatReservation"
     BICYCLE = "bicycle"
     DOG = "dog"

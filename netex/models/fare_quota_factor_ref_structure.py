@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareQuotaFactorRefStructure(QualityStructureFactorRefStructure):
+    """
+    Type for Reference to a FARE QUOTA FACTOR.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            FareQuotaFactorRefStructure
+    """
+
     name_of_ref_class: NameOfClassFareQuotaFactorRefStructureType = field(
         default=NameOfClassFareQuotaFactorRefStructureType.FARE_QUOTA_FACTOR,
         metadata={

@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class ReservedSpaceFacilityEnumeration(StrEnum):
+    """
+    Allowed values for Reserved Space Facility.
+    """
+
     UNKNOWN = "unknown"
     LOUNGE = "lounge"
     HALL = "hall"

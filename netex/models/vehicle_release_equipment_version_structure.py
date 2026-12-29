@@ -14,6 +14,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleReleaseEquipmentVersionStructure(
     InstalledEquipmentVersionStructure
 ):
+    """
+    Type for a VEHICLE RELEASE EQUIPMENT.
+
+    Attributes:
+        remote_control: Whether the release mechanism is operated off
+            site.
+        local_control: Whether the release mechanism is operated on
+            site.
+        locking_mechanism: Type of locking mechanism.
+    """
+
     class Meta:
         name = "VehicleReleaseEquipment_VersionStructure"
 

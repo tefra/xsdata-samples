@@ -41,6 +41,28 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class GroupOfSalesOfferPackagesVersionStructure(
     GroupOfEntitiesVersionStructure
 ):
+    """
+    Type for GROUP OF SALES OFFER PACKAGEs.
+
+    Attributes:
+        alternative_names: ALTERNATIVE NAMEs for PRICEABLE OBJECT.
+        notice_assignments: NOTICE ASSIGNMENTs for PRICEABLE OBJECT.
+        pricing_service_ref:
+        discounting_rule_ref_or_pricing_rule_ref:
+        price_groups: PRICE GROUPs making up FARE PRODUCT.
+        fare_tables: Other FARE TABLEs for DISTANCE MATRIX ELEMENT.
+        type_of_sales_offer_package_ref:
+        condition_summary:
+        validity_parameter_assignments: NOTICE ASSIGNMENTs for SALES
+            OFFER PACKAGE.
+        distribution_assignments:
+        rounding_ref:
+        prices: PRICEs of SALES OFFER PACKAGE ELEMENT.
+        sales_offer_package_elements: SALES OFFER PACKAGE ELEMENTs in
+            SALES OFFER PACKAGE.
+        members: SALES OFFER PACKAGEs in Group.
+    """
+
     class Meta:
         name = "GroupOfSalesOfferPackages_VersionStructure"
 

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfBatteryChemistryRefStructure(TypeOfValueRefStructure):
+    """
+    Type for a reference to a TYPE OF BATTERY CHEMISTRY.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfBatteryChemistryRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfBatteryChemistryRefStructureType = field(
         default=NameOfClassTypeOfBatteryChemistryRefStructureType.TYPE_OF_BATTERY_CHEMISTRY,
         metadata={

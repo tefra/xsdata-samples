@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class QualityStructureFactorPriceRefStructure(FarePriceRefStructure):
+    """
+    Type for Reference to a QUALITY STRUCTURE FACTOR PRICE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            QualityStructureFactorPriceRefStructure
+    """
+
     name_of_ref_class: NameOfClassQualityStructureFactorPriceRefStructureType = field(
         default=NameOfClassQualityStructureFactorPriceRefStructureType.QUALITY_STRUCTURE_FACTOR_PRICE,
         metadata={

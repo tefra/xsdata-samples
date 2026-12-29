@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PathInstructionRefStructure(OrderedVersionOfObjectRefStructure):
+    """
+    Type for a reference to a PATH INSTRUCTION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            PathInstructionRefStructure
+    """
+
     name_of_ref_class: NameOfClassPathInstructionRefStructureType = field(
         default=NameOfClassPathInstructionRefStructureType.PATH_INSTRUCTION,
         metadata={

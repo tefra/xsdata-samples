@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TactileGuidanceAvailable:
+    """
+    Whether the Place has tactile guidance.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

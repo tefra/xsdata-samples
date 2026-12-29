@@ -657,6 +657,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EntityInVersionInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for an ENTITY IN VERSION IN FRAME member.
+    """
+
     class Meta:
         name = "entityInVersionInFrame_RelStructure"
 

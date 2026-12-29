@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DefaultConnectionRefStructure(ConnectionRefStructure):
+    """
+    Type for a reference to a DEFAULT TRANSFER link.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            DefaultConnectionRefStructure
+    """
+
     name_of_ref_class: NameOfClassDefaultConnectionRefStructureType = field(
         default=NameOfClassDefaultConnectionRefStructureType.DEFAULT_CONNECTION,
         metadata={

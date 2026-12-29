@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrainNumberRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of TRAIN NUMBERs.
+    """
+
     class Meta:
         name = "trainNumberRefs_RelStructure"
 

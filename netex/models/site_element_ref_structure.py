@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SiteElementRefStructure(AddressablePlaceRefStructure):
+    """
+    Type for reference to a SITE COMPONENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SiteElementRefStructure
+    """
+
     name_of_ref_class: NameOfClassSiteElementRefStructureType | None = field(
         default=None,
         metadata={

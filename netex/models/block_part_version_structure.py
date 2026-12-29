@@ -20,6 +20,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BlockPartVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a BLOCK PART.
+
+    Attributes:
+        name: Name of BLOCK PART.
+        description: Description of BLOCK PART.
+        block_ref:
+        vehicle_type_ref_or_train_ref:
+        compound_block_ref:
+        journey_part_couple_ref_or_journey_parts:
+        order: Order of part within BLOCK. -v2.0
+    """
+
     class Meta:
         name = "BlockPart_VersionStructure"
 

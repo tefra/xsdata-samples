@@ -11,6 +11,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LogicalDisplayVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a LOGICAL DISPLAY.
+
+    Attributes:
+        name: Name of LOGICAL DISPLAY.
+        description: Description of LOGICAL DISPLAY.
+        display_assignments: DISPLAY ASSIGNMENTs for LOGICAL DISPLAY.
+    """
+
     class Meta:
         name = "LogicalDisplay_VersionStructure"
 

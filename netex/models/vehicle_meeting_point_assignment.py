@@ -13,5 +13,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleMeetingPointAssignment(
     VehicleMeetingPointAssignmentVersionStructure
 ):
+    """
+    The allocation of a VEHICLE MEETING POINT to a SITE COMPONENT or
+    ADDRESSABLE PLACE (for vehicle pooling or vehicle sharing purposes).
+    +v1.2.2.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

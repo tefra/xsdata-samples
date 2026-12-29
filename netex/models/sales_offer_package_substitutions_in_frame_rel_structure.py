@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class SalesOfferPackageSubstitutionsInFrameRelStructure(
     FrameContainmentStructure
 ):
+    """
+    Type for containment in frame of SALES OFFER PACKAGE SUBSTITUTIONs.
+    """
+
     class Meta:
         name = "salesOfferPackageSubstitutionsInFrame_RelStructure"
 

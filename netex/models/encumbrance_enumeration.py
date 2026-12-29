@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class EncumbranceEnumeration(StrEnum):
+    """
+    Allowed values for specific encumbrances.
+    """
+
     LUGGAGE_ENCUMBERED = "luggageEncumbered"
     PUSHCHAIR = "pushchair"
     BAGGAGE_TROLLEY = "baggageTrolley"

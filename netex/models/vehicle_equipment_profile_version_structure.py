@@ -87,6 +87,21 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleEquipmentProfileVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a VEHICLE EQUIPMENT PROFILE.
+
+    Attributes:
+        name: Name of VEHICLE EQUIPMENT PROFILE.
+        description: Description of VEHICLE EQUIPMENT PROFILE. +v1.2.2
+        choice:
+        units: Number of units of EQUIPMENT.
+        manufacturer: Manufacturer VEHICLE MODEL.
+        type_of_equipment_ref: TYPE of EQUIPMENT. +v2.0
+        purpose_of_equipment_profile_ref:
+        vehicle_equipment_profile_members: Members of Vehicle Profile.
+            +v2.0
+    """
+
     class Meta:
         name = "VehicleEquipmentProfile_VersionStructure"
 

@@ -14,6 +14,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfPlacesVersionStructure(GroupOfEntitiesVersionStructure):
+    """
+    Type for GROUP OF PLACES.
+
+    Attributes:
+        members: PLACEs in GROUP OF PLACEs.
+        country_ref:
+        main_place_ref: Primary PLACE in GROUP OF PLACEs, if relevant.
+    """
+
     class Meta:
         name = "GroupOfPlaces_VersionStructure"
 

@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfDriverPermitValueStructure(TypeOfValueVersionStructure):
+    """
+    Type for a TYPE OF DRIVER PERMIT.
+    """
+
     class Meta:
         name = "TypeOfDriverPermit_ValueStructure"

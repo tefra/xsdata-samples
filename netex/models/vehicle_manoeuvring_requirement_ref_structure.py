@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleManoeuvringRequirementRefStructure(
     VehicleRequirementRefStructure
 ):
+    """
+    Type for a reference to a VEHICLE REQUIREMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            VehicleManoeuvringRequirementRefStructure
+    """
+
     name_of_ref_class: NameOfClassVehicleManoeuvringRequirementRefStructureType = field(
         default=NameOfClassVehicleManoeuvringRequirementRefStructureType.VEHICLE_MANOEUVRING_REQUIREMENT,
         metadata={

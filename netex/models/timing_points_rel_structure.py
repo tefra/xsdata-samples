@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimingPointsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of TIMING POINTs.
+    """
+
     class Meta:
         name = "timingPoints_RelStructure"
 

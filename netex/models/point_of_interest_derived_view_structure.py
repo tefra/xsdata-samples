@@ -12,6 +12,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PointOfInterestDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for POINT OF INTEREST VIEW.
+
+    Attributes:
+        point_of_interest_ref:
+        name: Name of POINT OF INTEREST.
+        place_types: Classification of PLACE. Used for arbitrary
+            documentation.
+        short_name: Name of POINT OF INTEREST.
+    """
+
     class Meta:
         name = "PointOfInterest_DerivedViewStructure"
 

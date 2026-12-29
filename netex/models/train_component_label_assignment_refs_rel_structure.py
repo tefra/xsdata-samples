@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TrainComponentLabelAssignmentRefsRelStructure(
     OneToManyRelationshipStructure
 ):
+    """
+    Type for a list of TRAIN COMPONENT NUMBER ASSIGNMENTs.
+    """
+
     class Meta:
         name = "TrainComponentLabelAssignmentRefs_RelStructure"
 

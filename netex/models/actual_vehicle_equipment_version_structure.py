@@ -91,6 +91,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ActualVehicleEquipmentVersionStructure(
     PassengerEquipmentVersionStructure
 ):
+    """
+    Abstract Type for an ACTUAL VEHICLE EQUIPMENT.
+
+    Attributes:
+        units: Units of EQUIPMENT.
+        vehicle_type_ref_or_train_ref:
+        choice:
+        accessibility_assessment:
+    """
+
     class Meta:
         name = "ActualVehicleEquipment_VersionStructure"
 

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfSecurityListRefStructure(TypeOfValueRefStructure):
+    """
+    Type for Reference to a TYPE OF SECURITY LIST.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfSecurityListRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfSecurityListRefStructureType = field(
         default=NameOfClassTypeOfSecurityListRefStructureType.TYPE_OF_SECURITY_LIST,
         metadata={

@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypesOfSalesOfferPackageRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of TYPE OF SALES OFFER PACKAGEs.
+    """
+
     class Meta:
         name = "typesOfSalesOfferPackage_RelStructure"
 

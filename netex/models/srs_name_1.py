@@ -7,6 +7,10 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class SrsName1:
+    """
+    GML Spatial coordinate reference system.
+    """
+
     class Meta:
         name = "SrsName"
         namespace = "http://www.siri.org.uk/siri"

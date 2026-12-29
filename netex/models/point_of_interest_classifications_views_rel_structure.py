@@ -18,6 +18,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PointOfInterestClassificationsViewsRelStructure(
     OneToManyRelationshipStructure
 ):
+    """
+    Type for a list of POINT OF INTEREST SPACEs.
+    """
+
     class Meta:
         name = "pointOfInterestClassificationsViews_RelStructure"
 

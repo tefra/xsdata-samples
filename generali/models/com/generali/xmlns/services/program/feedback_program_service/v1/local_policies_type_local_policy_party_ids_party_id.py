@@ -9,13 +9,6 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class LocalPoliciesTypeLocalPolicyPartyIdsPartyId:
-    """
-    :ivar value:
-    :ivar party_type: Party type will be one of the following: INS -
-        Insured CED - Cedant REI - Reinsurer BRK - Broker INC - Insurer
-    :ivar party_guns:
-    """
-
     class Meta:
         global_type = False
 
@@ -25,6 +18,10 @@ class LocalPoliciesTypeLocalPolicyPartyIdsPartyId:
         metadata={
             "name": "PartyType",
             "type": "Attribute",
+            "doc": (
+                "Party type will be one of the following: INS - Insured CED - "
+                "Cedant REI - Reinsurer BRK - Broker INC - Insurer"
+            ),
         },
     )
     party_guns: str = field(

@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleJourneyWaitTime(VehicleJourneyWaitTimeVersionedChildStructure):
+    """
+    The time for a vehicle to wait at a particular TIMING POINT IN JOURNEY
+    PATTERN on a specified VEHICLE JOURNEY.
+
+    This wait time will override the JOURNEY PATTERN WAIT TIME.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

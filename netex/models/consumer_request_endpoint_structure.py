@@ -11,6 +11,26 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class ConsumerRequestEndpointStructure(AuthenticatedRequestStructure):
+    """
+    Type for Unique reference to this request, created by Consumer.
+
+    May be used to reference the request in subsequent interactions. Used
+    by WSDL.
+
+    Attributes:
+        address: Address to which response is to be sent. This may also
+            be determined from RequestorRef and preconfigured data.
+        consumer_ref: Unique identifier of Consumer - a Participant
+            reference.
+        message_identifier: Arbitrary unique reference to this message.
+            Some systems may use just timestamp for this.
+        delegator_address: Address of original Consumer, i.e. requesting
+            system to which delegating response is to be returned. +SIRI
+            2.0
+        delegator_ref: Identifier of delegating system that originated
+            message. +SIRI 2.0
+    """
+
     address: str | None = field(
         default=None,
         metadata={

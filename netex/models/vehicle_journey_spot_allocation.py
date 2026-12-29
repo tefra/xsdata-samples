@@ -13,6 +13,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleJourneySpotAllocation(
     VehicleJourneySpotAllocationVersionStructure
 ):
+    """
+    The set of current allocations of on-board LOCATABLE SPOTs (i.e.,
+    seats, vehicle berths, etc.) for a given NORMAL DATED VEHICLE JOURNEY.
+    +v2.0.
+
+    Attributes:
+        id: Identifier of ENTITY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

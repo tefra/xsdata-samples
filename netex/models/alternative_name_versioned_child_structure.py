@@ -12,6 +12,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AlternativeNameVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for ALTERNATIVE NAME.
+
+    Attributes:
+        named_object_ref: Object for which ALTERNATIVE NAME provides an
+            alias. May be omitted if given by context.
+        lang: Language of the ALTERNATIVE NAME.
+        name_type: Type of Name - fixed value. Default is alias.
+        type_of_name: Type of Name - open value.
+        name: ALTERNATIVE NAME of the ENTITY.
+        short_name: Short Name of the ENTITY.
+        abbreviation: Abbreviation of the ENTITY.
+        qualifier_name: Additional Qualifier of the ENTITY.
+        order: Order of name. -v2.0
+    """
+
     class Meta:
         name = "AlternativeName_VersionedChildStructure"
 

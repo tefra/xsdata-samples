@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehiclePoolingDriverInfosRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of VEHICLE POOLING DRIVER INFOs.
+    """
+
     class Meta:
         name = "vehiclePoolingDriverInfos_RelStructure"
 

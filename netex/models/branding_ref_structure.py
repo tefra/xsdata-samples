@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BrandingRefStructure(TypeOfValueRefStructure):
+    """
+    Type for a reference to a BRANDING.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            BrandingRefStructure
+    """
+
     name_of_ref_class: NameOfClassBrandingRefStructureType = field(
         default=NameOfClassBrandingRefStructureType.BRANDING,
         metadata={

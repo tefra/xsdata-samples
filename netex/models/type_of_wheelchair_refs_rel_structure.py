@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfWheelchairRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of TYPEs OF WHEELCHAIR.
+    """
+
     class Meta:
         name = "typeOfWheelchairRefs_RelStructure"
 

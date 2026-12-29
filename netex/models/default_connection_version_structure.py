@@ -51,6 +51,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DefaultConnectionVersionStructure(TransferVersionStructure):
+    """
+    Type for DEFAULT TRANSFER.
+
+    Attributes:
+        from_value: Origin end of DEFAULT TRANSFER.
+        to: Destination end of DEFAULT TRANSFER.
+        topographic_place_view:
+        stop_area_ref:
+        choice:
+    """
+
     class Meta:
         name = "DefaultConnection_VersionStructure"
 

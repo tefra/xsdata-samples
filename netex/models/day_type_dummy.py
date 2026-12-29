@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DayTypeDummy(DataManagedObjectStructure):
+    """
+    Dummy Supertype for DAY TYPE.
+    """
+
     class Meta:
         name = "DayType_Dummy"
         namespace = "http://www.netex.org.uk/netex"

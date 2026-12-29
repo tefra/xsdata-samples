@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TemplateServiceJourneyRef(TemplateServiceJourneyRefStructure):
+    """
+    Reference to a TEMPLATE VEHICLE JOURNEY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

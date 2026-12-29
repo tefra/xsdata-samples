@@ -16,6 +16,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class DynamicVehicleMeetingPointAssignmentRefStructure(
     VehicleMeetingPointAssignmentRefStructure
 ):
+    """
+    Type for a reference to a DYNAMIC VEHICLE MEETING POINT ASSIGNMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            DynamicVehicleMeetingPointAssignmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassDynamicVehicleMeetingPointAssignmentRefStructureType = field(
         default=NameOfClassDynamicVehicleMeetingPointAssignmentRefStructureType.DYNAMIC_VEHICLE_MEETING_POINT_ASSIGNMENT,
         metadata={

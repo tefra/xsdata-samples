@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ParkingPointRefStructure(ReliefPointRefStructure):
+    """
+    Type for a reference to a PARKING POINT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ParkingPointRefStructure
+    """
+
     name_of_ref_class: NameOfClassParkingPointRefStructureType = field(
         default=NameOfClassParkingPointRefStructureType.PARKING_POINT,
         metadata={

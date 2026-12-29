@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PointOfInterestClassificationRefStructure(TypeOfValueRefStructure):
+    """
+    Type for a reference to a POINT OF INTEREST CLASSIFICATION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            PointOfInterestClassificationRefStructure
+    """
+
     name_of_ref_class: NameOfClassPointOfInterestClassificationRefStructureType = field(
         default=NameOfClassPointOfInterestClassificationRefStructureType.POINT_OF_INTEREST_CLASSIFICATION,
         metadata={

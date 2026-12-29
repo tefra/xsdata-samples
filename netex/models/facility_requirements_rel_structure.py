@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FacilityRequirementsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of FACILITY REQUIREMENTs.
+    """
+
     class Meta:
         name = "facilityRequirements_RelStructure"
 

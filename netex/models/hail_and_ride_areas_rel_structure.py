@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class HailAndRideAreasRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of HAIL AND RIDE AREAs.
+    """
+
     class Meta:
         name = "hailAndRideAreas_RelStructure"
 

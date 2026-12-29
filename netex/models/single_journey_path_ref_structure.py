@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SingleJourneyPathRefStructure(LinkSequenceRefStructure):
+    """
+    Type for a reference to a SINGLE JOURNEY PATH.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SingleJourneyPathRefStructure
+    """
+
     name_of_ref_class: NameOfClassSingleJourneyPathRefStructureType = field(
         default=NameOfClassSingleJourneyPathRefStructureType.SINGLE_JOURNEY_PATH,
         metadata={

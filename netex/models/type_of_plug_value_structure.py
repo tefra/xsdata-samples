@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfPlugValueStructure(TypeOfEntityVersionStructure):
+    """
+    Type for a TYPE OF PLUG. +v1.2.2.
+    """
+
     class Meta:
         name = "TypeOfPlug_ValueStructure"

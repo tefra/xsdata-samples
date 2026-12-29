@@ -17,6 +17,31 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DestinationDisplayVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a DESTINATION DISPLAY.
+
+    Attributes:
+        name: Name of destination on DESTINATION DISPLAY.
+        short_name: Short Name on DESTINATION DISPLAY.
+        side_text: Name of destination to show on side of VEHICLE.
+        front_text: Name of destination to show on front of VEHICLE.
+        driver_display_text: Text to show to Driver or Staff for the
+            DESTINATION DISPLAY.
+        short_code: Short code associated with Destination display used
+            vehicle display controller which describes the format of the
+            destination text in the front and side display in the
+            vehicle. (VDV).
+        public_code: Public code to show for Destination.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        presentation: Preferred presentation attributes to use when
+            rendering destination on maps, etc. +v1.1
+        vias: Headings that distinguish the route by which the service
+            runs to the Destination Name .
+        variants: DESTINATION DISPLAY VARIANT for DESTINATION DISPLAY.
+            Variants may be for use in a specific context or on a
+            specific media, or a combination of both.
+    """
+
     class Meta:
         name = "DestinationDisplay_VersionStructure"
 

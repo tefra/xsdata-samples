@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class AbstractFunctionalServiceDelivery(AbstractServiceDeliveryStructure):
+    """
+    Subsititutable type for a SIRI Functional Service Deivery.
+    """
+
     class Meta:
         namespace = "http://www.siri.org.uk/siri"

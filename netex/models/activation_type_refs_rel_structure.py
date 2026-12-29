@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ActivationTypeRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of TYPEs OF ACTIVATION.
+
+    Attributes:
+        type_of_activation_ref: Reference to a TYPE OF ACTIVATION.
+    """
+
     class Meta:
         name = "activationTypeRefs_RelStructure"
 

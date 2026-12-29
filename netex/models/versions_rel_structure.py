@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VersionsRelStructure(ContainmentAggregationStructure):
+    """
+    DEPRECATED: Type for containment of a VERSION. -v2.0.
+    """
+
     class Meta:
         name = "versions_RelStructure"
 

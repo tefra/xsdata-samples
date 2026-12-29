@@ -17,6 +17,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class DistanceMatrixElementPriceVersionedChildStructure(
     FarePriceVersionedChildStructure
 ):
+    """
+    Type for a DISTANCE MATRIX ELEMENT PRICEs.
+    """
+
     class Meta:
         name = "DistanceMatrixElementPrice_VersionedChildStructure"
 

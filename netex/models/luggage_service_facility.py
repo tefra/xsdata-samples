@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LuggageServiceFacility:
+    """
+    Classification of LUGGAGE SERVICE FACILITies.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

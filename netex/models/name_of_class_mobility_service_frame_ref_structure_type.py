@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassMobilityServiceFrameRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    MobilityServiceFrame.
+    """
+
     MOBILITY_SERVICE_FRAME = "MobilityServiceFrame"

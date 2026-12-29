@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SupplyContractRefStructure(ContractRefStructure):
+    """
+    Type for a reference to a Supplier CONTRACT.
+
+    Attributes:
+        name_of_ref_class: Name of Class of the referenced entity.
+            Allows reflection. Fixed for each entity type.
+    """
+
     name_of_ref_class: NameOfClassContractRefStructureType | None = field(
         default=None,
         metadata={

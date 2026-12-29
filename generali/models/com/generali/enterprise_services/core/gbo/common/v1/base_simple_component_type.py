@@ -20,11 +20,6 @@ class BaseSimpleComponentType(BaseComponentType):
     """
     A simple component that is not identified, it contains fields for a
     name, description and type.
-
-    :ivar name_text: The name of the characteristic.
-    :ivar desc_text: The description of the characteristic.
-    :ivar full_name: Full Name of the characteristic.
-    :ivar type_code: The type of the characteristic.
     """
 
     name_text: TextType | None = field(
@@ -33,6 +28,7 @@ class BaseSimpleComponentType(BaseComponentType):
             "name": "NameText",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": "The name of the characteristic.",
         },
     )
     desc_text: TextType | None = field(
@@ -41,6 +37,7 @@ class BaseSimpleComponentType(BaseComponentType):
             "name": "DescText",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": "The description of the characteristic.",
         },
     )
     full_name: TextType | None = field(
@@ -49,6 +46,7 @@ class BaseSimpleComponentType(BaseComponentType):
             "name": "FullName",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": "Full Name of the characteristic.",
         },
     )
     type_code: CodeType | None = field(
@@ -57,5 +55,6 @@ class BaseSimpleComponentType(BaseComponentType):
             "name": "TypeCode",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": "The type of the characteristic.",
         },
     )

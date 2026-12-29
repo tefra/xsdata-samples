@@ -17,6 +17,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class DefaultServiceJourneyRunTimeVersionedChildStructure(
     JourneyTimingVersionedChildStructure
 ):
+    """
+    Type for DEFAULT SERVICE JOURNEY / RUN TIME.
+
+    Attributes:
+        run_time: Run time as interval.
+        service_journey_ref:
+    """
+
     class Meta:
         name = "DefaultServiceJourneyRunTime_VersionedChildStructure"
 

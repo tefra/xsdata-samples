@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfDistributionChannelsRefStructure(GroupOfEntitiesRefStructure):
+    """
+    Type for Reference to a GROUP OF DISTRIBUTION CHANNELs.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            GroupOfDistributionChannelsRefStructure
+    """
+
     name_of_ref_class: NameOfClassGroupOfDistributionChannelsRefStructureType = field(
         default=NameOfClassGroupOfDistributionChannelsRefStructureType.GROUP_OF_DISTRIBUTION_CHANNELS,
         metadata={

@@ -9,5 +9,11 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class ResponseStatus(StatusResponseStructure):
+    """
+    Contains infromation about the processing of a an individual service
+    subscription - either success info or an error condition. (VDV
+    Acknowledgement).
+    """
+
     class Meta:
         namespace = "http://www.siri.org.uk/siri"

@@ -12,6 +12,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccessZoneVersionStructure(ZoneVersionStructure):
+    """
+    Type for an ACCESS ZONE.
+
+    Attributes:
+        accessibility_assessment: Accessibility values associated with
+            ACCESS ZONE.
+        all_areas_wheelchair_accessible: Whether all areas of the ACCESS
+            ZONE are wheelchair accessible.
+    """
+
     class Meta:
         name = "AccessZone_VersionStructure"
 

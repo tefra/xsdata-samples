@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class SameTypeOfTravelDocumentEnumeration(StrEnum):
+    """
+    Allowed values for Type of Travel Document ENTITLEMENT CONSTRAINT.
+    """
+
     ANY = "any"
     SAME = "same"
     SAME_MEDIA = "sameMedia"

@@ -15,6 +15,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class WaitingRoomEquipmentVersionStructure(WaitingEquipmentVersionStructure):
+    """
+    Type for a Waiting Room EQUIPMENT.
+
+    Attributes:
+        fare_class: Class of fare needed to use waiting room.
+        women_only: Whether waiting room is only for women.
+        sanitary: Sanitary facility.
+        class_of_use_ref:
+    """
+
     class Meta:
         name = "WaitingRoomEquipment_VersionStructure"
 

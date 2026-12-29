@@ -9,6 +9,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DerivedViewStructure:
+    """
+    Type for MANAGED OBJECT VIEW.
+
+    Attributes:
+        branding_ref:
+        id: Identifier of Object of which this is a view.
+    """
+
     branding_ref: BrandingRef | None = field(
         default=None,
         metadata={

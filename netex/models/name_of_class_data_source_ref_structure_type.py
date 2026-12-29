@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassDataSourceRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    DataSource.
+    """
+
     DATA_SOURCE = "DataSource"

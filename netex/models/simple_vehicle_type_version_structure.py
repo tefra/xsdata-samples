@@ -17,6 +17,26 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SimpleVehicleTypeVersionStructure(TransportTypeVersionStructure):
+    """
+    Type for a PERSONAL TRANSPORT TYPE.
+
+    Attributes:
+        length: The length of a VEHICLE of the type.
+        width: The width of a VEHICLE of the type. +v1.1
+        height: The height of a VEHICLE of the type. +v1.1
+        weight: The weight of a VEHICLE of the type. +v1.1
+        first_axle_height: The height of the first axle of a VEHICLE of
+            the type.
+        licence_requirements: Licence requirements to use.
+        vehicle_category: Category of vehicle.
+        number_of_wheels: Number of wheels of the vehicle. +v2.0
+        minimum_age: Minimum age to use TRANSPORT TYPE.
+        portable: Whether vehicle can be carried easily, e.g. scooter,
+            skateboard, foldable bicycle.
+        accepted_driver_permits: Required permit to operate the vehicle.
+            +v2.0
+    """
+
     class Meta:
         name = "SimpleVehicleType_VersionStructure"
 

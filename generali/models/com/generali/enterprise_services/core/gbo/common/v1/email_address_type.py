@@ -19,12 +19,6 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 class EmailAddressType:
     """
     A Email Address conforming to RFC5321 and RFC5322.
-
-    :ivar full_address_text: The full email address e.g.
-        peter.jackson@vodafone.com
-    :ivar domain_part_text: The domain e.g. vodafone.com, without the @
-        symbol.
-    :ivar local_part_text: The username e.g. peter.jackson
     """
 
     full_address_text: EmailAddressFullType = field(
@@ -32,6 +26,7 @@ class EmailAddressType:
             "name": "FullAddressText",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": "The full email address e.g. peter.jackson@vodafone.com",
         }
     )
     domain_part_text: EmailAddressDomainPartType | None = field(
@@ -40,6 +35,7 @@ class EmailAddressType:
             "name": "DomainPartText",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": "The domain e.g. vodafone.com, without the @ symbol.",
         },
     )
     local_part_text: EmailAddressLocalPartType | None = field(
@@ -48,5 +44,6 @@ class EmailAddressType:
             "name": "LocalPartText",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": "The username e.g. peter.jackson",
         },
     )

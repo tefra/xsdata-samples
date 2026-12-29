@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ValidableElementPriceVersionedChildStructure(
     FarePriceVersionedChildStructure
 ):
+    """
+    Type for a VALIDABLE ELEMENT PRICE.
+    """
+
     class Meta:
         name = "ValidableElementPrice_VersionedChildStructure"
 

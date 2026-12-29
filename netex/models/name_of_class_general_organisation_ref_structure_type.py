@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassGeneralOrganisationRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    GeneralOrganisation.
+    """
+
     GENERAL_ORGANISATION = "GeneralOrganisation"

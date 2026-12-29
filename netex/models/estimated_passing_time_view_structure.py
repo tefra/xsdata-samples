@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EstimatedPassingTimeViewStructure(PassingTimeViewStructure):
+    """
+    Type for Simplified ESTIMATED PASSING TIME.
+
+    Attributes:
+        choice:
+        expected_headway: Expected Frequency of service.
+    """
+
     class Meta:
         name = "EstimatedPassingTime_ViewStructure"
 

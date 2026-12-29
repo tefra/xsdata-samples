@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class ResellWhenEnumeration(StrEnum):
+    """
+    Allowed values for Resell When.
+    """
+
     NEVER = "never"
     WITHIN_PURCHASE_GRACE_PERIOD = "withinPurchaseGracePeriod"
     BEFORE_START_OF_VALIDITY = "beforeStartOfValidity"

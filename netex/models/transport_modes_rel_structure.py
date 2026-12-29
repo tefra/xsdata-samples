@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TransportModesRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of TRANSPORT MODEs.
+    """
+
     class Meta:
         name = "transportModes_RelStructure"
 

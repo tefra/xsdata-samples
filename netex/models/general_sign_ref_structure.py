@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GeneralSignRefStructure(PlaceEquipmentRefStructure):
+    """
+    Type for a reference to an GENERAL SIGN.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            GeneralSignRefStructure
+    """
+
     name_of_ref_class: NameOfClassGeneralSignRefStructureType = field(
         default=NameOfClassGeneralSignRefStructureType.GENERAL_SIGN,
         metadata={

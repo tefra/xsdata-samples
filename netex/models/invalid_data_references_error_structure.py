@@ -10,6 +10,13 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class InvalidDataReferencesErrorStructure(ErrorCodeStructure):
+    """
+    Type for InvalidDataReferencesError:. +SIRI v2.0.
+
+    Attributes:
+        invalid_ref: Invalid reference values encoountered.
+    """
+
     invalid_ref: Sequence[str] = field(
         default_factory=list,
         metadata={

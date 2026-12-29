@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class UsageEndEnumeration(StrEnum):
+    """
+    Allowed values for Usage End.
+    """
+
     STANDARD_DURATION = "standardDuration"
     END_OF_CALENDAR_PERIOD = "endOfCalendarPeriod"
     END_OF_RIDE = "endOfRide"

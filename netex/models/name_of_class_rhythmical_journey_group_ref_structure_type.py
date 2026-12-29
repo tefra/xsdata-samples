@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassRhythmicalJourneyGroupRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    RhythmicalJourneyGroup.
+    """
+
     RHYTHMICAL_JOURNEY_GROUP = "RhythmicalJourneyGroup"

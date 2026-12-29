@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class RoutingConstraintZonesInFrameRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    Type for containment in frame of ROUTING CONSTRAINT ZONE.
+    """
+
     class Meta:
         name = "routingConstraintZonesInFrame_RelStructure"
 

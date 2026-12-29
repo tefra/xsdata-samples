@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfModeOfOperationRef(TypeOfModeOfOperationRefStructure):
+    """
+    Reference to a TYPE OF MODE OF OPERATION.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

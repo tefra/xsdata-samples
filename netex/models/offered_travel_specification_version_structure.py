@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class OfferedTravelSpecificationVersionStructure(
     TravelSpecificationVersionStructure
 ):
+    """
+    Type for OFFERED TRAVEL SPECIFICATION.
+    """
+
     class Meta:
         name = "OfferedTravelSpecification_VersionStructure"

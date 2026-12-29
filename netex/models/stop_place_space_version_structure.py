@@ -14,6 +14,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StopPlaceSpaceVersionStructure(StopPlaceComponentVersionStructure):
+    """
+    Type for a STOP PLACE SPACE.
+
+    Attributes:
+        boarding_use: Whether space can be used for boarding or en route
+            to boarding. Default is true.
+        alighting_use: Whether space can be used for alighting or en
+            route to boarding. Default is true.
+        label: Label for SPACE.
+        entrances: ENTRANCEs to SPACE.
+        length: Length of SPACE in metres.
+        width: Width of SPACE in metres.
+    """
+
     class Meta:
         name = "StopPlaceSpace_VersionStructure"
 

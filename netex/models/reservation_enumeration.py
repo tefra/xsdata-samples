@@ -6,6 +6,12 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class ReservationEnumeration(StrEnum):
+    """
+    Allowed values for Reservation.
+
+    UIC 7037 Code list.
+    """
+
     RESERVATIONS_COMPULSORY = "reservationsCompulsory"
     RESERVATIONS_COMPULSORY_FOR_GROUPS = "reservationsCompulsoryForGroups"
     RESERVATIONS_COMPULSORY_FOR_FIRST_CLASS = (

@@ -6,6 +6,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassJourneyTimingRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    JourneyTiming.
+    """
+
     DATED_PASSING_TIME = "DatedPassingTime"
     DEFAULT_DEAD_RUN_RUN_TIME = "DefaultDeadRunRunTime"
     DEFAULT_SERVICE_JOURNEY_RUN_TIME = "DefaultServiceJourneyRunTime"

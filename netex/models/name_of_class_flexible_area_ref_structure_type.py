@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassFlexibleAreaRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    FlexibleArea.
+    """
+
     FLEXIBLE_AREA = "FlexibleArea"

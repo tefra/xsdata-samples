@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GeographicalStructureFactorRefStructure(FareStructureFactorRefStructure):
+    """
+    Type for Reference to a GEOGRAPHICAL STRUCTURE FACTOR.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            GeographicalStructureFactorRefStructure
+    """
+
     name_of_ref_class: NameOfClassGeographicalStructureFactorRefStructureType = field(
         default=NameOfClassGeographicalStructureFactorRefStructureType.GEOGRAPHICAL_STRUCTURE_FACTOR,
         metadata={

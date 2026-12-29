@@ -651,6 +651,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ComplexFeatureMemberVersionedChildStructure(
     AbstractGroupMemberVersionedChildStructure
 ):
+    """
+    Type for a Member of COMPLEX FEATURE.
+
+    Attributes:
+        complex_feature_ref: Parent of Simple Feature: if given by
+            context, ignore.
+        choice:
+    """
+
     class Meta:
         name = "ComplexFeatureMember_VersionedChildStructure"
 

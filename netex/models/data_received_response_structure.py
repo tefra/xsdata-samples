@@ -15,6 +15,14 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class DataReceivedResponseStructure(ConsumerResponseEndpointStructure):
+    """
+    Type for Data received Acknowledgement Response.
+
+    Attributes:
+        status:
+        error_condition: Description of any error or warning condition.
+    """
+
     status: Status = field(
         metadata={
             "name": "Status",
@@ -35,6 +43,12 @@ class DataReceivedResponseStructure(ConsumerResponseEndpointStructure):
 
     @dataclass(kw_only=True)
     class ErrorCondition:
+        """
+        Attributes:
+            unknown_subscription_error_or_other_error:
+            description: Text description of error.
+        """
+
         unknown_subscription_error_or_other_error: (
             UnknownSubscriptionError | OtherError
         ) = field(

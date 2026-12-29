@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class TaxCategoryEnumeration(StrEnum):
+    """
+    Allowed values for Tax categories +v1.1.
+    """
+
     EXEMPT = "exempt"
     GENERAL = "general"
     TRANSPORTATION = "transportation"

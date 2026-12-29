@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class UsageValidityTypeEnumeration(StrEnum):
+    """
+    Allowed values for Usage Validity Period Type.
+    """
+
     SINGLE_RIDE = "singleRide"
     SINGLE_TRIP = "singleTrip"
     RETURN_TRIP = "returnTrip"

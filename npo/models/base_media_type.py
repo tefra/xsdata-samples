@@ -54,15 +54,15 @@ class BaseMediaType:
             "namespace": "urn:vpro:media:2009",
             "doc": (
                 "A crid (content reference identifier) is a reference to an "
-                "entity in another system. E.g. a crid "
-                "like\ncrid://broadcast.radiobox2/335793 refers to a broadcast"
-                " with id 335793 in Radiobox. A crid must be a valid\nURI "
-                'starting with "crid://". Crids must be unique, but they can'
-                " be made up freely. It is a good idea to use\na logical "
-                "structure which can easily be associated with another system."
-                " Any POMS object can have zero or\nmore crids. They can refer"
-                " to different systems, but a POMS object could also actually "
-                "represent more than\none entity in a remote system."
+                "entity in another system. E.g. a crid like "
+                "crid://broadcast.radiobox2/335793 refers to a broadcast with "
+                "id 335793 in Radiobox. A crid must be a valid URI starting "
+                'with "crid://". Crids must be unique, but they can be made '
+                "up freely. It is a good idea to use a logical structure which"
+                " can easily be associated with another system. Any POMS "
+                "object can have zero or more crids. They can refer to "
+                "different systems, but a POMS object could also actually "
+                "represent more than one entity in a remote system."
             ),
         },
     )
@@ -75,8 +75,8 @@ class BaseMediaType:
             "doc": (
                 "One or more broadcasters can be the owner of a POMS media "
                 "object. This information is meta information about the "
-                "object, but it is also used\nfor assigning write access to "
-                "the object in the POMS backend to employees of these given "
+                "object, but it is also used for assigning write access to the"
+                " object in the POMS backend to employees of these given "
                 "broadcasting companies."
             ),
         },
@@ -89,7 +89,7 @@ class BaseMediaType:
             "doc": (
                 "Optionally 'portals' can be assigned to a media object. "
                 "Portals are also 'owners', and employees can also work for a "
-                "certain portal.\nThis is because some portal are shared by "
+                "certain portal. This is because some portal are shared by "
                 "several broadcasting companies."
             ),
         },
@@ -102,7 +102,7 @@ class BaseMediaType:
             "doc": (
                 "Besides having portals, which mainly indicates where the "
                 "object originates, a media object can also be assigned "
-                "'portal restrictions'.\nIf a media object has any portal "
+                "'portal restrictions'. If a media object has any portal "
                 "restrictions the media object may only be shown on these "
                 "portals."
             ),
@@ -115,7 +115,7 @@ class BaseMediaType:
             "namespace": "urn:vpro:media:2009",
             "doc": (
                 "Media with a geo restriction can only be played in the "
-                "indicated region (NL, BENELUX, WORLD). This\nrestriction "
+                "indicated region (NL, BENELUX, WORLD). This restriction "
                 "doesn't apply to the metadata of the media object. It only "
                 "applies to the actual playable content."
             ),
@@ -129,14 +129,14 @@ class BaseMediaType:
             "min_occurs": 1,
             "doc": (
                 "A media object has one or more titles. All titles have a type"
-                " (MAIN, SUB etc.) and an owner (BROADCASTER, MIS etc.).\nThe "
+                " (MAIN, SUB etc.) and an owner (BROADCASTER, MIS etc.). The "
                 "combination of type and owner is always unique for a "
-                "particular media object, so a media object cannot\nhave "
+                "particular media object, so a media object cannot have "
                 "multiple titles of the same type and owner. Titles are sorted"
-                " in order of the textualTypeEnum and the in order\nof "
+                " in order of the textualTypeEnum and the in order of "
                 "ownerTypeEnum when published, so the first title in a "
                 "published document will be a title owned by BROADCASTER of "
-                "type\nMAIN, if that title exists."
+                "type MAIN, if that title exists."
             ),
         },
     )
@@ -458,10 +458,10 @@ class BaseMediaType:
             "type": "Attribute",
             "doc": (
                 "This attribute is used to indicate whether a program/segment "
-                "is available in HD quality for internet VOD. For\ngroups this"
-                " indicates the default value for its "
-                "members/episodes.\n\nThis is an experimental feature which "
-                "is/will be used in 2024 for the player."
+                "is available in HD quality for internet VOD. For groups this "
+                "indicates the default value for its members/episodes.\n\nThis"
+                " is an experimental feature which is/will be used in 2024 for"
+                " the player."
             ),
         },
     )

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TurnaroundTimeLimitTimeRefStructure(JourneyTimingRefStructure):
+    """
+    Type for a reference to a TURNAROUND TIME LIMIT TIME.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TurnaroundTimeLimitTimeRefStructure
+    """
+
     name_of_ref_class: NameOfClassTurnaroundTimeLimitTimeRefStructureType = field(
         default=NameOfClassTurnaroundTimeLimitTimeRefStructureType.TURNAROUND_TIME_LIMIT_TIME,
         metadata={

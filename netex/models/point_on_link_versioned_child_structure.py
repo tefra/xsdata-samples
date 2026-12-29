@@ -47,6 +47,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PointOnLinkVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for a POINT ON LINK.
+
+    Attributes:
+        name: Name of LINK.
+        link_ref: Parent LINK -Can be omitted if given by context.
+        distance_from_start: Distance of Point on Link from start of
+            LINK.
+        choice:
+        order: Order of step in sequence -v2.0
+    """
+
     class Meta:
         name = "PointOnLink_VersionedChildStructure"
 

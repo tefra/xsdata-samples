@@ -21,6 +21,28 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LevelVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a SITE LEVEL.
+
+    Attributes:
+        name: Name of LEVEL.
+        short_name: Short Name of LEVEL.
+        description: Description of LEVEL.
+        public_code: Public code for LEVEL.
+        public_use: Whether level is for public use.
+        relative_level_order: Order of LEVELs. The level numbers are not
+            absolute, but only give a relative order within the SITE. 0
+            should be the ground floor, even when it is often difficult
+            to determine which one that is in a complex structure.
+            Complex buildings can be modelled with multiple SITEs and
+            referenced by SiteRef. +v2.0
+        accessibility_assessment: Accessibility values associated with
+            LEVEL.
+        all_areas_wheelchair_accessible: Whether all areas of the LEVEL
+            are wheelchair accessible.
+        parking_ref_or_site_ref_or_stop_place_ref:
+    """
+
     class Meta:
         name = "Level_VersionStructure"
 

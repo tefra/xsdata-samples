@@ -12,6 +12,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LineInDirectionRefStructure:
+    """
+    Type for a Reference to a LINE in a specific DIRECTION.
+
+    Attributes:
+        line_ref:
+        direction_ref:
+        external_line_ref: Alternative LINE Reference for AVMS system.
+            DEPRECATED - v2.0
+        external_direction_ref: Alternative DIRECTION Reference for AVMS
+            system. DEPRECATED -v2.0
+    """
+
     class Meta:
         name = "LineInDirectionRef_Structure"
 

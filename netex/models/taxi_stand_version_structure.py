@@ -11,6 +11,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TaxiStandVersionStructure(QuayVersionStructure):
+    """
+    Type for TAXI STAND.
+
+    Attributes:
+        maximum_standing_duration: Maximum time for a vehicle standing
+            in the spot
+    """
+
     class Meta:
         name = "TaxiStand_VersionStructure"
 

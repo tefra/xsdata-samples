@@ -6,5 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassTransportOrganisationRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    TransportOrganisation.
+    """
+
     AUTHORITY = "Authority"
     OPERATOR = "Operator"

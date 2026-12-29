@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class ResellTypeEnumeration(StrEnum):
+    """
+    Allowed values for ResellType.
+    """
+
     NONE = "none"
     PARTIAL = "partial"
     SLIDING_SCALE = "slidingScale"

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class NetworkRefStructure(GroupOfLinesRefStructure):
+    """
+    Type for a reference to a NETWORK.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            NetworkRefStructure
+    """
+
     name_of_ref_class: NameOfClassNetworkRefStructureType = field(
         default=NameOfClassNetworkRefStructureType.NETWORK,
         metadata={

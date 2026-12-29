@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CountryRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of COUNTRY references.
+
+    Attributes:
+        country_ref: Reference to a COUNTRY.
+    """
+
     class Meta:
         name = "countryRefs_RelStructure"
 

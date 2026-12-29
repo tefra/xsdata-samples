@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleJourneySpotAllocationRefsRelStructure(
     OneToManyRelationshipStructure
 ):
+    """
+    Type for a list of references to VEHICLE JOURNEY SPOT ALLOCATION.
+    """
+
     class Meta:
         name = "vehicleJourneySpotAllocationRefs_RelStructure"
 

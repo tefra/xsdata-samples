@@ -13,6 +13,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ControllableElementInSequence(
     ControllableElementInSequenceVersionedChildStructure
 ):
+    """
+    A CONTROLLABLE ELEMENT as a part of a FARE STRUCTURE ELEMENT, including
+    its possible order in the sequence of CONTROLLABLE ELEMENTs grouped
+    together to form that FARE STRUCTURE ELEMENT, and its possible
+    quantitative limitation.
+
+    Attributes:
+        id: Identifier of ENTITY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ActualVehicleEquipmentsRelStructure(ContainmentAggregationStructure):
+    """
+    List of ACTUAL VEHICLE EQUIPMENT.
+    """
+
     class Meta:
         name = "actualVehicleEquipments_RelStructure"
 

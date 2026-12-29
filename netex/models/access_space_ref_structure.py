@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccessSpaceRefStructure(StopPlaceSpaceRefStructure):
+    """
+    Type for reference to an ACCESS SPACE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            AccessSpaceRefStructure
+    """
+
     name_of_ref_class: NameOfClassAccessSpaceRefStructureType = field(
         default=NameOfClassAccessSpaceRefStructureType.ACCESS_SPACE,
         metadata={

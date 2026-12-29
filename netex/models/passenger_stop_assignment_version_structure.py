@@ -24,6 +24,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassengerStopAssignmentVersionStructure(StopAssignmentVersionStructure):
+    """
+    Type for a PASSENGER STOP ASSIGNMENT.
+    """
+
     class Meta:
         name = "PassengerStopAssignment_VersionStructure"
 

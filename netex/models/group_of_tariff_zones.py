@@ -11,6 +11,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfTariffZones(GroupOfTariffZonesVersionStructure):
+    """
+    A grouping of TARIFF ZONEs which will be commonly referenced for a
+    specific purpose.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

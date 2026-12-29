@@ -32,6 +32,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class StopPlaceVehicleEntranceVersionStructure(
     VehicleEntranceVersionStructure
 ):
+    """
+    Type for STOP PLACE VEHICLE ENTRANCE.
+
+    Attributes:
+        transport_mode: Primary PT MODE associated by this component.
+        choice:
+        mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref:
+        other_transport_modes: PUBLIC TRANSPORT MODES which may be
+            accessed through associated place.
+        tariff_zones: TARIFF ZONEs into which component falls.
+    """
+
     class Meta:
         name = "StopPlaceVehicleEntrance_VersionStructure"
 

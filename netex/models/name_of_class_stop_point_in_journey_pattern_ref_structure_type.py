@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassStopPointInJourneyPatternRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    StopPointInJourneyPattern.
+    """
+
     STOP_POINT_IN_JOURNEY_PATTERN = "StopPointInJourneyPattern"

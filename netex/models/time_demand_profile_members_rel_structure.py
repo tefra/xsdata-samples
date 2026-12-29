@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TimeDemandProfileMembersRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    A collection of one or more TIME DEMAND PROFILE member.
+    """
+
     class Meta:
         name = "timeDemandProfileMembers_RelStructure"
 

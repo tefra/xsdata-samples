@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfTimingLinksRefStructure(GroupOfEntitiesRefStructure):
+    """
+    Type for a reference to a GROUP OF TIMING LINKs.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            GroupOfTimingLinksRefStructure
+    """
+
     name_of_ref_class: NameOfClassGroupOfTimingLinksRefStructureType = field(
         default=NameOfClassGroupOfTimingLinksRefStructureType.GROUP_OF_TIMING_LINKS,
         metadata={

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ResellingRefStructure(UsageParameterRefStructure):
+    """
+    Type for Reference to a RESELLING USAGE PARAMETER.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ResellingRefStructure
+    """
+
     name_of_ref_class: NameOfClassResellingRefStructureType = field(
         default=NameOfClassResellingRefStructureType.RESELLING,
         metadata={

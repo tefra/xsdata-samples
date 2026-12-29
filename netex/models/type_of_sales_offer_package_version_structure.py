@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfSalesOfferPackageVersionStructure(TypeOfEntityVersionStructure):
+    """
+    Type for TYPE OF SALES OFFER PACKAGE.
+    """
+
     class Meta:
         name = "TypeOfSalesOfferPackage_VersionStructure"

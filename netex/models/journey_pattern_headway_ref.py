@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyPatternHeadwayRef(JourneyPatternRunTimeRefStructure):
+    """
+    Reference to a JOURNEY PATTERN HEADWAY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

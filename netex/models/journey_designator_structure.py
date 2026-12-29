@@ -18,6 +18,26 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyDesignatorStructure:
+    """
+    Type for a value reference to a JOURNEY.
+
+    Attributes:
+        from_point_ref: Origin of Journey.
+        to_point_ref: Destination of Journey.
+        date: Date of JOURNEY.
+        departure_time: Time of departure of JOURNEY from POINT.
+        departure_day_offset: Day offset if Time of departure of JOURNEY
+            from origin POINT from current OPERATING DAY.
+        arrival_time: Time of arrival of JOURNEY at destination POINT.
+        arrival_day_offset: Day offset if Time of arrival of JOURNEY at
+            destination POINT.
+        day_type_ref:
+        transport_organisation_ref:
+        line_ref:
+        direction_ref:
+        alternative_journey_ref: Alternative ID for journey.
+    """
+
     from_point_ref: TimingPointRefStructure | None = field(
         default=None,
         metadata={

@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleChargingEquipment(VehicleChargingEquipmentVersionStructure):
+    """
+    Specialisation of PLACE EQUIPMENT for vehicle charging.
+
+    Attributes:
+        id: Identifier of ENTITY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

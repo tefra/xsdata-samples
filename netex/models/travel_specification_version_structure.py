@@ -54,6 +54,33 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TravelSpecificationVersionStructure(FareContractEntryVersionStructure):
+    """
+    Type for TRAVEL SPECIFICATION.
+
+    Attributes:
+        sales_transaction_ref:
+        fare_request_ref_or_passenger_information_request_ref:
+        fare_price_ref_or_cell_ref_dummy:
+        amount: PRICE amount. in specified currency.
+        currency: Currency of Price ISO 4217.
+        price_unit_ref:
+        units: Other units for PRICE (If not in a currency).
+        rule_step_results: Interim amounts for any pricing rules applied
+            to derive price , for example VAT amount charged. +v1.1
+        payment_method: Method of payment used.
+        type_of_payment_method_ref:
+        start_of_validity: Start Validity of Purchased PRODUCT.
+        end_of_validity: End Validity of Purchased PRODUCT.
+        travel_specification_summary_view: Summary of key aspects of
+            TRAVEL SPECIFICATION. +V1.1. This data should all be
+            derivable from the detailed parameter assignments of the
+            v+1.1
+        specific_parameter_assignments: SPECIFIC PARAMETER ASSIGNMENTS
+            for TRAVEL SPECIFICATION.
+        notice_assignments: NOTICE ASSIGNMENTS applying to TRAVEL
+            SPECIFICATION.
+    """
+
     class Meta:
         name = "TravelSpecification_VersionStructure"
 

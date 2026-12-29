@@ -18,6 +18,25 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TicketingServiceVersionStructure(LocalServiceVersionStructure):
+    """
+    Type for Ticketing Service.
+
+    Attributes:
+        vehicle_modes: PT MODEs for which TICKETING SERVICEs apply.
+        ticketing_service_list: Service available.
+        ticket_type_list: Ticket Types available.
+        ticket_counter_service: Whether there is a ticket counter
+            staffed by humans.
+        online_purchase_for_collection: Whether there is online purchase
+            for collection.
+        online_purchase_for_eticket: Whether there is online purchase
+            for eticket.
+        online_purchase_for_self_print_ticket: Whether there is online
+            purchase for self print.
+        mobile_device_tickets: Whether there is mobile device tickets.
+        payment_methods: Method of payment allowed.
+    """
+
     class Meta:
         name = "TicketingService_VersionStructure"
 

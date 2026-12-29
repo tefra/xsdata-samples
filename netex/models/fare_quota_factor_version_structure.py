@@ -11,6 +11,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareQuotaFactorVersionStructure(QualityStructureFactorVersionStructure):
+    """
+    Type for FARE QUOTA FACTOR.
+
+    Attributes:
+        number_of_units: Number of units available of product at a given
+            price.
+    """
+
     class Meta:
         name = "FareQuotaFactor_VersionStructure"
 

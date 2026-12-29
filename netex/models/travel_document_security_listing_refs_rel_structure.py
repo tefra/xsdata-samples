@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TravelDocumentSecurityListingRefsRelStructure(
     OneToManyRelationshipStructure
 ):
+    """
+    Type for a list of TRAVEL DOCUMENT SECURITY LISTING.s.
+    """
+
     class Meta:
         name = "TravelDocumentSecurityListingRefs_RelStructure"
 

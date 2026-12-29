@@ -18,6 +18,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class NetworkVersionStructure(GroupOfLinesVersionStructure):
+    """
+    Type for a NETWORK.
+
+    Attributes:
+        transport_organisation_ref:
+        groups_of_operators: Groups of OPERATORs AUTHORITies or
+            OPERATORS) (in NETWORK.
+        groups_of_lines: Groups of LINEs in NETWORK.
+        tariff_zones: TARIFF ZONEs in NETWORK.
+    """
+
     class Meta:
         name = "Network_VersionStructure"
 

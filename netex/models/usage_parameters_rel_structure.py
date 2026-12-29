@@ -86,6 +86,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class UsageParametersRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for of USAGE PARAMETER.
+    """
+
     class Meta:
         name = "usageParameters_RelStructure"
 

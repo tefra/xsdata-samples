@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RouteRefStructure(LinkSequenceRefStructure):
+    """
+    Type for a reference to a ROUTE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            RouteRefStructure
+    """
+
     name_of_ref_class: NameOfClassRouteRefStructureType = field(
         default=NameOfClassRouteRefStructureType.ROUTE,
         metadata={

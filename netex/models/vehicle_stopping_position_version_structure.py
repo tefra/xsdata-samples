@@ -19,6 +19,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleStoppingPositionVersionStructure(
     StopPlaceComponentVersionStructure
 ):
+    """
+    Type for a VEHICLE STOPPING POSITION.
+
+    Attributes:
+        vehicle_stopping_place_ref:
+        label: Additional Label of a VEHICLE STOPPING POSITION.
+        relation_to_vehicle: Relationship of position to VEHICLE.
+        bearing: Bearing of vehicle in position in absolute degrees
+            against North.
+        vehicle_position_alignments: BOARDING POSITIONs with which
+            VEHICLE STOPPING POSITION. aligns.
+    """
+
     class Meta:
         name = "VehicleStoppingPosition_VersionStructure"
 

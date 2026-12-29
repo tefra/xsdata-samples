@@ -20,6 +20,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class RestrictedManoeuvreVersionStructure(
     InfrastructureLinkRestrictionVersionStructure
 ):
+    """
+    Type for a MANOEUVRE.
+    """
+
     class Meta:
         name = "RestrictedManoeuvre_VersionStructure"
 

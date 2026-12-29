@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StopAreaRefStructure(ZoneRefStructure):
+    """
+    Type for a reference to a STOP AREA.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            StopAreaRefStructure
+    """
+
     name_of_ref_class: NameOfClassStopAreaRefStructureType = field(
         default=NameOfClassStopAreaRefStructureType.STOP_AREA,
         metadata={

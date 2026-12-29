@@ -20,47 +20,6 @@ class Idtype:
       information.
     - PrimaryRepresentationTerm: Identifier
     - PrimitiveType: string
-
-    :ivar value:
-    :ivar scheme_id:
-
-        - Name: Identification Scheme. Identifier
-        - Definition: The identification of the identification scheme.
-        - PrimitiveType: string
-    :ivar scheme_name:
-
-        - Name: Identification Scheme. Name. Text
-        - Definition: The name of the identification scheme.
-        - PrimitiveType: string
-    :ivar scheme_agency_id:
-
-        - Name: Identification Scheme. Agency. Identifier
-        - Definition: The identification of the agency that maintains
-          the identification scheme.
-        - PrimitiveType: string
-    :ivar scheme_agency_name:
-
-        - Name: Identification Scheme. Agency Name. Text
-        - Definition: The name of the agency that maintains the
-          identification scheme.
-        - PrimitiveType: string
-    :ivar scheme_version_id:
-
-        - Name: Identification Scheme. Version. Identifier
-        - Definition: The version of the identification scheme.
-        - PrimitiveType: string
-    :ivar scheme_data_uri:
-
-        - Name: Identification Scheme Data. Uniform Resource. Identifier
-        - Definition: The Uniform Resource Identifier that identifies
-          where the identification scheme data is located.
-        - PrimitiveType: string
-    :ivar scheme_uri:
-
-        - Name: Identification Scheme. Uniform Resource. Identifier
-        - Definition: The Uniform Resource Identifier that identifies
-          where the identification scheme is located.
-        - PrimitiveType: string
     """
 
     class Meta:
@@ -72,6 +31,11 @@ class Idtype:
         metadata={
             "name": "schemeID",
             "type": "Attribute",
+            "doc": (
+                "- Name: Identification Scheme. Identifier\n- Definition: The "
+                "identification of the identification scheme.\n- "
+                "PrimitiveType: string"
+            ),
         },
     )
     scheme_name: str | None = field(
@@ -79,6 +43,10 @@ class Idtype:
         metadata={
             "name": "schemeName",
             "type": "Attribute",
+            "doc": (
+                "- Name: Identification Scheme. Name. Text\n- Definition: The "
+                "name of the identification scheme.\n- PrimitiveType: string"
+            ),
         },
     )
     scheme_agency_id: str | None = field(
@@ -86,6 +54,11 @@ class Idtype:
         metadata={
             "name": "schemeAgencyID",
             "type": "Attribute",
+            "doc": (
+                "- Name: Identification Scheme. Agency. Identifier\n- "
+                "Definition: The identification of the agency that maintains "
+                "the identification scheme.\n- PrimitiveType: string"
+            ),
         },
     )
     scheme_agency_name: str | None = field(
@@ -93,6 +66,11 @@ class Idtype:
         metadata={
             "name": "schemeAgencyName",
             "type": "Attribute",
+            "doc": (
+                "- Name: Identification Scheme. Agency Name. Text\n- "
+                "Definition: The name of the agency that maintains the "
+                "identification scheme.\n- PrimitiveType: string"
+            ),
         },
     )
     scheme_version_id: str | None = field(
@@ -100,6 +78,11 @@ class Idtype:
         metadata={
             "name": "schemeVersionID",
             "type": "Attribute",
+            "doc": (
+                "- Name: Identification Scheme. Version. Identifier\n- "
+                "Definition: The version of the identification scheme.\n- "
+                "PrimitiveType: string"
+            ),
         },
     )
     scheme_data_uri: str | None = field(
@@ -107,6 +90,12 @@ class Idtype:
         metadata={
             "name": "schemeDataURI",
             "type": "Attribute",
+            "doc": (
+                "- Name: Identification Scheme Data. Uniform Resource. "
+                "Identifier\n- Definition: The Uniform Resource Identifier "
+                "that identifies where the identification scheme data is "
+                "located.\n- PrimitiveType: string"
+            ),
         },
     )
     scheme_uri: str | None = field(
@@ -114,5 +103,11 @@ class Idtype:
         metadata={
             "name": "schemeURI",
             "type": "Attribute",
+            "doc": (
+                "- Name: Identification Scheme. Uniform Resource. "
+                "Identifier\n- Definition: The Uniform Resource Identifier "
+                "that identifies where the identification scheme is "
+                "located.\n- PrimitiveType: string"
+            ),
         },
     )

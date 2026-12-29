@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyMeetingViewsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of JOURNEY MEETING VIEWs.
+    """
+
     class Meta:
         name = "journeyMeetingViews_RelStructure"
 

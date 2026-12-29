@@ -20,6 +20,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PricingServiceVersionedStructure(DataManagedObjectStructure):
+    """
+    Type for PRICING SERVICE.
+
+    Attributes:
+        name: Name of PRICING SERVICE parameter set.
+        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref:
+        url: URL at which service is available.
+    """
+
     class Meta:
         name = "PricingService_VersionedStructure"
 

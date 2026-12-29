@@ -13,6 +13,26 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DutyPartVersionStructure(AccountableElementStructure):
+    """
+    Type for a DUTY PART.
+
+    Attributes:
+        driver_access_duration: Time for DRIVER to access DUTY PART.
+        driver_return_duration: Time for DRIVER to return from DUTY
+            PART.
+        duty_ref:
+        start_time: Start time.
+        day_offset: Day offset for start time. Number of days after the
+            current operating day for Duty y . Default is 0 for same
+            day.
+        end_time: End time.
+        end_day_offset: Day offset for end time. Number of days after
+            the starting departure time of the journey if not same
+            calendar day as starting time. Default is 0 for same day.
+        start_point_ref: TIMING POINT at which DUTY PART starts.
+        end_point_ref: TIMING POINT at which DUTY PART starts.
+    """
+
     class Meta:
         name = "DutyPart_VersionStructure"
 

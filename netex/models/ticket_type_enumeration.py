@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class TicketTypeEnumeration(StrEnum):
+    """
+    Allowed value for Ticket Types.
+    """
+
     STANDARD = "standard"
     PROMOTION = "promotion"
     CONCESSION = "concession"

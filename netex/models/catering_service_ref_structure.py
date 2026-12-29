@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CateringServiceRefStructure(LocalServiceRefStructure):
+    """
+    Type for a reference to an CATERING SERVICE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            CateringServiceRefStructure
+    """
+
     name_of_ref_class: NameOfClassCateringServiceRefStructureType = field(
         default=NameOfClassCateringServiceRefStructureType.CATERING_SERVICE,
         metadata={

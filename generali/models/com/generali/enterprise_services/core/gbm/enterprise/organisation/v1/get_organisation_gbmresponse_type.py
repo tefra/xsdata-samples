@@ -17,8 +17,6 @@ class GetOrganisationGbmresponseType(BaseGbmheaderType):
     """
     The definition of the response message that supports retrieval of an
     Organisation.
-
-    :ivar organisation_gbo: The business object to retrieve
     """
 
     class Meta:
@@ -29,5 +27,6 @@ class GetOrganisationGbmresponseType(BaseGbmheaderType):
             "name": "OrganisationGBO",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbm/enterprise/organisation/v1",
+            "doc": "The business object to retrieve",
         }
     )

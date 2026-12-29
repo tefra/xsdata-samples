@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TransferRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of references to a TRANSFER.
+    """
+
     class Meta:
         name = "transferRefs_RelStructure"
 

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RetailConsortiumRefStructure(OrganisationRefStructure):
+    """
+    Type for Reference to a RETAIL CONSORTIUM.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            RetailConsortiumRefStructure
+    """
+
     name_of_ref_class: NameOfClassRetailConsortiumRefStructureType = field(
         default=NameOfClassRetailConsortiumRefStructureType.RETAIL_CONSORTIUM,
         metadata={

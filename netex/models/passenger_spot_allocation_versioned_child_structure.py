@@ -31,6 +31,30 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassengerSpotAllocationVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for PASSENGER SPOT ALLOCATION.
+
+    Attributes:
+        last_updated: Time that allocations were last updated.
+        deck_ref:
+        deck_space_ref:
+        locatable_spot_ref:
+        label: Label of SPOT
+        description: Description of PASSENGER SPOT ALLOCATION.
+        service_facility_set_ref_or_facility_set_ref:
+        primary_orientation: Notional orientation of seat to travel
+            (e.g. forwards facing, backwards facing, etc.); may not
+            necessarily hold for all parts of journey. See allowed
+            values.
+        start_stop_point_ref: Start Stop Point for SPOT ALLOCATION
+        end_stop_point_ref: End Stop Point for SPOT ALLOCATION
+        customer_ref:
+        spot_availability_status: Availability status of spot. Default
+            is free
+        seat_allocation_method: Method used to allocate seat. Default is
+            autoassigned
+    """
+
     class Meta:
         name = "PassengerSpotAllocation_VersionedChildStructure"
 

@@ -30,6 +30,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class MobilityServiceVersionStructure(EquipmentVersionStructure):
+    """
+    Type for a MOBILITY SERVICE.
+
+    Attributes:
+        short_name: Short Name for service
+        start_date: Start date from when services are available
+        type_of_mobility_service_ref:
+        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref:
+        topographic_place_ref:
+        service_booking_arrangements_or_service_booking_arrangements:
+    """
+
     class Meta:
         name = "MobilityService_VersionStructure"
 

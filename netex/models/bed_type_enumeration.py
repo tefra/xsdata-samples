@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class BedTypeEnumeration(StrEnum):
+    """
+    Allowed values for TYPE OF BED. +v2.0.
+    """
+
     SINGLE_BED = "singleBed"
     DOUBLE_BED = "doubleBed"
     BED_FOR_CHILD = "bedForChild"

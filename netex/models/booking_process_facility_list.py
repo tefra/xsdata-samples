@@ -10,6 +10,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BookingProcessFacilityList:
+    """
+    List of BOOKING PROCESS FACILITies UIC 7037 Code list.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

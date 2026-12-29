@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CommunicationServiceRefStructure(LocalServiceRefStructure):
+    """
+    Type for a reference to an COMMUNICATION SERVICE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            CommunicationServiceRefStructure
+    """
+
     name_of_ref_class: NameOfClassCommunicationServiceRefStructureType = field(
         default=NameOfClassCommunicationServiceRefStructureType.COMMUNICATION_SERVICE,
         metadata={

@@ -13,6 +13,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ResponsibilityRoleAssignment(
     ResponsibilityRoleAssignmentVersionedChildStructure
 ):
+    """
+    Assignment of a specific RESPONSIBILITY ROLE to a specific organisation
+    and/or subdivision.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

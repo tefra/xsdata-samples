@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class UserProfileRefStructure(UsageParameterRefStructure):
+    """
+    Type for Reference to a USER PROFILE usage parameter.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            UserProfileRefStructure
+    """
+
     name_of_ref_class: NameOfClassUserProfileRefStructureType = field(
         default=NameOfClassUserProfileRefStructureType.USER_PROFILE,
         metadata={

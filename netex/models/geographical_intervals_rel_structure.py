@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GeographicalIntervalsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of GEOGRAPHICAL INTERVALs.
+    """
+
     class Meta:
         name = "geographicalIntervals_RelStructure"
 

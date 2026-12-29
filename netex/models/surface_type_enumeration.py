@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class SurfaceTypeEnumeration(StrEnum):
+    """
+    Allowed value for surface.
+    """
+
     ASPHALT = "asphalt"
     BRICKS = "bricks"
     COBBLES = "cobbles"

@@ -31,6 +31,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ExplicitPlaceEquipmentsRelStructure(ContainmentAggregationStructure):
+    """
+    Items of fixed EQUIPMENT that may be located in places within the STOP
+    PLACE.
+    """
+
     class Meta:
         name = "explicitPlaceEquipments_RelStructure"
 

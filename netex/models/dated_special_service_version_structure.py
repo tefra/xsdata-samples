@@ -28,6 +28,32 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DatedSpecialServiceVersionStructure(SpecialServiceVersionStructure):
+    """
+    Type for DATED SPECIAL SERVICE.
+
+    Attributes:
+        choice_1:
+        replaced_journeys: DATED VEHICLE JOURNEYs for which current
+            VEHICLE JOURNEY is an alteration (i.e. change, replacement,
+            supplement). +v2.0
+        operating_day_ref_or_operating_day_view:
+        uic_operating_period: ** DEPRECATED ** not to be used - left
+            available only to avoid breaking compatibility with old rail
+            datasets -v2.0
+        external_dated_vehicle_journey_ref: An alternative code that
+            uniquely identifies theDATED VEHICLE JOURNEY. Specifically
+            for use in AVMS systems. For VDV compatibility. DEPRECATED.
+            -v2.0
+        dated_journey_pattern_ref: Reference to a JOURNEY PATTERN.
+        driver_ref: **DEPRECATED** not to be used - It is expected that
+            the driver's DUTY refers to the DatedJourneyPattern, not the
+            other way around! -v2.0
+        dated_passing_times: PASSING TIMEs for JOURNEY.
+        dated_calls: CALLs for JOURNEY.
+        service_alteration_type: Type of Service alteration. Default is
+            planned. +v2.0
+    """
+
     class Meta:
         name = "DatedSpecialService_VersionStructure"
 

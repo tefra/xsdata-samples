@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SubscribingRefStructure(UsageParameterRefStructure):
+    """
+    Type for Reference to a SUBSCRIBING usage parameter.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SubscribingRefStructure
+    """
+
     name_of_ref_class: NameOfClassSubscribingRefStructureType = field(
         default=NameOfClassSubscribingRefStructureType.SUBSCRIBING,
         metadata={

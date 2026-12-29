@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfSecurityListRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of TYPEs OF SECURITY LIST.
+    """
+
     class Meta:
         name = "typeOfSecurityListRefs_RelStructure"
 

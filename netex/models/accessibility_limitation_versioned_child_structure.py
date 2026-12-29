@@ -20,6 +20,26 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccessibilityLimitationVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for an ACCESSIBILITY LIMITATION.
+
+    Attributes:
+        wheelchair_access:
+        step_free_access:
+        stair_free_access:
+        escalator_free_access:
+        lift_free_access:
+        ramp_free_access:
+        level_access_into_vehicle:
+        audible_signals_available: Whether a PLACE has audible signals
+            for the visually impaired.
+        visual_signs_available: Whether a PLACE has visual signals for
+            the hearing impaired.
+        tactile_guidance_available: Whether a PLACE has tactile
+            guidance.
+        guide_dog_access: Whether a PLACE allows guide dog access.
+    """
+
     class Meta:
         name = "AccessibilityLimitation_VersionedChildStructure"
 

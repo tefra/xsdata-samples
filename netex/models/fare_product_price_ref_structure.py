@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareProductPriceRefStructure(FarePriceRefStructure):
+    """
+    Type for Reference to a FARE PRODUCT PRICE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            FareProductPriceRefStructure
+    """
+
     name_of_ref_class: NameOfClassFareProductPriceRefStructureType = field(
         default=NameOfClassFareProductPriceRefStructureType.FARE_PRODUCT_PRICE,
         metadata={

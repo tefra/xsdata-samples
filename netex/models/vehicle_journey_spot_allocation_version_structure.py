@@ -15,6 +15,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleJourneySpotAllocationVersionStructure(DataManagedObjectStructure):
+    """
+    Type for VEHICLE JOURNEY SPOT ALLOCATION.
+
+    Attributes:
+        dated_vehicle_journey_ref:
+        seat_allocation_method: Method used to allocate seat. Default is
+            autoassigned.
+        spot_allocation_method_ref:
+        passenger_spot_allocations: FARE CONTRACTs belonging to VEHICLE
+            JOURNEY SPOT ALLOCATION.
+    """
+
     class Meta:
         name = "VehicleJourneySpotAllocation_VersionStructure"
 

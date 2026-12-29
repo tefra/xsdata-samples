@@ -15,13 +15,14 @@ __NAMESPACE__ = "http://www.crossref.org/relations.xsd"
 @dataclass(kw_only=True)
 class InterWorkRelation:
     """
-    :ivar relationship_type: Used to describe relations between items
-        that are not the same work.
-    :ivar identifier_type:
-    :ivar namespace: An identifier systems may require a namespace that
-        is needed in addition to the identifer value to provide
-        uniqueness.
-    :ivar content:
+    Attributes:
+        relationship_type: Used to describe relations between items that
+            are not the same work.
+        identifier_type:
+        namespace: An identifier systems may require a namespace that is
+            needed in addition to the identifer value to provide
+            uniqueness.
+        content:
     """
 
     class Meta:

@@ -13,6 +13,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckComponentVersionStructure(OnboardSpaceVersionStructure):
+    """
+    Type for a DECK COMPONENT.
+
+    Attributes:
+        public_use: Whether DECK COMPONENT is for public use. Default is
+            true.
+        deck_level_ref:
+        class_of_use_ref:
+        fare_class: Edit care class for which capacity is specified.
+            Default is any, i.e. capacity is for all classes.
+        accessibility_assessment:
+    """
+
     class Meta:
         name = "DeckComponent_VersionStructure"
 

@@ -10,6 +10,17 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class ServiceCapabilitiesRequestStructure(AbstractServiceRequestStructure):
+    """
+    Type for ServcieCapabilities request.
+
+    Attributes:
+        participant_permissions: Whether to include the requestors
+            permissions in the response. Only applies if Access control
+            capability supported. Default is 'false'.
+        extensions:
+        version: Version number of request. Fixed.
+    """
+
     participant_permissions: bool | None = field(
         default=None,
         metadata={

@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class AbstractRequestStructure:
+    """
+    Type for General SIRI Request.
+    """
+
     request_timestamp: RequestTimestamp = field(
         metadata={
             "name": "RequestTimestamp",

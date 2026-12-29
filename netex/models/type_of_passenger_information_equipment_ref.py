@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TypeOfPassengerInformationEquipmentRef(
     TypeOfPassengerInformationEquipmentRefStructure
 ):
+    """
+    Reference to a TYPE OF PASSENGER INFORMATION EQUIPMENT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

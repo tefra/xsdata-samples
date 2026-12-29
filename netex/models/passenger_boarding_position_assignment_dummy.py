@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PassengerBoardingPositionAssignmentDummy(
     PassengerBoardingPositionAssignmentVersionStructure
 ):
+    """
+    Assignment of a SCHEDULED STOP POINT to a STOP PLACE and QUAY, etc.
+    """
+
     class Meta:
         name = "PassengerBoardingPositionAssignment_Dummy"
         namespace = "http://www.netex.org.uk/netex"

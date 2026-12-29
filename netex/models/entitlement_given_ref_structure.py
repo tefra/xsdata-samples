@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EntitlementGivenRefStructure(UsageParameterRefStructure):
+    """
+    Type for Reference to a ENTITLEMENT GIVEN PARAMETER.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            EntitlementGivenRefStructure
+    """
+
     name_of_ref_class: NameOfClassEntitlementGivenRefStructureType = field(
         default=NameOfClassEntitlementGivenRefStructureType.ENTITLEMENT_GIVEN,
         metadata={

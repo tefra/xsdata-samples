@@ -12,6 +12,17 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class TerminateSubscriptionRequestBodyStructure:
+    """
+    Type for Body of Terminate Subscription Request content.
+
+    Used in WSDL.
+
+    Attributes:
+        subscriber_ref: Participant identifier of Subscriber.
+            Subscription ref will be unique within this.
+        all_or_subscription_ref:
+    """
+
     subscriber_ref: ParticipantRefStructure | None = field(
         default=None,
         metadata={

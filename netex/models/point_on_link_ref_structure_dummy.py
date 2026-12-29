@@ -9,6 +9,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PointOnLinkRefStructureDummy(PointRefStructure):
+    """
+    Type for a reference to a POINT ON LINK.
+
+    Attributes:
+        order: Order of point on link. -v2.0
+    """
+
     class Meta:
         name = "PointOnLinkRefStructure_Dummy"
 

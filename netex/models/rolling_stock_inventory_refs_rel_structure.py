@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RollingStockInventoryRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of ROLLING STOCK INVENTORYs.
+    """
+
     class Meta:
         name = "rollingStockInventoryRefs_RelStructure"
 

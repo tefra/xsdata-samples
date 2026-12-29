@@ -13,6 +13,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckPathJunctionRefsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of DECK PATH JUNCTIONs.
+
+    Attributes:
+        deck_path_junction: DECK PATH JUNCTION for a DECK.
+    """
+
     class Meta:
         name = "deckPathJunctionRefs_RelStructure"
 

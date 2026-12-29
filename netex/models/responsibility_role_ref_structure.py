@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ResponsibilityRoleRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a RESPONSIBILITY ROLE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ResponsibilityRoleRefStructure
+    """
+
     name_of_ref_class: NameOfClassResponsibilityRoleRefStructureType = field(
         default=NameOfClassResponsibilityRoleRefStructureType.RESPONSIBILITY_ROLE,
         metadata={

@@ -10,6 +10,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LanguageUsageStructure:
+    """
+    Type describing language usage properties.
+
+    Attributes:
+        language: Language whose usage is described.
+        language_use: Usages of language supported. Based on UN terms.
+    """
+
     language: str = field(
         metadata={
             "name": "Language",

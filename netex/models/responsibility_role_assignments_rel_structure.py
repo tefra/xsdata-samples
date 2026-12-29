@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ResponsibilityRoleAssignmentsRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of RESPONSIBILITY ROLE ASSIGNMENTs.
+    """
+
     class Meta:
         name = "responsibilityRoleAssignments_RelStructure"
 

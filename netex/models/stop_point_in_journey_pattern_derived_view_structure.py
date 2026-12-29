@@ -25,6 +25,30 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StopPointInJourneyPatternDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for STOP POINT IN JOURNEY PATTERN VIEW.
+
+    Attributes:
+        point_in_journey_pattern_ref:
+        visit_number: Count of number of visits to this stop - as per
+            SIRI use. Default is 1
+        fare_scheduled_stop_point_ref_or_scheduled_stop_point_ref_or_scheduled_stop_point_view:
+        onward_timing_link_view:
+        onward_service_link_ref_or_onward_service_link_view:
+        timing_point_status: Nature of TIMING POINT. Default is primary.
+        is_wait_point: Whether point is a wait point.
+        time_demand_type_ref_or_timeband_ref:
+        wait_time: Wait time as interval. OPTIMISATION assuming default
+            Time Demand. Use this to declare a single time. on a
+            specific journey Other wise a list of times for different
+            time demands for a JOURNEY PATTERN used in many different
+            times.
+        scheduled_headway_interval: Scheduled normal headway interval.
+        minimum_headway_interval: Minimum headway interval.
+        maximum_headway_interval: Maximum headway interval.
+        order: Order of CALL within Journey. -v2.0
+    """
+
     class Meta:
         name = "StopPointInJourneyPattern_DerivedViewStructure"
 

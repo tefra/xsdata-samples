@@ -6,6 +6,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassAddressablePlaceRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    AddressablePlace.
+    """
+
     ACCESS_SPACE = "AccessSpace"
     ADDRESSABLE_PLACE = "AddressablePlace"
     BOARDING_POSITION = "BoardingPosition"

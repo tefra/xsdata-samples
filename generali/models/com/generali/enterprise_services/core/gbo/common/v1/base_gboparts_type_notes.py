@@ -11,10 +11,6 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 
 @dataclass(kw_only=True)
 class BaseGbopartsTypeNotes:
-    """
-    :ivar note: Notes related to the entity.
-    """
-
     class Meta:
         global_type = False
 
@@ -25,5 +21,6 @@ class BaseGbopartsTypeNotes:
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
             "min_occurs": 1,
+            "doc": "Notes related to the entity.",
         },
     )

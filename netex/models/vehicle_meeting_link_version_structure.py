@@ -12,6 +12,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleMeetingLinkVersionStructure(LinkVersionStructure):
+    """
+    Type for VEHICLE MEETING LINK.
+
+    Attributes:
+        from_point_ref: Identifier of VEHICLE MEETING POINT from which
+            Link starts.
+        to_point_ref: Identifier of VEHICLE MEETING POINT at which Link
+            ends.
+    """
+
     class Meta:
         name = "VehicleMeetingLink_VersionStructure"
 

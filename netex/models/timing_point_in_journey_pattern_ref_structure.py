@@ -16,6 +16,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TimingPointInJourneyPatternRefStructure(
     PointInJourneyPatternRefStructure
 ):
+    """
+    Type for reference to a TIMING POINT JOURNEY PATTERN.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TimingPointInJourneyPatternRefStructure
+    """
+
     name_of_ref_class: NameOfClassTimingPointInJourneyPatternRefStructureType = field(
         default=NameOfClassTimingPointInJourneyPatternRefStructureType.TIMING_POINT_IN_JOURNEY_PATTERN,
         metadata={

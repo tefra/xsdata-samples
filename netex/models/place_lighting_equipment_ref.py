@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PlaceLightingEquipmentRef(AccessEquipmentRefStructure):
+    """
+    Identifier of an PLACE LIGHTING EQUIPMENT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

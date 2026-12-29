@@ -17,17 +17,6 @@ class QueryExpressionType:
     """
     A query expression that allows complex queries to be formulated out of
     a series of value expressions (criteria).
-
-    :ivar value_expression: The value to be matched in a query criteria.
-        The repeating structure allows more than one value to be
-        specified, these must be taken as an implict OR function, i.e.
-        This Value-1 OR Value-2 OR Value-3.
-    :ivar logical_operator_code: A field indicating how consecutive
-        query expression should be evaluated, e.g. Condition-1 AND
-        Condition-2.
-    :ivar negation_indicator: An indicator of whether the query
-        expression should have a NOT applied to it, i.e. does NOT equal
-        or is NOT less than.
     """
 
     value_expression: list[ValueExpressionType] = field(
@@ -36,6 +25,12 @@ class QueryExpressionType:
             "name": "ValueExpression",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "The value to be matched in a query criteria. The repeating "
+                "structure allows more than one value to be specified, these "
+                "must be taken as an implict OR function, i.e. This Value-1 OR"
+                " Value-2 OR Value-3."
+            ),
         },
     )
     logical_operator_code: LogicalOperatorCodeType | None = field(
@@ -43,6 +38,10 @@ class QueryExpressionType:
         metadata={
             "name": "logicalOperatorCode",
             "type": "Attribute",
+            "doc": (
+                "A field indicating how consecutive query expression should be"
+                " evaluated, e.g. Condition-1 AND Condition-2."
+            ),
         },
     )
     negation_indicator: bool | None = field(
@@ -50,5 +49,9 @@ class QueryExpressionType:
         metadata={
             "name": "negationIndicator",
             "type": "Attribute",
+            "doc": (
+                "An indicator of whether the query expression should have a "
+                "NOT applied to it, i.e. does NOT equal or is NOT less than."
+            ),
         },
     )

@@ -12,6 +12,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LiftCallEquipmentVersionStructure(AccessEquipmentVersionStructure):
+    """
+    Attributes:
+        call_button_height: Height of call button from ground.
+        raised_buttons: Whether buttons are raised.
+        braille_buttons: Whether buttons have braille.
+        ground_mark_aligned_with_button: Indicates a tactile marker on
+            floor under the buttons (or aligned with). +v1.1
+        audio_announcements: Whether LIFT has AudioAnnouncements.
+        magnetic_induction_loop: Indicates existence of a magnetic
+            induction loop. +v1.1
+        door_orientation: The direction from which to approach the
+            door(s).
+        monitoring_remote_control: Whether the lift is equipped with a
+            remote operation control system.
+    """
+
     class Meta:
         name = "LiftCallEquipment_VersionStructure"
 

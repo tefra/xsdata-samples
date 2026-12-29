@@ -15,6 +15,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class MonitoredVehicleSharingParkingBayVersionStructure(
     VehicleSharingParkingBayVersionStructure
 ):
+    """
+    Type for MONITORED VEHICLE SHARING PARKING BAY.
+
+    Attributes:
+        status: Current status
+        parking_bay_status_ref:
+    """
+
     class Meta:
         name = "MonitoredVehicleSharingParkingBay_VersionStructure"
 

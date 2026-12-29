@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class WaitingRoomEquipmentRefStructure(SiteEquipmentRefStructure):
+    """
+    Type for a reference to an WAITING ROOM EQUIPMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            WaitingRoomEquipmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassWaitingRoomEquipmentRefStructureType = field(
         default=NameOfClassWaitingRoomEquipmentRefStructureType.WAITING_ROOM_EQUIPMENT,
         metadata={

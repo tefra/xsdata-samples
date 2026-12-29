@@ -22,10 +22,6 @@ class CacheType(BaseHeaderType):
     Mandatory cache parameter supported by all services (a service must
     understand the directive even if no caching support in the service –
     this allows for future extensibility of the service implementation).
-
-    :ivar use_cache: Indicates whether caching should be used or not.
-    :ivar max_age_quantity:
-    :ivar last_modified_date_time:
     """
 
     use_cache: CacheOptions = field(
@@ -33,6 +29,7 @@ class CacheType(BaseHeaderType):
             "name": "UseCache",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/headers/v1",
+            "doc": "Indicates whether caching should be used or not.",
         }
     )
     max_age_quantity: int | None = field(

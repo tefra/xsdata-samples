@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class DynamicVehicleMeetingPointAssignment(
     DynamicVehicleMeetingPointAssignmentVersionStructure
 ):
+    """
+    Dynamic allocation of a VEHICLE MEETING ASSIGNMENT. +v1.2.2.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

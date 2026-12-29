@@ -51,6 +51,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleMeetingPlaceVersionStructure(AddressablePlaceVersionStructure):
+    """
+    Type for VEHICLE MEETING PLACE.
+    """
+
     class Meta:
         name = "VehicleMeetingPlace_VersionStructure"
 

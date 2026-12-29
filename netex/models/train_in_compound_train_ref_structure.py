@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrainInCompoundTrainRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a TRAIN IN COMPOUND TRAIN.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TrainInCompoundTrainRefStructure
+    """
+
     name_of_ref_class: NameOfClassTrainInCompoundTrainRefStructureType = field(
         default=NameOfClassTrainInCompoundTrainRefStructureType.TRAIN_IN_COMPOUND_TRAIN,
         metadata={

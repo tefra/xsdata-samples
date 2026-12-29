@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfEntitiesRefDummy(VersionOfObjectRefStructure):
+    """
+    Reference to a GROUP OF ENTITies.
+    """
+
     class Meta:
         name = "GroupOfEntitiesRef_Dummy"
         namespace = "http://www.netex.org.uk/netex"

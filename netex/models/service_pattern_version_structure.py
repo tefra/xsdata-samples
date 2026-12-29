@@ -40,6 +40,35 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServicePatternVersionStructure(LinkSequenceVersionStructure):
+    """
+    Type for a SERVICE PATTERN.
+
+    Attributes:
+        route_ref_or_route_view:
+        direction_type: DIRECTION of JOURNEY PATTERN. Should be same as
+            for ROUTE on which PATTERN is based.
+        direction_ref_or_direction_view:
+        destination_display_ref_or_destination_display_view:
+        type_of_journey_pattern_ref:
+        operational_context_ref:
+        timing_pattern_ref: Reference to a TIMING PATTERN.
+        booking_arrangements: Booking Arrangements for JOURNEY PATTERN
+            Points
+        notice_assignments: Notices for JOURNEY PATTERN Points may be
+        run_times: Ordered run times for JOURNEY PATTERN, specific to a
+            TIME DEMAND TYPE.
+        wait_times: WAIT TIMEs for JOURNEY PATTERN, specific to a TIME
+            DEMAND TYPE.
+        headways: Wait times for TIMING POINT. There may be different
+            times for different time demands.
+        layovers: Layovers associated with JOURNEY PATTERN.
+        journey_patterns: JOURNEY PATTERNs that make up SERVICE PATTERN.
+        points_in_sequence: Ordered collection of POINTs making up the
+            SERVICE PATTERN.
+        links_in_sequence: Ordered collection of LINKS making up the
+            SERVICE PATTERN.
+    """
+
     class Meta:
         name = "ServicePattern_VersionStructure"
 

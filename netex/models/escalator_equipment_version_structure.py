@@ -9,6 +9,21 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EscalatorEquipmentVersionStructure(StairEquipmentVersionStructure):
+    """
+    Type for an ESCALATOR EQUIPMENT.
+
+    Attributes:
+        tactile_actuators: Whether there are buttons to start the
+            ESCALATOR if it is not moving, and whether these buttons are
+            intended and suited for the visually impaired.
+        energy_saving: Whether ESCALATOR is Energy Saving.
+        dogs_must_be_carried: Whether dogs must be carried on ESCALATOR.
+            +v1.1
+        escalator_with_landing: Whether ESCALATOR has a landing. +v1.1
+        monitoring_remote_control: Whether the escalator is equipped
+            with a remote operation control system.
+    """
+
     class Meta:
         name = "EscalatorEquipment_VersionStructure"
 

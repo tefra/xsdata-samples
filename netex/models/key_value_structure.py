@@ -7,6 +7,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class KeyValueStructure:
+    """
+    Type for a Key List.
+
+    Attributes:
+        key: Identifier of value e.g. System.
+        value: Value for alternative key.
+        type_of_key: Identifier of type of key.
+    """
+
     key: str = field(
         metadata={
             "name": "Key",

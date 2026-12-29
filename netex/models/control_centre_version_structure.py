@@ -13,6 +13,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ControlCentreVersionStructure(OrganisationPartVersionStructure):
+    """
+    Type for CONTROL CENTRE.
+
+    Attributes:
+        number: Number used to identify CONTROL CENTRE.
+        control_centre_code: Unique alphanumeric identification of
+            CONTROL CENTRE used to identify source of request to
+            external systems.
+        department_ref:
+    """
+
     class Meta:
         name = "ControlCentre_VersionStructure"
 

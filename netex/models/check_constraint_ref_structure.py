@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CheckConstraintRefStructure(AssignmentRefStructure):
+    """
+    Type for a reference to a CHECK CONSTRAINT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            CheckConstraintRefStructure
+    """
+
     name_of_ref_class: NameOfClassCheckConstraintRefStructureType = field(
         default=NameOfClassCheckConstraintRefStructureType.CHECK_CONSTRAINT,
         metadata={

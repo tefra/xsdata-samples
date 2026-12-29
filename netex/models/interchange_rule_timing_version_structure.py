@@ -15,6 +15,25 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class InterchangeRuleTimingVersionStructure(
     JourneyTimingVersionedChildStructure
 ):
+    """
+    Type for INTERCHANGE RULE TIMING.
+
+    Attributes:
+        standard_wait_time: Standard wait time for INTERCHANGE.
+        maximum_wait_time: Maximum wait time for INTERCHANGE.
+        maximum_automatic_wait_time: Maximum automatic wait time for
+            INTERCHANGE.
+        standard_transfer_time: Standard transfer duration for
+            INTERCHANGE.
+        minimum_transfer_time: Maximum transfer duration for
+            INTERCHANGE.
+        maximum_transfer_time: Maximum transfer duration for
+            INTERCHANGE.
+        control_centre_notify_threshold: Interval before CONTROL CENTRE
+            should be notified associated with SERVICE JOURNEY
+            INTERCHANGE.
+    """
+
     class Meta:
         name = "InterchangeRuleTiming_VersionStructure"
 

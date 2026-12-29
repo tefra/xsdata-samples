@@ -11,6 +11,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TransferRestrictionsInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of TRANSFER RESTRICTION.
+
+    Attributes:
+        transfer_restriction: A CONSTRAINT that can be applied on a
+            CONNECTION or INTERCHANGE between two SCHEDULED STOP POINT,
+            preventing or forbidding the passenger to use it.
+    """
+
     class Meta:
         name = "transferRestrictionsInFrame_RelStructure"
 

@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class GroupOfDistanceMatrixElementsRefsRelStructure(
     OneToManyRelationshipStructure
 ):
+    """
+    Type for a list of GROUP OF DISTANCE MATRIX ELEMENTs.
+    """
+
     class Meta:
         name = "groupOfDistanceMatrixElementsRefs_RelStructure"
 

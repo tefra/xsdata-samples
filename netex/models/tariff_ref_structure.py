@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TariffRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for Reference to a TARIFF.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TariffRefStructure
+    """
+
     name_of_ref_class: NameOfClassTariffRefStructureType = field(
         default=NameOfClassTariffRefStructureType.TARIFF,
         metadata={

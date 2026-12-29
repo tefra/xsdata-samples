@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassSeriesConstraintRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    SeriesConstraint.
+    """
+
     SERIES_CONSTRAINT = "SeriesConstraint"

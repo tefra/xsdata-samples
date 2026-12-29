@@ -13,6 +13,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LayerVersionStructure(GroupOfEntitiesVersionStructure):
+    """
+    Type for LAYER.
+
+    Attributes:
+        location_system: Reference to a PURPOSE OF GROUPING.
+        version_frames: Members of GROUP OF ENTITies.
+        members: Members of GROUP OF ENTITies.
+    """
+
     class Meta:
         name = "Layer_VersionStructure"
 

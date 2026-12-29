@@ -10,6 +10,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DataSourceVersionStructure(TypeOfValueVersionStructure):
+    """
+    Type for DATA SOURCE.
+
+    Attributes:
+        email: Contact email for data queries.
+        data_licence_code: Data Licence identifier. +v1.2.2
+        data_licence_url: URL for Data Licence +v1.2.2
+    """
+
     class Meta:
         name = "DataSource_VersionStructure"
 

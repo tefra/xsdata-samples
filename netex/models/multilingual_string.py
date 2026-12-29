@@ -10,6 +10,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class MultilingualString:
+    """
+    *Either* use with simple text (as in NeTEx prior to v2.0) or use *only*
+    Text elements within the MultilingualString.
+
+    The old version (simple text) will be deprecated. As this is a mixed
+    type this is not currently enforced by the schema.
+    """
+
     lang: str | None = field(
         default=None,
         metadata={

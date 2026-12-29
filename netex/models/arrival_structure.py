@@ -34,6 +34,37 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ArrivalStructure:
+    """
+    Reorganisation of Passing times as arrival.
+
+    Attributes:
+        time: Latest Arrival time.
+        day_offset: Number of days after the starting day of the
+            journey. Default is 0 for same day.
+        for_alighting: Whether alighting is allowed at the stop Default
+            is true.
+        is_flexible: Whether use of stop is flexible, i.e. requires
+            phoning to arrange. Must be a FLEXIBLE LINE. Default is
+            false.
+        journey_part_ref:
+        journey_meetings: JOURNEY MEETINGs for visit.
+        interchanges: INTERCHANGEs for visit.
+        interchange_rules: INTERCHANGE RULEs for visit.
+        time_demand_type_ref_or_timeband_ref:
+        duty_part_ref:
+        choice:
+        dynamic_stop_assignment:
+        accessibility_assessment:
+        check_constraint:
+        notice_assignments: NOTICEs of a CALL that apply only to the
+            Arrival or departure.
+        passenger_at_stop_times: Times by which passenger should be at
+            stop for specific processes such as baggage checking,
+            passport control and security - may be earlier than the
+            departure time for departures, or later than arrival time
+            for arrivals. +v2.0
+    """
+
     time: XmlTime | None = field(
         default=None,
         metadata={

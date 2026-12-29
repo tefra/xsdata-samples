@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class DistributionChannelTypeEnumeration(StrEnum):
+    """
+    Allowed values for DISTRIBUTION CHANNEL TYPE Type.
+    """
+
     AT_STOP = "atStop"
     ON_BOARD = "onBoard"
     ONLINE = "online"

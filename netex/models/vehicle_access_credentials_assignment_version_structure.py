@@ -23,6 +23,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleAccessCredentialsAssignmentVersionStructure(
     AssignmentVersionStructure
 ):
+    """
+    Type for VEHICLE ACCESS CREDENTIALs ASSIGNMENT restricts id.
+    """
+
     class Meta:
         name = "VehicleAccessCredentialsAssignment_VersionStructure"
 

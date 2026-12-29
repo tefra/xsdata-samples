@@ -13,6 +13,78 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ConditionSummaryStructure:
+    """
+    Type for condition summary.
+
+    Attributes:
+        fare_structure_type: TypeOfFareCondition.
+        tariff_basis: Basis used to compute fares.
+        has_notices: Whether the product has NOTICEs associated with it.
+        provides_card: Whether the product provides a card with it.
+        goes_on_card: Whether the product requires a card to fulfil it.
+        is_personal: Whether the product is personalised or anonymous.
+        requires_photo: Whether the product requires a photo.
+        must_carry: Whether the product requires the card to be carried
+            by the user.
+        requires_account: Whether the product requires the user to
+            register for an account for billing. +v1.1
+        is_supplement: Whether the product is a supplement to another
+            product.
+        requires_entitlement: Whether the product requires ENTITLEMENT
+            REQUIRED other products.
+        gives_entitlement: Whether the product grants ENTITLEMENT
+            REQUIRED other products.
+        has_operator_restrictions: Restrictions on which OPERATOR's
+            services can be used.
+        has_travel_time_restrictions: Whether there are restrictions on
+            travel durations.
+        has_route_restrictions: Whether there are restrictions on which
+            routes can be used.
+        train_restrictions: Restrictions on which trains can be used.
+        has_zone_restrictions: Whether there are restrictions on which
+            zones can be used.
+        can_break_journey: Whether the journey can be interrupted by a
+            stay at an intermediate station.
+        return_trips_only: Whether the return trip must also be
+            purchased.
+        night_train: Whether the trip uses a night Train.
+        can_change_class: Whether the class of usage can subsequently be
+            changed on a ticket.
+        is_refundable: Whether the ticket can be refunded.
+        is_exchangable: Whether the ticket can be exchanged.
+        has_exchange_fee: Whether there is a charge for exchanges.
+        has_discounted_fares: Whether there are any types of discounted
+            fare for the FARE PRODUCT.
+        allow_additional_discounts: Whether the product allows discounts
+            to be compounded.
+        allow_companion_discounts: Whether the product allows a
+            companion discount for eligible users.
+        has_minimum_price: Whether a minimum price applies to FARE
+            PRODUCT.
+        requires_positive_balance: Whether if combined with other
+            products on the same smart card, requires an overall balance
+            for any product to work. Eg a Travel Pass may be disabled if
+            the Pay as you go for other areas in in arrears.
+        requires_deposit: Requires a deposit. +v1.2.2
+        no_cash_payment: Cash payment not accepted. +v1.2.2
+        has_purchase_conditions: Whether the product has purchase
+            conditions.
+        has_dynamic_pricing: Whether there is dynamic i.e. yield managed
+            pricing for the product.
+        requires_reservation: Whether the product requires a
+            reservation.
+        has_reservation_fee: Whether there is a charge for reservations.
+        has_quota: Whether the product has quotas.
+        penalty_if_without_ticket: Whether there is a penalty for
+            travelling without a ticket, i.e. tickets can not be bought
+            on-board. +v1.1
+        available_on_subscription: Whether the product is available on
+            subscription. +v1.1
+        unlimited_mileage: Whether mileage is unlimited. +v1.2.2
+        like_for_like_refuelling: Refuelling policy. +v1.2.2
+        vehicle_collection: Vehicle collection process. +v1.2.2
+    """
+
     fare_structure_type: FareStructureTypeEnumeration | None = field(
         default=None,
         metadata={

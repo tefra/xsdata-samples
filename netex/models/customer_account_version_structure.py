@@ -30,6 +30,33 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CustomerAccountVersionStructure(DataManagedObjectStructure):
+    """
+    Type for CUSTOMER ACCOUNT.
+
+    Attributes:
+        name: Name of CUSTOMER ACCOUNT.
+        description: Description of CUSTOMER ACCOUNT.
+        start_date: Start Date of CUSTOMER ACCOUNT.
+        end_date: End Date of CUSTOMER ACCOUNT.
+        customer_ref:
+        type_of_customer_account_ref:
+        customer_account_status_ref:
+        customer_account_status_type: Standard values for account
+            status. +v1.1
+        fare_contracts: FARE CONTRACTs for CUSTOMER ACCOUNT +v1.1.
+        customer_account_entries: FARE CONTRACT ENTRIES that relate to
+            the CUSTOMER ACCOUNT. Normally these are embedded in a FARE
+            CONTRACT governing the account itself. For convenience they
+            may also be referenced or embedded directly in the CUSTOMER
+            ACCOUNT. +V2.0
+        customer_purchase_packages: CUSTOMER PURCHASE PACKAGES for
+            CUSTOMER ACCOUNT.
+        customer_payment_means_ref:
+        payment_means: PAYMENT MEANS for CUSTOMER ACCOUNT. +v1.2.2
+        medium_access_devices: MEDIUM APPLICATION INSTANCES for CUSTOMER
+            ACCOUNT. +v1.2.2
+    """
+
     class Meta:
         name = "CustomerAccount_VersionStructure"
 

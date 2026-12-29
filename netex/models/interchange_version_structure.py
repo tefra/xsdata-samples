@@ -19,6 +19,51 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class InterchangeVersionStructure(DataManagedObjectStructure):
+    """
+    Type for INTERCHANGE.
+
+    Attributes:
+        name: Name of INTERCHANGE.
+        description: Description of SCHEDULED STOP POINT feeding
+            INTERCHANGE.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        external_interchange_ref: An alternative code that uniquely
+            identifies the INTERCHANGE. Specifically for use in AVMS
+            systems. For VDV compatibility. DEPRECATED - use
+            privateCodes. -v2.0
+        connection_ref: Reference to a CONNECTION Link over which the
+            INTERCHANGE takes place.
+        priority: Priority to assign to this INTERCHANGE.
+        stay_seated: Whether the passenger can remain in vehicle (i.e.
+            block linking). Default is false: the passenger must change
+            vehicles for this INTERCHANGE. Default is false.
+        cross_border: Whether INTERCHANGE involves crossing an
+            international border. Default is false.
+        planned: Whether INTERCHANGE is planned in a timetable. Default
+            is true.
+        guaranteed: Whether INTERCHANGE is guaranteed. Default is false.
+        advertised: Whether INTERCHANGE is advertised as an interchange.
+            Default is true.
+        controlled: Whether INTERCHANGE is controlled in real-time.
+            Default is true.
+        connection_certainty: Nature of guarantee to connection.
+        standard_wait_time: Standard wait time for INTERCHANGE.
+        maximum_wait_time: Maximum wait time for INTERCHANGE.
+        maximum_automatic_wait_time: Maximum automatic wait time for
+            INTERCHANGE.
+        standard_transfer_time: Standard transfer duration for
+            INTERCHANGE.
+        minimum_transfer_time: Maximum transfer duration for
+            INTERCHANGE.
+        maximum_transfer_time: Maximum transfer duration for
+            INTERCHANGE.
+        control_centre_notify_threshold: Interval before CONTROL CENTRE
+            should be notified associated with SERVICE JOURNEY
+            INTERCHANGE.
+        transfer_modes: ACCESS MODES by which the transfer can be made.
+        notice_assignments: NOTICEs of an interchange.
+    """
+
     class Meta:
         name = "Interchange_VersionStructure"
 

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfAccessRightAssignmentRefStructure(TypeOfValueRefStructure):
+    """
+    Type for Reference to a TYPE OF ACCESS RIGHT ASSIGNMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfAccessRightAssignmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfAccessRightAssignmentRefStructureType = field(
         default=NameOfClassTypeOfAccessRightAssignmentRefStructureType.TYPE_OF_ACCESS_RIGHT_ASSIGNMENT,
         metadata={

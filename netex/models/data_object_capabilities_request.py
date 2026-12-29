@@ -11,5 +11,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DataObjectCapabilitiesRequest(ServiceCapabilitiesRequestStructure):
+    """
+    Request for information about DATA OBJECT Service Capabilities.
+
+    Answered with DataObjectCapabilitiesResponse.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

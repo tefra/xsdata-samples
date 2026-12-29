@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CallRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to an ADDRESSED PLACE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            CallRefStructure
+    """
+
     name_of_ref_class: NameOfClassCallRefStructureType = field(
         default=NameOfClassCallRefStructureType.CALL,
         metadata={

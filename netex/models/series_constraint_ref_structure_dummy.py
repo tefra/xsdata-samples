@@ -9,6 +9,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SeriesConstraintRefStructureDummy(PriceableObjectRefStructure):
+    """
+    Extending type for Reference to a SERIES CONSTRAINT.
+
+    Attributes:
+        order: order of constraint. -v2.0
+    """
+
     class Meta:
         name = "SeriesConstraintRefStructure_Dummy"
 

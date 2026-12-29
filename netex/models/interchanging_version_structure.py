@@ -17,6 +17,24 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class InterchangingVersionStructure(UsageParameterVersionStructure):
+    """
+    Type for INTERCHANGING.
+
+    Attributes:
+        can_interchange: Whether an interchange can be made.
+        from_mode: PT MODE from which interchange is made.
+        to_mode: PT MODE to which interchange is made.
+        maximum_number_of_interchanges: Maximum number of interchanges
+            between SERVICE JOURNEYs that can be made in a single TRIP.
+        maximum_time_to_make_atransfer: Whether fare for return trip is
+            simply double the single fare.
+        can_break_journey: Whether the Journey can be interrupted, i.e.
+            leave stop point and return.
+        cross_border: Whether interchanging crosses a border.
+        register_break_of_journey: Whether the Journey can be
+            interrupted, i.e. leave stop point and return. +v1.1
+    """
+
     class Meta:
         name = "Interchanging_VersionStructure"
 

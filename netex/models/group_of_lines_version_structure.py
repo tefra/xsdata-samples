@@ -30,6 +30,25 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfLinesVersionStructure(GroupOfEntitiesVersionStructure):
+    """
+    Type for GROUP OF LINES.
+
+    Attributes:
+        use_to_exclude: Whether contents of Group should be used to
+            exclude (true) from a large list . The default is include
+            (i.e.false)
+        members: LINEs in GROUP OF LINEs.
+        main_line_ref: Primary LINE in GROUP OF LINEs, if relevant.
+        transport_mode: Primary PUBLIC TRANSPORT MODE of NETWORK.
+        transport_submode:
+        mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref:
+        group_of_lines_type: Classification of GROUP OF LINES. +v1.1
+        payment_methods: Payment Methods allowed on LINE. +v1.1
+        types_of_payment_method: TYPES OF PAYMENT METHOD allowed on
+            LINE. +v1.1
+        purchase_moment: PURCHASE MOMENT types allowed on LINE. +v1.1
+    """
+
     class Meta:
         name = "GroupOfLines_VersionStructure"
 

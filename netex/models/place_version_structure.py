@@ -10,6 +10,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PlaceVersionStructure(ZoneVersionStructure):
+    """
+    Type for a PLACE.
+
+    Attributes:
+        place_types: Classification of PLACE.
+    """
+
     class Meta:
         name = "Place_VersionStructure"
 

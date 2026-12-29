@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PathLinkInSequenceRefStructure(LinkInSequenceRefStructure):
+    """
+    Type for Reference to a PATH LINK IN SEQUENCE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            PathLinkInSequenceRefStructure
+    """
+
     name_of_ref_class: NameOfClassPathLinkInSequenceRefStructureType = field(
         default=NameOfClassPathLinkInSequenceRefStructureType.PATH_LINK_IN_SEQUENCE,
         metadata={

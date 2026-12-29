@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfFareContractEntry(TypeOfFareContractEntryVersionStructure):
+    """
+    A classification of a FARE CONTRACT ENTRY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

@@ -13,8 +13,6 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 class SmsnumberType:
     """
     The definition for an SMS number.
-
-    :ivar full_number_text: The full SMS number.
     """
 
     class Meta:
@@ -25,5 +23,6 @@ class SmsnumberType:
             "name": "FullNumberText",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": "The full SMS number.",
         }
     )

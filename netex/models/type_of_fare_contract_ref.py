@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfFareContractRef(TypeOfFareContractRefStructure):
+    """
+    Reference to a TYPE OF FARE CONTRACT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

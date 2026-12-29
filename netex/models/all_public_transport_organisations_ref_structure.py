@@ -13,4 +13,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class AllPublicTransportOrganisationsRefStructure(
     AllTransportOrganisationsRefStructure
 ):
-    pass
+    """
+    Type for a reference to all TRANSPORT ORGANISATIONs.
+    """

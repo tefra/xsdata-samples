@@ -15,6 +15,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleJourneyLayoversRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of for a VEHICLE JOURNEY LAYOVERs.
+
+    Attributes:
+        vehicle_journey_layover: VEHICLE JOURNEY LAYOVER for a specified
+            TIME DEMAND TYPE.
+    """
+
     class Meta:
         name = "vehicleJourneyLayovers_RelStructure"
 

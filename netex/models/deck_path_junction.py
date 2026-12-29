@@ -11,6 +11,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckPathJunction(DeckPathJunctionVersionStructure):
+    """
+    A designated point, inside a DECK SPACE , at which two or more DECK
+    PATH LINKs may connect or branch. +V2.0.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

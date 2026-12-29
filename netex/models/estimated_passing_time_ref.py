@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class EstimatedPassingTimeRef(EstimatedPassingTimeRefStructure):
+    """
+    Reference to an ESTIMATED PASSING TIME.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

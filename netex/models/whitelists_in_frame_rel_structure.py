@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class WhitelistsInFrameRelStructure(FrameContainmentStructure):
+    """
+    Type for containment in frame of BLACK LISTS. +v1.1.
+    """
+
     class Meta:
         name = "whitelistsInFrame_RelStructure"
 

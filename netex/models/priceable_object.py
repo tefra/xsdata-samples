@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PriceableObject(PriceableObjectVersionStructure):
+    """
+    An element that may have a FARE PRICE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

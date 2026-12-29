@@ -11,6 +11,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class UicProductCharacteristic:
+    """
+    Classification of UIC Product Characteristics type - UIC 7139 Code
+    list.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

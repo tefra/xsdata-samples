@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassTypeOfPaymentMethodRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    TypeOfPaymentMethod.
+    """
+
     TYPE_OF_PAYMENT_METHOD = "TypeOfPaymentMethod"

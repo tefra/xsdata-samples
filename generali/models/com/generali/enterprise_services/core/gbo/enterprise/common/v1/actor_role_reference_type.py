@@ -28,11 +28,6 @@ class ActorRoleReferenceType(BaseReferenceComponentType):
     """
     A component defining a reference to a Party indicating the Role being
     undertaken by the Individual or Organisation.
-
-    :ivar organisation: The details of the organisation actor.
-    :ivar individual: The details of the individual actor.
-    :ivar thing: The details of the thing actor.
-    :ivar contact_points:
     """
 
     organisation: OrganisationActorType | None = field(
@@ -41,6 +36,7 @@ class ActorRoleReferenceType(BaseReferenceComponentType):
             "name": "Organisation",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "The details of the organisation actor.",
         },
     )
     individual: IndividualActorType | None = field(
@@ -49,6 +45,7 @@ class ActorRoleReferenceType(BaseReferenceComponentType):
             "name": "Individual",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "The details of the individual actor.",
         },
     )
     thing: ThingActorType | None = field(
@@ -57,6 +54,7 @@ class ActorRoleReferenceType(BaseReferenceComponentType):
             "name": "Thing",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "The details of the thing actor.",
         },
     )
     contact_points: ActorRoleReferenceTypeContactPoints | None = field(

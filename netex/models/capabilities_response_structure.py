@@ -10,6 +10,10 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class CapabilitiesResponseStructure(ProducerResponseStructure):
+    """
+    Type for the capabilities of an implementation.
+    """
+
     data_object_capabilities_response: DataObjectCapabilitiesResponse = field(
         metadata={
             "name": "DataObjectCapabilitiesResponse",

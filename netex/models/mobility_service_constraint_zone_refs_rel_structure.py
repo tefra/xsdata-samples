@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class MobilityServiceConstraintZoneRefsRelStructure(
     OneToManyRelationshipStructure
 ):
+    """
+    Type for a list of MOBILITY SERVICE CONSTRAINT ZONEs.
+    """
+
     class Meta:
         name = "mobilityServiceConstraintZoneRefs_RelStructure"
 

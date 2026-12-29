@@ -31,6 +31,31 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RechargingStepVersionStructure(VersionedChildStructure):
+    """
+    Type for RECHARGING STEP.
+
+    Attributes:
+        name: Name of RECHARGING STEP.
+        description: Description of RECHARGING STEP.
+        charge_energy: Quantity of energy for charging in Watt Hours
+            [Wh].
+        target_energy: Target energy quantity in the vehicle on
+            departure after charging.
+        preparation_duration: Duration of the setup process.
+        charging_duration: Duration of the charging process without
+            preparation or finishing time.
+        finalisation_duration: Duration of the unhooking process.
+        choice:
+        point_in_journey_pattern_ref:
+        vehicle_charging_equipment_ref: Equipment used for charging
+        recharging_equipment_profile_ref: Profile used for charging
+        vehicle_types: TYPES OF VEHICLE possibly compatible with this
+            recharging plan and step.
+        vehicles: VEHICLEs possibly compatible with this recharging plan
+            and step.
+        order: -v2.0
+    """
+
     class Meta:
         name = "RechargingStep_VersionStructure"
 

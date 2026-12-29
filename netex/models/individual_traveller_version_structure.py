@@ -20,6 +20,25 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class IndividualTravellerVersionStructure(DataManagedObjectStructure):
+    """
+    Type for INDIVIDUAL TRAVELLER.
+
+    Attributes:
+        name: Name of Traveller
+        customer_ref:
+        identity_verified: Whether the traveller's identify has been
+            verified.
+        ranking: Mean rating for traveller
+        gender: Gender of traveller.
+        talkative: Whether traveller likes to talk.
+        smoker: Whether traveller likes to talk.
+        languages: Languages spoken
+        vehicle_pooling_driver_infos: VEHICLE POOLING DRIVER INFO for
+            traveller.
+        individual_passenger_infos: INDIVIDUAL PASSENGER INFO for
+            traveller.
+    """
+
     class Meta:
         name = "IndividualTraveller_VersionStructure"
 

@@ -21,6 +21,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypesOfFrameRelStructure(OneToManyRelationshipStructure):
+    """
+    A collection of one or more TYPEs OF VERSION FRAME.
+    """
+
     class Meta:
         name = "typesOfFrame_RelStructure"
 
@@ -49,6 +53,23 @@ class TypesOfFrameRelStructure(OneToManyRelationshipStructure):
 
 @dataclass(kw_only=True)
 class TypeOfFrameValueStructure(TypeOfEntityVersionStructure):
+    """
+    Type for a TYPE OF VERSION FRAME.
+
+    Attributes:
+        type_of_validity_ref:
+        frame_class_ref: Class of VERSION FRAME to contain classes.
+        classes: Classes that should be present in FRAME.
+        types_of_entity: TYPES OF ENTITY to include in frame.
+        includes: Types of frame included in frame.
+        locating_system_ref: Required spatial coordinate system
+            (srsName). E.g. WGS84 Value to use for location elements
+            using coordinates if not specified on individual elements.
+        modification_set: Whether contained elements must be whole set
+            or can be just a Delta.
+        layer_ref:
+    """
+
     class Meta:
         name = "TypeOfFrame_ValueStructure"
 
@@ -118,6 +139,13 @@ class TypeOfFrameValueStructure(TypeOfEntityVersionStructure):
 
 @dataclass(kw_only=True)
 class TypeOfFrame(TypeOfFrameValueStructure):
+    """
+    Classification of TYPE OF VERSION FRAME.
+
+    Attributes:
+        id: Reference to a TYPE OF FRAME.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

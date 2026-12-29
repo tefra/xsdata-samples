@@ -11,6 +11,21 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BatteryEquipmentVersionStructure(PlaceEquipmentVersionStructure):
+    """
+    Type for a BATTERY EQUIPMENT.
+
+    Attributes:
+        battery_capacity: Battery capacity stated by the manufacturer in
+            Watt Hours [Wh]
+        battery_usable_capacity: Usable battery capacity stated in Watt
+            Hours [Wh]
+        nominal_voltage: Voltage for battery in volts.
+        maximum_charging_power: Maximum charging power of the grid
+            supply [W]. The sum of the current power of all connected
+            charging points cannot exceed this value.
+        type_of_battery_chemistry_ref:
+    """
+
     class Meta:
         name = "BatteryEquipment_VersionStructure"
 

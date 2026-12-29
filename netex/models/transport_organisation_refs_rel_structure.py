@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TransportOrganisationRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of references to an OPERATOR.
+    """
+
     class Meta:
         name = "transportOrganisationRefs_RelStructure"
 

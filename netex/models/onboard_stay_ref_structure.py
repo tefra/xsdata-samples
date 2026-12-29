@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OnboardStayRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a ONBOARD STAY.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            OnboardStayRefStructure
+    """
+
     name_of_ref_class: NameOfClassOnboardStayRefStructureType = field(
         default=NameOfClassOnboardStayRefStructureType.ONBOARD_STAY,
         metadata={

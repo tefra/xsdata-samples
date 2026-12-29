@@ -19,20 +19,6 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class FeedbackProgramPolicies:
-    """
-    :ivar consumer_id: Consumer's ID or token. Maps to a username or ID
-        in GeR.
-    :ivar transmission_id: Event which triggered this update by the
-        consumer. Maps to PCR transmission key.
-    :ivar program_id: Program reference in GeR.
-    :ivar local_program_id: Program identifier used in the local system.
-    :ivar policies:
-    :ivar status:
-    :ivar errors:
-    :ivar action: This identify the stage of the contract, for SIPO
-        could be: technicalCheck, businessCheck, issuance, final
-    """
-
     class Meta:
         namespace = "http://xmlns.generali.com/services/program/FeedbackProgramService/v1"
 
@@ -40,6 +26,7 @@ class FeedbackProgramPolicies:
         metadata={
             "name": "ConsumerID",
             "type": "Element",
+            "doc": "Consumer's ID or token. Maps to a username or ID in GeR.",
         }
     )
     transmission_id: str | None = field(
@@ -47,6 +34,10 @@ class FeedbackProgramPolicies:
         metadata={
             "name": "TransmissionID",
             "type": "Element",
+            "doc": (
+                "Event which triggered this update by the consumer. Maps to "
+                "PCR transmission key."
+            ),
         },
     )
     program_id: str | None = field(
@@ -54,6 +45,7 @@ class FeedbackProgramPolicies:
         metadata={
             "name": "ProgramID",
             "type": "Element",
+            "doc": "Program reference in GeR.",
         },
     )
     local_program_id: str | None = field(
@@ -61,6 +53,7 @@ class FeedbackProgramPolicies:
         metadata={
             "name": "LocalProgramID",
             "type": "Element",
+            "doc": "Program identifier used in the local system.",
         },
     )
     policies: Policies | None = field(
@@ -88,5 +81,9 @@ class FeedbackProgramPolicies:
         default=None,
         metadata={
             "type": "Attribute",
+            "doc": (
+                "This identify the stage of the contract, for SIPO could be: "
+                "technicalCheck, businessCheck, issuance, final"
+            ),
         },
     )

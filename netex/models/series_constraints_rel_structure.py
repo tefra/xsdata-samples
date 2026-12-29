@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SeriesConstraintsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of SERIES ELEMENTs.
+    """
+
     class Meta:
         name = "SeriesConstraints_RelStructure"
 

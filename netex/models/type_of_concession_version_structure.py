@@ -10,6 +10,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfConcessionVersionStructure(TypeOfValueVersionStructure):
+    """
+    Type for TYPE OF CONCESSION.
+
+    Attributes:
+        alternative_names: Alternative names for value.
+    """
+
     class Meta:
         name = "TypeOfConcession_VersionStructure"
 

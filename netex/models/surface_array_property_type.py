@@ -10,6 +10,14 @@ __NAMESPACE__ = "http://www.opengis.net/gml/3.2"
 
 @dataclass(kw_only=True)
 class SurfaceArrayPropertyType:
+    """
+    gml:SurfaceArrayPropertyType is a container for an array of surfaces.
+
+    The elements are always contained in the array property, referencing
+    geometry elements or arrays of geometry elements via XLinks is not
+    supported.
+    """
+
     polygon: Sequence[Polygon] = field(
         default_factory=list,
         metadata={

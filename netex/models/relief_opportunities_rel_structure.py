@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ReliefOpportunitiesRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of RELIEF OPPORTUNITies.
+    """
+
     class Meta:
         name = "reliefOpportunities_RelStructure"
 

@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassengerCapacitiesRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of PASSENGER and PASSENGER VEHICLE CAPACITies.
+    """
+
     class Meta:
         name = "passengerCapacities_RelStructure"
 

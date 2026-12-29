@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfConcessionRefStructure(TypeOfValueRefStructure):
+    """
+    Type for Reference to a TYPE OF CONCESSION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfConcessionRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfConcessionRefStructureType = field(
         default=NameOfClassTypeOfConcessionRefStructureType.TYPE_OF_CONCESSION,
         metadata={

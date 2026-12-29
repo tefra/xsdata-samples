@@ -13,5 +13,10 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 class SubscriptionTerminatedNotification(
     SubscriptionTerminatedNotificationStructure
 ):
+    """
+    Notification from Subscriber to Subscription Manager to terminate a
+    subscription.
+    """
+
     class Meta:
         namespace = "http://www.siri.org.uk/siri"

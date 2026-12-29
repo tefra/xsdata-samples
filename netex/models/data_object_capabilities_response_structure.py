@@ -16,6 +16,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class DataObjectCapabilitiesResponseStructure(
     AbstractServiceCapabilitiesResponseStructure
 ):
+    """
+    Type for Delivery for DATA OBJECT Service.
+
+    Attributes:
+        data_object_service_capabilities:
+        data_object_permissions:
+        extensions:
+        version: Version number of response. Fixed
+    """
+
     data_object_service_capabilities: DataObjectServiceCapabilities | None = (
         field(
             default=None,

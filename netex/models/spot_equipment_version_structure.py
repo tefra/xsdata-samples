@@ -12,6 +12,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SpotEquipmentVersionStructure(InstalledEquipmentVersionStructure):
+    """
+    Type for a SPOT EQUIPMENT.
+
+    Attributes:
+        width: Width of SPOT EQUIPMENT
+        length: Length front to back of SPOT EQUIPMENT.
+        height: Height of SPOT EQUIPMENT.
+        height_from_floor: Height from floor.
+        has_power_supply: Whether spot has power supply socket.
+        has_usb_power_socket: Whether Spot has UsbPowerSockets.
+    """
+
     class Meta:
         name = "SpotEquipment_VersionStructure"
 

@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class MobilityEnumeration(StrEnum):
+    """
+    Allowed values for of mobility needs.
+    """
+
     WHEELCHAIR = "wheelchair"
     ASSISTED_WHEELCHAIR = "assistedWheelchair"
     MOTORIZED_WHEELCHAIR = "motorizedWheelchair"

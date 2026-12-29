@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareZoneRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of FARE ZONEs.
+    """
+
     class Meta:
         name = "fareZoneRefs_RelStructure"
 

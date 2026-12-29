@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class LightingControlFacilityEnumeration(StrEnum):
+    """
+    Allowed values for Lighting Control Facility.
+    """
+
     UNKNOWN = "unknown"
     NONE = "none"
     TINTED_WINDOWS = "tintedWindows"

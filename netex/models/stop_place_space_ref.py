@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StopPlaceSpaceRef(StopPlaceSpaceRefStructure):
+    """
+    Reference to a STOP PLACE SPACE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

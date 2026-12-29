@@ -16,6 +16,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class MonitoredVehicleSharingParkingBayRefStructure(
     VehicleSharingParkingBayRefStructure
 ):
+    """
+    Type for a reference to a MONITORED VEHICLE SHARING PARKING BAY.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            MonitoredVehicleSharingParkingBayRefStructure
+    """
+
     name_of_ref_class: NameOfClassMonitoredVehicleSharingParkingBayRefStructureType = field(
         default=NameOfClassMonitoredVehicleSharingParkingBayRefStructureType.MONITORED_VEHICLE_SHARING_PARKING_BAY,
         metadata={

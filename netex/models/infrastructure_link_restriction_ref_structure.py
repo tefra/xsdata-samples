@@ -11,4 +11,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class InfrastructureLinkRestrictionRefStructure(
     NetworkRestrictionRefStructure
 ):
-    pass
+    """
+    Type for Reference to a an INFRASTRUCTURE LINK RESTRICTION.
+    """

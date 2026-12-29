@@ -9,6 +9,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class Operator(OperatorVersionStructure):
+    """
+    A company providing public transport services.
+
+    Attributes:
+        id: Identifier of OPERATOR.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

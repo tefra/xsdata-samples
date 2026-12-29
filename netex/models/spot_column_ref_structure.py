@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SpotColumnRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a SPOT COLUMN.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SpotColumnRefStructure
+    """
+
     name_of_ref_class: NameOfClassSpotColumnRefStructureType = field(
         default=NameOfClassSpotColumnRefStructureType.SPOT_COLUMN,
         metadata={

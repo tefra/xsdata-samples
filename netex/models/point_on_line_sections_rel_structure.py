@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PointOnLineSectionsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of POINTS ON LINE SECTIONs.
+    """
+
     class Meta:
         name = "pointOnLineSections_RelStructure"
 

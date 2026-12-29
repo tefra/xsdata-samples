@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TractiveElementTypeVersionStructure(TrainElementTypeVersionStructure):
+    """
+    Type for a TRAIN ELEMENT.
+    """
+
     class Meta:
         name = "TractiveElementType_VersionStructure"

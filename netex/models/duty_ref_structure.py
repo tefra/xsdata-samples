@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DutyRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for Reference to a DUTY.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            DutyRefStructure
+    """
+
     name_of_ref_class: NameOfClassDutyRefStructureType = field(
         default=NameOfClassDutyRefStructureType.DUTY,
         metadata={

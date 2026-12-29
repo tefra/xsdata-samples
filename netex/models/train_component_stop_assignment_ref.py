@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TrainComponentStopAssignmentRef(
     TrainComponentStopAssignmentRefStructure
 ):
+    """
+    Reference to a TRAIN COMPONENT STOP ASSIGNMENT. +v2.0.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

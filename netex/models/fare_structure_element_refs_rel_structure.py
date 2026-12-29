@@ -11,6 +11,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareStructureElementRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a collection of one or more references to a FARE STRUCTURE
+    ELEMENT.
+    """
+
     class Meta:
         name = "fareStructureElementRefs_RelStructure"
 

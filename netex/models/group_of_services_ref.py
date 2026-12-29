@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfServicesRef(GroupOfServicesRefStructure):
+    """
+    Reference to a GROUP OF SERVICEs.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

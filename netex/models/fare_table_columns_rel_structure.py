@@ -19,6 +19,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareTableColumnsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of FARE FARE TABLE COLUMN HEADINGs.
+
+    Attributes:
+        fare_table_column: A Column heading for a FARE TABLE.
+    """
+
     class Meta:
         name = "fareTableColumns_RelStructure"
 
@@ -35,6 +42,21 @@ class FareTableColumnsRelStructure(StrictContainmentAggregationStructure):
 
 @dataclass(kw_only=True)
 class FareTableColumnVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for a FARE TABLE COLUMN HEADING.
+
+    Attributes:
+        name: Name of FARE TABLE COLUMN.
+        description: Description of FARE TABLE COLUMN.
+        fare_table_ref:
+        notice_assignments: NOTICEs that apply to whole FARE TABLE
+            COLUMN
+        representing: ENTITIES that column represents. +v1.1
+        columns: Column headings to use when presenting table.
+        order: Order in which FARE TABLE COLUMN HEADING is to appear in
+            a view. -v2.0
+    """
+
     class Meta:
         name = "FareTableColumn_VersionedChildStructure"
 
@@ -104,6 +126,16 @@ class FareTableColumnVersionedChildStructure(VersionedChildStructure):
 
 @dataclass(kw_only=True)
 class FareTableColumn(FareTableColumnVersionedChildStructure):
+    """
+    An individual combination of features in a FARE TABLE, used to
+    associate a FARE PRICE.
+
+    Attributes:
+        validity_conditions_or_valid_between:
+        alternative_texts: Additional Translations of text elements.
+        id:
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

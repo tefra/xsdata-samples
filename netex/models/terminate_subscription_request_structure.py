@@ -16,6 +16,26 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class TerminateSubscriptionRequestStructure(AuthenticatedRequestStructure):
+    """
+    Type for request to terminate a subscription or subscriptions.
+
+    Attributes:
+        address: Address to which response is to be sent. This may also
+            be determined from RequestorRef and preconfigured data.
+        requestor_ref:
+        message_identifier: Arbitrary unique identifier that can be used
+            to reference this message in subsequent interactions.
+        delegator_address: Address of original Consumer, i.e. requesting
+            system to which delegating response is to be returned. +SIRI
+            2.0
+        delegator_ref: Identifier of delegating system that originated
+            message. +SIRI 2.0
+        subscriber_ref: Participant identifier of Subscriber.
+            Subscription ref will be unique within this.
+        all_or_subscription_ref:
+        extensions:
+    """
+
     address: str | None = field(
         default=None,
         metadata={

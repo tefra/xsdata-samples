@@ -66,6 +66,592 @@ __NAMESPACE__ = "urn:oasis:names:specification:ubl:schema:xsd:OrderResponse-2"
 
 @dataclass(frozen=True, kw_only=True)
 class OrderResponseType:
+    """
+    - ComponentType: ABIE
+    - DictionaryEntryName: Order Response. Details
+    - Definition: A document used to indicate detailed acceptance or
+      rejection of an Order or to make a counter-offer.
+    - ObjectClass: Order Response
+    - AlternativeBusinessTerms: Order Acknowledgement, PO Response
+
+    Parameters
+    ----------
+    ublextensions
+        A container for extensions foreign to the document.
+    ublversion_id
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. UBL Version Identifier.
+          Identifier
+        - Definition: Identifies the earliest version of the UBL 2 schema
+          for this document type that defines all of the elements that might
+          be encountered in the current instance.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTerm: UBL Version Identifier
+        - RepresentationTerm: Identifier
+        - DataType: Identifier. Type
+        - Examples: 2.0.5
+    customization_id
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. Customization Identifier.
+          Identifier
+        - Definition: Identifies a user-defined customization of UBL.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTerm: Customization Identifier
+        - RepresentationTerm: Identifier
+        - DataType: Identifier. Type
+        - Examples: NES
+    profile_id
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. Profile Identifier.
+          Identifier
+        - Definition: Identifies a user-defined profile of the customization
+          of UBL being used.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTerm: Profile Identifier
+        - RepresentationTerm: Identifier
+        - DataType: Identifier. Type
+        - Examples: BasicProcurementProcess
+    profile_execution_id
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. Profile Execution Identifier.
+          Identifier
+        - Definition: Identifies an instance of executing a profile, to
+          associate all transactions in a collaboration.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTerm: Profile Execution Identifier
+        - RepresentationTerm: Identifier
+        - DataType: Identifier. Type
+        - Examples: BPP-1001
+    id
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. Identifier
+        - Definition: An identifier for this document, assigned by the
+          sender.
+        - Cardinality: 1
+        - ObjectClass: Order Response
+        - PropertyTerm: Identifier
+        - RepresentationTerm: Identifier
+        - DataType: Identifier. Type
+        - AlternativeBusinessTerms: Purchase Order Response Number,
+          Acknowledgement of Order Number
+    sales_order_id
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. Sales_ Order Identifier.
+          Identifier
+        - Definition: An identifier for the Order, issued by the Seller.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Sales
+        - PropertyTerm: Order Identifier
+        - RepresentationTerm: Identifier
+        - DataType: Identifier. Type
+    copy_indicator
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. Copy_ Indicator. Indicator
+        - Definition: (Deprecated) Indicates whether this document is a copy
+          (true) or not (false).
+        - Cardinality: 0..1
+        - EndorsedCardinality: 0
+        - EndorsedCardinalityRationale: Deprecated since UBL 2.5. No
+          consensus of real use cases for this.
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Copy
+        - PropertyTerm: Indicator
+        - RepresentationTerm: Indicator
+        - DataType: Indicator. Type
+    uuid
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. UUID. Identifier
+        - Definition: A universally unique identifier for an instance of
+          this document.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTerm: UUID
+        - RepresentationTerm: Identifier
+        - DataType: Identifier. Type
+    issue_date
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. Issue Date. Date
+        - Definition: The date, assigned by the sender, on which this
+          document was issued.
+        - Cardinality: 1
+        - ObjectClass: Order Response
+        - PropertyTerm: Issue Date
+        - RepresentationTerm: Date
+        - DataType: Date. Type
+    issue_time
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. Issue Time. Time
+        - Definition: The time, assigned by the sender, at which this
+          document was issued.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTerm: Issue Time
+        - RepresentationTerm: Time
+        - DataType: Time. Type
+    order_response_code
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. Order Response Code. Code
+        - Definition: A code signifying the type of response for this Order.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTerm: Order Response Code
+        - RepresentationTerm: Code
+        - DataType: Code. Type
+    note
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. Note. Text
+        - Definition: Free-form text pertinent to this document, conveying
+          information that is not contained explicitly in other structures.
+        - Cardinality: 0..n
+        - ObjectClass: Order Response
+        - PropertyTerm: Note
+        - RepresentationTerm: Text
+        - DataType: Text. Type
+    document_currency_code
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. Document_ Currency Code. Code
+        - Definition: A code signifying the default currency for this
+          document.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Document
+        - PropertyTerm: Currency Code
+        - RepresentationTerm: Code
+        - DataTypeQualifier: Currency
+        - DataType: Currency_ Code. Type
+    pricing_currency_code
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. Pricing_ Currency Code. Code
+        - Definition: A code signifying the currency that is used for all
+          prices in the Order Response.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Pricing
+        - PropertyTerm: Currency Code
+        - RepresentationTerm: Code
+        - DataTypeQualifier: Currency
+        - DataType: Currency_ Code. Type
+    tax_currency_code
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. Tax_ Currency Code. Code
+        - Definition: A code signifying the currency that is used for all
+          tax amounts in the Order Response.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Tax
+        - PropertyTerm: Currency Code
+        - RepresentationTerm: Code
+        - DataTypeQualifier: Currency
+        - DataType: Currency_ Code. Type
+    total_packages_quantity
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. Total_ Packages Quantity.
+          Quantity
+        - Definition: The total number of packages contained in the Order
+          Response.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Total
+        - PropertyTerm: Packages Quantity
+        - RepresentationTerm: Quantity
+        - DataType: Quantity. Type
+    gross_weight_measure
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. Gross_ Weight. Measure
+        - Definition: The total gross weight for the Order Response (goods +
+          packaging + transport equipment).
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Gross
+        - PropertyTerm: Weight
+        - RepresentationTerm: Measure
+        - DataType: Measure. Type
+    net_weight_measure
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. Net_ Weight. Measure
+        - Definition: The total net weight for the Order Response (goods +
+          packaging).
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Net
+        - PropertyTerm: Weight
+        - RepresentationTerm: Measure
+        - DataType: Measure. Type
+    net_net_weight_measure
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. Net Net_ Weight. Measure
+        - Definition: The total net weight of the goods in the Order
+          Response excluding packaging.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Net Net
+        - PropertyTerm: Weight
+        - RepresentationTerm: Measure
+        - DataType: Measure. Type
+    gross_volume_measure
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. Gross_ Volume. Measure
+        - Definition: The total volume of the goods in the Order Response
+          including packaging.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Gross
+        - PropertyTerm: Volume
+        - RepresentationTerm: Measure
+        - DataType: Measure. Type
+    net_volume_measure
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. Net_ Volume. Measure
+        - Definition: The total volume of the goods in the Order Response
+          excluding packaging.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Net
+        - PropertyTerm: Volume
+        - RepresentationTerm: Measure
+        - DataType: Measure. Type
+    customer_reference
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. Customer_ Reference. Text
+        - Definition: A supplementary reference assigned by the buyer, e.g.,
+          the CRI in a purchasing card transaction.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Customer
+        - PropertyTerm: Reference
+        - RepresentationTerm: Text
+        - DataType: Text. Type
+    accounting_cost_code
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. Accounting Cost Code. Code
+        - Definition: An accounting cost code applied to the order as a
+          whole.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTerm: Accounting Cost Code
+        - RepresentationTerm: Code
+        - DataType: Code. Type
+    accounting_cost
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. Accounting Cost. Text
+        - Definition: An accounting cost code applied to the order as a
+          whole, expressed as text.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTerm: Accounting Cost
+        - RepresentationTerm: Text
+        - DataType: Text. Type
+    line_count_numeric
+        - ComponentType: BBIE
+        - DictionaryEntryName: Order Response. Line Count. Numeric
+        - Definition: The number of Order Lines in this document.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTerm: Line Count
+        - RepresentationTerm: Numeric
+        - DataType: Numeric. Type
+    validity_period
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Validity_ Period. Period
+        - Definition: The period for which the Order Response is valid.
+        - Cardinality: 0..n
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Validity
+        - PropertyTerm: Period
+        - AssociatedObjectClass: Period
+        - RepresentationTerm: Period
+    order_reference
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Order Reference
+        - Definition: A reference to the Order being responded to.
+        - Cardinality: 1..n
+        - ObjectClass: Order Response
+        - PropertyTerm: Order Reference
+        - AssociatedObjectClass: Order Reference
+        - RepresentationTerm: Order Reference
+    order_document_reference
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Order_ Document Reference.
+          Document Reference
+        - Definition: A reference to an Order other than the one being
+          responded to.
+        - Cardinality: 0..n
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Order
+        - PropertyTerm: Document Reference
+        - AssociatedObjectClass: Document Reference
+        - RepresentationTerm: Document Reference
+    order_change_document_reference
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Order Change_ Document
+          Reference. Document Reference
+        - Definition: A reference to an Order Change being responded to.
+        - Cardinality: 0..n
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Order Change
+        - PropertyTerm: Document Reference
+        - AssociatedObjectClass: Document Reference
+        - RepresentationTerm: Document Reference
+    originator_document_reference
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Originator_ Document
+          Reference. Document Reference
+        - Definition: A reference to an originator document associated with
+          this document.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Originator
+        - PropertyTerm: Document Reference
+        - AssociatedObjectClass: Document Reference
+        - RepresentationTerm: Document Reference
+    additional_document_reference
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Additional_ Document
+          Reference. Document Reference
+        - Definition: A reference to an additional document associated with
+          this document.
+        - Cardinality: 0..n
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Additional
+        - PropertyTerm: Document Reference
+        - AssociatedObjectClass: Document Reference
+        - RepresentationTerm: Document Reference
+    contract
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Contract
+        - Definition: A contract associated with the Order being responded
+          to.
+        - Cardinality: 0..n
+        - ObjectClass: Order Response
+        - PropertyTerm: Contract
+        - AssociatedObjectClass: Contract
+        - RepresentationTerm: Contract
+    signature
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Signature
+        - Definition: A signature applied to this document.
+        - Cardinality: 0..n
+        - ObjectClass: Order Response
+        - PropertyTerm: Signature
+        - AssociatedObjectClass: Signature
+        - RepresentationTerm: Signature
+    seller_supplier_party
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Seller_ Supplier Party.
+          Supplier Party
+        - Definition: The seller.
+        - Cardinality: 1
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Seller
+        - PropertyTerm: Supplier Party
+        - AssociatedObjectClass: Supplier Party
+        - RepresentationTerm: Supplier Party
+    buyer_customer_party
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Buyer_ Customer Party.
+          Customer Party
+        - Definition: The buyer.
+        - Cardinality: 1
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Buyer
+        - PropertyTerm: Customer Party
+        - AssociatedObjectClass: Customer Party
+        - RepresentationTerm: Customer Party
+    originator_customer_party
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Originator_ Customer Party.
+          Customer Party
+        - Definition: The originator.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Originator
+        - PropertyTerm: Customer Party
+        - AssociatedObjectClass: Customer Party
+        - RepresentationTerm: Customer Party
+    beneficiary_party
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Beneficiary_ Party. Party
+        - Definition: A Party for whom the associated transaction is
+          ultimately intended or who derives benefit from it.
+        - Cardinality: 0..n
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Beneficiary
+        - PropertyTerm: Party
+        - AssociatedObjectClass: Party
+        - RepresentationTerm: Party
+    freight_forwarder_party
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Freight Forwarder_ Party.
+          Party
+        - Definition: A freight forwarder or carrier.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Freight Forwarder
+        - PropertyTerm: Party
+        - AssociatedObjectClass: Party
+        - RepresentationTerm: Party
+    accounting_supplier_party
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Accounting_ Supplier Party.
+          Supplier Party
+        - Definition: The accounting supplier party.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Accounting
+        - PropertyTerm: Supplier Party
+        - AssociatedObjectClass: Supplier Party
+        - RepresentationTerm: Supplier Party
+    accounting_customer_party
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Accounting_ Customer Party.
+          Customer Party
+        - Definition: The accounting customer party.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Accounting
+        - PropertyTerm: Customer Party
+        - AssociatedObjectClass: Customer Party
+        - RepresentationTerm: Customer Party
+    delivery
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Delivery
+        - Definition: A delivery associated with this document.
+        - Cardinality: 0..n
+        - ObjectClass: Order Response
+        - PropertyTerm: Delivery
+        - AssociatedObjectClass: Delivery
+        - RepresentationTerm: Delivery
+    delivery_terms
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Delivery Terms
+        - Definition: A set of delivery terms associated with this document.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTerm: Delivery Terms
+        - AssociatedObjectClass: Delivery Terms
+        - RepresentationTerm: Delivery Terms
+    payment_means
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Payment Means
+        - Definition: Expected means of payment.
+        - Cardinality: 0..n
+        - ObjectClass: Order Response
+        - PropertyTerm: Payment Means
+        - AssociatedObjectClass: Payment Means
+        - RepresentationTerm: Payment Means
+    payment_terms
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Payment Terms
+        - Definition: A set of payment terms associated with this document.
+        - Cardinality: 0..n
+        - ObjectClass: Order Response
+        - PropertyTerm: Payment Terms
+        - AssociatedObjectClass: Payment Terms
+        - RepresentationTerm: Payment Terms
+    allowance_charge
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Allowance Charge
+        - Definition: A discount or charge that applies to a price
+          component.
+        - Cardinality: 0..n
+        - ObjectClass: Order Response
+        - PropertyTerm: Allowance Charge
+        - AssociatedObjectClass: Allowance Charge
+        - RepresentationTerm: Allowance Charge
+    transaction_conditions
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Transaction Conditions
+        - Definition: A specification of purchasing or sales conditions
+          applying to the whole Order.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTerm: Transaction Conditions
+        - AssociatedObjectClass: Transaction Conditions
+        - RepresentationTerm: Transaction Conditions
+    tax_exchange_rate
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Tax_ Exchange Rate. Exchange
+          Rate
+        - Definition: The exchange rate between the document currency and
+          the tax currency.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Tax
+        - PropertyTerm: Exchange Rate
+        - AssociatedObjectClass: Exchange Rate
+        - RepresentationTerm: Exchange Rate
+    pricing_exchange_rate
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Pricing_ Exchange Rate.
+          Exchange Rate
+        - Definition: The exchange rate between the document currency and
+          the pricing currency.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Pricing
+        - PropertyTerm: Exchange Rate
+        - AssociatedObjectClass: Exchange Rate
+        - RepresentationTerm: Exchange Rate
+    payment_exchange_rate
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Payment_ Exchange Rate.
+          Exchange Rate
+        - Definition: The exchange rate between the document currency and
+          the payment currency.
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Payment
+        - PropertyTerm: Exchange Rate
+        - AssociatedObjectClass: Exchange Rate
+        - RepresentationTerm: Exchange Rate
+    destination_country
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Destination_ Country. Country
+        - Definition: The country of destination (for customs purposes).
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Destination
+        - PropertyTerm: Country
+        - AssociatedObjectClass: Country
+        - RepresentationTerm: Country
+    tax_total
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Tax Total
+        - Definition: The total amount of a specific type of tax, as
+          calculated by the seller.
+        - Cardinality: 0..n
+        - ObjectClass: Order Response
+        - PropertyTerm: Tax Total
+        - AssociatedObjectClass: Tax Total
+        - RepresentationTerm: Tax Total
+    legal_monetary_total
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Legal_ Monetary Total.
+          Monetary Total
+        - Definition: The total amount of the Order (or counter-offer).
+        - Cardinality: 0..1
+        - ObjectClass: Order Response
+        - PropertyTermQualifier: Legal
+        - PropertyTerm: Monetary Total
+        - AssociatedObjectClass: Monetary Total
+        - RepresentationTerm: Monetary Total
+    order_line
+        - ComponentType: ASBIE
+        - DictionaryEntryName: Order Response. Order Line
+        - Definition: A line associated with a line in the Catalogue and
+          specifying a kind of item being ordered.
+        - Cardinality: 0..n
+        - ObjectClass: Order Response
+        - PropertyTerm: Order Line
+        - AssociatedObjectClass: Order Line
+        - RepresentationTerm: Order Line
+    """
+
     ublextensions: Ublextensions | None = field(
         default=None,
         metadata={
@@ -503,6 +1089,11 @@ class OrderResponseType:
 
 @dataclass(frozen=True, kw_only=True)
 class OrderResponse(OrderResponseType):
+    """
+    A document used to indicate detailed acceptance or rejection of an
+    Order or to make a counter-offer.
+    """
+
     class Meta:
         namespace = (
             "urn:oasis:names:specification:ubl:schema:xsd:OrderResponse-2"

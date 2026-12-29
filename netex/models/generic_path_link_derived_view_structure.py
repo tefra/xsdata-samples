@@ -9,6 +9,21 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GenericPathLinkDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for a PATH LINK VIEW.
+
+    Attributes:
+        hide_link: Whether link should be hidden in the PATH LINK VIEW.
+        hide_destination: Whether destination of PATH LINK should be
+            hidden.
+        show_entrance_separately: Whether ENTRANCE on beginning of PATH
+            LINK should be shown as separate step in view.
+        show_exit_separately: Whether exit at end of PATH LINK should be
+            shown as separate step in view.
+        show_heading_separately: Whether Heading element should be shown
+            as separate step in view e.g. turn left right.
+    """
+
     class Meta:
         name = "GenericPathLink_DerivedViewStructure"
 

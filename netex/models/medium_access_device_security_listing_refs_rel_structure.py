@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class MediumAccessDeviceSecurityListingRefsRelStructure(
     OneToManyRelationshipStructure
 ):
+    """
+    Type for a list of MEDIUM ACCESS DEVICE SECURITY LISTING.s.
+    """
+
     class Meta:
         name = "mediumAccessDeviceSecurityListingRefs_RelStructure"
 

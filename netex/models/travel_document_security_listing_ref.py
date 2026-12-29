@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TravelDocumentSecurityListingRef(
     TravelDocumentSecurityListingRefStructure
 ):
+    """
+    Reference to a TRAVEL DOCUMENT SECURITY LISTING..
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

@@ -6,6 +6,28 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class ProofOfIdentityEnumeration(StrEnum):
+    """
+    Allowed values for PROOF REQUIRED Type.
+
+    Attributes:
+        NONE_REQUIRED:
+        CREDIT_CARD:
+        PASSPORT:
+        DRIVING_LICENCE:
+        BIRTH_CERTIFICATE:
+        MEMBERSHIP_CARD:
+        IDENTITY_DOCUMENT:
+        MEDICAL_DOCUMENT:
+        STUDENT_CARD:
+        LETTER_WITH_ADDRESS: DEPRECATED - Use the value
+            letterWithAddress
+        LETTER_WITH_ADDRESS_1:
+        MOBILE_DEVICE:
+        EMAIL_ACCOUNT:
+        MEASUREMENT:
+        OTHER:
+    """
+
     NONE_REQUIRED = "noneRequired"
     CREDIT_CARD = "creditCard"
     PASSPORT = "passport"

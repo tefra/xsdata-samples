@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrailingElementTypeVersionStructure(TrainElementTypeVersionStructure):
+    """
+    Type for a TRAILING ELEMENT TYPE.
+    """
+
     class Meta:
         name = "TrailingElementType_VersionStructure"

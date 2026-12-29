@@ -10,6 +10,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleRequirementVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a VEHICLE REQUIREMENT.
+
+    Attributes:
+        name: Name of FACILITY REQUIREMENT.
+    """
+
     class Meta:
         name = "VehicleRequirement_VersionStructure"
 

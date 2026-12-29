@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfFareContractEntryRefStructure(TypeOfValueRefStructure):
+    """
+    Type for Reference to a TYPE OF FARE CONTRACT ENTRY.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfFareContractEntryRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfFareContractEntryRefStructureType = field(
         default=NameOfClassTypeOfFareContractEntryRefStructureType.TYPE_OF_FARE_CONTRACT_ENTRY,
         metadata={

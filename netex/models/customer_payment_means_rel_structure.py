@@ -11,6 +11,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CustomerPaymentMeansRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of a CUSTOMER PAYMENT MEANS in Sequence.
+
+    Attributes:
+        customer_payment_means: A component (mobile phone, smart card,
+            etc) with the necessary facilities (hardware and software)
+            to host a CUSTOMER PAYMENT MEANS and communicate with a
+            control device. +v1.2.2
+    """
+
     class Meta:
         name = "customerPaymentMeans_RelStructure"
 

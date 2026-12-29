@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyPatternLayoverStructure(JourneyLayoverStructure):
+    """
+    Type for a JOURNEY PATTERN LAYOVER.
+    """
+
     journey_pattern_ref: (
         ServiceJourneyPatternRef
         | ServicePatternRef

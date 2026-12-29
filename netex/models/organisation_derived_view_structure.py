@@ -22,6 +22,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OrganisationDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for an ORGANISATION VIEW.
+
+    Attributes:
+        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref:
+        name: The name of the ORGANISATION.
+        short_name: A short name of the ORGANISATION.
+        legal_name: The legal name of the ORGANISATION, if different
+            from Name.
+        trading_name: The Trading name of the ORGANISATION given to the
+            Public - If different from Name or Legal Name.
+        alternative_names: Alternativie names for ORGANISATION.
+        contact_details: Contact details for ORGANISATION for Public
+            use.
+    """
+
     class Meta:
         name = "Organisation_DerivedViewStructure"
 

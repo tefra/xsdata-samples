@@ -12,6 +12,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LinkProjectionVersionStructure(ProjectionVersionStructure):
+    """
+    Type for a LINK PROJECTION.
+
+    Attributes:
+        projected_link_ref: Link that is being projected. Can be omitted
+            if given by context.
+        project_to_link_ref: Link onto which projected LINK is being
+            projected.
+        start_point_on_link_ref_or_start_point_on_link_by_value:
+        end_point_on_link_ref_or_end_point_on_link_by_value:
+    """
+
     class Meta:
         name = "LinkProjection_VersionStructure"
 

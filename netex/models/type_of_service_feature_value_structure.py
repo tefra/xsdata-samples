@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfServiceFeatureValueStructure(TypeOfEntityVersionStructure):
+    """
+    Type for TYPE OF SERVICE FEATURE.
+    """
+
     class Meta:
         name = "TypeOfServiceFeature_ValueStructure"

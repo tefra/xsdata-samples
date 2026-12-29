@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PathLinkEndStructure:
+    """
+    Type for a PATH LINK END.
+    """
+
     choice: (
         PlaceRefStructure
         | DeckPathJunctionRef

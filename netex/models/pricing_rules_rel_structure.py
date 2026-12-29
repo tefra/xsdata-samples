@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PricingRulesRelStructure(FrameContainmentStructure):
+    """
+    Set of PRICING RULEs such for Frame.
+    """
+
     class Meta:
         name = "pricingRules_RelStructure"
 

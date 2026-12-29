@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RoutingConstraintZoneRefStructure(ZoneRefStructure):
+    """
+    Type for a reference to a ROUTING CONSTRAINT ZONE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            RoutingConstraintZoneRefStructure
+    """
+
     name_of_ref_class: NameOfClassRoutingConstraintZoneRefStructureType = field(
         default=NameOfClassRoutingConstraintZoneRefStructureType.ROUTING_CONSTRAINT_ZONE,
         metadata={

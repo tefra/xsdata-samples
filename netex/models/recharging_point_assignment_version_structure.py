@@ -45,6 +45,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RechargingPointAssignmentVersionStructure(AssignmentVersionStructure):
+    """
+    Type for a RECHARGING POINT ASSIGNMENT.
+
+    Attributes:
+        choice:
+        equipment_place_ref:
+        vehicle_charging_equipment_ref:
+        served_scheduled_stop_points: SCHEDULED STOP POINTs served by
+            the RECHARGING POINT
+    """
+
     class Meta:
         name = "RechargingPointAssignment_VersionStructure"
 

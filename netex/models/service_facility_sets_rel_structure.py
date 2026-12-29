@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceFacilitySetsRelStructure(ContainmentAggregationStructure):
+    """
+    SERVICE FACILITY SETs associated with entity.
+    """
+
     class Meta:
         name = "serviceFacilitySets_RelStructure"
 

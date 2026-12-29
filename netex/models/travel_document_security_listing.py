@@ -13,6 +13,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TravelDocumentSecurityListing(
     TravelDocumentSecurityListingVersionedChildStructure
 ):
+    """
+    A listing of a TRAVEL DOCUMENT on a SECURITY LIST.
+
+    Attributes:
+        id: Identifier of ENTITY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

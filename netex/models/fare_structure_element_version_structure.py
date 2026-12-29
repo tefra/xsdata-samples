@@ -49,6 +49,25 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareStructureElementVersionStructure(PriceableObjectVersionStructure):
+    """
+    Type for FARE STRUCTURE ELEMENT.
+
+    Attributes:
+        tariff_basis: Basis for tariff using element.
+        type_of_fare_structure_element_ref:
+        geographical_interval_ref_or_geographical_intervals_or_geographical_structure_factors:
+        time_interval_ref_or_time_intervals_or_time_structure_factors:
+        choice:
+        choice_1:
+        fare_structure_elements_in_sequence: Use of FARESTRUCTURE
+            ELEMENTs in a particular sequence.
+        validity_parameter_assignments_or_generic_parameter_assignment_or_generic_parameter_assignment_in_context:
+        prices: PRICEs of FARE STRUCTURE ELEMENT.
+        name_of_class_of_unit: Name of class associated with FARE
+            STRUCTURE ELEMENT, eg DistanceMatrixElement, Series,
+            UserProfile, ClassOfUSe.
+    """
+
     class Meta:
         name = "FareStructureElement_VersionStructure"
 

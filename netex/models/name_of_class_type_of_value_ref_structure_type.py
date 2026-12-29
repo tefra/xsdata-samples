@@ -6,6 +6,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassTypeOfValueRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    TypeOfValue.
+    """
+
     ACCEPTED_DRIVER_PERMIT = "AcceptedDriverPermit"
     ALTERNATIVE_MODE_OF_OPERATION = "AlternativeModeOfOperation"
     BRANDING = "Branding"

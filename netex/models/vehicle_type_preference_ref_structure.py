@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleTypePreferenceRefStructure(JourneyTimingRefStructure):
+    """
+    Type for a reference to a VEHICLE TYPE PREFERENCE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            VehicleTypePreferenceRefStructure
+    """
+
     name_of_ref_class: NameOfClassVehicleTypePreferenceRefStructureType = field(
         default=NameOfClassVehicleTypePreferenceRefStructureType.VEHICLE_TYPE_PREFERENCE,
         metadata={

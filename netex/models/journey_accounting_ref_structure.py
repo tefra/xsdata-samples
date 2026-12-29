@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyAccountingRefStructure(AssignmentRefStructure):
+    """
+    Type for a reference to a JOURNEY ACCOUNTING.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            JourneyAccountingRefStructure
+    """
+
     name_of_ref_class: NameOfClassJourneyAccountingRefStructureType = field(
         default=NameOfClassJourneyAccountingRefStructureType.JOURNEY_ACCOUNTING,
         metadata={

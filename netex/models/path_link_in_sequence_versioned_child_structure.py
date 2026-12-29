@@ -21,6 +21,21 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PathLinkInSequenceVersionedChildStructure(
     LinkInLinkSequenceVersionedChildStructure
 ):
+    """
+    Type for a PATH LINK IN SEQUENCE.
+
+    Attributes:
+        generic_path_link_ref:
+        reverse: Whether link is navigated in to / from, i.e. reverse
+            direction . Default is false, i.e. from to.
+        heading: Whether step is left right or forward.
+        transition: Whether step is up down or level in direction of
+            use.
+        instruction: Instruction for following path
+        label: Label on step.
+        views: Instructions on how step view should be presented.
+    """
+
     class Meta:
         name = "PathLinkInSequence_VersionedChildStructure"
 

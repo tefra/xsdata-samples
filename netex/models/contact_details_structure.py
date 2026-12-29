@@ -9,6 +9,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ContactDetailsStructure:
+    """
+    Type for contact details.
+
+    Attributes:
+        contact_person: Name of contact person.
+        email: The email address of the contact.
+        phone: Contact telephone number.
+        fax: Contact fax number.
+        url: The web site address of the contact.
+        further_details: Further details about contact process.
+    """
+
     contact_person: MultilingualString | None = field(
         default=None,
         metadata={

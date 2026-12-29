@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TaxiServicePlaceAssignmentRefsRelStructure(
     OneToManyRelationshipStructure
 ):
+    """
+    Type for a list of TAXI SERVICE PLACE ASSIGNMENTs. +v1.2.2.
+    """
+
     class Meta:
         name = "TaxiServicePlaceAssignmentRefs_RelStructure"
 

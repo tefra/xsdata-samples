@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FlexibleLineRefStructure(LineRefStructure):
+    """
+    Type for a reference to a FLEXIBLE LINE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            FlexibleLineRefStructure
+    """
+
     name_of_ref_class: NameOfClassFlexibleLineRefStructureType = field(
         default=NameOfClassFlexibleLineRefStructureType.FLEXIBLE_LINE,
         metadata={

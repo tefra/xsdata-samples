@@ -19,6 +19,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class SpecificParameterAssignmentsRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    Type for a list of SPECIFIC ACCESS RIGHT PARAMETERs.
+    """
+
     class Meta:
         name = "specificParameterAssignments_RelStructure"
 
@@ -39,6 +43,21 @@ class SpecificParameterAssignmentsRelStructure(
 class SpecificParameterAssignmentVersionStructure(
     ValidityParameterAssignmentVersionStructure
 ):
+    """
+    Type for SPECIFIC PARAMETER ASSIGNMENT.
+
+    Attributes:
+        access_number: Access number of this specific instance.
+        includes_grouping_type: Operator for Grouping Scope Elements.
+            Default is OR.
+        includes: Assignments logically included in this group. Groups
+            are combined according to the Operator.
+        distribution_assignment_ref:
+        retailing_organization_ref: Organisation that sold product
+            instance.
+        collection_point_ref: Point at which to collect travel document.
+    """
+
     class Meta:
         name = "SpecificParameterAssignment_VersionStructure"
 
@@ -94,5 +113,11 @@ class SpecificParameterAssignmentVersionStructure(
 
 @dataclass(kw_only=True)
 class SpecificParameterAssignment(SpecificParameterAssignmentVersionStructure):
+    """
+    A VALIDITY PARAMETER ASSIGNMENT specifying practical parameters during
+    a TRAVEL SPECIFICATION, within a given fare structure (e.g. the origin
+    or destination zone in a zone-counting system).
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

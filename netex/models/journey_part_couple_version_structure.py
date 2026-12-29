@@ -18,6 +18,26 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyPartCoupleVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a JOURNEY PART COUPLE.
+
+    Attributes:
+        description: Description.
+        start_time: Start time of JOURNEY PART.
+        start_time_day_offset: Number of days after journey start time
+            that start time is.
+        end_time: End time of JOURNEY PART.
+        end_time_day_offset: Number of days after journey start time
+            that end time is.
+        from_stop_point_ref: Point at which this JOURNEY PART starts.
+        to_stop_point_ref: Point at which this JOURNEY PART ends.
+        main_part_ref: Main Journey JOURNEY PART of coupling.
+        block_ref:
+        journey_parts: JOURNEY PARTs in JOURNEY PART COUPLE.
+        train_number_ref:
+        order: Order of JOURNEY PART COUPLE. -v2.0
+    """
+
     class Meta:
         name = "JourneyPartCouple_VersionStructure"
 

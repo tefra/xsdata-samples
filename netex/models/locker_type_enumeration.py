@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class LockerTypeEnumeration(StrEnum):
+    """
+    Allowed value for Locker Type.
+    """
+
     LEFT_LUGGAGE_OFFICE = "leftLuggageOffice"
     LOCKERS = "lockers"
     OVERSIZE_LOCKERS = "oversizeLockers"

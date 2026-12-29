@@ -16,6 +16,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class DeviceParameterAssignmentRefStructure(
     AccessRightParameterAssignmentRefStructure
 ):
+    """
+    Type for Reference to a DEVICE PARAMETER.
+
+    Attributes:
+        name_of_ref_class: Name of Class of the referenced entity.
+            Allows reflection. Fixed for each entity type.
+    """
+
     name_of_ref_class: NameOfClassAssignmentRefStructureType | None = field(
         default=None,
         metadata={

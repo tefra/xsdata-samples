@@ -15,6 +15,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CodespaceAssignmentsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of CODESPACE ASSIGNMENT.
+
+    Attributes:
+        codespace_assignment: Assignment of use of a CODESPACE with
+            responsibility for managing data within a given ZONE.
+    """
+
     class Meta:
         name = "codespaceAssignments_RelStructure"
 

@@ -18,6 +18,24 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckEntranceUsageVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for a DECK ENTRANCE USAGE.
+
+    Attributes:
+        name: Name of DECK ENTRANCE USAGE.
+        description: Description of DECK ENTRANCE USAGE.
+        entrance_usage_type: Nature of usage: entry, exit etc. See
+            allowed values. Default is entryAndExit.
+        type_of_deck_entrance_usage_ref:
+        entrance_setting: Whether door is kept open, shut or locked. See
+            allowed values. Default is shut.
+        controlled_locking: Whether door is normally locked for safety
+            when in motion. Default is true.
+        deck_entrance_ref:
+        start_spot: Start of range of LOCATABLE SPOTs.
+        end_spot: End of range of LOCATABLE SPOTs.
+    """
+
     class Meta:
         name = "DeckEntranceUsage_VersionedChildStructure"
 

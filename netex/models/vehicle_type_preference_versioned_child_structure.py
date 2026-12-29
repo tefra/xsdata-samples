@@ -20,6 +20,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleTypePreferenceVersionedChildStructure(
     JourneyTimingVersionedChildStructure
 ):
+    """
+    Type for a VEHICLE TYPE PREFERENCE.
+
+    Attributes:
+        rank: Relative ranking of this preference.
+        day_type_ref:
+        vehicle_type_ref_or_train_ref:
+    """
+
     class Meta:
         name = "VehicleTypePreference_VersionedChildStructure"
 

@@ -13,6 +13,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleManoeuvringRequirement(
     VehicleManoeuvringRequirementVersionStructure
 ):
+    """
+    Requirements for carrying passengers.
+
+    Attributes:
+        id: Identifier of VEHICLE MANOEUVRING REQUIREMENT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

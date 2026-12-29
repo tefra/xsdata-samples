@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfCustomerAccountRef(TypeOfCustomerAccountRefStructure):
+    """
+    Reference to a TYPE OF CUSTOMER ACCOUNT .
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

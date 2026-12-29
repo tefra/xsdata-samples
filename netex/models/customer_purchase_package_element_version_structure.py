@@ -26,6 +26,24 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class CustomerPurchasePackageElementVersionStructure(
     PriceableObjectVersionStructure
 ):
+    """
+    Type for CUSTOMER PURCHASE PACKAGE ELEMENT.
+
+    Attributes:
+        customer_purchase_package_ref:
+        sales_offer_package_element_ref:
+        marked_as: Usage status of the element. +v1.1
+        blocked: Whether the element has been blocked+v1.1
+        element_accesses: VALIDABLE ELEMENTs for CUSTOMER PURCHASE
+            PACKAGE.
+        validity_parameter_assignments: VALIDITY PARAMETER ASSIGNMENTs
+            applying to CUSTOMER PURCHASE PACKAGE ELEMENT..
+        prices: PRICEs of CUSTOMER PURCHASE PACKAGE ELEMENT.
+        spot_allocations: SPOT ALLOCATIONs for CUSTOMER PURCHASE PACKAGE
+            ELEMENT.
+        order: Relative order of element. -v2.0
+    """
+
     class Meta:
         name = "CustomerPurchasePackageElement_VersionStructure"
 

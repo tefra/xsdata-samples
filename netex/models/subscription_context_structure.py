@@ -9,6 +9,14 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class SubscriptionContextStructure:
+    """
+    Type for Subscription context - Configuration parameters which may be
+    evrriden.
+
+    Attributes:
+        heartbeat_interval: Interval for heartbeat.
+    """
+
     heartbeat_interval: XmlDuration | None = field(
         default=None,
         metadata={

@@ -14,6 +14,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class InfrastructureLinkRestrictionVersionStructure(
     NetworkRestrictionVersionStructure
 ):
+    """
+    Type for a NETWORK LINK RESTRICTION.
+
+    Attributes:
+        from_link_ref: Restriction applies to movements starting from
+            INFRASTRUCTURE LINK identified by this Reference.
+        to_link_ref: Restriction applies to movements ending on
+            INFRASTRUCTURE LINK identified by this reference.
+    """
+
     class Meta:
         name = "InfrastructureLinkRestriction_VersionStructure"
 

@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehiclePoolingParkingAreaRef(VehiclePoolingParkingAreaRefStructure):
+    """
+    Reference to a VEHICLE POOLING PARKING AREA. +v1.2.2.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

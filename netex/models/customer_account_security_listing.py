@@ -13,6 +13,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class CustomerAccountSecurityListing(
     CustomerAccountSecurityListingVersionedChildStructure
 ):
+    """
+    A listing of a CUSTOMER ACCOUNT on a SECURITY LIST.
+
+    Attributes:
+        id: Identifier of ENTITY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

@@ -22,6 +22,23 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ResponsibilityRoleAssignmentVersionedChildStructure(
     VersionedChildStructure
 ):
+    """
+    Type for RESPONSIBILITY ROLE ASSIGNMENT.
+
+    Attributes:
+        responsibility_set_ref:
+        description: Description of RESPONSIBILITY ROLE ASSIGNMENT.
+        data_role_type: Data roles which this assignment assigns.
+        stakeholder_role_type: Stakeholder roles which this assignment
+            assigns.
+        type_of_responsibility_role_ref_or_responsibility_role_ref:
+        responsible_organisation_ref: Responsible ORGANISATION.
+        responsible_part_ref: Responsible ORGANISATION PART.
+        responsible_area_ref: Administrative area to which this
+            RESPONSIBILITY SET is assigned.
+        associated_contract: Associated CONTRACT. +v2.0
+    """
+
     class Meta:
         name = "ResponsibilityRoleAssignment_VersionedChildStructure"
 

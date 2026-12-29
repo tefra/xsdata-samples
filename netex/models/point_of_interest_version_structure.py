@@ -22,6 +22,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PointOfInterestVersionStructure(SiteVersionStructure):
+    """
+    Type for a POINT OF INTEREST.
+
+    Attributes:
+        classifications: Membership of POI CLASSIFICATIONS.
+        spaces: POINT OF INTEREST SPACEs within the POI.
+        near_topographic_places: TOPOGRAPHIC PLACEs that are near to the
+            POINT OF INTEREST or that contain it.
+        path_links: PATH LINKs for SITE.
+        path_junctions: PATH JUNCTIONs within the SITE and or between
+            the SITE elsewhere.
+        accesses: ACCESS links for SITE.
+        navigation_paths: NAVIGATION PATHs within the SITE and or
+            between the SITE elsewhere.
+    """
+
     class Meta:
         name = "PointOfInterest_VersionStructure"
 

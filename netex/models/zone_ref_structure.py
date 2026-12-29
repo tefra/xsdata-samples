@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ZoneRefStructure(GroupOfPointsRefStructure):
+    """
+    Type for a reference to a ZONE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ZoneRefStructure
+    """
+
     name_of_ref_class: NameOfClassZoneRefStructureType = field(
         default=NameOfClassZoneRefStructureType.ZONE,
         metadata={

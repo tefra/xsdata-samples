@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleScheduleFrameRef(VehicleScheduleFrameRefStructure):
+    """
+    Reference to a VEHICLE SCHEDULE FRAME.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

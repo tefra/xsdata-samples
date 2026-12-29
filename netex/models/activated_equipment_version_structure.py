@@ -14,6 +14,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ActivatedEquipmentVersionStructure(EquipmentVersionStructure):
+    """
+    Type for an ACTIVATED EQUIPMENT.
+
+    Attributes:
+        traffic_control_point_ref:
+        type_of_activation_ref:
+        assignments: assignments of ACTIVATED EQUIPMENT.
+    """
+
     class Meta:
         name = "ActivatedEquipment_VersionStructure"
 

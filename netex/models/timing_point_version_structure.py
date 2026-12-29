@@ -12,6 +12,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimingPointVersionStructure(PointVersionStructure):
+    """
+    Type for TIMING POINT.
+
+    Attributes:
+        timing_point_status: Default Nature of TIMING POINT. Default is
+            primary TIMING POINT.
+        allowed_for_wait_time: Default WAIT TIME associated with TIMING
+            POINT. May be overridden on specific POINTs in JOURNEY
+            PATTERNs for POINT.
+    """
+
     class Meta:
         name = "TimingPoint_VersionStructure"
 

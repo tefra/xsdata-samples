@@ -32,6 +32,26 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class MobilityServiceVersionFrameStructure(CommonVersionFrameStructure):
+    """
+    Type for a MOBILITY SERVICE FRAME.
+
+    Attributes:
+        fleets: FLEETs in Frame
+        pools_of_vehicles: POOLs OF VEHICLEs in Frame
+        modes_of_operation: MODEs of OPERATION
+        mobility_services: MOBILITY SERVICEs in frame.
+        online_services: ONLINE SERVICEs in frame.
+        vehicle_meeting_points: VEHICLE MEETING POINTs in frame.
+        vehicle_meeting_links: VEHICLE MEETING POINTs in frame.
+        vehicle_meeting_point_assignments: VEHICLE MEETING POINT
+            ASSIGNMENTs in frame.
+        vehicle_meeting_places: VEHICLE MEETING PLACES in frame.
+        vehicle_meeting_place_assignments: VEHICLE SERVICE PLACE
+            ASSIGNMENTs in frame.
+        mobility_service_constraint_zones: Zone use restrictions in
+            FRAME.
+    """
+
     class Meta:
         name = "MobilityService_VersionFrameStructure"
 

@@ -9,6 +9,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupTicket(GroupTicketVersionStructure):
+    """
+    The number and characteristics of persons entitled to travel including
+    the holder of the access right.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

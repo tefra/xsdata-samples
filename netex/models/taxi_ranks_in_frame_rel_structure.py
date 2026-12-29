@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TaxiRanksInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of TAXI RANKs.
+
+    Attributes:
+        taxi_rank: TAXI RANK.
+    """
+
     class Meta:
         name = "taxiRanksInFrame_RelStructure"
 

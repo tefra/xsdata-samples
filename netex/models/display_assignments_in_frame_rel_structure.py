@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DisplayAssignmentsInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in DISPLAY ASSIGNMENTs.
+    """
+
     class Meta:
         name = "displayAssignmentsInFrame_RelStructure"
 

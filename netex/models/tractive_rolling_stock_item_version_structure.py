@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TractiveRollingStockItemVersionStructure(
     RollingStockItemVersionStructure
 ):
+    """
+    Type for a TRACTIVE ROLLING STOCK ITEM.
+    """
+
     class Meta:
         name = "TractiveRollingStockItem_VersionStructure"
 

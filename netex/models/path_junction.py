@@ -12,6 +12,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PathJunction(SitePathJunctionVersionStructure):
+    """
+    DEPRECATED: Use SITE PATH JUNCTION.
+
+    Designated point, inside a SITE ie STOP PLACE or POINT OF INTEREST, at
+    which two or more PATH LINKs may connect or branch. -v2.0.
+
+    Attributes:
+        path_instructions: Instructions for following PATH LINK. +v2.0
+        id:
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

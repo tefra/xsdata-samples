@@ -10,6 +10,30 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SimpleValidityCondition(ValidBetweenVersionStructure):
+    """
+    OPTIMISATION Simple version of a VALIDITY CONDITION used in order to
+    characterise a given VERSION of a VERSION FRAME.
+
+    Comprises a simple period.Deprecated.
+
+    Attributes:
+        name: Name of VALIDITY CONDITION.
+        description: Description of VALIDITY CONDITION.
+        conditioned_object_ref: Entity to which condition specifically
+            attaches.
+        with_condition_ref: CONDITION with which this rule is logically
+            ANDed.
+        key_list: A list of alternative Key values for an element.
+        private_codes: A list of private codes that uniquely identify
+            the element. May be used for inter-operating with other
+            (legacy) systems. +v2.0
+        extensions:
+        branding_ref:
+        validity_conditions_or_valid_between:
+        alternative_texts: Additional Translations of text elements.
+        id: Identifier of ENTITY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

@@ -19,17 +19,12 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class ContactPersonType(BaseIdentifiedComponentType):
-    """
-    :ivar individual: The details of the individual who is the contact.
-    :ivar contact_points: The set of contact points for the contact
-        person.
-    """
-
     individual: IndividualActorType = field(
         metadata={
             "name": "Individual",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "The details of the individual who is the contact.",
         }
     )
     contact_points: ContactPersonTypeContactPoints | None = field(
@@ -38,5 +33,6 @@ class ContactPersonType(BaseIdentifiedComponentType):
             "name": "ContactPoints",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "The set of contact points for the contact person.",
         },
     )

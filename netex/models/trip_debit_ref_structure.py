@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TripDebitRefStructure(FareDebitRefStructure):
+    """
+    Type for Reference to a TRIP DEBIT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TripDebitRefStructure
+    """
+
     name_of_ref_class: NameOfClassTripDebitRefStructureType = field(
         default=NameOfClassTripDebitRefStructureType.TRIP_DEBIT,
         metadata={

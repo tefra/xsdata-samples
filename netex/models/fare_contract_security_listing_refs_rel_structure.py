@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class FareContractSecurityListingRefsRelStructure(
     OneToManyRelationshipStructure
 ):
+    """
+    Type for a list of FARE CONTRACT SECURITY LISTING.s.
+    """
+
     class Meta:
         name = "FareContractSecurityListingRefs_RelStructure"
 

@@ -27,6 +27,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GarageVersionStructure(AddressablePlaceVersionStructure):
+    """
+    Type for GARAGE.
+
+    Attributes:
+        contact_details: Contact details for GARAGE.
+        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref:
+        operators: OPERATORs associated with GARAGE.
+        garage_points: GARAGE POINTs in GARAGE
+        crew_bases: CREW BASEs associated with GARAGE.
+    """
+
     class Meta:
         name = "Garage_VersionStructure"
 

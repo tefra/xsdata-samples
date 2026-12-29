@@ -15,6 +15,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PointOfInterestClassificationHierarchiesInFrameRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    Type for containment in frame of POINT OF INTEREST CLASSIFICATION
+    Hierarchy.
+    """
+
     class Meta:
         name = "pointOfInterestClassificationHierarchiesInFrame_RelStructure"
 

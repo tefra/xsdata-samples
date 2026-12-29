@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceAccessRightRefStructure(PriceableObjectRefStructure):
+    """
+    Type for Reference to a SERVICE ACCESS RIGHT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ServiceAccessRightRefStructure
+    """
+
     name_of_ref_class: NameOfClassServiceAccessRightRefStructureType = field(
         default=NameOfClassServiceAccessRightRefStructureType.SERVICE_ACCESS_RIGHT,
         metadata={

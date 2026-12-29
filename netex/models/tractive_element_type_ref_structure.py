@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TractiveElementTypeRefStructure(TrainElementTypeRefStructure):
+    """
+    Type for a reference to a TRACTIVE ELEMENT TYPE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TractiveElementTypeRefStructure
+    """
+
     name_of_ref_class: NameOfClassTractiveElementTypeRefStructureType = field(
         default=NameOfClassTractiveElementTypeRefStructureType.TRACTIVE_ELEMENT_TYPE,
         metadata={

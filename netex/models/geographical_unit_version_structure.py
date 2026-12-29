@@ -13,6 +13,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GeographicalUnitVersionStructure(FareUnitVersionStructure):
+    """
+    Type for GEOGRAPHICAL UNIT.
+
+    Attributes:
+        distance: Distance of unit in SI meters.
+        prices: PRICEs of GEOGRAPHICAL UNIT.
+    """
+
     class Meta:
         name = "GeographicalUnit_VersionStructure"
 

@@ -302,6 +302,24 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PriceableObjectVersionStructure(DataManagedObjectStructure):
+    """
+    Type for PRICEABLE OBJECT.
+
+    Attributes:
+        name: Name of PRICEABLE OBJECT.
+        description: Description of PRICEABLE OBJECT.
+        url: URL for information on element.
+        info_links: Hyperlinks associated with PRICEABLE OBJECT. Can be
+            used to associate PDFs, web pages etc, conditions of use
+            etc.
+        alternative_names: ALTERNATIVE NAMEs for PRICEABLE OBJECT.
+        notice_assignments: NOTICE ASSIGNMENTs for PRICEABLE OBJECT.
+        pricing_service_ref:
+        discounting_rule_ref_or_pricing_rule_ref:
+        price_groups: PRICE GROUPs making up FARE PRODUCT.
+        fare_tables: Other FARE TABLEs for DISTANCE MATRIX ELEMENT.
+    """
+
     class Meta:
         name = "PriceableObject_VersionStructure"
 
@@ -406,6 +424,10 @@ class PriceableObjectVersionStructure(DataManagedObjectStructure):
 
 @dataclass(kw_only=True)
 class FarePricesRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of FARE PRICEs.
+    """
+
     class Meta:
         name = "farePrices_RelStructure"
 
@@ -639,6 +661,10 @@ class FarePricesRelStructure(StrictContainmentAggregationStructure):
 
 @dataclass(kw_only=True)
 class FareTablesRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of FARE TABLE PRICE GROUPs.
+    """
+
     class Meta:
         name = "fareTables_RelStructure"
 
@@ -686,6 +712,15 @@ class FareTablesRelStructure(StrictContainmentAggregationStructure):
 
 @dataclass(kw_only=True)
 class FareStructureFactorVersionStructure(PriceableObjectVersionStructure):
+    """
+    Type for FARE STRUCTURE FACTOR.
+
+    Attributes:
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        type_of_fare_structure_factor_ref:
+        factor: Factor value associated with the unit.
+    """
+
     class Meta:
         name = "FareStructureFactor_VersionStructure"
 
@@ -719,6 +754,17 @@ class FareStructureFactorVersionStructure(PriceableObjectVersionStructure):
 
 @dataclass(kw_only=True)
 class PriceGroupVersionStructure(GroupOfEntitiesVersionStructure):
+    """
+    Type for PRICE GROUP.
+
+    Attributes:
+        start_date: Start date for PRICE GROUP.
+        end_date: End date for PRICE GROUP.
+        rounding_ref:
+        members: PRICEs in PRICE GROUP.
+        fare_price_ref:
+    """
+
     class Meta:
         name = "PriceGroup_VersionStructure"
 
@@ -875,6 +921,12 @@ class PriceGroupVersionStructure(GroupOfEntitiesVersionStructure):
 
 @dataclass(kw_only=True)
 class PriceGroup(PriceGroupVersionStructure):
+    """
+    A grouping of prices, allowing the grouping of numerous possible
+    consumption elements into a limited number of price references, or to
+    apply grouped increase, in value or percentage.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -887,6 +939,10 @@ class PriceGroup(PriceGroupVersionStructure):
 
 @dataclass(kw_only=True)
 class TimeStructureFactorVersionStructure(FareStructureFactorVersionStructure):
+    """
+    Type for TIME STRUCTURE FACTOR.
+    """
+
     class Meta:
         name = "TimeStructureFactor_VersionStructure"
 
@@ -956,6 +1012,18 @@ class TimeStructureFactorVersionStructure(FareStructureFactorVersionStructure):
 
 @dataclass(kw_only=True)
 class ParkingChargeBandVersionStructure(TimeStructureFactorVersionStructure):
+    """
+    Type for a PARKING TARIFF CHARGE BAND.
+
+    Attributes:
+        parking_properties_ref:
+        parking_vehicle_type: Type of vehicle for which this is the
+            PARKING TARIFF CHARGE BAND.
+        transport_type_ref_or_vehicle_type_ref_or_train_ref:
+        maximum_stay: Maximum allowed stay duration for tariff amount.
+        prices: Prices for PARKING TARIFF CHARGE BAND.
+    """
+
     class Meta:
         name = "ParkingChargeBand_VersionStructure"
 
@@ -1046,6 +1114,10 @@ class ParkingChargeBandVersionStructure(TimeStructureFactorVersionStructure):
 
 @dataclass(kw_only=True)
 class PriceGroupsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of FARE PRICEs.
+    """
+
     class Meta:
         name = "priceGroups_RelStructure"
 
@@ -1074,6 +1146,11 @@ class PriceGroupsRelStructure(StrictContainmentAggregationStructure):
 
 @dataclass(kw_only=True)
 class ParkingChargeBand(ParkingChargeBandVersionStructure):
+    """
+    Parking charges that describe the cost of using a PARKING or PARKING
+    AREA for a given period.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -1086,6 +1163,10 @@ class ParkingChargeBand(ParkingChargeBandVersionStructure):
 
 @dataclass(kw_only=True)
 class ParkingPriceVersionedChildStructure(FarePriceVersionedChildStructure):
+    """
+    Type for a PARKING TARIFF PRICEs.
+    """
+
     class Meta:
         name = "ParkingPrice_VersionedChildStructure"
 
@@ -1113,6 +1194,11 @@ class ParkingPriceVersionedChildStructure(FarePriceVersionedChildStructure):
 
 @dataclass(kw_only=True)
 class ParkingPrice(ParkingPriceVersionedChildStructure):
+    """
+    A set of all possible price features of a PARKING TARIFF ELEMENT:
+    default total price, discount in value or percentage etc.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -1125,6 +1211,50 @@ class ParkingPrice(ParkingPriceVersionedChildStructure):
 
 @dataclass(kw_only=True)
 class CellVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for a CELL.
+
+    Attributes:
+        name: Name of CELL.
+        description: Description of CELL.
+        choice:
+        choice_1:
+        group_of_distance_matrix_elements_ref:
+        direction_type: For fares for DISTANCE MATRIX ELEMENTs,
+            DIRECTION to which price applies.
+        routing_type: Whether fare is for s a direct i.e. no changes
+            required point to point fare or indirect routing.
+        transport_organisation_ref:
+        group_of_lines_ref:
+        line_ref:
+        parking_ref_or_site_ref_or_stop_place_ref:
+        vehicle_meeting_place_ref:
+        type_of_parking_ref: A TYPE of PARKING for which the CELL
+            provides a price. +v1.2.2
+        tariff_zone_ref:
+        fare_section_ref:
+        fare_class:
+        class_of_use_ref:
+        service_facility_set_ref_or_facility_set_ref:
+        type_of_product_category_ref:
+        type_of_service_ref:
+        choice_2:
+        transport_type_ref_or_vehicle_type_ref_or_train_ref:
+        vehicle_model_ref:
+        vehicle_model_profile_ref:
+        choice_3:
+        type_of_fare_product_ref:
+        distribution_channel_ref_or_group_of_distribution_channels_ref:
+        payment_method: Preferred payment Method .
+        type_of_payment_method_ref:
+        type_of_travel_document_ref:
+        fare_table_ref:
+        column_ref: Column for CELL.
+        row_ref: Row for CELL.
+        notice_assignments: NOTICE relating to CELL
+        order: Order in which cell is to appear in view. -v2.0
+    """
+
     class Meta:
         name = "Cell_VersionedChildStructure"
 
@@ -2683,6 +2813,16 @@ class CellVersionedChildStructure(VersionedChildStructure):
 
 @dataclass(kw_only=True)
 class Cell(CellVersionedChildStructure):
+    """
+    An individual combination of features in a FARE TABLE, used to
+    associate a FARE PRICE.
+
+    Attributes:
+        validity_conditions_or_valid_between:
+        alternative_texts: Additional Translations of text elements.
+        id:
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -2709,6 +2849,10 @@ class Cell(CellVersionedChildStructure):
 
 @dataclass(kw_only=True)
 class CellsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of FARE CELL.s.
+    """
+
     class Meta:
         name = "cells_RelStructure"
 
@@ -2953,6 +3097,12 @@ class CellsRelStructure(StrictContainmentAggregationStructure):
 
     @dataclass(kw_only=True)
     class CellInContext(CellVersionedChildStructure):
+        """
+        Attributes:
+            validity_conditions_or_valid_between:
+            alternative_texts: Additional Translations of text elements.
+        """
+
         validity_conditions_or_valid_between: Any = field(
             init=False,
             default=None,
@@ -2971,6 +3121,30 @@ class CellsRelStructure(StrictContainmentAggregationStructure):
 
 @dataclass(kw_only=True)
 class FareTableVersionStructure(GroupOfEntitiesVersionStructure):
+    """
+    Type for a FARE TABLE.
+
+    Attributes:
+        start_date: Start date for PRICE GROUP.
+        end_date: End date for PRICE GROUP.
+        rounding_ref:
+        type_of_fare_table_ref:
+        prices_for: Combination of Elements for which this table
+            provides PRICEs.
+        used_in: Elements that use FARE TABLE that are not PRICEABLE
+            OBJECTs.
+        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref:
+        limitations: Usage parameters common to all cells in table.
+        specifics: Common factors shared with all cells.
+        columns: Column headings to use when presenting table.
+        rows: Row headings to use when presenting table.
+        includes: Sub tables contained in table.
+        embargo_until: Prices must not be released until this date.
+        prices: Cells in the table.
+        cells: Cells in the table.
+        notice_assignments: NOTICEs that apply to whole FARE TABLE
+    """
+
     class Meta:
         name = "FareTable_VersionStructure"
 
@@ -3161,6 +3335,11 @@ class FareTableVersionStructure(GroupOfEntitiesVersionStructure):
 
 @dataclass(kw_only=True)
 class FareTable(FareTableVersionStructure):
+    """
+    A grouping of prices that may be associated with a DISTANCE MATRIX
+    ELEMENT, FARE STRUCTURE ELEMENT or other PRICEABLE OBJECT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -3173,6 +3352,14 @@ class FareTable(FareTableVersionStructure):
 
 @dataclass(kw_only=True)
 class FareTableInContext(FareTableVersionStructure):
+    """
+    A grouping of prices that may be associated with a DISTANCE MATRIX
+    ELEMENT, FARE STRUCTURE ELEMENT or other PRICEABLE OBJECT.
+
+    OPTIMIZATION - Alias for FARE TABLE That does not require an ID to be
+    present.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

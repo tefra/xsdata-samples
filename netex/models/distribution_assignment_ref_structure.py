@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DistributionAssignmentRefStructure(AssignmentRefStructure):
+    """
+    Type for Reference to a DISTRIBUTION ASSIGNMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            DistributionAssignmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassDistributionAssignmentRefStructureType = field(
         default=NameOfClassDistributionAssignmentRefStructureType.DISTRIBUTION_ASSIGNMENT,
         metadata={

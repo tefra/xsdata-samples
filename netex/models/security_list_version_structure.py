@@ -22,6 +22,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SecurityListVersionStructure(DataManagedObjectStructure):
+    """
+    Type for SECURITY LIST. +v1.1.
+
+    Attributes:
+        name: Name of SECURITY LIST.
+        description: Description of SECURITY LIST.
+        type_of_security_list_ref:
+        organisation_ref_dummy_or_other_organisation_ref_or_transport_organisation_ref:
+        security_listings: Items in SECURITY LIST.
+    """
+
     class Meta:
         name = "SecurityList_VersionStructure"
 

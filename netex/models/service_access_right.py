@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceAccessRight(ServiceAccessRightVersionStructure):
+    """
+    An immaterial marketable element dedicated to accessing some services.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

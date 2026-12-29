@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LostPropertyServiceRef(LostPropertyServiceRefStructure):
+    """
+    Identifier of an LOST PROPERTY SERVICE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

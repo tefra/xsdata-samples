@@ -28,6 +28,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class SalesOfferPackageElementVersionStructure(
     PriceableObjectVersionStructure
 ):
+    """
+    Type for SALES OFFER PACKAGE ELEMENT.
+
+    Attributes:
+        requires_validation: Whether element requires validation before
+            it can be used.
+        condition_summary:
+        sales_offer_package_ref:
+        type_of_travel_document_ref:
+        preassigned_fare_product_ref_or_fare_product_ref_or_sale_discount_right_ref:
+        validity_parameter_assignments: VALIDITY PARAMETER ASSIGNMENTs
+            associated with SALES OFFER PACKAGE ELEMENT.
+        prices: PRICEs of SALES OFFER PACKAGE ELEMENT.
+        order: Relative order of element. -v2.0
+    """
+
     class Meta:
         name = "SalesOfferPackageElement_VersionStructure"
 

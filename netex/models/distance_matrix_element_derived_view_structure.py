@@ -12,6 +12,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DistanceMatrixElementDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for CONNECTING JOURNEY VIEW.
+
+    Attributes:
+        start_stop_point_ref_or_start_tariff_zone_ref:
+        start_name: Name of Start Stop Point.
+        end_stop_point_ref_or_end_tariff_zone_ref:
+        end_name: Name of Stop Point.
+    """
+
     class Meta:
         name = "DistanceMatrixElement_DerivedViewStructure"
 

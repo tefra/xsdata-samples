@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CrewBaseRefsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of CREW BASEs.
+    """
+
     class Meta:
         name = "crewBaseRefs_RelStructure"
 

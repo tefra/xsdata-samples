@@ -14,6 +14,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceAccessCodeVersionStructure(TravelDocumentVersionStructure):
+    """
+    Type for SERVICE ACCESS CODE restricts id.
+
+    Attributes:
+        access_code: ACCESS Code value
+        expiry_date: Expiry timestamp for code.
+        vehicle_access_credentials_assignment_ref:
+    """
+
     class Meta:
         name = "ServiceAccessCode_VersionStructure"
 

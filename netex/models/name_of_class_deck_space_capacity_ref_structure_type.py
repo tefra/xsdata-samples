@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassDeckSpaceCapacityRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    DeckSpaceCapacity.
+    """
+
     DECK_SPACE_CAPACITY = "DeckSpaceCapacity"

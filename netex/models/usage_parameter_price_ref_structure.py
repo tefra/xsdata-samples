@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class UsageParameterPriceRefStructure(FarePriceRefStructure):
+    """
+    Type for Reference to a USAGE PARAMETER PRICE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            UsageParameterPriceRefStructure
+    """
+
     name_of_ref_class: NameOfClassUsageParameterPriceRefStructureType = field(
         default=NameOfClassUsageParameterPriceRefStructureType.USAGE_PARAMETER_PRICE,
         metadata={

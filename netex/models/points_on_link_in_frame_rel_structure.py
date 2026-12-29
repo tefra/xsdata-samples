@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PointsOnLinkInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of POINTs ON LINK.
+    """
+
     class Meta:
         name = "pointsOnLinkInFrame_RelStructure"
 

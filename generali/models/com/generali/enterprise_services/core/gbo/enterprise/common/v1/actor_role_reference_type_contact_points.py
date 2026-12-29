@@ -13,10 +13,6 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class ActorRoleReferenceTypeContactPoints:
-    """
-    :ivar contact_point: A specific contact point for the actor.
-    """
-
     class Meta:
         global_type = False
 
@@ -27,5 +23,6 @@ class ActorRoleReferenceTypeContactPoints:
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
             "min_occurs": 1,
+            "doc": "A specific contact point for the actor.",
         },
     )

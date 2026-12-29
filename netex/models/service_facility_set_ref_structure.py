@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceFacilitySetRefStructure(FacilitySetRefStructure):
+    """
+    Type for a reference to a SERVICE FACILITY SET.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ServiceFacilitySetRefStructure
+    """
+
     name_of_ref_class: NameOfClassServiceFacilitySetRefStructureType = field(
         default=NameOfClassServiceFacilitySetRefStructureType.SERVICE_FACILITY_SET,
         metadata={

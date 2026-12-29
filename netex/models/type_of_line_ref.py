@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfLineRef(TypeOfLineRefStructure):
+    """
+    Reference to a TYPE OF LINE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

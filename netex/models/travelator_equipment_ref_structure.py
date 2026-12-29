@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TravelatorEquipmentRefStructure(AccessEquipmentRefStructure):
+    """
+    Type for a reference to an TRAVELATOR EQUIPMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TravelatorEquipmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassTravelatorEquipmentRefStructureType = field(
         default=NameOfClassTravelatorEquipmentRefStructureType.TRAVELATOR_EQUIPMENT,
         metadata={

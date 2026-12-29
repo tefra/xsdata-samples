@@ -11,6 +11,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GeneralGroupOfEntities(GeneralGroupOfEntitiesVersionStructure):
+    """
+    A grouping of ENTITies which will be commonly referenced for a specific
+    purpose.
+
+    Attributes:
+        id: Identifier of ENTITY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

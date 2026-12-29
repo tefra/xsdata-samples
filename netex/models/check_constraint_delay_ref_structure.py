@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CheckConstraintDelayRefStructure(AssignmentRefStructure):
+    """
+    Type for a reference to a CHECK CONSTRAINT DELAY.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            CheckConstraintDelayRefStructure
+    """
+
     name_of_ref_class: NameOfClassCheckConstraintDelayRefStructureType = field(
         default=NameOfClassCheckConstraintDelayRefStructureType.CHECK_CONSTRAINT_DELAY,
         metadata={

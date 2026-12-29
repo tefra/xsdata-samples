@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class TransmissionEnumeration(StrEnum):
+    """
+    Allowed values for Vehicle Transmission. +v1.2.2.
+    """
+
     AUTOMATIC = "automatic"
     AUTOMATIC4_WHEEL_DRIVE = "automatic4WheelDrive"
     MANUAL = "manual"

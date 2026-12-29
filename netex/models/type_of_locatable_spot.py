@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfLocatableSpot(TypeOfLocatableSpotValueStructure):
+    """
+    Classification for LOCATABLE SPOT. +v2.0.
+
+    Attributes:
+        id: Identifier of TYPE OF LOCATABLE SPOT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

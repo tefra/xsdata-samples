@@ -12,6 +12,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TopographicProjectionVersionStructure(ProjectionVersionStructure):
+    """
+    Type for a TOPOGRAPHIC PROJECTION. +v1.1.
+
+    Attributes:
+        projected_object_ref: Object being projected onto TOPOGRAPHIC
+            PLACE. May be given by context.
+        country_ref_or_topographic_place_ref:
+    """
+
     class Meta:
         name = "TopographicProjection_VersionStructure"
 

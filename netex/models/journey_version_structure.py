@@ -22,6 +22,28 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyVersionStructure(LinkSequenceVersionStructure):
+    """
+    Type for JOURNEY.
+
+    Attributes:
+        transport_mode: PT MODE of JOURNEY.
+        transport_submode:
+        external_vehicle_journey_ref: An alternative code that uniquely
+            identifies the JOURNEY. Specifically for use in AVMS
+            systems. For VDV compatibility. DEPRECATED - use
+            privateCodes. -v2.0
+        type_of_product_category_ref:
+        type_of_service_ref:
+        link_sequence_projection_ref_or_link_sequence_projection:
+        monitored: Whether the journey will be monitored in real time.
+        accessibility_assessment:
+        journey_accountings: JOURNEY ACCOUNTING to be used to attribute
+            JOURNEY costs.
+        notice_assignments: NOTICEs relevant for the whole GROUP OF
+            SERVICEs.
+        occupancies: OCCUPANCYs associated with this JOURNEY. +v2.0
+    """
+
     class Meta:
         name = "Journey_VersionStructure"
 

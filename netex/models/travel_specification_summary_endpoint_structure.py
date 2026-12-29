@@ -26,6 +26,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TravelSpecificationSummaryEndpointStructure:
+    """
+    Origin or destination elements for TRAVEL SPECIFICATION Summary View.
+
+    Attributes:
+        topographic_place_view:
+        parking_ref_or_site_ref_or_stop_place_ref:
+        address_ref:
+        scheduled_stop_point_view:
+        vehicle_meeting_point_ref: +v1.2.2
+        quay_ref:
+        boarding_position_ref:
+        tariff_zone_ref:
+    """
+
     topographic_place_view: TopographicPlaceView | None = field(
         default=None,
         metadata={

@@ -9,4 +9,7 @@ __NAMESPACE__ = "http://www.opengis.net/gml/3.2"
 
 @dataclass(kw_only=True)
 class VectorType(DirectPositionType):
-    pass
+    """
+    For some applications the components of the position may be adjusted to
+    yield a unit vector.
+    """

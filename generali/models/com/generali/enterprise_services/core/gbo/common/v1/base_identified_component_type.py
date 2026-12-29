@@ -29,38 +29,6 @@ class BaseIdentifiedComponentType(BaseComponentType):
     """
     The base type for all business objects and components with an
     identifier and a lifecycle state.
-
-    :ivar ids: The set of Identifiers for the business object or
-        component. These should be used to uniquely identifier instances
-        of the business object or component.
-    :ivar name_text: The name of the instance of a business object or
-        component.
-    :ivar desc_text: A free text description of a business object or
-        component.
-    :ivar full_name: Full Name of the characteristic.
-    :ivar status_code: The lifecycle state of the business object or
-        component. This field is used to track the specific state an
-        instance of an object or component is in, e.g. the Customer Bill
-        is Active or the Customer Request has been Cancelled.
-    :ivar version_id: A field that identifies the specific version of an
-        instance of a business object or component. This field should be
-        used in support of multi-agent environments to control the
-        concurrency (locking) of the instance.
-    :ivar creation_date: The date and time the business object or
-        component was created. A date and time formatted in compliance
-        with the ISO8601 standard must be used.
-    :ivar created_by_id: The unique ID of the User that created the
-        instance of the business object or component. This should be
-        used as a reference to the IDM system and the details about that
-        User.
-    :ivar date_last_update: The date and time the business object or
-        component was last modified. A date and time formatted in
-        compliance with the ISO8601 standard must be used.
-    :ivar last_modified_by_id: The unique ID of the User that last
-        modified the instance of the business object or component. This
-        should be used as a reference to the IDM system and the details
-        about that User.
-    :ivar notes:
     """
 
     ids: BaseIdentifiedComponentTypeIds | None = field(
@@ -69,6 +37,11 @@ class BaseIdentifiedComponentType(BaseComponentType):
             "name": "IDs",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "The set of Identifiers for the business object or component. "
+                "These should be used to uniquely identifier instances of the "
+                "business object or component."
+            ),
         },
     )
     name_text: TextType | None = field(
@@ -77,6 +50,9 @@ class BaseIdentifiedComponentType(BaseComponentType):
             "name": "NameText",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "The name of the instance of a business object or component."
+            ),
         },
     )
     desc_text: TextType | None = field(
@@ -85,6 +61,9 @@ class BaseIdentifiedComponentType(BaseComponentType):
             "name": "DescText",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "A free text description of a business object or component."
+            ),
         },
     )
     full_name: TextType | None = field(
@@ -93,6 +72,7 @@ class BaseIdentifiedComponentType(BaseComponentType):
             "name": "FullName",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": "Full Name of the characteristic.",
         },
     )
     status_code: CodeType | None = field(
@@ -101,6 +81,12 @@ class BaseIdentifiedComponentType(BaseComponentType):
             "name": "StatusCode",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "The lifecycle state of the business object or component. This"
+                " field is used to track the specific state an instance of an "
+                "object or component is in, e.g. the Customer Bill is Active "
+                "or the Customer Request has been Cancelled."
+            ),
         },
     )
     version_id: Idtype | None = field(
@@ -109,6 +95,12 @@ class BaseIdentifiedComponentType(BaseComponentType):
             "name": "VersionID",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "A field that identifies the specific version of an instance "
+                "of a business object or component. This field should be used "
+                "in support of multi-agent environments to control the "
+                "concurrency (locking) of the instance."
+            ),
         },
     )
     creation_date: DateTimeType | None = field(
@@ -117,6 +109,11 @@ class BaseIdentifiedComponentType(BaseComponentType):
             "name": "CreationDate",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "The date and time the business object or component was "
+                "created. A date and time formatted in compliance with the "
+                "ISO8601 standard must be used."
+            ),
         },
     )
     created_by_id: Idtype | None = field(
@@ -125,6 +122,11 @@ class BaseIdentifiedComponentType(BaseComponentType):
             "name": "CreatedByID",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "The unique ID of the User that created the instance of the "
+                "business object or component. This should be used as a "
+                "reference to the IDM system and the details about that User."
+            ),
         },
     )
     date_last_update: DateTimeType | None = field(
@@ -133,6 +135,11 @@ class BaseIdentifiedComponentType(BaseComponentType):
             "name": "DateLastUpdate",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "The date and time the business object or component was last "
+                "modified. A date and time formatted in compliance with the "
+                "ISO8601 standard must be used."
+            ),
         },
     )
     last_modified_by_id: Idtype | None = field(
@@ -141,6 +148,11 @@ class BaseIdentifiedComponentType(BaseComponentType):
             "name": "LastModifiedByID",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "The unique ID of the User that last modified the instance of "
+                "the business object or component. This should be used as a "
+                "reference to the IDM system and the details about that User."
+            ),
         },
     )
     notes: TextType | None = field(

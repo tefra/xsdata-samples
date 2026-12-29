@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SensorEquipmentRefStructure(InstalledEquipmentRefStructure):
+    """
+    Type for a reference to a SENSOR EQUIPMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            SensorEquipmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassSensorEquipmentRefStructureType = field(
         default=NameOfClassSensorEquipmentRefStructureType.SENSOR_EQUIPMENT,
         metadata={

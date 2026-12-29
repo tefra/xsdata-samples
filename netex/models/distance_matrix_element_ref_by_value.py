@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class DistanceMatrixElementRefByValue(
     DistanceMatrixElementRefByValueStructure
 ):
+    """
+    Reference to a DISTANCE MATRIX ELEMENT LINK BY VALUE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

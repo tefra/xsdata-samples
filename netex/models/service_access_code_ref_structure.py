@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ServiceAccessCodeRefStructure(TravelDocumentRefStructure):
+    """
+    Type for a reference to a SERVICE ACCESS CODE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ServiceAccessCodeRefStructure
+    """
+
     name_of_ref_class: NameOfClassServiceAccessCodeRefStructureType = field(
         default=NameOfClassServiceAccessCodeRefStructureType.SERVICE_ACCESS_CODE,
         metadata={

@@ -12,6 +12,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimeUnitVersionStructure(FareUnitVersionStructure):
+    """
+    Type for TIME UNIT.
+
+    Attributes:
+        type_value: Name of Class associated with unit, e.g. gDay,
+            gTime, etc.
+        duration: Duration of Unit, eg P1D, P1S, etc.
+        prices: PRICEs of TIME UNIT.
+    """
+
     class Meta:
         name = "TimeUnit_VersionStructure"
 

@@ -22,10 +22,6 @@ class GetProgramGbmresponseType(BaseGbmtype):
     """
     The definition of the response message that supports retrieve of a
     agreement.
-
-    :ivar app_data: A component of the GBM that allows application
-        specific or pre-processing information to be added.
-    :ivar program_gbo: The business object to retrieve
     """
 
     class Meta:
@@ -37,6 +33,10 @@ class GetProgramGbmresponseType(BaseGbmtype):
             "name": "AppData",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbm/enterprise/agreement/v1",
+            "doc": (
+                "A component of the GBM that allows application specific or "
+                "pre-processing information to be added."
+            ),
         },
     )
     program_gbo: ProgramGbotype = field(
@@ -44,5 +44,6 @@ class GetProgramGbmresponseType(BaseGbmtype):
             "name": "ProgramGBO",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbm/enterprise/agreement/v1",
+            "doc": "The business object to retrieve",
         }
     )

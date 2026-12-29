@@ -10,6 +10,13 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class UnknownSubscriberErrorStructure(ErrorCodeStructure):
+    """
+    Type for Error: Subscriber not found.
+
+    Attributes:
+        subscriber_ref: Id of subscriber that was not found + SIRI v2.0
+    """
+
     subscriber_ref: ParticipantRefStructure | None = field(
         default=None,
         metadata={

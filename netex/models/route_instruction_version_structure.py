@@ -16,6 +16,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RouteInstructionVersionStructure(DataManagedObjectStructure):
+    """
+    Type for ROUTE a POINT.
+
+    Attributes:
+        point_on_route_ref:
+        instruction: Directions for following path step.
+        path_heading: Relative heading for Instruction.
+        heading: Heading for instruction.
+        bearing: Compass Bearing for Instruction.
+        distance: Distance for step.
+        transition: Transition for instruction.
+        road_name: Directions for following path step.
+        simple_feature_ref:
+        order: Relative order -v2.0
+    """
+
     class Meta:
         name = "RouteInstruction_VersionStructure"
 

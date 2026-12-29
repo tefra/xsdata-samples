@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ValidableElementPriceRefStructure(FarePriceRefStructure):
+    """
+    Type for Reference to a VALIDABLE ELEMENT PRICE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ValidableElementPriceRefStructure
+    """
+
     name_of_ref_class: NameOfClassValidableElementPriceRefStructureType = field(
         default=NameOfClassValidableElementPriceRefStructureType.VALIDABLE_ELEMENT_PRICE,
         metadata={

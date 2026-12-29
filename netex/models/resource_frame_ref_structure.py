@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ResourceFrameRefStructure(VersionFrameRefStructure):
+    """
+    Type for a reference to a RESOURCE FRAME.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ResourceFrameRefStructure
+    """
+
     name_of_ref_class: NameOfClassResourceFrameRefStructureType = field(
         default=NameOfClassResourceFrameRefStructureType.RESOURCE_FRAME,
         metadata={

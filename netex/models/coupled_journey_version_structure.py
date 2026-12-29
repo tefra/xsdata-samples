@@ -12,6 +12,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CoupledJourneyVersionStructure(DataManagedObjectStructure):
+    """
+    Type for COUPLED JOURNEY.
+
+    Attributes:
+        name: Name of COUPLED JOURNEY. +v1.1
+        description: Description of COUPLED JOURNEY.
+        train_block_ref:
+        journeys: VEHICLE JOURNEYs making up the COUPLED JOURNEY.
+    """
+
     class Meta:
         name = "CoupledJourney_VersionStructure"
 

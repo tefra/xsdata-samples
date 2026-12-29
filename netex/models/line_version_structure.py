@@ -51,6 +51,79 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LineVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a LINE.
+
+    Attributes:
+        name: Name of LINE.
+        short_name: Short name of LINE.
+        description: Description of LINE.
+        transport_mode: PT MODE of LINE.
+        transport_submode:
+        url: Web link for LINE.
+        public_code: Public identifier of a LINE.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        external_line_ref: An alternative code that uniquely identifies
+            the LINE specifically for use in AVMS systems. For VDV
+            compatibility. DEPRECATED - use privateCodes -v2.0
+        authority_ref: A line should always have an AUTHORITY, even when
+            the information is provided in a ResponsibilitySet.
+        operator_ref: An OPERATOR should be set, even when the same as
+            the AUTHORITY. In some cases OPERATOR or AUTHORITY are
+            managed through a ResponsibilitySet. However, for
+            compatibility OperatorRef and AuthorityRef still should be
+            filled in. +v2.0
+        additional_operators: Additional OPERATORs for LINE.
+        other_modes: Additional transport MODEs for LINE.
+        operational_context_ref:
+        line_type: Classification of LINE, including flexible options.
+            +v2.0.
+        type_of_line_ref:
+        external_product_category_ref: A default product classification
+            for all journeys of the line for use in AVMS systems. For
+            VDV compatibility. +v1.1. DEPRECATED - use privateCodes
+            -v2.0
+        type_of_product_category_ref:
+        type_of_service_ref:
+        access_modes: List of ACCESS MODEs that are allowed for this
+            line. If not specified means all the usual ones for classic
+            public transport. Can be used for example to indicate in
+            vehicle only access. +v2.0
+        restricted_line: Whether the LINE is restricted to special
+            groups of passengers and not open to the general public, or
+            restricted by the access modes supported. Default is false.
+            +v2.0
+        user_types: If only specific user types are allowed on the LINE,
+            they can be indicated in this list. +v2.0
+        monitored: Whether real-time data is normally available for
+            LINE.
+        routes: Routes that follow the LINE.
+        represented_by_group_ref: GROUPS OF LINEs that can be used to
+            represent LINE.
+        presentation: Presentation values to use when rendering LINE,
+            such as a colour.
+        alternative_presentation: Alternative Presentation values to use
+            when rendering LINE, such as a colour.
+        printed_presentation: Presentation values to use in printed
+            material for LINE, such as a colour. +v1.1
+        payment_methods: Payment Methods allowed on LINE. +v1.1
+        types_of_payment_method: TYPES OF PAYMENT METHOD allowed on
+            LINE. +v1.1
+        purchase_moment: PURCHASE MOMENT types allowed on LINE. +v1.1
+        contact_details: CantactDetails for Line +V1.1
+        accessibility_assessment:
+        allowed_directions: Allowed directions for routes of LINE.
+        facilities: FACILITies available associated with LINE. It is
+            always recommended to also model accessibility relevant
+            things as equipment on the VEHICLE and physical elements, if
+            real-time information is needed.
+        notice_assignments: NOTICES assigned to LINE.
+        document_links: Timetable documents associated with the LINE,
+            e.g pdf files
+        booking_arrangements: Set of possible Booking Arrangements for
+            this LINE. +v2.0
+    """
+
     class Meta:
         name = "Line_VersionStructure"
 

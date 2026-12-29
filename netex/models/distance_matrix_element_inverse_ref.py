@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DistanceMatrixElementInverseRef(DistanceMatrixElementRefStructure):
+    """
+    Reference to a DISTANCE MATRIX ELEMENT, used in a backwards direction.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

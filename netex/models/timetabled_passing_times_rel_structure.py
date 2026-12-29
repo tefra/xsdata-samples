@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TimetabledPassingTimesRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of TIMETABLED PASSING TIME.
+    """
+
     class Meta:
         name = "timetabledPassingTimes_RelStructure"
 

@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfEntity(TypeOfEntityVersionStructure):
+    """
+    A Type of value used to classify an ENTITY.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

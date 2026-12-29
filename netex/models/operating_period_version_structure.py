@@ -17,6 +17,21 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OperatingPeriodVersionStructure(DataManagedObjectStructure):
+    """
+    Type for an OPERATING PERIOD.
+
+    Attributes:
+        service_calendar_ref: Reference to parent Calendar. If given by
+            context, does not need to be given.
+        name: Name of OPERATING PERIOD.
+        short_name: Short Name of OPERATING PERIOD.
+        from_operating_day_ref_or_from_date:
+        to_operating_day_ref_or_to_date:
+        holiday_type: Whether days of OPERATING PERIOD are all in a
+            holiday.
+        season: Season in which OPERATING PERIOD falls.
+    """
+
     class Meta:
         name = "OperatingPeriod_VersionStructure"
 

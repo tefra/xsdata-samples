@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VisualSignsAvailable:
+    """
+    Whether a PLACE has visual signals available for the free access.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

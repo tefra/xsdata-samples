@@ -11,6 +11,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleMode:
+    """
+    PUBLIC TRANSPORT MODE: a characterisation of the operation according to
+    the means of transport (bus, tram, metro, train, ferry, ship).
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

@@ -12,6 +12,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TopographicPlaceDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for a TOPOGRAPHIC PLACE VIEW.
+
+    Attributes:
+        topographic_place_ref:
+        name: Name of the TOPOGRAPHIC PLACE.
+        short_name: Short name for TOPOGRAPHIC PLACE to be used when
+            qualifying children.
+        qualifier_name: Qualifying name. Place name characters only
+            allowed.
+        country_ref:
+    """
+
     class Meta:
         name = "TopographicPlace_DerivedViewStructure"
 

@@ -10,6 +10,10 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class CapabilitiesRequestStructure(RequestStructure):
+    """
+    Type for Requests for capabilities of the current system.
+    """
+
     data_object_capabilities_request: DataObjectCapabilitiesRequest = field(
         metadata={
             "name": "DataObjectCapabilitiesRequest",

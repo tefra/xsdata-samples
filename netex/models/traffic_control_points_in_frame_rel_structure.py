@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrafficControlPointsInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of TRAFFIC CONTROL POINTs.
+    """
+
     class Meta:
         name = "trafficControlPointsInFrame_RelStructure"
 

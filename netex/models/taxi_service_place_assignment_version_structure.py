@@ -23,6 +23,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TaxiServicePlaceAssignmentVersionStructure(
     VehicleServicePlaceAssignmentVersionStructure
 ):
+    """
+    Type for TAXI SERVICE PLACE ASSIGNMENT restricts id.
+    """
+
     class Meta:
         name = "TaxiServicePlaceAssignment_VersionStructure"
 

@@ -24,25 +24,6 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class LocalPoliciesTypeLocalPolicy:
-    """
-    :ivar local_policy_id: Reference(s) used in the local system to
-        represent this policy.
-    :ivar local_policy_reference: Reference(s) used in the local system
-        to represent this policy, before a Policy ID is generated
-        (introduced due to ESP requirement)
-    :ivar producing_office_ref: This would be the Producing office
-        Policy reference
-    :ivar reinsurance_policy_ref: This would be the Reinsurance Policy
-        Reference used by Clearing house countries
-    :ivar status:
-    :ivar party_ids:
-    :ivar risks:
-    :ivar reinsurance_agreements:
-    :ivar inception_date:
-    :ivar issuance_date:
-    :ivar expiry_date:
-    """
-
     class Meta:
         global_type = False
 
@@ -52,6 +33,10 @@ class LocalPoliciesTypeLocalPolicy:
             "name": "LocalPolicyID",
             "type": "Element",
             "namespace": "http://xmlns.generali.com/services/program/FeedbackProgramService/v1",
+            "doc": (
+                "Reference(s) used in the local system to represent this "
+                "policy."
+            ),
         },
     )
     local_policy_reference: str | None = field(
@@ -60,6 +45,11 @@ class LocalPoliciesTypeLocalPolicy:
             "name": "LocalPolicyReference",
             "type": "Element",
             "namespace": "http://xmlns.generali.com/services/program/FeedbackProgramService/v1",
+            "doc": (
+                "Reference(s) used in the local system to represent this "
+                "policy, before a Policy ID is generated (introduced due to "
+                "ESP requirement)"
+            ),
         },
     )
     producing_office_ref: str | None = field(
@@ -68,6 +58,7 @@ class LocalPoliciesTypeLocalPolicy:
             "name": "ProducingOfficeRef",
             "type": "Element",
             "namespace": "http://xmlns.generali.com/services/program/FeedbackProgramService/v1",
+            "doc": "This would be the Producing office Policy reference",
         },
     )
     reinsurance_policy_ref: str | None = field(
@@ -76,6 +67,10 @@ class LocalPoliciesTypeLocalPolicy:
             "name": "ReinsurancePolicyRef",
             "type": "Element",
             "namespace": "http://xmlns.generali.com/services/program/FeedbackProgramService/v1",
+            "doc": (
+                "This would be the Reinsurance Policy Reference used by "
+                "Clearing house countries"
+            ),
         },
     )
     status: Status = field(

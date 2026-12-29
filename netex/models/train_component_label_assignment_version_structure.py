@@ -15,6 +15,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TrainComponentLabelAssignmentVersionStructure(
     AssignmentVersionStructure
 ):
+    """
+    Type for TRAIN COMPONENT NUMBER ASSIGNMENT.
+
+    Attributes:
+        label: Label to assign.
+        vehicle_journey_ref:
+        train_component_ref:
+    """
+
     class Meta:
         name = "TrainComponentLabelAssignment_VersionStructure"
 

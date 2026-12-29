@@ -19,6 +19,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LineDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for a LINE VIEW.
+
+    Attributes:
+        line_ref:
+        public_code: Identifier of LINE.
+        name: Name of LINE.
+        short_name: Short name of LINE.
+        transport_mode: PUBLIC TRANSPORT MODE of LINE.
+        transport_submode:
+        operator_ref:
+        type_of_line_ref:
+    """
+
     class Meta:
         name = "Line_DerivedViewStructure"
 

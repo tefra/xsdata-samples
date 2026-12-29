@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TicketingEquipmentRefStructure(EquipmentRefStructure):
+    """
+    Type for a reference to a TICKETING EQUIPMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TicketingEquipmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassTicketingEquipmentRefStructureType = field(
         default=NameOfClassTicketingEquipmentRefStructureType.TICKETING_EQUIPMENT,
         metadata={

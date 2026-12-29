@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SitePathJunctionRef(SitePathJunctionRefStructure):
+    """
+    Reference to a SITE PATH JUNCTION.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

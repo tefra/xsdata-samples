@@ -9,4 +9,8 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class AllowedResourceUsageExceededErrorStructure(ErrorCodeStructure):
-    pass
+    """
+    Type for error.
+
+    AllowedResourceUsageExceeded.
+    """

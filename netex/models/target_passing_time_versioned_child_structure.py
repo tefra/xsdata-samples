@@ -18,6 +18,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class TargetPassingTimeVersionedChildStructure(
     DatedPassingTimeVersionedChildStructure
 ):
+    """
+    Type for TARGET PASSING TIME.
+
+    Attributes:
+        choice_1:
+        aimed_headway: Aimed Frequency of service.
+    """
+
     class Meta:
         name = "TargetPassingTime_VersionedChildStructure"
 

@@ -11,6 +11,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DirectionDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for DIRECTION VIEW.
+
+    Attributes:
+        direction_ref:
+        name: Name of DIRECTION.
+    """
+
     class Meta:
         name = "Direction_DerivedViewStructure"
 

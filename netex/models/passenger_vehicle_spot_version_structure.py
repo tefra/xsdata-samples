@@ -14,6 +14,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassengerVehicleSpotVersionStructure(LocatableSpotVersionStructure):
+    """
+    Type for a PASSENGER VEHICLE SPOT.
+
+    Attributes:
+        vehicle_categories: Vehicle categories that may use PASSENGER
+            VEHICLE SPOT.
+        transport_types: Types of Transport that may use PASSENGER
+            VEHICLE SPOT.
+    """
+
     class Meta:
         name = "PassengerVehicleSpot_VersionStructure"
 

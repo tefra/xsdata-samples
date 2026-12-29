@@ -22,6 +22,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class JourneyWaitTimeVersionedChildStructure(
     JourneyTimingVersionedChildStructure
 ):
+    """
+    Type for JOURNEY WAIT TIME.
+
+    Attributes:
+        choice:
+        wait_time: Wait time as interval.
+    """
+
     class Meta:
         name = "JourneyWaitTime_VersionedChildStructure"
 

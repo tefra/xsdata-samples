@@ -22,13 +22,6 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 class BaseGbopartsType(BaseComponentType):
     """
     The base type for the business object parts components.
-
-    :ivar notes: The set of notes or comments for the parent context.
-    :ivar characteristics: A type that provides a specification for the
-        parent context. This is the set of characteristics (name-value
-        pairs) used to specify the parent context.
-    :ivar status_history: The history of the lifecycle of the parent
-        context.
     """
 
     class Meta:
@@ -40,6 +33,7 @@ class BaseGbopartsType(BaseComponentType):
             "name": "Notes",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": "The set of notes or comments for the parent context.",
         },
     )
     characteristics: CharacteristicsType | None = field(
@@ -48,6 +42,11 @@ class BaseGbopartsType(BaseComponentType):
             "name": "Characteristics",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "A type that provides a specification for the parent context. "
+                "This is the set of characteristics (name-value pairs) used to"
+                " specify the parent context."
+            ),
         },
     )
     status_history: StatusHistoryType | None = field(
@@ -56,5 +55,6 @@ class BaseGbopartsType(BaseComponentType):
             "name": "StatusHistory",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": "The history of the lifecycle of the parent context.",
         },
     )

@@ -24,6 +24,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LineShapeStructure2(DataManagedObjectStructure):
+    """
+    Type for a LINE SHAPE.
+
+    Attributes:
+        formula: Formula for calculating line.
+        name: Name of LINE SHAPE.
+        link_ref_or_infrastructure_link_ref_or_generic_path_link_ref:
+        locating_system_ref: Name of locating system under which line is
+            specified.
+    """
+
     class Meta:
         name = "LineShapeStructure"
 

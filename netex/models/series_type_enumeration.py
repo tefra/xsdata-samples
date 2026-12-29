@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class SeriesTypeEnumeration(StrEnum):
+    """
+    Allowed values for SERIES CONSTRAINT type.
+    """
+
     STATION_TO_STATION = "stationToStation"
     ORIGIN_TO_BORDER = "originToBorder"
     BORDER_TO_DESTINATION = "borderToDestination"

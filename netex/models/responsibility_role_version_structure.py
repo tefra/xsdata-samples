@@ -11,6 +11,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ResponsibilityRoleVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a RESPONSIBILITY ROLE that can be associated with a DATA
+    MANAGED OBJECT.
+
+    A Child ENTITY has the same responsibilities as its parent.
+
+    Attributes:
+        name: Name of RESPONSIBILITY ROLE.
+        description: Description of RESPONSIBILITY ROLE.
+        type_of_responsibility_role_ref:
+    """
+
     class Meta:
         name = "ResponsibilityRole_VersionStructure"
 

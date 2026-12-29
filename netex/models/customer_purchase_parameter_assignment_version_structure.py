@@ -23,6 +23,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class CustomerPurchaseParameterAssignmentVersionStructure(
     ValidityParameterAssignmentVersionStructure
 ):
+    """
+    Type for CustomerPurchase PARAMETER ASSIGNMENT.
+
+    Attributes:
+        individual_traveller_ref: +v1.2.2
+        vehicle_pooling_driver_info_ref: +v1.2.2
+        trip_pattern_ref:
+        trip_ref:
+        transfer_leg_ref_or_leg_ref_or_ride_leg_ref:
+    """
+
     class Meta:
         name = "CustomerPurchaseParameterAssignment_VersionStructure"
 

@@ -6,6 +6,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassRoutePointRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    RoutePoint.
+    """
+
     BORDER_POINT = "BorderPoint"
     FARE_SCHEDULED_STOP_POINT = "FareScheduledStopPoint"
     GARAGE_POINT = "GaragePoint"

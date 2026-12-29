@@ -51,22 +51,23 @@ class PeerReview:
     reports and other artifacts associated with the review of published
     content.
 
-    :ivar contributors:
-    :ivar titles:
-    :ivar review_date:
-    :ivar institution:
-    :ivar competing_interest_statement:
-    :ivar running_number:
-    :ivar program:
-    :ivar crossref_org_relations_program:
-    :ivar scn_policies:
-    :ivar doi_data:
-    :ivar stage:
-    :ivar type_value:
-    :ivar recommendation:
-    :ivar revision_round: Required attribute. First submission defined
-        as revision round zero
-    :ivar language:
+    Attributes:
+        contributors:
+        titles:
+        review_date:
+        institution:
+        competing_interest_statement:
+        running_number:
+        program:
+        crossref_org_relations_program:
+        scn_policies:
+        doi_data:
+        stage:
+        type_value:
+        recommendation:
+        revision_round: Required attribute. First submission defined as
+            revision round zero
+        language:
     """
 
     class Meta:

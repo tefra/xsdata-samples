@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LinkSequenceProjectionRef(LinkSequenceProjectionRefStructure):
+    """
+    Reference to a LINK SEQUENCE PROJECTION.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

@@ -17,6 +17,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PointsInJourneyPatternRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for POINT IN JOURNEY PATTERN.
+    """
+
     class Meta:
         name = "pointsInJourneyPattern_RelStructure"
 

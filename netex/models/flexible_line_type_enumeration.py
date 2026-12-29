@@ -6,6 +6,12 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class FlexibleLineTypeEnumeration(StrEnum):
+    """
+    Allowed values for FlexibleLINE TYPE.
+
+    DEPRECATED: please use LineTypeEnumeration for LINE TYPE. -v2.0.
+    """
+
     CORRIDOR_SERVICE = "corridorService"
     MAIN_ROUTE_WITH_FLEXIBLE_ENDS = "mainRouteWithFlexibleEnds"
     FLEXIBLE_AREAS_ONLY = "flexibleAreasOnly"

@@ -24,6 +24,36 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class UserProfileVersionStructure(UsageParameterVersionStructure):
+    """
+    Type for USER PROFILE.
+
+    Attributes:
+        base_user_profile_ref: Base Profile on which this User profile
+            is based. Assume all properties from base that are not
+            explicitly stated on subprofile.
+        type_of_concession_ref:
+        user_type: Classification of user profile.
+        minimum_age: Minimum age to be eligible for profile.
+        maximum_age: Maximum age to be eligible for profile.
+        month_day_on_which_age_applies: Date on which Age Applies, if
+            fixed annually.
+        minimum_height: Minimum height to be eligible for profile.
+        maximum_height: Maximum height to be eligible for profile.
+        local_resident: Whether user must be Local Resident.
+        resides: Residential qualification to be eligible. If multiple
+            are possible, combined with OR.
+        gender_limitation:
+        proof_required: Type of document accepted as proof of
+            eligibility.
+        types_of_proof_required_ref: Types of document required as proof
+            of identify. DEPRECATED. Use typesOfProofAcceptedRef. -V2.0
+        types_of_proof_accepted_ref: Types of document accepted as proof
+            of identify - open values. +v2.0
+        discount_basis: Nature of discount for this profile.
+        companion_profiles: Minimum and maximum numbers of users in each
+            category allowed on GROUP TICKET.
+    """
+
     class Meta:
         name = "UserProfile_VersionStructure"
 

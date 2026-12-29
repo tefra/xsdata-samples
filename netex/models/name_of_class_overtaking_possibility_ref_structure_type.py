@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassOvertakingPossibilityRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    OvertakingPossibility.
+    """
+
     OVERTAKING_POSSIBILITY = "OvertakingPossibility"

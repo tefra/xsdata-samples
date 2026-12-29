@@ -15,6 +15,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class CustomerPurchaseParameterAssignmentsRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    Type for a list of CUSTOMER PURCHASE PARAMETER ASSIGNMENT.
+
+    Attributes:
+        customer_purchase_parameter_assignment: A VALIDITY PARAMETER
+            ASSIGNMENT specifying practical parameters for a CUSTOMER
+            PURCHASE PACKAGE, chosen from those available for a given
+            fare structure (e.g. the origin or destination zone in a
+            zone-counting system).
+    """
+
     class Meta:
         name = "customerPurchaseParameterAssignments_RelStructure"
 

@@ -11,6 +11,29 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class ProducerRequestEndpointStructure(AuthenticatedRequestStructure):
+    """
+    Type for Unique reference to request to the producer.
+
+    May be used to reference request in subsequent interactions. Used for
+    WSDL.
+
+    Attributes:
+        address: Address to which response is to be sent. This may also
+            be determined from ProducerRef and preconfigured data.
+        producer_ref: Unique identifier of Producer - Participant
+            reference.
+        message_identifier: Arbitrary unique reference to this message.
+            Some systems may use just timestamp for this. Where there
+            are multiple SubscriptionFilters, this can be used to
+            distinguish between different notifications for different
+            filters.
+        delegator_address: Address of original Consumer, i.e. requesting
+            system to which delegating response is to be returned. +SIRI
+            2.0
+        delegator_ref: Identifier of delegating system that originated
+            message. +SIRI 2.0
+    """
+
     address: str | None = field(
         default=None,
         metadata={

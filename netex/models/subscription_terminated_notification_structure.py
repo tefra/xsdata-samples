@@ -15,6 +15,16 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class SubscriptionTerminatedNotificationStructure(ProducerResponseStructure):
+    """
+    Type for Notification to terminate a subscription or subscriptions.
+
+    Attributes:
+        subscriber_ref_or_subscription_filter_ref_or_subscription_ref:
+        description: Text description providing additional information
+            about the reason for the subscription termination.
+        extensions:
+    """
+
     subscriber_ref_or_subscription_filter_ref_or_subscription_ref: Sequence[
         ParticipantRefStructure
         | SubscriptionFilterRefStructure

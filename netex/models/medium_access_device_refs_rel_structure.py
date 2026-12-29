@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class MediumAccessDeviceRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of MEDIUM ACCESS DEVICEs.
+    """
+
     class Meta:
         name = "mediumAccessDeviceRefs_RelStructure"
 

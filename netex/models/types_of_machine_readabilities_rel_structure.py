@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypesOfMachineReadabilitiesRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of TYPE OF MACHINE READABILITies.
+    """
+
     class Meta:
         name = "typesOfMachineReadabilities_RelStructure"
 

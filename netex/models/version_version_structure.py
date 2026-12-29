@@ -16,6 +16,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VersionVersionStructure(DataManagedObjectStructure):
+    """
+    DEPRECATED: Type for a VERSION. -v2.0.
+
+    Attributes:
+        start_date: Date of start of VERSION currency.
+        end_date: Date of end of VERSION currency. Date is INCLUSIVE.
+        status: Status of VERSION.
+        description:
+        version_type: Version type: Point or Baseline.
+        type_of_version_ref:
+        derived_from_version_ref: Reference to VERSION from which this
+            VERSION was derived.
+    """
+
     class Meta:
         name = "Version_VersionStructure"
 

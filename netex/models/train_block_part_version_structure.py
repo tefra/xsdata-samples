@@ -11,6 +11,23 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrainBlockPartVersionStructure(BlockPartVersionStructure):
+    """
+    Type for TRAIN BLOCK PART.
+
+    Attributes:
+        start_time: Start time of BLOCK PART- In principle this can be
+            derived from the Start time of the first journey and the
+            preparation duration but may be stated explicitly as well.
+        start_time_day_offset: Day offset of Start time from current
+            OPERATING DAY.
+        end_time: End time of BLOCK PART. In principle this can be
+            derived from the Start time of the last journey and the
+            finishing duration but may be stated explicitly as well.
+        end_time_day_offset: Day offset of end time from current
+            OPERATING DAY.
+        type_of_coupling: Type of Coupling.
+    """
+
     class Meta:
         name = "TrainBlockPart_VersionStructure"
 

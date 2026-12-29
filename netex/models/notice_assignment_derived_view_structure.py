@@ -15,6 +15,27 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class NoticeAssignmentDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for NOTICE ASSIGNMENT View.
+
+    Attributes:
+        name: Name of ASSIGNMENT.
+        notice_ref:
+        mark: Mark associated with NOTICE.
+        mark_url: URL for image associated with NOTICE.
+        publicity_channel: How NOTICE is to be publicised. Default is
+            all.
+        advertised: Whether NOTICE is advertised to public.
+        text: Text content of NOTICE.
+        public_code: Alternative code associated with Notice.
+        short_code: Alternative short code associated with Notice.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        type_of_notice_ref:
+        can_be_advertised: Whether NOTICE is advertised to public. This
+            may be overridden on an assignment.
+        order: Order of Assignment. -v2.0
+    """
+
     class Meta:
         name = "NoticeAssignment_DerivedViewStructure"
 

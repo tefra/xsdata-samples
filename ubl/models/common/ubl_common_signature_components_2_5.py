@@ -11,6 +11,28 @@ __NAMESPACE__ = (
 
 @dataclass(frozen=True, kw_only=True)
 class UbldocumentSignaturesType:
+    """
+    - ComponentType: ABIE
+    - DictionaryEntryName: UBL Document Signatures. Details
+    - Definition: This class collects all signature information for a
+      document.
+    - ObjectClass: UBL Document Signatures
+
+    Parameters
+    ----------
+    signature_information
+        - ComponentType: ASBIE
+        - DictionaryEntryName: UBL Document Signatures. Signature
+          Information
+        - Definition: Each of these is scaffolding for a single digital
+          signature.
+        - Cardinality: 1..n
+        - ObjectClass: UBL Document Signatures
+        - PropertyTerm: Signature Information
+        - AssociatedObjectClass: Signature Information
+        - RepresentationTerm: Signature Information
+    """
+
     class Meta:
         name = "UBLDocumentSignaturesType"
 
@@ -27,6 +49,10 @@ class UbldocumentSignaturesType:
 
 @dataclass(frozen=True, kw_only=True)
 class UbldocumentSignatures(UbldocumentSignaturesType):
+    """
+    This class collects all signature information for a document.
+    """
+
     class Meta:
         name = "UBLDocumentSignatures"
         namespace = "urn:oasis:names:specification:ubl:schema:xsd:CommonSignatureComponents-2"

@@ -23,6 +23,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassingTimeVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for PASSING TIME.
+
+    Attributes:
+        choice:
+        alight_and_reboard: Whether can alight and reboard at stop.
+        point_in_journey_pattern_ref:
+    """
+
     class Meta:
         name = "PassingTime_VersionedChildStructure"
 

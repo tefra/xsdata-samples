@@ -9,6 +9,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfStopPlaces(GroupOfStopPlacesStructure):
+    """
+    Group of STOP PLACEs.
+
+    Attributes:
+        id: Identifier of GROUP of STOP PLACEs.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

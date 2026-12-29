@@ -18,6 +18,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class EstimatedPassingTimeVersionedChildStructure(
     DatedPassingTimeVersionedChildStructure
 ):
+    """
+    Type for Estimate.
+
+    Attributes:
+        choice_1:
+        expected_headway: Expected Frequency of service.
+    """
+
     class Meta:
         name = "EstimatedPassingTime_VersionedChildStructure"
 

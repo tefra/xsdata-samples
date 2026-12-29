@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class UserProfileRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of USAGE PROFILEs.
+    """
+
     class Meta:
         name = "userProfileRefs_RelStructure"
 

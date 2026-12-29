@@ -13,6 +13,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class UserNeedVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for of a USER NEED.
+
+    Attributes:
+        choice:
+        excluded: Whether user need is included or excluded. Default is
+            included.
+        need_ranking: Relative ranking of need on a scale 1-5
+    """
+
     class Meta:
         name = "UserNeed_VersionedChildStructure"
 

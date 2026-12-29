@@ -10,6 +10,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfEntitiesRefStructureDummy(VersionOfObjectRefStructure):
+    """
+    Extending Type for a reference to a GROUP OF ENTITies.
+
+    Attributes:
+        name_of_member_class: Name of member class if homogeneous.
+    """
+
     class Meta:
         name = "GroupOfEntitiesRefStructure_Dummy"
 

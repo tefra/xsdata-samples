@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OperatorVersionStructure(TransportOrganisationVersionStructure):
+    """
+    Type for an OPERATOR.
+    """
+
     class Meta:
         name = "Operator_VersionStructure"

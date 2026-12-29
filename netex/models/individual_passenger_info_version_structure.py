@@ -15,6 +15,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class IndividualPassengerInfoVersionStructure(DataManagedObjectStructure):
+    """
+    Type for INDIVIDUAL PASSENGER INFO.
+
+    Attributes:
+        individual_traveller_ref:
+        ranking: Mean rating for passenger.
+        last_trip_date: Date of last trip.
+        comments_about: Comments on passenger.
+        travelling_with_pet: Whether travelling with Pet.
+        reviews: Reviews associated to the passenger
+    """
+
     class Meta:
         name = "IndividualPassengerInfo_VersionStructure"
 

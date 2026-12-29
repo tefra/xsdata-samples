@@ -15,9 +15,6 @@ __NAMESPACE__ = (
 class QueryResultType(BaseHeaderType):
     """
     A header providing meta-data about the result of a query.
-
-    :ivar total_count: The total number of records matched in the query
-        and possibly returned in the payload of the response message.
     """
 
     total_count: int = field(
@@ -25,5 +22,9 @@ class QueryResultType(BaseHeaderType):
             "name": "TotalCount",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/headers/v1",
+            "doc": (
+                "The total number of records matched in the query and possibly"
+                " returned in the payload of the response message."
+            ),
         }
     )

@@ -68,6 +68,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class NetworkFilterByValueStructure(ObjectFilterByValueStructure):
+    """
+    Specifies values to filter by reference value, rather than frame.
+
+    Attributes:
+        network_ref:
+        places: Return all site elements for given place.
+    """
+
     network_ref: NetworkRef | None = field(
         default=None,
         metadata={

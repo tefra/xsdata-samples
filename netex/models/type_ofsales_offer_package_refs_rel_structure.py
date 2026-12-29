@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfsalesOfferPackageRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of TYPEs OF SALES OFFER PACKAGE.
+    """
+
     class Meta:
         name = "typeOfsalesOfferPackageRefs_RelStructure"
 

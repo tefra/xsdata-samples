@@ -97,6 +97,60 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimetableVersionFrameStructure(CommonVersionFrameStructure):
+    """
+    Type for TIMETABLE FRAME.
+
+    Attributes:
+        vehicle_modes: PT MODEs of VEHICLE JOURNEYs in timetable.
+        headway_service: Whether this is a Headway SERVICE, that is, one
+            shown as operating at a prescribed interval rather than to a
+            fixed timetable.
+        monitored: Whether VEHICLE JOURNEYs of line are normally
+            monitored. Provides a default value for the Monitored
+            element on individual journeys of the timetable.
+        network_view:
+        line_view:
+        operator_view:
+        service_calendar_frame_ref:
+        default_mode: Default PT MODE to use on JOURNEYs in TIMETABLE.
+        journey_accounting_ref:
+        booking_times: When bookings can be made for a SERVICE.
+        accessibility_assessment:
+        transport_type_ref_or_vehicle_type_ref_or_train_ref:
+        time_demand_types: TIME DEMAND TYPEs in frame.
+        time_demand_type_assignments: TIME DEMAND TYPE ASSIGNMENTs in
+            frame.
+        timing_link_groups: TIMING LINK GROUPs in frame.
+        vehicle_journeys: VEHICLE JOURNEYs in frame.
+        frequency_groups: FREQUENCY GROUPs In frame. Can be used to
+            template VEHICLE JOURNEYs.
+        groups_of_services: Groupings of Journeys in frame. Can be used
+            to define inbound and outbound beds for a matrix
+            presentation of the JOURNEYs in the TIMETABLE.
+        train_numbers: TRAIN NUMBERs in frame.
+        journey_part_couples: JOURNEY COUPLINGs in frame.
+        coupled_journeys: COUPLED JOURNEYs in frame.
+        service_facility_sets: SERVICE FACILITies in frame.
+        restricted_service_facility_sets: Restricted SERVICE FACILITies
+            in frame. +v2.0
+        deck_plan_assignments: DECK PLAN ASSIGNMENTs in frame.
+        types_of_service: TYPEs of SERVICE in frame.
+        flexible_service_properties: FLEXIBLE SERVICE PROPERTIES in
+            frame.
+        vehicle_journey_stop_assignments: VEHICLE JOURNEY STOP
+            ASSIGNMENTs in frame.
+        notices: NOTICEs in frame.
+        notice_assignments: NOTICE ASSIGNMENTs in frame.
+        journey_meetings: JOURNEY MEETINGs in frame.
+        journey_interchanges: INTERCHANGES in frame.
+        default_interchanges: DEFAULT INTERCHANGES in frame.
+        interchange_rules: INTERCHANGE RULEs in frame.
+        vehicle_types: VEHICLE TYPEs in frame.
+        journey_accountings: Default JOURNEY ACCOUNTING values for
+            JOURNEYs in frame.
+        occupancies: OCCUPANCYs in frame.
+    """
+
     class Meta:
         name = "Timetable_VersionFrameStructure"
 

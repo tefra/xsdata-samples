@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleSharingModeOfOperationValueStructure(
     AlternativeModeOfOperationValueStructure
 ):
+    """
+    Type for a VEHICLE SHARING MODE OF OPERATION.
+
+    Attributes:
+        vehicle_sharing_type: Allowed values for VEHICLE SHARING MODE.OF
+            OPERATION.
+    """
+
     class Meta:
         name = "VehicleSharingModeOfOperation_ValueStructure"
 

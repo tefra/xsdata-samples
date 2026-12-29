@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BorderPointRef(BorderPointRefStructure):
+    """
+    Reference to a BORDER POINT. (TAP TSI B.1.3 Border Point Code).
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

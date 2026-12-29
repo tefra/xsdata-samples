@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleRentalModeOfOperationValueStructure(
     AlternativeModeOfOperationValueStructure
 ):
+    """
+    Type for a VEHICLE RENTAL MODE OF OPERATION.
+
+    Attributes:
+        vehicle_rental_type: Allowed values for VEHICLE RENTAL MODE.OF
+            OPERATION.
+    """
+
     class Meta:
         name = "VehicleRentalModeOfOperation_ValueStructure"
 

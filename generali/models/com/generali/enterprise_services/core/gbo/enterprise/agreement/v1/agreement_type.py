@@ -67,42 +67,6 @@ __NAMESPACE__ = (
 
 @dataclass(kw_only=True)
 class AgreementType(BaseGbotype):
-    """
-    :ivar expiry_date:
-    :ivar inception_date:
-    :ivar renewable:
-    :ivar issue_date:
-    :ivar layer_attachment_point:
-    :ivar last_renewal_date:
-    :ivar endorsed:
-    :ivar endorsment_version:
-    :ivar status:
-    :ivar status_date:
-    :ivar status_notes:
-    :ivar sum_insured:
-    :ivar total_layers:
-    :ivar renewed_from:
-    :ivar underwriting_year:
-    :ivar version:
-    :ivar account_managers:
-    :ivar business_origin:
-    :ivar classification_code:
-    :ivar coinsurer_involvements:
-    :ivar contacts:
-    :ivar insured_involvement:
-    :ivar intermediary:
-    :ivar underwriters:
-    :ivar layer_type:
-    :ivar line_of_business:
-    :ivar payout_benefits:
-    :ivar local_currency: The currency code, should be an ISO 3 digit
-        code
-    :ivar remittance_currency: The currency code, should be an ISO 3
-        digit code
-    :ivar local_data: This element contains a key value implementation
-        for local data tab.
-    """
-
     expiry_date: DateTimeType = field(
         metadata={
             "name": "ExpiryDate",
@@ -317,6 +281,7 @@ class AgreementType(BaseGbotype):
             "name": "LocalCurrency",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
+            "doc": "The currency code, should be an ISO 3 digit code",
         }
     )
     remittance_currency: CodeType = field(
@@ -324,6 +289,7 @@ class AgreementType(BaseGbotype):
             "name": "RemittanceCurrency",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
+            "doc": "The currency code, should be an ISO 3 digit code",
         }
     )
     local_data: LocalDataType | None = field(
@@ -332,5 +298,9 @@ class AgreementType(BaseGbotype):
             "name": "LocalData",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1",
+            "doc": (
+                "This element contains a key value implementation for local "
+                "data tab."
+            ),
         },
     )

@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimeIntervalRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a collection of one or more references to a TIME INTERVAL.
+    """
+
     class Meta:
         name = "timeIntervalRefs_RelStructure"
 

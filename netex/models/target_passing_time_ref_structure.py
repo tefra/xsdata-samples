@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TargetPassingTimeRefStructure(PassingTimeRefStructure):
+    """
+    Type for a reference to a TARGET PASSING TIME.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TargetPassingTimeRefStructure
+    """
+
     name_of_ref_class: NameOfClassTargetPassingTimeRefStructureType = field(
         default=NameOfClassTargetPassingTimeRefStructureType.TARGET_PASSING_TIME,
         metadata={

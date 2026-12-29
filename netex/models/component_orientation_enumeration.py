@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class ComponentOrientationEnumeration(StrEnum):
+    """
+    Allowed values for Spot Orientation.
+    """
+
     FORWARDS = "forwards"
     BACKWARDS = "backwards"
     UNKNOWN = "unknown"

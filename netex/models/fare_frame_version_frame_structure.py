@@ -102,6 +102,55 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareFrameVersionFrameStructure(CommonVersionFrameStructure):
+    """
+    Type for a FARE FRAME.
+
+    Attributes:
+        mode: Default PUBLIC TRANSPORT MODE.
+        transport_organisation_ref:
+        pricing_parameter_set:
+        notices: NOTICEs in frame.
+        notice_assignments: NOTICE ASSIGNMENTs in frame.
+        border_points: BORDER POINTs in FRAME.
+        fare_scheduled_stop_points: FARE SCHEDULED STOP POINTs in FRAME.
+        fare_zones: FARE ZONEs in FRAME.
+        fare_sections: FARE SECTIONs in FRAME.
+        series_constraints: FARE PRODUCTs in FRAME.
+        geographical_units: GEOGRAPHICAL UNITs in Frame.
+        geographical_intervals: GEOGRAPHICAL INTERVALs in Frame.
+        geographical_structure_factors: GEOGRAPHICAL STRUCTURE FACTORS
+            in Frame.
+        time_units: TIME UNITs in Frame.
+        time_intervals: TIME INTERVALs in Frame.
+        time_structure_factors: TIME STRUCTURE FACTORS in Frame.
+        quality_structure_factors: QUALITY STRUCTURE FACTORS in Frame.
+        distance_matrix_elements: DISTANCE MATRIX ELEMENTs in Frame.
+        groups_of_distance_matrix_elements: GROUPs OF DISTANCE MATRIX
+            ELEMENTs in Frame.
+        fare_structure_elements: FARE STRUCTURE ELEMENTs in FRAME.
+        tariffs: TARIFFs in FRAME.
+        validable_elements: VALIDABLE ELEMENTs in FRAME.
+        controllable_elements: CONTROLLABLE ELEMENTs in FRAME.
+        usage_parameters: FARE USAGE PARAMETERS in FRAME.
+        access_right_parameter_assignments: ACCESS RIGHT PARAMETER
+            ASSIGNMENTs in frame.
+        fare_products: FARE PRODUCTs in FRAME.
+        price_groups: PRICE GROUPs in FRAME.
+        fare_tables: FARE TABLEs in FRAME.
+        distribution_channels: DISTRIBUTION CHANNELS in FRAME.
+        groups_of_distribution_channels: DISTRIBUTION CHANNELS in FRAME.
+        fulfilment_methods: FULFILMENT METHODS in FRAME.
+        types_of_travel_documents: TYPE OF TRAVEL DOCUMENTs in FRAME.
+        sales_offer_packages: SALES OFFER PACKAGEs in FRAME.
+        sales_offer_package_elements: SALES OFFER PACKAGEs in FRAME.
+        sales_offer_package_substitutions: SALES OFFER PACKAGEs in
+            FRAME.
+        groups_of_sales_offer_packages: GROUPS OF SALES OFFER PACKAGEs
+            in FRAME.
+        distribution_assignments: DISTRIBUTION ASSIGNMENTS in FRAME.
+        parking_tariffs: PARKING TARIFFs in frame.
+    """
+
     class Meta:
         name = "FareFrame_VersionFrameStructure"
 

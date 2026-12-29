@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleScheduleFrameRefStructure(VersionFrameRefStructure):
+    """
+    Type for Reference to a VEHICLE SCHEDULE FRAME.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            VehicleScheduleFrameRefStructure
+    """
+
     name_of_ref_class: NameOfClassVehicleScheduleFrameRefStructureType = field(
         default=NameOfClassVehicleScheduleFrameRefStructureType.VEHICLE_SCHEDULE_FRAME,
         metadata={

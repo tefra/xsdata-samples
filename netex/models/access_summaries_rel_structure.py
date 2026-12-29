@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AccessSummariesRelStructure(StrictContainmentAggregationStructure):
+    """
+    A collection of one or more ACCESS SUMMARies.
+    """
+
     class Meta:
         name = "accessSummaries_RelStructure"
 

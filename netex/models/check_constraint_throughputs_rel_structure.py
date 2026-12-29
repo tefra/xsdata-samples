@@ -16,6 +16,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class CheckConstraintThroughputsRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    A collection of one or more CHECK CONSTRAINTs.
+    """
+
     class Meta:
         name = "checkConstraintThroughputs_RelStructure"
 

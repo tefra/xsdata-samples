@@ -13,6 +13,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeadRunCallPartStructure:
+    """
+    Type for DEAD RUN CALL part.
+
+    Attributes:
+        time: Latest Arrival time.
+        day_offset: Number of days of arrival time after the starting
+            day journey if not same calendar day. Default is 0 for same
+            day.
+        wait_time: Timetabled waiting interval.
+        journey_part_ref:
+        time_demand_type_ref:
+        duty_part_ref:
+    """
+
     time: XmlTime | None = field(
         default=None,
         metadata={

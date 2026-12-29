@@ -6,6 +6,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassLogEntryRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    LogEntry.
+    """
+
     BOOKING_DEBIT = "BookingDebit"
     FARE_PRODUCT_SALE_DEBIT = "FareProductSaleDebit"
     OFFENCE_DEBIT = "OffenceDebit"

@@ -11,6 +11,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TopographicPlaceRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    A collection of one or more references to TOPOGRAPHIC PLACE.
+
+    Attributes:
+        topographic_place_ref: Reference to the identifier of a
+            TOPOGRAPHIC PLACE.
+    """
+
     class Meta:
         name = "topographicPlaceRefs_RelStructure"
 

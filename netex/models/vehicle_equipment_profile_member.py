@@ -13,6 +13,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleEquipmentProfileMember(
     VehicleEquipmentProfileMemberVersionStructure
 ):
+    """
+    A element within a VEHICLE EQUIPMENT PROFILE specifying the number of
+    units of a given a TYPE OF EQUIPMENT.
+
+    Attributes:
+        id: Identifier of VEHICLE EQUIPMENT PROFILE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

@@ -19,6 +19,22 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrainComponentVersionStructure(DataManagedObjectStructure):
+    """
+    Type for a TRAIN COMPONENT.
+
+    Attributes:
+        label: Label for TRAIN COMPONENT.
+        description: Description of TRAIN COMPONENT.
+        train_ref:
+        choice:
+        operational_orientation: Orientation of the TRAIN ELEMENT within
+            the TRAIN. +v1.1.
+        forward_coupling: The nature of the coupling between the TRAIN
+            COMPONENT and the TRAIN COMPONENT ahead of it within the
+            TRAIN. +v2.0
+        order: Order of TRAIN COMPONENT within TRAIN. -v2.0
+    """
+
     class Meta:
         name = "TrainComponent_VersionStructure"
 

@@ -6,5 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassBlockRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    Block.
+    """
+
     BLOCK = "Block"
     TRAIN_BLOCK = "TrainBlock"

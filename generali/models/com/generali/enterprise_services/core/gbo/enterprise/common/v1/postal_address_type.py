@@ -21,32 +21,6 @@ __NAMESPACE__ = (
 class PostalAddressType:
     """
     A definition of a postal address.
-
-    :ivar occupant_name_text: The occupant at this address
-    :ivar address_line1_text: The first line of the postal address
-    :ivar address_line2_text: The first line of the postal address
-    :ivar address_line3_text: The first line of the postal address
-    :ivar portal_door_text: The portal door number of the apartment or
-        flat
-    :ivar portal_text: The portal name of the apartment or flat
-    :ivar floor_number_text: The floor number within a building
-    :ivar floor_type: A description of the level within a building where
-        numbers are not used
-    :ivar building_number_text: The building number expressed as text,
-        for this address. e.g. 38, 55a
-    :ivar building_name_text: The building name, expressed as text, of
-        this address
-    :ivar street_name_text: The street, expressed as text, of this
-        address
-    :ivar street_suffix_text: A modifier to a street name often to
-        denote a relative direction
-    :ivar street_type: The kind of thoroughfare. Example alley, avenue,
-        boulevard, crescent etc
-    :ivar post_code_id: The PostCode or ZipCode of the postal address.
-    :ivar county_text: Name of the county in which the city falls, where
-        applicable
-    :ivar country_code_id: The ISO3166 country code for the address.
-    :ivar country_name_text: The full name of the country.
     """
 
     occupant_name_text: TextType | None = field(
@@ -55,6 +29,7 @@ class PostalAddressType:
             "name": "OccupantNameText",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "The occupant at this address",
         },
     )
     address_line1_text: TextType | None = field(
@@ -63,6 +38,7 @@ class PostalAddressType:
             "name": "AddressLine1Text",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "The first line of the postal address",
         },
     )
     address_line2_text: TextType | None = field(
@@ -71,6 +47,7 @@ class PostalAddressType:
             "name": "AddressLine2Text",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "The first line of the postal address",
         },
     )
     address_line3_text: TextType | None = field(
@@ -79,6 +56,7 @@ class PostalAddressType:
             "name": "AddressLine3Text",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "The first line of the postal address",
         },
     )
     portal_door_text: TextType | None = field(
@@ -87,6 +65,7 @@ class PostalAddressType:
             "name": "PortalDoorText",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "The portal door number of the apartment or flat",
         },
     )
     portal_text: TextType | None = field(
@@ -95,6 +74,7 @@ class PostalAddressType:
             "name": "PortalText",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "The portal name of the apartment or flat",
         },
     )
     floor_number_text: TextType | None = field(
@@ -103,6 +83,7 @@ class PostalAddressType:
             "name": "FloorNumberText",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "The floor number within a building",
         },
     )
     floor_type: CodeType | None = field(
@@ -111,6 +92,10 @@ class PostalAddressType:
             "name": "FloorType",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": (
+                "A description of the level within a building where numbers "
+                "are not used"
+            ),
         },
     )
     building_number_text: TextType | None = field(
@@ -119,6 +104,10 @@ class PostalAddressType:
             "name": "BuildingNumberText",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": (
+                "The building number expressed as text, for this address. e.g."
+                " 38, 55a"
+            ),
         },
     )
     building_name_text: TextType | None = field(
@@ -127,6 +116,7 @@ class PostalAddressType:
             "name": "BuildingNameText",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "The building name, expressed as text, of this address",
         },
     )
     street_name_text: TextType | None = field(
@@ -135,6 +125,7 @@ class PostalAddressType:
             "name": "StreetNameText",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "The street, expressed as text, of this address",
         },
     )
     street_suffix_text: TextType | None = field(
@@ -143,6 +134,10 @@ class PostalAddressType:
             "name": "StreetSuffixText",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": (
+                "A modifier to a street name often to denote a relative "
+                "direction"
+            ),
         },
     )
     street_type: CodeType | None = field(
@@ -151,6 +146,10 @@ class PostalAddressType:
             "name": "StreetType",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": (
+                "The kind of thoroughfare. Example alley, avenue, boulevard, "
+                "crescent etc"
+            ),
         },
     )
     post_code_id: Idtype | None = field(
@@ -159,6 +158,7 @@ class PostalAddressType:
             "name": "PostCodeID",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "The PostCode or ZipCode of the postal address.",
         },
     )
     county_text: TextType | None = field(
@@ -167,6 +167,9 @@ class PostalAddressType:
             "name": "CountyText",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": (
+                "Name of the county in which the city falls, where applicable"
+            ),
         },
     )
     country_code_id: CodeType | None = field(
@@ -175,6 +178,7 @@ class PostalAddressType:
             "name": "CountryCodeID",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "The ISO3166 country code for the address.",
         },
     )
     country_name_text: TextType | None = field(
@@ -183,5 +187,6 @@ class PostalAddressType:
             "name": "CountryNameText",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/enterprise/common/v1",
+            "doc": "The full name of the country.",
         },
     )

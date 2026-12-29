@@ -18,6 +18,21 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareContractVersionStructure(DataManagedObjectStructure):
+    """
+    Type for FARE CONTRACT.
+
+    Attributes:
+        name: Name of FARE CONTRACT.
+        description: Description of FARE CONTRACT.
+        start_date: Start Date of FARE CONTRACT.
+        end_date: End Date of FARE CONTRACT.
+        status: Status of FARE CONTRACT.
+        customer_ref:
+        customer_account_ref:
+        type_of_fare_contract_ref:
+        fare_contract_entries: Events in CONTRACT.
+    """
+
     class Meta:
         name = "FareContract_VersionStructure"
 

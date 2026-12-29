@@ -11,6 +11,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CancellingVersionStructure(UsageParameterVersionStructure):
+    """
+    Type for CANCELLING.
+
+    Attributes:
+        booking_arrangements_or_booking_arrangements:
+        cancellation_allowed: Whether Cancellation is allowed. +v1.2.2
+        booking_deposit_refundable: Whether a booking deposit is
+            refunded on cancellation. +v1.2.2
+    """
+
     class Meta:
         name = "Cancelling_VersionStructure"
 

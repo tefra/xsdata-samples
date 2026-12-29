@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GenericPathLinkRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of references to a GENERIC PATH LINK.
+    """
+
     class Meta:
         name = "genericPathLinkRefs_RelStructure"
 

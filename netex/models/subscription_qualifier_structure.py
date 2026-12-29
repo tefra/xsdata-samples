@@ -7,4 +7,8 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class SubscriptionQualifierStructure:
+    """
+    Type Unique identifier of Subscription within Participant.
+    """
+
     value: str = field()

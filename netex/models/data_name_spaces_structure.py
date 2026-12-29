@@ -7,6 +7,17 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class DataNameSpacesStructure:
+    """
+    Name spaces.
+
+    Attributes:
+        stop_point_name_space: Name space for STOP POINTs.
+        line_name_space: Name space for LINE names and DIRECTIONss.
+        product_category_name_space: Name space for Product Categories.
+        service_feature_name_space: Name space for service features.
+        vehicle_feature_name_space: Name space for VEHICLE features.
+    """
+
     stop_point_name_space: str | None = field(
         default=None,
         metadata={

@@ -11,4 +11,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AssignmentRefStructure(OrderedVersionOfObjectRefStructure):
-    pass
+    """
+    Type for a versioned reference to a NeTEx Object.
+    """

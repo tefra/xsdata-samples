@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class NoticeAssignmentRefStructure(AssignmentRefStructure):
+    """
+    Type for a reference to a NOTICE ASSIGNMENT.
+
+    Attributes:
+        name_of_ref_class: Name of Class of the referenced entity.
+            Allows reflection. Fixed for each entity type.
+    """
+
     name_of_ref_class: NameOfClassAssignmentRefStructureType = field(
         default=NameOfClassAssignmentRefStructureType.NOTICE_ASSIGNMENT,
         metadata={

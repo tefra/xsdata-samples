@@ -15,6 +15,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GenericParameterAssignmentsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of FARE ACCESS RIGHT PARAMETERs.
+    """
+
     class Meta:
         name = "genericParameterAssignments_RelStructure"
 
@@ -45,6 +49,16 @@ class GenericParameterAssignmentsRelStructure(ContainmentAggregationStructure):
 class GenericParameterAssignmentVersionStructure(
     ValidityParameterAssignmentVersionStructure
 ):
+    """
+    Type for Generic PARAMETER ASSIGNMENT.
+
+    Attributes:
+        includes_grouping_type: Operator for Grouping Scope Elements.
+            Default is OR.
+        includes: Assignments logically included in this group. Groups
+            are combined according to the Operator.
+    """
+
     class Meta:
         name = "GenericParameterAssignment_VersionStructure"
 
@@ -68,6 +82,12 @@ class GenericParameterAssignmentVersionStructure(
 
 @dataclass(kw_only=True)
 class GenericParameterAssignment(GenericParameterAssignmentVersionStructure):
+    """
+    A VALIDITY PARAMETER ASSIGNMENT specifying practical parameters during
+    a TRAVEL GenericATION, within a given fare structure (e.g. the origin
+    or destination zone in a zone-counting system).
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 
@@ -76,5 +96,12 @@ class GenericParameterAssignment(GenericParameterAssignmentVersionStructure):
 class GenericParameterAssignmentInContext(
     GenericParameterAssignmentVersionStructure
 ):
+    """
+    Optimisation: Can be used without id constraintA VALIDITY PARAMETER
+    ASSIGNMENT specifying practical parameters during a TRAVEL
+    GenericATION, within a given fare structure (e.g. the origin or
+    destination zone in a zone-counting system).
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

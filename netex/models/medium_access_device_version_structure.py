@@ -15,6 +15,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class MediumAccessDeviceVersionStructure(DataManagedObjectStructure):
+    """
+    Type for MEDIUM ACCESS DEVICE restricts id.
+
+    Attributes:
+        name: Name for device
+        customer_ref:
+        identity_token: Secure token used to identify MEDIUM ACCESS
+            DEVICE.
+        type_of_medium_access_device_ref:
+        application_instances: MEDIUM APPLICATION INSTANCES for device.
+    """
+
     class Meta:
         name = "MediumAccessDevice_VersionStructure"
 

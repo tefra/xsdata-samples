@@ -18,6 +18,25 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BookingArrangementsStructure:
+    """
+    Type for BOOKING ARRANGEMENTs.
+
+    Attributes:
+        booking_contact: Contact for Booking. +v1.1
+        booking_methods: Allowed ways of making a BOOKING.
+        booking_access: Who can make a booking. Default is public.
+        book_when: When a booking can be made. +V1.1
+        buy_when: When purchase can be made. +V1.1
+        latest_booking_time: Latest time in day that booking can be
+            made.
+        minimum_booking_period: Minimum interval in advance of departure
+            day or time that Service may be ordered.
+        maximum_booking_period: Maximum interval in advance of departure
+            day or time that a service may be ordered. +V1.2.2
+        booking_url: URL for booking. +V1.1
+        booking_note: Note about booking the FLEXIBLE LINE.
+    """
+
     booking_contact: ContactStructure | None = field(
         default=None,
         metadata={

@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CustomerSecurityListingRef(CustomerSecurityListingRefStructure):
+    """
+    Reference to a CUSTOMER SECURITY LISTING..
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

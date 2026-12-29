@@ -7,6 +7,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class SrsName2:
+    """
+    Name of GML Spatial coordinate Reference system.
+    """
+
     class Meta:
         name = "SrsName"
         namespace = "http://www.netex.org.uk/netex"

@@ -10,6 +10,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FlexibleRouteVersionStructure(RouteVersionStructure):
+    """
+    Type for a FLEXIBLE ROUTE.
+
+    Attributes:
+        flexible_route_type: Type of FLEXIBLE ROUTE.
+    """
+
     class Meta:
         name = "FlexibleRoute_VersionStructure"
 

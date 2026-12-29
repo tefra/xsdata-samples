@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class LanguageUseEnumeration(StrEnum):
+    """
+    Enumeration of Uses of language.
+    """
+
     NORMALLY_USED = "normallyUsed"
     UNDERSTOOD = "understood"
     NATIVE = "native"

@@ -20,6 +20,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DeckPathLinkEndStructure:
+    """
+    Beginning or end of a DECK PATH LINK, referencing a DECK COMPONENT or
+    LOCATABLE SPOT.
+
+    May be linked to a specific DECK LEVEL. +V2.0.
+    """
+
     deck_ref: DeckRef | None = field(
         default=None,
         metadata={

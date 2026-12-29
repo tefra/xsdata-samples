@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassengerAtStopTimeRefStructure(PassingTimeRefStructure):
+    """
+    Type for a reference to a PASSENGER AT STOP TIME.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            PassengerAtStopTimeRefStructure
+    """
+
     name_of_ref_class: NameOfClassPassengerAtStopTimeRefStructureType = field(
         default=NameOfClassPassengerAtStopTimeRefStructureType.PASSENGER_AT_STOP_TIME,
         metadata={

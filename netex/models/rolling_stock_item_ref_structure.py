@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RollingStockItemRefStructure(VehicleRefStructure):
+    """
+    Type for a reference to a ROLLING STOCK ITEM.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            RollingStockItemRefStructure
+    """
+
     name_of_ref_class: NameOfClassRollingStockItemRefStructureType | None = (
         field(
             default=None,

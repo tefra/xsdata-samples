@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GaragePointsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of GARAGEs.
+    """
+
     class Meta:
         name = "garagePoints_RelStructure"
 

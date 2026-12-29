@@ -6,5 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassLostPropertyServiceRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    LostPropertyService.
+    """
+
     CUSTOMER_SERVICE = "CustomerService"
     LOST_PROPERTY_SERVICE = "LostPropertyService"

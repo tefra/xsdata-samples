@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleManoeuvringRequirementRef(
     VehicleManoeuvringRequirementRefStructure
 ):
+    """
+    Reference to a VEHICLE MANOEUVRING REQUIREMENT.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

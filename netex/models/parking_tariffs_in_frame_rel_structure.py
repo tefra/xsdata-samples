@@ -11,6 +11,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ParkingTariffsInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of PARKING TARIFFs.
+
+    Attributes:
+        parking_tariff: A designated path between two PLACEs. May
+            include an Ordered sequence of references to PATH LINKS.
+    """
+
     class Meta:
         name = "parkingTariffsInFrame_RelStructure"
 

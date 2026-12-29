@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class BoardingPermissionEnumeration(StrEnum):
+    """
+    Allowed values or Boarding Permission Facility: UIC.
+    """
+
     NORMAL = "normal"
     EARLY_BOARDING_POSSIBLE_BEFORE_DEPARTURE = (
         "earlyBoardingPossibleBeforeDeparture"

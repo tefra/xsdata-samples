@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RetailServiceVersionStructure(LocalServiceVersionStructure):
+    """
+    Type for RETAIL SERVICE.
+
+    Attributes:
+        service_list: RETAIL SERVICEs available.
+    """
+
     class Meta:
         name = "RetailService_VersionStructure"
 

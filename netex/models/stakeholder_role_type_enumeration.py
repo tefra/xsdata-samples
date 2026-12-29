@@ -6,6 +6,40 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class StakeholderRoleTypeEnumeration(StrEnum):
+    """
+    Allowed values for stakeholder roles.
+
+    Attributes:
+        PLANNING:
+        OPERATION:
+        CONTROL:
+        RESERVATION:
+        ENTITY_LEGAL_OWNERSHIP:
+        FARE_MANAGEMENT:
+        FINANCING:
+        SECURITY_MANAGEMENT:
+        CUSTOMER_SERVICE:
+        DATA_REGISTRAR:
+        TENANT:
+        FACILITY_MANAGEMENT:
+        LESSOR:
+        OTHER:
+        PLANNING_1:
+        OPERATION_1:
+        CONTROL_1:
+        RESERVATION_1:
+        ENTITY_LEGAL_OWNERSHIP_1:
+        FARE_MANAGEMENT_1:
+        FINANCING_1: +v1.2.2
+        SECURITY_MANAGEMENT_1:
+        CUSTOMER_SERVICE_1: +v1.2.2
+        DATA_REGISTRAR_1:
+        TENANT_1:
+        FACILITY_MANAGEMENT_1:
+        LESSOR_1:
+        OTHER_1:
+    """
+
     PLANNING = "planning"
     OPERATION = "operation"
     CONTROL = "control"

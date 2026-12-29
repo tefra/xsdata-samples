@@ -13,5 +13,10 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 class AbstractFunctionalServiceCapabilitiesResponse(
     AbstractServiceCapabilitiesResponseStructure
 ):
+    """
+    Subsititutable type for a SIRI Functional Service Capabilities
+    Response.
+    """
+
     class Meta:
         namespace = "http://www.siri.org.uk/siri"

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TravelAgentRefStructure(OtherOrganisationRefStructure):
+    """
+    Type for a reference to a TRAVEL AGENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TravelAgentRefStructure
+    """
+
     name_of_ref_class: NameOfClassTravelAgentRefStructureType = field(
         default=NameOfClassTravelAgentRefStructureType.TRAVEL_AGENT,
         metadata={

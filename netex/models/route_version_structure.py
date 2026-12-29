@@ -15,6 +15,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RouteVersionStructure(LinkSequenceVersionStructure):
+    """
+    Type for a ROUTE.
+
+    Attributes:
+        line_ref:
+        direction_type:
+        direction_ref:
+        points_in_sequence: Ordered set of points making up a ROUTE.
+        inverse_route_ref: Reference to the corresponding matching ROUTE
+            in the opposite direction, if any.
+    """
+
     class Meta:
         name = "Route_VersionStructure"
 

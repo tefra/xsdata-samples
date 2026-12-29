@@ -23,11 +23,6 @@ class CheckType(BaseIdentifiedComponentType):
     This is used to support the verification of a business object with a
     authoritative third-party reference, e.g. Dun and Bradstreet or a
     Postal Address lookup.
-
-    :ivar made_against: The object against which the set of checks have
-        been made.
-    :ivar made_by: The person or organisation that made the checks
-        against the business object.
     """
 
     made_against: ChecksMadeAgainstType | None = field(
@@ -36,6 +31,9 @@ class CheckType(BaseIdentifiedComponentType):
             "name": "MadeAgainst",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "The object against which the set of checks have been made."
+            ),
         },
     )
     made_by: ChecksMadeByType | None = field(
@@ -44,5 +42,9 @@ class CheckType(BaseIdentifiedComponentType):
             "name": "MadeBy",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "The person or organisation that made the checks against the "
+                "business object."
+            ),
         },
     )

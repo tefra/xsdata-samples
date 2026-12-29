@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class QualityStructureFactorRefStructure(FareStructureFactorRefStructure):
+    """
+    Type for Reference to a QUALITY STRUCTURE FACTOR.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            QualityStructureFactorRefStructure
+    """
+
     name_of_ref_class: NameOfClassQualityStructureFactorRefStructureType = field(
         default=NameOfClassQualityStructureFactorRefStructureType.QUALITY_STRUCTURE_FACTOR,
         metadata={

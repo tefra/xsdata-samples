@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PoweredTrainVersionStructure(TrainVersionStructure):
+    """
+    Type for a POWERED TRAIN.
+    """
+
     class Meta:
         name = "PoweredTrain_VersionStructure"

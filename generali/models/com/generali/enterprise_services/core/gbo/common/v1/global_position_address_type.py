@@ -14,17 +14,6 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 
 @dataclass(kw_only=True)
 class GlobalPositionAddressType:
-    """
-    :ivar latitude:
-    :ivar longitude:
-    :ivar wgscode: The World Geodetic System (WGS) is a standard for use
-        in cartography, geodesy, and navigation including by GPS. It
-        comprises a standard coordinate system for the Earth, a standard
-        spheroidal reference surface (the datum or reference ellipsoid)
-        for raw altitude data, and a gravitational equipotential surface
-        (the geoid) that defines the nominal sea level.
-    """
-
     latitude: NumericType = field(
         metadata={
             "name": "Latitude",
@@ -44,5 +33,14 @@ class GlobalPositionAddressType:
             "name": "WGSCode",
             "type": "Element",
             "namespace": "http://generali.com/enterprise-services/core/gbo/common/v1",
+            "doc": (
+                "The World Geodetic System (WGS) is a standard for use in "
+                "cartography, geodesy, and navigation including by GPS. It "
+                "comprises a standard coordinate system for the Earth, a "
+                "standard spheroidal reference surface (the datum or reference"
+                " ellipsoid) for raw altitude data, and a gravitational "
+                "equipotential surface (the geoid) that defines the nominal "
+                "sea level."
+            ),
         }
     )

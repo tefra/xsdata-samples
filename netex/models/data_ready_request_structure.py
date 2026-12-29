@@ -9,4 +9,9 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class DataReadyRequestStructure(AbstractNotificationStructure):
-    pass
+    """
+    Type for Request from Producer to Consumer to notify that data update
+    is ready to fetch.
+
+    Answered with a DataReadyResponse.
+    """

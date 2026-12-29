@@ -10,6 +10,13 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class UnknownExtensionsErrorStructure(ErrorCodeStructure):
+    """
+    Type for Unknown Extensions Error:. +SIRI v2.0.
+
+    Attributes:
+        extension_name: Name of the unknown encountered extensions.
+    """
+
     extension_name: Sequence[str] = field(
         default_factory=list,
         metadata={

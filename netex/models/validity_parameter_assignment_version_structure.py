@@ -21,6 +21,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class ValidityParameterAssignmentVersionStructure(
     AccessRightParameterAssignmentVersionStructure
 ):
+    """
+    Type for VALIDITY PARAMETER ASSIGNMENT.
+    """
+
     class Meta:
         name = "ValidityParameterAssignment_VersionStructure"
 

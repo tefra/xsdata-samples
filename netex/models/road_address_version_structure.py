@@ -12,6 +12,23 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RoadAddressVersionStructure(AddressVersionStructure):
+    """
+    Type for Road ADDRESS.
+
+    Attributes:
+        gis_feature_ref: Reference to a GIS feature identifier.
+        road_number: Road Number.
+        road_name: Road name.
+        bearing_compass: Bearing of Road at point in compass octants to
+            North.
+        bearing_degrees: Bearing of Road in absolute degrees against
+            North.
+        odd_number_range: Range of odd house numbers that the ROAD
+            ADDRESS covers.
+        even_number_range: Range of even house numbers that the ROAD
+            ADDRESS covers.
+    """
+
     class Meta:
         name = "RoadAddress_VersionStructure"
 

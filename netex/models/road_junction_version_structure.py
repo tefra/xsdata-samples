@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RoadJunctionVersionStructure(InfrastructurePointVersionStructure):
+    """
+    Type for ROAD JUNCTION.
+    """
+
     class Meta:
         name = "RoadJunction_VersionStructure"

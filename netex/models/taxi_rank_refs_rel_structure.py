@@ -10,6 +10,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TaxiRankRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of TAXI STANDs.
+    """
+
     class Meta:
         name = "taxiRankRefs_RelStructure"
 

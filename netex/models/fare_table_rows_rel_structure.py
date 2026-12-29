@@ -19,6 +19,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareTableRowsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for a list of FARE FARE TABLE ROWs.
+    """
+
     class Meta:
         name = "fareTableRows_RelStructure"
 
@@ -35,6 +39,20 @@ class FareTableRowsRelStructure(StrictContainmentAggregationStructure):
 
 @dataclass(kw_only=True)
 class FareTableRowVersionedChildStructure(VersionedChildStructure):
+    """
+    Type for a FARE TABLE ROW .
+
+    Attributes:
+        name: Name of FARE TABLE ROW.
+        label: Description of FARE TABLE ROW.
+        fare_table_ref:
+        notice_assignments: NOTICEs that apply to whole FARE TABLE ROW.
+        representing: ENTITIES that row represents +v1.1
+        rows: Row headings to use when presenting table.
+        order: Order in which FARE TABLE ROW is to appear in a view.
+            -v2.0
+    """
+
     class Meta:
         name = "FareTableRow_VersionedChildStructure"
 
@@ -104,6 +122,16 @@ class FareTableRowVersionedChildStructure(VersionedChildStructure):
 
 @dataclass(kw_only=True)
 class FareTableRow(FareTableRowVersionedChildStructure):
+    """
+    An individual combination of features in a FARE TABLE, used to
+    associate a FARE PRICE.
+
+    Attributes:
+        validity_conditions_or_valid_between:
+        alternative_texts: Additional Translations of text elements.
+        id:
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

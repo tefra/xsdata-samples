@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class QuayRefStructure(StopPlaceSpaceRefStructure):
+    """
+    Type for reference to a QUAY.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            QuayRefStructure
+    """
+
     name_of_ref_class: NameOfClassQuayRefStructureType = field(
         default=NameOfClassQuayRefStructureType.QUAY,
         metadata={

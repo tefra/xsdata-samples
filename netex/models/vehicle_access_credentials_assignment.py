@@ -13,5 +13,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehicleAccessCredentialsAssignment(
     VehicleAccessCredentialsAssignmentVersionStructure
 ):
+    """
+    The allocation of a MEDIUM ACCESS DEVICE to a specific VEHICLE, to
+    allow the user (TRANSPORT CUSTOMER) to access the vehicle (typically
+    for VEHICLE SHARING or VEHICLE RENTAL).
+
+    This allocation may have validity limitations. +V1.2.2.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

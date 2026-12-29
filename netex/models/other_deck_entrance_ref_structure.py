@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OtherDeckEntranceRefStructure(DeckEntranceRefStructure):
+    """
+    Type for a reference to a OTHER DECK ENTRANCE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            OtherDeckEntranceRefStructure
+    """
+
     name_of_ref_class: NameOfClassOtherDeckEntranceRefStructureType = field(
         default=NameOfClassOtherDeckEntranceRefStructureType.OTHER_DECK_ENTRANCE,
         metadata={

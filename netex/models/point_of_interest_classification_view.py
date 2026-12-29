@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PointOfInterestClassificationView(
     PointOfInterestClassificationDerivedViewStructure
 ):
+    """
+    Simplified view of POINT OF INTEREST CLASSIFICATION.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

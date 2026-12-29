@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfActivationRefStructure(TypeOfValueRefStructure):
+    """
+    Type for a reference to a TYPE OF ACTIVATION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfActivationRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfActivationRefStructureType = field(
         default=NameOfClassTypeOfActivationRefStructureType.TYPE_OF_ACTIVATION,
         metadata={

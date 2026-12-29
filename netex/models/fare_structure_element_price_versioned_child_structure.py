@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class FareStructureElementPriceVersionedChildStructure(
     FarePriceVersionedChildStructure
 ):
+    """
+    Type for a FARE STRUCTURE ELEMENT PRICEs.
+    """
+
     class Meta:
         name = "FareStructureElementPrice_VersionedChildStructure"
 

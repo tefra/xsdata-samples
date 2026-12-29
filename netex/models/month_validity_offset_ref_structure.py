@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class MonthValidityOffsetRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for Reference to a MONTH VALIDITY OFFSET.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            MonthValidityOffsetRefStructure
+    """
+
     name_of_ref_class: NameOfClassMonthValidityOffsetRefStructureType = field(
         default=NameOfClassMonthValidityOffsetRefStructureType.MONTH_VALIDITY_OFFSET,
         metadata={

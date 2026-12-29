@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class OperatingDaysInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of OPERATING DAY.
+    """
+
     class Meta:
         name = "operatingDaysInFrame_RelStructure"
 

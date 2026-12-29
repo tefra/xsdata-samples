@@ -14,6 +14,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class NetworkRestrictionsInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of NETWORK RESTRICTION.
+    """
+
     class Meta:
         name = "networkRestrictionsInFrame_RelStructure"
 

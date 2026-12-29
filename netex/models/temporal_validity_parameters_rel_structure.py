@@ -22,6 +22,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TemporalValidityParametersRelStructure(OneToManyRelationshipStructure):
+    """
+    One to many Relationship for temporal validity parameters.
+    """
+
     class Meta:
         name = "temporalValidityParameters_RelStructure"
 

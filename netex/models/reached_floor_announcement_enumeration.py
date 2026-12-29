@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class ReachedFloorAnnouncementEnumeration(StrEnum):
+    """
+    Allowed values for the Reached Floor Announcement.
+    """
+
     NONE = "none"
     VISUAL = "visual"
     TACTILE = "tactile"

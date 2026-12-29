@@ -11,6 +11,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimeDemandTypeRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Data type for a collection of one or more references to a TIME DEMAND
+    TYPE.
+    """
+
     class Meta:
         name = "timeDemandTypeRefs_RelStructure"
 

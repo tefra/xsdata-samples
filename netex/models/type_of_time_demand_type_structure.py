@@ -9,4 +9,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfTimeDemandTypeStructure(TypeOfEntityVersionStructure):
-    pass
+    """
+    Type for a TYPE OF TIME DEMAND TYPE.
+    """

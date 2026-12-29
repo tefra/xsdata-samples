@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TopographicPlacesRelStructure(ContainmentAggregationStructure):
+    """
+    Collection of TOPOGRAPHIC PLACEs.
+    """
+
     class Meta:
         name = "topographicPlaces_RelStructure"
 

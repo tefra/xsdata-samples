@@ -11,5 +11,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassengerAtStopTimeRef(PassengerAtStopTimeRefStructure):
+    """
+    Reference to a PASSENGER AT STOP TIME. +v2.0.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

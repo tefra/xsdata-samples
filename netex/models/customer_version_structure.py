@@ -21,6 +21,30 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CustomerVersionStructure(DataManagedObjectStructure):
+    """
+    Type for CUSTOMER.
+
+    Attributes:
+        surname: Surname of CUSTOMER.
+        first_name: First name of CUSTOMER.
+        title: Title of CUSTOMER.
+        date_of_birth: Date of birth of CUSTOMER.
+        gender: Gender of CUSTOMER.
+        height: Height of CUSTOMER.
+        photo: Photo of CUSTOMER.
+        smoker: Whether the customer likes to smoke. +1.2.2
+        email: Email address of CUSTOMER. +v1.1
+        email_verified: Email address of CUSTOMER last verified +v1.2.2
+        phone: Phone number (usually personal mobile phone.
+        phone_verified: Phone of CUSTOMER last verified. +v1.2.2
+        postal_address:
+        identity_document_ref: Identifier of Identity document of
+            CUSTOMER.
+        customer_eligibilities: Eligibilities for CUSTOMER.
+        customer_accounts: CUSTOMER ACCOUNTs belonging to customer.
+        fare_contracts: FARE CONTRACTs belonging to customer.
+    """
+
     class Meta:
         name = "Customer_VersionStructure"
 

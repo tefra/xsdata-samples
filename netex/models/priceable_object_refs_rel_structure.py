@@ -84,6 +84,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PriceableObjectRefsRelStructure(OneToManyRelationshipStructure):
+    """
+    Type for a list of PRICEABLE ELEMENTs.
+    """
+
     class Meta:
         name = "priceableObjectRefs_RelStructure"
 

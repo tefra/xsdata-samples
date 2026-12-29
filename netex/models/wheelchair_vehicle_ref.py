@@ -9,5 +9,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class WheelchairVehicleRef(WheelchairVehicleRefStructure):
+    """
+    Reference to a WHEELCHAIR VEHICLE EQUIPMENT.
+
+    DEPRECATED -v2.0.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

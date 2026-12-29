@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FarePointInPattern(FarePointInPatternVersionedChildStructure):
+    """
+    A POINT IN PATTERN which represents the start or end of a FARE SECTION.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

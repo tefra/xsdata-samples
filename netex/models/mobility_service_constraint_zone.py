@@ -13,6 +13,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class MobilityServiceConstraintZone(
     MobilityServiceConstraintZoneVersionStructure
 ):
+    """
+    ZONE defining a restriction on used of a MOBILITY SERVICE, e.g. no
+    entry, no drop off, etc, etc +v1.2.2.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

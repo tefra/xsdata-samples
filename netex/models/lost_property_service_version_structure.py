@@ -11,6 +11,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class LostPropertyServiceVersionStructure(CustomerServiceVersionStructure):
+    """
+    Type for a LOST PROPERTY SERVICE.
+
+    Attributes:
+        property_kept_for_duration: Period for which lost property is
+            kept - after this time it may be disposed of. +V1.1
+    """
+
     class Meta:
         name = "LostPropertyService_VersionStructure"
 

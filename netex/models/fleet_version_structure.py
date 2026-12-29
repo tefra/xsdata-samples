@@ -16,6 +16,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FleetVersionStructure(GroupOfEntitiesVersionStructure):
+    """
+    Type for a FLEET.
+
+    Attributes:
+        members: VEHICLEs in FLEET,
+        transport_organisation_ref:
+        type_of_fleet_ref:
+        transport_types: VEHICLE TYPEs used in FLEET..
+    """
+
     class Meta:
         name = "Fleet_VersionStructure"
 

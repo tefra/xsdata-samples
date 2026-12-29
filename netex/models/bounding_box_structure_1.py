@@ -9,6 +9,16 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
 @dataclass(kw_only=True)
 class BoundingBoxStructure1:
+    """
+    Defines a bounding box using two corner points.
+
+    GML terminology. +SIRI v2.0.
+
+    Attributes:
+        upper_left: A geospatial point. Upper Left corner. .
+        lower_right: A geospatial point. Lower right corner. .
+    """
+
     class Meta:
         name = "BoundingBoxStructure"
 

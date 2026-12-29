@@ -13,6 +13,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class AlternativeNamesRelStructure(StrictContainmentAggregationStructure):
+    """
+    Type for list of ALTERNATIVE NAMEs.
+
+    Attributes:
+        alternative_name: ALTERNATIVE NAME for Element.
+    """
+
     class Meta:
         name = "alternativeNames_RelStructure"
 

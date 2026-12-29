@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ChargingPolicyRefStructure(UsageParameterRefStructure):
+    """
+    Type for Reference to a CHARGING POLICY usage parameter.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ChargingPolicyRefStructure
+    """
+
     name_of_ref_class: NameOfClassChargingPolicyRefStructureType = field(
         default=NameOfClassChargingPolicyRefStructureType.CHARGING_POLICY,
         metadata={

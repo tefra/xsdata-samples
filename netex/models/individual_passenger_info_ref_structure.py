@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class IndividualPassengerInfoRefStructure(VersionOfObjectRefStructure):
+    """
+    Type for a reference to a INDIVIDUAL PASSENGER INFO.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            IndividualPassengerInfoRefStructure
+    """
+
     name_of_ref_class: NameOfClassIndividualPassengerInfoRefStructureType = field(
         default=NameOfClassIndividualPassengerInfoRefStructureType.INDIVIDUAL_PASSENGER_INFO,
         metadata={

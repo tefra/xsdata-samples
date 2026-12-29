@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TimebandsInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of TIME BANDs.
+    """
+
     class Meta:
         name = "timebandsInFrame_RelStructure"
 

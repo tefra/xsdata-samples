@@ -6,6 +6,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class EntranceSettingEnumeration(StrEnum):
+    """
+    Allowed values for type of DECK ENTRANCE setting..
+    """
+
     OPEN = "open"
     SHUT = "shut"
     LOCKED_SHUT = "lockedShut"

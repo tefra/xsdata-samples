@@ -13,5 +13,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PointOfInterestClassificationRef(
     PointOfInterestClassificationRefStructure
 ):
+    """
+    Classification of a POINT OF INTEREST.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"

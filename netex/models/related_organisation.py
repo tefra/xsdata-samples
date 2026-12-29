@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RelatedOrganisation(RelatedOrganisationVersionStructure):
+    """
+    A formal relationship with another ORGANISATION. +v1.2.2.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

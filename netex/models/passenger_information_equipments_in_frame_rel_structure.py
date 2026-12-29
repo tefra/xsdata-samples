@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class PassengerInformationEquipmentsInFrameRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    Type for containment in frame of PASSENGER INFORMATION EQUIPMENT.
+    """
+
     class Meta:
         name = "passengerInformationEquipmentsInFrame_RelStructure"
 

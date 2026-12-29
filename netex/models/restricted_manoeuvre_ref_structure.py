@@ -16,6 +16,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class RestrictedManoeuvreRefStructure(
     InfrastructureLinkRestrictionRefStructure
 ):
+    """
+    Type for Reference to a MEETING RESTRICTION.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            RestrictedManoeuvreRefStructure
+    """
+
     name_of_ref_class: NameOfClassRestrictedManoeuvreRefStructureType = field(
         default=NameOfClassRestrictedManoeuvreRefStructureType.RESTRICTED_MANOEUVRE,
         metadata={

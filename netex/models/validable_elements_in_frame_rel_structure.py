@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ValidableElementsInFrameRelStructure(FrameContainmentStructure):
+    """
+    Type for containment in frame of VALIDABLE ELEMENTs.
+    """
+
     class Meta:
         name = "validableElementsInFrame_RelStructure"
 

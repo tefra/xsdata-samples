@@ -11,6 +11,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class BedEquipmentVersionStructure(SpotEquipmentVersionStructure):
+    """
+    Type for a BED EQUIPMENT.
+
+    Attributes:
+        bed_type: Length of bed back from seat bottom.
+        is_stowable: Whether bed can be stowed away when not in use.
+        headroom: Length of bed back from seat bottom.
+        bed_length: UsableLength of bed back from seat bottom.
+    """
+
     class Meta:
         name = "BedEquipment_VersionStructure"
 

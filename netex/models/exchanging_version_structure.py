@@ -12,6 +12,19 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ExchangingVersionStructure(ResellingVersionStructure):
+    """
+    Type for EXCHANGING.
+
+    Attributes:
+        number_of_exchanges_allowed: Maximum number of exchanges
+            allowed.
+        to_fare_class: Fare class to which can exchange, if specifically
+            limited.
+        to_class_of_use_ref: Fare class to which can exchange, if
+            specifically limited.
+        exchangable_to: Type of fare for which product can be exchanged.
+    """
+
     class Meta:
         name = "Exchanging_VersionStructure"
 

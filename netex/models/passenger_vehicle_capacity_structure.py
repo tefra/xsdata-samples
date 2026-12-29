@@ -13,6 +13,17 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class PassengerVehicleCapacityStructure(DataManagedObjectStructure):
+    """
+    Type for a PASSENGER VEHICLE CAPACITY.
+
+    Attributes:
+        vehicle_categories: Vehicle categories for which capacity is
+            specified. Default is allPassengerVehicles i.e. capacity is
+            for all VEHICLE CATEGORIES
+        vehicle_capacity: The total capacity of passenger VEHICLES of
+            the type. F
+    """
+
     vehicle_categories: Sequence[AllRoadVehicleCategoryEnumeration] = field(
         default_factory=list,
         metadata={

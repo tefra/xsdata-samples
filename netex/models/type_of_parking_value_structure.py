@@ -9,5 +9,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfParkingValueStructure(TypeOfValueVersionStructure):
+    """
+    Type for a TYPE OF PARKING.
+    """
+
     class Meta:
         name = "TypeOfParking_ValueStructure"

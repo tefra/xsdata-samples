@@ -16,12 +16,6 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 class BaseGbmeventType(BaseGbmtype):
     """
     The base definition of all business events and notifications.
-
-    :ivar event_code: A value representing the event that occurred on
-        the publishing system to generate this notify event.
-    :ivar business_event_code: A value representing the business event
-        that occurred on the publishing system to generate this notify
-        event.
     """
 
     class Meta:
@@ -31,6 +25,10 @@ class BaseGbmeventType(BaseGbmtype):
         metadata={
             "name": "eventCode",
             "type": "Attribute",
+            "doc": (
+                "A value representing the event that occurred on the "
+                "publishing system to generate this notify event."
+            ),
         }
     )
     business_event_code: str | None = field(
@@ -38,5 +36,9 @@ class BaseGbmeventType(BaseGbmtype):
         metadata={
             "name": "businessEventCode",
             "type": "Attribute",
+            "doc": (
+                "A value representing the business event that occurred on the "
+                "publishing system to generate this notify event."
+            ),
         },
     )

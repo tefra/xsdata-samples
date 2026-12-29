@@ -10,6 +10,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ClassInFrameRefStructure(ClassRefStructure):
+    """
+    Type for a reference to the Class of a ENTITY for use in filters.
+
+    Attributes:
+        class_ref_type: Nature of reference: Members | Member References
+            | All.
+    """
+
     class_ref_type: ClassRefTypeEnumeration = field(
         default=ClassRefTypeEnumeration.MEMBERS,
         metadata={

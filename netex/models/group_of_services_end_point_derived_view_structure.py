@@ -14,6 +14,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class GroupOfServicesEndPointDerivedViewStructure(DerivedViewStructure):
+    """
+    Type for SIMPLE SCHEDULED STOP POINT VIEW.
+
+    Attributes:
+        name: Name of Stop Point.
+        scheduled_stop_point_ref:
+        destination_display_ref:
+        topographic_place_view:
+    """
+
     class Meta:
         name = "GroupOfServicesEndPoint_DerivedViewStructure"
 

@@ -12,6 +12,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ActivationPointVersionStructure(PointVersionStructure):
+    """
+    Type for ACTIVATION POINT.
+
+    Attributes:
+        activation_point_number: Identifier of ACTIVATION POINT.
+        short_name: Short Name of ACTIVATION POINT.
+        private_code: DEPRECATED - use privateCodes. -v2.0
+        type_of_activation_ref:
+    """
+
     class Meta:
         name = "ActivationPoint_VersionStructure"
 

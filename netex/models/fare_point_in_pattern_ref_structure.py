@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FarePointInPatternRefStructure(PointInJourneyPatternRefStructure):
+    """
+    Type for Reference to a FARE POINT IN JOURNEY PATTERN.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            FarePointInPatternRefStructure
+    """
+
     name_of_ref_class: NameOfClassFarePointInPatternRefStructureType = field(
         default=NameOfClassFarePointInPatternRefStructureType.FARE_POINT_IN_PATTERN,
         metadata={

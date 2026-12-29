@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class ControllableElementPriceRefStructure(FarePriceRefStructure):
+    """
+    Type for Reference to a CONTROLLABLE ELEMENT PRICE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            ControllableElementPriceRefStructure
+    """
+
     name_of_ref_class: NameOfClassControllableElementPriceRefStructureType = field(
         default=NameOfClassControllableElementPriceRefStructureType.CONTROLLABLE_ELEMENT_PRICE,
         metadata={

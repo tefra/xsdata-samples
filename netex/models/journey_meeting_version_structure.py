@@ -38,6 +38,31 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class JourneyMeetingVersionStructure(DataManagedObjectStructure):
+    """
+    Type for JOURNEY MEETING.
+
+    Attributes:
+        name: Name of Journey meeting.
+        at_stop_point_ref: SCHEDULED STOP POINT at which JOURNEY MEETING
+            takes place.
+        choice:
+        description: Description of JOURNEY MEETING.
+        earliest_time: Earliest time for JOURNEY MEETING.
+        earliest_time_day_offset: Earliest time Day Offset from start of
+            FROM JOURNEY.
+        latest_time: Latest time for JOURNEY MEETING.
+        latest_time_day_offset: Latest time Day Offset from start of
+            FROM JOURNEY.
+        reason: Reason for JOURNEY MEETING.
+        connection_ref: Reference to CONNECTION at which JOURNEY MEETING
+            takes place.
+        connecting_stop_point_ref: SCHEDULED STOP POINT to which JOURNEY
+            MEETING connects if different from current stop interchange.
+        connecting_stop_point_name: Name of CONNECTING STOP POINT.
+        choice_1:
+        flexible_line_ref_or_line_ref_or_connecting_line_view:
+    """
+
     class Meta:
         name = "JourneyMeeting_VersionStructure"
 

@@ -23,6 +23,18 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class MobilityServiceConstraintZoneVersionStructure(ZoneVersionStructure):
+    """
+    Type for MOBILITY SERVICE CONSTRAINT ZONE restricts id.
+
+    Attributes:
+        rule_applicability: Applicability of rule inside (default) or
+            outside of zone.
+        zone_use: How ZONE may be used.
+        maximum_speed: Maximum speed in ZONE.
+        mobility_service_ref_or_common_vehicle_service_ref_or_vehicle_pooling_service_ref:
+        vehicle_restrictions: Vehicle restrictions in Zone
+    """
+
     class Meta:
         name = "MobilityServiceConstraintZone_VersionStructure"
 

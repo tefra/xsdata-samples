@@ -14,6 +14,16 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class FareStructureElementPrice(
     FareStructureElementPriceVersionedChildStructure
 ):
+    """
+    A set of all possible price features of a FARE STRUCTURE ELEMENT:
+    default total price, discount in value or percentage etc.
+
+    Attributes:
+        validity_conditions_or_valid_between:
+        alternative_texts: Additional Translations of text elements.
+        id:
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

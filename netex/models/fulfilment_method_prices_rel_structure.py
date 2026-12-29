@@ -19,6 +19,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class FulfilmentMethodPricesRelStructure(
     StrictContainmentAggregationStructure
 ):
+    """
+    Type for a list of FULFILMENT METHOD PRICEs.
+    """
+
     class Meta:
         name = "fulfilmentMethodPrices_RelStructure"
 

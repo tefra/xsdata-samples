@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TaxiServiceRefStructure(VehiclePoolingServiceRefStructure):
+    """
+    Type for a reference to an TAXI SERVICE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TaxiServiceRefStructure
+    """
+
     name_of_ref_class: NameOfClassTaxiServiceRefStructureType = field(
         default=NameOfClassTaxiServiceRefStructureType.TAXI_SERVICE,
         metadata={

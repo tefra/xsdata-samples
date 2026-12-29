@@ -9,6 +9,15 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class HeadwayIntervalStructure:
+    """
+    Type for a HEADWAY INTERVAL.
+
+    Attributes:
+        scheduled_headway_interval: Scheduled normal headway interval.
+        minimum_headway_interval: Minimum headway interval.
+        maximum_headway_interval: Maximum headway interval.
+    """
+
     scheduled_headway_interval: XmlDuration | None = field(
         default=None,
         metadata={

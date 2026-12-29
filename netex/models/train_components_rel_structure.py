@@ -12,6 +12,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TrainComponentsRelStructure(ContainmentAggregationStructure):
+    """
+    Type for a list of TRAIN COMPONENTs.
+    """
+
     class Meta:
         name = "trainComponents_RelStructure"
 

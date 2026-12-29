@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassGroupOfPlacesRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    GroupOfPlaces.
+    """
+
     GROUP_OF_PLACES = "GroupOfPlaces"

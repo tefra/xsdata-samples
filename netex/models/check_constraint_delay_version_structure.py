@@ -13,6 +13,20 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class CheckConstraintDelayVersionStructure(AssignmentVersionStructure):
+    """
+    Type for a CHECK CONSTRAINT DELAY.
+
+    Attributes:
+        check_constraint_ref: Reference to a CHECK CONSTRAINT. Can be
+            omitted if given by context.
+        class_of_use_ref:
+        minimum_likely_delay: Minimum duration needed to pass through
+            CHECK CONSTRAINT.
+        average_delay: Average duration expected to pass through Check.
+        maximum_likely_delay: Maximum duration expected to pass through
+            CHECK CONSTRAINT.
+    """
+
     class Meta:
         name = "CheckConstraintDelay_VersionStructure"
 

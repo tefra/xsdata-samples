@@ -13,6 +13,11 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class MonthValidityOffsetsRelStructure(StrictContainmentAggregationStructure):
+    """
+    Set of MONTH VALIDITY OFFSETs parameters such as rounding steps for
+    Frame.
+    """
+
     class Meta:
         name = "monthValidityOffsets_RelStructure"
 

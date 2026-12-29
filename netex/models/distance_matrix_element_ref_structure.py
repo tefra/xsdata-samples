@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class DistanceMatrixElementRefStructure(PriceableObjectRefStructure):
+    """
+    Type for Reference to a DISTANCE MATRIX ELEMENT by direction.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            DistanceMatrixElementRefStructure
+    """
+
     name_of_ref_class: NameOfClassDistanceMatrixElementRefStructureType = field(
         default=NameOfClassDistanceMatrixElementRefStructureType.DISTANCE_MATRIX_ELEMENT,
         metadata={

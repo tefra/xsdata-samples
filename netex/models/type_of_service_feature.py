@@ -11,6 +11,13 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfServiceFeature(TypeOfServiceFeatureValueStructure):
+    """
+    Classification of TYPE OF SERVICE FEATURE.
+
+    Attributes:
+        id: Reference to a TYPE OF SERVICE FEATURE.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

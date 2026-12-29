@@ -14,6 +14,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class VehiclePoolingModeOfOperationValueStructure(
     AlternativeModeOfOperationValueStructure
 ):
+    """
+    Type for a VEHICLE POOLING MODE OF OPERATION.
+
+    Attributes:
+        vehicle_pooling_type: Allowed values for VEHICLE POOLING MODE.OF
+            OPERATION.
+    """
+
     class Meta:
         name = "VehiclePoolingModeOfOperation_ValueStructure"
 

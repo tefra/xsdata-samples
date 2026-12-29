@@ -13,6 +13,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class CheckConstraintThroughputsInFrameRelStructure(
     ContainmentAggregationStructure
 ):
+    """
+    Type for containment in frame of CHECK CONSTRAINT DELAYs.
+    """
+
     class Meta:
         name = "checkConstraintThroughputsInFrame_RelStructure"
 

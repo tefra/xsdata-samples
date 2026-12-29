@@ -11,6 +11,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class VehicleJourneyLayoverVersionedChildStructure(JourneyLayoverStructure):
+    """
+    Type for a VEHICLE JOURNEY LAYOVER.
+    """
+
     class Meta:
         name = "VehicleJourneyLayover_VersionedChildStructure"
 

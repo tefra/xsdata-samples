@@ -6,4 +6,9 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 
 class NameOfClassChargingPolicyRefStructureType(StrEnum):
+    """
+    Type for all concrete EntityStructures that can be referenced from
+    ChargingPolicy.
+    """
+
     CHARGING_POLICY = "ChargingPolicy"

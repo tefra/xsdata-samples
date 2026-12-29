@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TypeOfFlexibleServiceRefStructure(TypeOfValueRefStructure):
+    """
+    Type for a TYPE OF FLEXIBLE SERVICE.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TypeOfFlexibleServiceRefStructure
+    """
+
     name_of_ref_class: NameOfClassTypeOfFlexibleServiceRefStructureType = field(
         default=NameOfClassTypeOfFlexibleServiceRefStructureType.TYPE_OF_FLEXIBLE_SERVICE,
         metadata={

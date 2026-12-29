@@ -19,6 +19,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class GeographicalStructureFactorVersionStructure(
     FareStructureFactorVersionStructure
 ):
+    """
+    Type for GEOGRAPHICAL STRUCTURE FACTOR.
+    """
+
     class Meta:
         name = "GeographicalStructureFactor_VersionStructure"
 

@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class TransferabilityRefStructure(UsageParameterRefStructure):
+    """
+    Type for Reference to a TRANSFERABILITY USAGE PARAMETER.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            TransferabilityRefStructure
+    """
+
     name_of_ref_class: NameOfClassTransferabilityRefStructureType = field(
         default=NameOfClassTransferabilityRefStructureType.TRANSFERABILITY,
         metadata={

@@ -22,6 +22,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class StopAssignmentsInFrameRelStructure(ContainmentAggregationStructure):
+    """
+    Type for containment in frame of STOP ASSIGNMENTs.
+    """
+
     class Meta:
         name = "stopAssignmentsInFrame_RelStructure"
 

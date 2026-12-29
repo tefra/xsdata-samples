@@ -9,6 +9,10 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class FareZone(FareZoneVersionStructure):
+    """
+    A specialization of TARIFF ZONE to include FARE SECTIONs.
+    """
+
     class Meta:
         namespace = "http://www.netex.org.uk/netex"
 

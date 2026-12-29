@@ -12,6 +12,14 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
 @dataclass(kw_only=True)
 class RubbishDisposalEquipmentRefStructure(PassengerEquipmentRefStructure):
+    """
+    Type for a reference to an RUBBISH DISPOSAL EQUIPMENT.
+
+    Attributes:
+        name_of_ref_class: Automatic reference class for
+            RubbishDisposalEquipmentRefStructure
+    """
+
     name_of_ref_class: NameOfClassRubbishDisposalEquipmentRefStructureType = field(
         default=NameOfClassRubbishDisposalEquipmentRefStructureType.RUBBISH_DISPOSAL_EQUIPMENT,
         metadata={
