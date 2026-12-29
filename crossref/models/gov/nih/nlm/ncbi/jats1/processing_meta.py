@@ -26,7 +26,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class ProcessingMeta:
     """
-    <div> <h3>Processing Metadata Model</h3> </div>.
+    Processing Metadata Model.
     """
 
     class Meta:

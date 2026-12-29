@@ -17,8 +17,8 @@ class MsrQueryProps:
     The qualities of the result are determined by the context in which the
     query is used.
 
-    :ivar msr_query_name: This element specifies the name of the MSR-
-        QUERY triggered.
+    :ivar msr_query_name: This element specifies the name of the
+        MSR-QUERY triggered.
     :ivar msr_query_arg: This element specifies an argument within an
         MsrQuery.
     :ivar comment: This element contains a commentary in text form.

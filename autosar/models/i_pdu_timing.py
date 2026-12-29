@@ -26,16 +26,20 @@ class IPduTiming:
     this IPdu. For each IPdu a Transmission Mode Selector is defined. The
     Transmission Mode Selector is calculated by evaluating the conditions
     for a subset of signals (class TransmissionModeCondition in the System
-    Template). The Transmission Mode Selector is defined to be true, if at
-    least one Condition evaluates to true and is defined to be false, if
-    all Conditions evaluate to false.
+    Template).
+
+    The Transmission Mode Selector is defined to be true, if at least one
+    Condition evaluates to true and is defined to be false, if all
+    Conditions evaluate to false.
 
     :ivar desc: This represents a general but brief (one paragraph)
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Describable. It affects the expected existence
         of attributes and the applicability of constraints.

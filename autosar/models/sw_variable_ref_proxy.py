@@ -16,11 +16,12 @@ class SwVariableRefProxy:
 
     :ivar autosar_variable: This represents the reference to a Variable
         in an Autosar system. Note that the target of the reference
-        within AutosarVariableRef shall be typed by a  primitive data
+        within AutosarVariableRef shall be typed by a primitive data
         type
     :ivar mc_data_instance_var_ref: This reference is used in the
         McSupport file to express the final instance of input values
         etc. It is not allowed to use this outside of an McDataInstance.
+
         The referenced mcDataInstance shall be originated from a
         VariableDataPrototype.
     :ivar s: Checksum calculated by the user's tool environment for an

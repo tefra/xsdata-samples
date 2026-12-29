@@ -20,33 +20,23 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class IndividualActorNameType(BaseComponentType):
     """
-    <description xmlns=""/>.
-
-    :ivar title_code: <description xmlns="">Is the title of the person.
-        e.g. Mr., Dr. Ms. </description>
-    :ivar first_name_text: <description xmlns="">The primary chosen
-        name. Also known as given name.</description>
-    :ivar middle_name_text: <description xmlns="">The person middle
-        name</description>
-    :ivar middle_initial_text: <description xmlns="">The person middle
-        initial name</description>
-    :ivar family_name_text: <description xmlns="">The person family
-        name</description>
-    :ivar prefix_code: <description xmlns="">Prefix to the last name
-        that is not considered part of the last name, such as German von
-        or French dela, etc.</description>
-    :ivar suffix_code: <description xmlns="">Suffix to the last name,
-        such as Senior, III, the Third etc. </description>
-    :ivar salutation_text: <description xmlns="">Way the person is
-        addressed e.g. Honorable etc</description>
-    :ivar formatted_name_text: <description xmlns="">Formatted
-        name</description>
-    :ivar aristocratic_title_code: <description xmlns="">Aristocratic
-        Title e.g. Duke, Knight</description>
-    :ivar legal_name_text: <description xmlns="">Legal Name by which the
-        person is addressed</description>
-    :ivar preferred_given_name_text: <description xmlns="">Name by which
-        the person prefers to be addressed</description>
+    :ivar title_code: Is the title of the person. e.g. Mr., Dr. Ms.
+    :ivar first_name_text: The primary chosen name. Also known as given
+        name.
+    :ivar middle_name_text: The person middle name
+    :ivar middle_initial_text: The person middle initial name
+    :ivar family_name_text: The person family name
+    :ivar prefix_code: Prefix to the last name that is not considered
+        part of the last name, such as German von or French dela, etc.
+    :ivar suffix_code: Suffix to the last name, such as Senior, III, the
+        Third etc.
+    :ivar salutation_text: Way the person is addressed e.g. Honorable
+        etc
+    :ivar formatted_name_text: Formatted name
+    :ivar aristocratic_title_code: Aristocratic Title e.g. Duke, Knight
+    :ivar legal_name_text: Legal Name by which the person is addressed
+    :ivar preferred_given_name_text: Name by which the person prefers to
+        be addressed
     """
 
     title_code: CodeType | None = field(

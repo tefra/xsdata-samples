@@ -42,8 +42,10 @@ class NmEcu:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -73,13 +75,15 @@ class NmEcu:
         support.
     :ivar nm_node_detection_enabled: Enables the Request Repeat Message
         Request support. Only valid if nmNodeIdEnabled is set to true.
+
         Please note that this attribute is deprecated and will be
         removed in future. It is replaced by the channel specific
         attribute located in NmCluster.
-    :ivar nm_node_id_enabled: Enables the source node identifier. Please
-        note that this attribute is deprecated and will be removed in
-        future. It is replaced by the channel specific attribute located
-        in NmCluster.
+    :ivar nm_node_id_enabled: Enables the source node identifier.
+
+        Please note that this attribute is deprecated and will be
+        removed in future. It is replaced by the channel specific
+        attribute located in NmCluster.
     :ivar nm_passive_mode_enabled: This attribute enables the support of
         the Passive Mode.
     :ivar nm_pdu_rx_indication_enabled: Switch for enabling the PDU Rx
@@ -87,9 +91,11 @@ class NmEcu:
     :ivar nm_remote_sleep_ind_enabled: Switch for enabling remote sleep
         indication support.
     :ivar nm_repeat_msg_ind_enabled: Switch for enabling the Repeat
-        Message Bit Indication. Please note that this attribute is
-        deprecated and will be removed in future. It is replaced by the
-        channel specific attribute located in NmCluster.
+        Message Bit Indication.
+
+        Please note that this attribute is deprecated and will be
+        removed in future. It is replaced by the channel specific
+        attribute located in NmCluster.
     :ivar nm_state_change_ind_enabled: Enables the CAN Network
         Management state change notification.
     :ivar nm_user_data_enabled: Switch for enabling user data support.
@@ -108,7 +114,7 @@ class NmEcu:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

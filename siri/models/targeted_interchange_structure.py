@@ -27,8 +27,7 @@ class TargetedInterchangeStructure:
     :ivar interchange_code:
     :ivar distributor_vehicle_journey_ref: Reference to a (dated)
         distributor VEHICLE JOURNEY.
-    :ivar
-        distributor_connection_link_ref_or_distributor_connection_link:
+    :ivar distributor_connection_link_ref_or_distributor_connection_link:
     :ivar distributor_visit_number:
     :ivar distributor_order: For implementations for which Order is not
         used for VisitNumber, (i.e. if VisitNumberIsOrder is false) then

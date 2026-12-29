@@ -38,9 +38,9 @@ class SocketConnectionBundle:
         that have not been classified.
     :ivar flow_label: The 20-bit Flow Label field in the IPv6 header may
         be used by a source to label sequences of packets for which it
-        requests special handling by the IPv6 routers, such as non-
-        default quality of service. If not set a Flow Label of zero is
-        used to indicate packets that have not been labeled.
+        requests special handling by the IPv6 routers, such as
+        non-default quality of service. If not set a Flow Label of zero
+        is used to indicate packets that have not been labeled.
     :ivar path_mtu_discovery_enabled: Defines whether the Path MTU
         Discovery shall be performed for the related socket.
     :ivar pdus: With this aggregation SocketConnectionIpduIdentifier

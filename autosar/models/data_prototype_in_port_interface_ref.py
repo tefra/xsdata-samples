@@ -35,7 +35,7 @@ class DataPrototypeInPortInterfaceRef:
 
     :ivar tag_id: This attribute represents the ability to specify a
         tag-id for the serialization of a specific DataPrototype in the
-        context of a (potentially deeply-nested) composite  data
+        context of a (potentially deeply-nested) composite data
         structure.
     :ivar data_prototype_in_client_server_interface_iref: This element
         defines a reference to a DataPrototype in the context of a

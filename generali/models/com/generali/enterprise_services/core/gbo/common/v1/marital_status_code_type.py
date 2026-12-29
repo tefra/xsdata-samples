@@ -12,6 +12,5 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 @dataclass(kw_only=True)
 class MaritalStatusCodeType(CodeType):
     """
-    <description xmlns="">A codelist indicating the marital status of an
-    individual.</description>.
+    A codelist indicating the marital status of an individual.
     """

@@ -37,8 +37,10 @@ class UcmSubordinateModuleInstantiation:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -55,16 +57,20 @@ class UcmSubordinateModuleInstantiation:
     :ivar max_block_size: This attribute denotes the maximum block size
         (unit: bytes) used in the UCM implementation.
     :ivar version: This attribute defines the software version of the
-        UCM on this platform. Note that the definition of the version is
-        required if the ability of the SoftwarePackage to require a
-        minimum version of the UCM is utilized.
+        UCM on this platform.
+
+        Note that the definition of the version is required if the
+        ability of the SoftwarePackage to require a minimum version of
+        the UCM is utilized.
     :ivar max_available_persistency_storage_space: This attribute names
         the maximum amount of space available for persistent data
         handled by the Persistency of installed packages. The UCM needs
         to figure out from traversing the minimum storage requirement
         from existing PersistencyDeployments whether specific packages
         can be installed from the perspective of available storage
-        space. Note that the minimum storage requirement of
+        space.
+
+        Note that the minimum storage requirement of
         PersistencyDeployment needs to include space for the handling of
         the storage, which shall be calculated by the tooling that
         creates the manifest information inside the package.
@@ -87,7 +93,7 @@ class UcmSubordinateModuleInstantiation:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

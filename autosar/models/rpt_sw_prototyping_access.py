@@ -18,7 +18,7 @@ class RptSwPrototypingAccess:
         VariableDataPrototype is implicitly READABLE/WRITABLE.
     :ivar rpt_read_access: The related data element can be used as input
         for bypass functionality by RP tool. If rptImplPolicy is not
-        specified then RTE generation shall ensure  at least suitable MC
+        specified then RTE generation shall ensure at least suitable MC
         read points are created.
     :ivar rpt_write_access: The related data element can be used as
         output for bypass functionality by RP tool. The data element

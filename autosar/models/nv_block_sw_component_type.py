@@ -56,8 +56,10 @@ class NvBlockSwComponentType:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -79,13 +81,17 @@ class NvBlockSwComponentType:
         blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
-        elements. As of now it is modeled as a String.  In general it
-        should follow the pattern: pattern = (placeholder | namePart)*
-        placeholder = "{" namePart "}" namePart = identifier | "_" This
-        is subject to be refined in subsequent versions. Note that this
-        is marked as obsolete. Use the xml attribute namePattern instead
-        as it applies to Identifier and CIdentifier (shortName, symbol
-        etc.)
+        elements. As of now it is modeled as a String. In general it
+        should follow the pattern:
+
+        pattern = (placeholder | namePart)* placeholder = "{" namePart
+        "}" namePart = identifier | "_"
+
+        This is subject to be refined in subsequent versions.
+
+        Note that this is marked as obsolete. Use the xml attribute
+        namePattern instead as it applies to Identifier and CIdentifier
+        (shortName, symbol etc.)
     :ivar sw_component_documentations: This adds a documentation to the
         SwComponentType. The upper multiplicity of this role has been
         increased to * due to resolving an atpVariation stereotype. The
@@ -93,9 +99,11 @@ class NvBlockSwComponentType:
     :ivar consistency_needss: This represents the collection of
         ConsistencyNeeds owned by the enclosing SwComponentType.
     :ivar ports: The PortPrototypes through which this SwComponentType
-        can communicate. The aggregation of PortPrototype is subject to
-        variability with the purpose to support the conditional
-        existence of PortPrototypes.
+        can communicate.
+
+        The aggregation of PortPrototype is subject to variability with
+        the purpose to support the conditional existence of
+        PortPrototypes.
     :ivar port_groups: A port group being part of this component.
     :ivar swc_mapping_constraint_refs: Reference to constraints that are
         valid for this SwComponentType.
@@ -104,10 +112,9 @@ class NvBlockSwComponentType:
         SwComponentType.
     :ivar internal_behaviors: The SwcInternalBehaviors owned by an
         AtomicSwComponentType can be located in a different physical
-        file. Therefore the aggregation is &lt;&lt;atpSplitable&gt;&gt;.
-        The upper multiplicity of this role has been increased to * due
-        to resolving an atpVariation stereotype. The previous value was
-        1.
+        file. Therefore the aggregation is <<atpSplitable>>. The upper
+        multiplicity of this role has been increased to * due to
+        resolving an atpVariation stereotype. The previous value was 1.
     :ivar symbol_props: This represents the SymbolProps for the
         AtomicSwComponentType.
     :ivar bulk_nv_data_descriptors: This aggregation formally defines
@@ -128,7 +135,7 @@ class NvBlockSwComponentType:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

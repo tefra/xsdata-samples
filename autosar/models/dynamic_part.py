@@ -22,7 +22,7 @@ class DynamicPart:
         Therefore the StaticPart and the DynamicPart can contain
         multiple SegmentPositions.
     :ivar dynamic_part_alternatives: Com IPdu alternatives that are
-        transmitted  in the Dynamic Part of the MultiplexedIPdu.
+        transmitted in the Dynamic Part of the MultiplexedIPdu.
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for:
         MultiplexedIPdu.dynamicPart

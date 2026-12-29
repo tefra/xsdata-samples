@@ -12,11 +12,10 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 @dataclass(kw_only=True)
 class StatusHistoryType:
     """
-    <description xmlns="">A history of the lifecycle state transistions of
-    a business object.
+    A history of the lifecycle state transistions of a business object.
 
     Each transition records the date and time and should record the target
-    lifecycle status.</description>.
+    lifecycle status.
     """
 
     state_transition: list[StatusHistoryTypeStateTransition] = field(

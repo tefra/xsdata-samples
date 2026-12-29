@@ -41,7 +41,7 @@ class Entry:
         meaning for an AUTOSAR model and there is no requirement for
         AUTOSAR tools to manage the timestamp.
     :ivar align: Specifies how the cell ENTRY shall be horizontally
-        aligned.  Default is "LEFT"
+        aligned. Default is "LEFT"
     :ivar bgcolor_attribute: This allows to recommend a background color
         of the entry. It is specified bases on 6 digits RGB hex-code.
     :ivar colname: Indicate the name of the column, where the entry

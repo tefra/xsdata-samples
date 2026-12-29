@@ -16,10 +16,10 @@ class VersionableQueryType(IdentifiableQueryType):
     versionable object.
 
     :ivar version: The version attribute is used to query for an object
-        based on its version. This can be and explicit value, wild-
-        carded ("%"), or late-bound ("*"). A wild carded version will
-        match any version of the object where as a late-bound version
-        will only match the latest version.
+        based on its version. This can be and explicit value,
+        wild-carded ("%"), or late-bound ("*"). A wild carded version
+        will match any version of the object where as a late-bound
+        version will only match the latest version.
     """
 
     version: str | WildcardType | WildCardValueType = field(

@@ -16,13 +16,14 @@ class MultiPointCoverage(DiscreteCoverageType):
     The content model is identical with gml:DiscreteCoverageType, but that
     gml:domainSet shall have values gml:MultiPoint. In a
     gml:MultiPointCoverage the mapping from the domain to the range is
-    straightforward. - For gml:DataBlock encodings the points of the
-    gml:MultiPoint are mapped in document order to the tuples of the data
-    block. - For gml:CompositeValue encodings the points of the
-    gml:MultiPoint are mapped to the members of the composite value in
-    document order. - For gml:File encodings the points of the
-    gml:MultiPoint are mapped to the records of the file in sequential
-    order.
+    straightforward.
+
+    - For gml:DataBlock encodings the points of the gml:MultiPoint are
+      mapped in document order to the tuples of the data block.
+    - For gml:CompositeValue encodings the points of the gml:MultiPoint are
+      mapped to the members of the composite value in document order.
+    - For gml:File encodings the points of the gml:MultiPoint are mapped to
+      the records of the file in sequential order.
     """
 
     class Meta:

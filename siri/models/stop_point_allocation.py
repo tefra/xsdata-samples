@@ -18,8 +18,7 @@ class StopPointAllocation:
     :ivar dated_vehicle_journey_ref:
     :ivar point: If attribute VisitCount is omitted then VisitCount = 1
         is assumed.
-    :ivar
-        target_point_or_target_arrival_point_or_target_departure_point:
+    :ivar target_point_or_target_arrival_point_or_target_departure_point:
     """
 
     dated_vehicle_journey_ref: FramedVehicleJourneyRefStructure = field(

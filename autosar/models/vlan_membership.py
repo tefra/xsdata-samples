@@ -24,11 +24,14 @@ class VlanMembership:
     represents the handling of untagged frames.
 
     :ivar default_priority: Standard output-priority outgoing Frames
-        will be tagged with. Defines the priority that received frames
-        are assigned together with the VLAN Id (defaultVlan). The values
-        from 0 (best effort) to 7 (highest) are allowed. In case
-        modifyVlan and an already tagged received frame, the actual
-        priority of the received frame is not modified.
+        will be tagged with.
+
+        Defines the priority that received frames are assigned together
+        with the VLAN Id (defaultVlan). The values from 0 (best effort)
+        to 7 (highest) are allowed.
+
+        In case modifyVlan and an already tagged received frame, the
+        actual priority of the received frame is not modified.
     :ivar dhcp_address_assignment: Specifies the IP Address which will
         be assigned to a DHCP Client at this SwitchPort. If no
         dhcpAddressAssignment is provided all DHCP-Discover messages
@@ -36,7 +39,7 @@ class VlanMembership:
     :ivar send_activity: Attribute denotes whether a VLAN tagged
         ethernet frame will be # sent with its VLAN tag (sentTagged) #
         sent without a VLAN tag (sentUntagged) # will be dropped at this
-        port (notSent or VLAN  not member of this list)
+        port (notSent or VLAN not member of this list)
     :ivar vlan_ref: References a channel that represents a VLAN or an
         untagged channel.
     :ivar s: Checksum calculated by the user's tool environment for an

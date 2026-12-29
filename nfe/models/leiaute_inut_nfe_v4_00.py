@@ -208,10 +208,11 @@ class TRetInutNFe:
         :ivar serie: Série da NF-e
         :ivar n_nfini: Número da NF-e inicial
         :ivar n_nffin: Número da NF-e final
-        :ivar dh_recbto: Data e hora de recebimento, no formato AAAA-MM-
-            DDTHH:MM:SS. Deve ser preenchida com data e hora da gravação
-            no Banco em caso de Confirmação. Em caso de Rejeição, com
-            data e hora do recebimento do Pedido de Inutilização.
+        :ivar dh_recbto: Data e hora de recebimento, no formato
+            AAAA-MM-DDTHH:MM:SS. Deve ser preenchida com data e hora da
+            gravação no Banco em caso de Confirmação. Em caso de
+            Rejeição, com data e hora do recebimento do Pedido de
+            Inutilização.
         :ivar n_prot: Número do Protocolo de Status da NF-e. 1 posição
             (1 – Secretaria de Fazenda Estadual 2 – Receita Federal); 2
             - código da UF - 2 posições ano; 10 seqüencial no ano.

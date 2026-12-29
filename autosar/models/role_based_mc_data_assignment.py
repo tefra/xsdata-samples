@@ -20,11 +20,13 @@ class RoleBasedMcDataAssignment:
     relationships between single McDataInstances.
 
     The details on the existence and semantics of such links are not
-    standardized. Possible Use Case: Rapid Prototyping solutions in which
-    additional communication buffers and switches are implemented in the
-    RTE that allow to switch between the usage of the original and the
-    bypass buffers. The different buffers and the switch can be represented
-    by McDataInstances (in order to be accessed by MC tools) which have
+    standardized.
+
+    Possible Use Case: Rapid Prototyping solutions in which additional
+    communication buffers and switches are implemented in the RTE that
+    allow to switch between the usage of the original and the bypass
+    buffers. The different buffers and the switch can be represented by
+    McDataInstances (in order to be accessed by MC tools) which have
     relationships to each other.
 
     :ivar execution_context_refs: Determines the executionContext in
@@ -33,9 +35,14 @@ class RoleBasedMcDataAssignment:
     :ivar mc_data_instance_refs: The target of the assignment.
     :ivar role: Shall be used to specify the role of the assigned data
         instance in relation to the instance that owns the assignment.
+
         The standardized roles of the RoleBasedMcDataAssignment.role
-        attribute are: * GlobalMeasurementBuffer * RpEnablerFlag *
-        RpRunnableDisablerFlag * BufferOf
+        attribute are:
+
+        * GlobalMeasurementBuffer
+        * RpEnablerFlag
+        * RpRunnableDisablerFlag
+        * BufferOf
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for:
         RptExecutableEntity.rptRead Applicable for:

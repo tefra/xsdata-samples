@@ -14,8 +14,8 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class NotifyProgramGbmresponseType(BaseGbmtype):
     """
-    <description xmlns="">The definition of the response message that
-    supports retrieve of a agreement</description>.
+    The definition of the response message that supports retrieve of a
+    agreement.
     """
 
     class Meta:

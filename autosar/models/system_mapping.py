@@ -109,8 +109,10 @@ class SystemMapping:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -143,7 +145,9 @@ class SystemMapping:
         Cores.
     :ivar ecu_resource_mappings: Mapping of hardware related topology
         elements onto their counterpart definitions in the ECU Resource
-        Template. atpVariation: The ECU Resource type might be variable.
+        Template.
+
+        atpVariation: The ECU Resource type might be variable.
     :ivar j_1939_controller_application_to_j_1939_nm_node_mappings:
         Mapping of a J1939ControllerApplication to a J1939NmNode.
     :ivar j_1939_controller_application_to_j_1939_node_mappings: Mapping
@@ -155,8 +159,9 @@ class SystemMapping:
     :ivar port_element_to_com_resource_mappings: maps a communication
         resource to CP Software Clusters
     :ivar resource_estimations: Resource estimations for this set of
-        mappings, zero or one per ECU instance. atpVariation: Used ECUs
-        are variable.
+        mappings, zero or one per ECU instance.
+
+        atpVariation: Used ECUs are variable.
     :ivar resource_to_application_partition_mappings: Maps a Software
         Cluster resource to an Application Partition to restrict the
         usage.
@@ -174,9 +179,11 @@ class SystemMapping:
         to CP Software Clusters
     :ivar sw_cluster_mappings: The mappings of SW cluster to ECUs.
     :ivar sw_impl_mappings: The mappings of AtomicSoftwareComponent
-        Instances to Implementations. atpVariation: Derived, because
-        SwcToEcuMapping is variable.
+        Instances to Implementations.
+
+        atpVariation: Derived, because SwcToEcuMapping is variable.
     :ivar sw_mappings: The mappings of SW components to ECUs.
+
         atpVariation: SWC shall be mapped to other ECUs.
     :ivar swc_to_application_partition_mappings: Allows to map a given
         SwComponentPrototype to a formally defined partition at a point
@@ -201,7 +208,7 @@ class SystemMapping:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

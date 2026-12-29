@@ -22,8 +22,8 @@ class SimpleComponentValueType:
         indicates that if the value is taken from a code all child codes
         in a simple hierarchy are understood be included in the region.
     :ivar lang: The xml:lang attribute specifies a language code for the
-        value. This is used when the component value support multi-
-        lingual values.
+        value. This is used when the component value support
+        multi-lingual values.
     :ivar valid_from:
     :ivar valid_to:
     """

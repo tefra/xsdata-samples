@@ -17,8 +17,10 @@ class CheckStatusResponseBodyStructure:
     """
     Type for Body of Service Status Check Response.
 
-    Used in WSDL. Same as CheckStatusResponseStructure, but without
-    extension to be consistent with the other operation definition.
+    Used in WSDL.
+
+    Same as CheckStatusResponseStructure, but without extension to be
+    consistent with the other operation definition.
 
     :ivar status:
     :ivar data_ready: Whether data delivery is ready to be fetched SIRI

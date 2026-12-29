@@ -65,10 +65,11 @@ class ApplicationValueSpecification:
         semantics of the contained values, see constr_1006 and
         constr_1519.
     :ivar sw_axis_conts: This represents the axis values of a Compound
-        Primitive Data Type (curve or map). The first swAxisCont
-        describes the x-axis, the second swAxisCont describes the
-        y-axis, the third swAxisCont describes the z-axis. In addition
-        to this, the axis can be denoted in swAxisIndex.
+        Primitive Data Type (curve or map).
+
+        The first swAxisCont describes the x-axis, the second swAxisCont
+        describes the y-axis, the third swAxisCont describes the z-axis.
+        In addition to this, the axis can be denoted in swAxisIndex.
     :ivar sw_value_cont: This represents the values of a Compound
         Primitive Data Type.
     :ivar s: Checksum calculated by the user's tool environment for an

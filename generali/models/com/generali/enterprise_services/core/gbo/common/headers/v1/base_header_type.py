@@ -10,6 +10,5 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class BaseHeaderType:
     """
-    <description xmlns="">The base type for the SOAP message
-    headers.</description>.
+    The base type for the SOAP message headers.
     """

@@ -14,6 +14,7 @@ class DdsLiveliness:
     Describes the DDS LIVELINESS QoS policy.
 
     :ivar liveliness_lease_duration: See "LIVELINESS" chapter of DDS.
+
         Time given in seconds.
     :ivar liveness_kind: See "LIVELINESS" chapter of DDS.
     :ivar s: Checksum calculated by the user's tool environment for an

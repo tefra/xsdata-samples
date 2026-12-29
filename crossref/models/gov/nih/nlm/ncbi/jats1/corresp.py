@@ -40,7 +40,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class Corresp:
     """
-    <div> <h3>Correspondence Information</h3> </div>.
+    Correspondence Information.
     """
 
     class Meta:

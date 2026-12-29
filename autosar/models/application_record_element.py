@@ -40,8 +40,10 @@ class ApplicationRecordElement:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -63,8 +65,9 @@ class ApplicationRecordElement:
     :ivar is_optional: This attribute represents the ability to declare
         the enclosing ApplicationRecordElement as optional. This means
         the that, at runtime, the ApplicationRecordElement may or may
-        not have a valid value and shall therefore be ignored. The
-        underlying runtime software provides means to set the
+        not have a valid value and shall therefore be ignored.
+
+        The underlying runtime software provides means to set the
         ApplicationRecordElement as not valid at the sending end of a
         communication and determine its validity at the receiving end.
     :ivar variation_point: This element was generated/modified due to an
@@ -83,7 +86,7 @@ class ApplicationRecordElement:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

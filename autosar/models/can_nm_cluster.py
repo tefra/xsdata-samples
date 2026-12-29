@@ -45,8 +45,10 @@ class CanNmCluster:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -62,9 +64,10 @@ class CanNmCluster:
     :ivar communication_cluster_ref: Association to a
         CommunicationCluster in the topology description.
     :ivar nm_channel_id: This attribute has the status "removed" and
-        shall not be used any longer. Old description: Channel
-        identification number of the corresponding channel. Must be
-        unique over all NmClusters.
+        shall not be used any longer.
+
+        Old description: Channel identification number of the
+        corresponding channel. Must be unique over all NmClusters.
     :ivar nm_channel_sleep_master: This parameter shall be set to
         indicate if the sleep of this network can be absolutely decided
         by the local node only and that no other nodes can oppose that
@@ -73,6 +76,7 @@ class CanNmCluster:
         COMM_FULL_COMMUNICATION sub-state COMM_FULL_COM_READY_SLEEP is
         left.
     :ivar nm_nodes: Collection of NmNodes of the NmCluster.
+
         atpVariation: Derived, because NmNode can be variable.
     :ivar nm_node_detection_enabled: Enables the Request Repeat Message
         Request support. Only valid if nmNodeIdEnabled is set to true.
@@ -88,8 +92,10 @@ class CanNmCluster:
     :ivar pnc_cluster_vector_length: Optionally defines the length of
         the PNC Request Bit Vector per CommunicationCluster (and VLAN in
         case of UdpNm). If not defined then System.pncVectorLength
-        applies. Should only make the PNC Request Bit Vector shorter (or
-        same length as defined in System.pncVectorLength).
+        applies.
+
+        Should only make the PNC Request Bit Vector shorter (or same
+        length as defined in System.pncVectorLength).
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for: NmConfig.nmCluster
     :ivar nm_busload_reduction_active: It determines if bus load
@@ -97,26 +103,30 @@ class CanNmCluster:
     :ivar nm_car_wake_up_bit_position: Specifies the bit position of the
         CarWakeUp within the NmPdu.
     :ivar nm_car_wake_up_filter_enabled: Please note that this parameter
-        is deprecated and will be removed in future. Old description: If
-        this attribute is set to true the CareWakeUp filtering is
-        supported. In this case only the CarWakeUp bit within the NmPdu
-        with source node identifier nmCarWakeUpFilterNodeId is
-        considered as CarWakeUp request.
+        is deprecated and will be removed in future.
+
+        Old description: If this attribute is set to true the CareWakeUp
+        filtering is supported. In this case only the CarWakeUp bit
+        within the NmPdu with source node identifier
+        nmCarWakeUpFilterNodeId is considered as CarWakeUp request.
     :ivar nm_car_wake_up_filter_node_id: Source node identifier for
         CarWakeUp filtering.
     :ivar nm_car_wake_up_rx_enabled: Please note that this parameter is
-        deprecated and will be removed in future. Old description: If
-        set to true this attribute enables the support of CarWakeUp bit
-        evaluation in received NmPdus.
+        deprecated and will be removed in future.
+
+        Old description: If set to true this attribute enables the
+        support of CarWakeUp bit evaluation in received NmPdus.
     :ivar nm_cbv_position: Defines the position of the control bit
         vector within the NmPdu (Byte position). If this attribute is
         not configured, the Control Bit Vector is not used.
     :ivar nm_channel_active: Please note that this attribute is
-        deprecated and will be removed in future. This switch determines
-        if the respective CanNm channel is active or not. Indicates
-        whether a particular CanNm channel shall be initialized (TRUE)
-        or not (FALSE). If this parameter is set to FALSE the respective
-        NM instance shall not be used during runtime.
+        deprecated and will be removed in future.
+
+        This switch determines if the respective CanNm channel is active
+        or not. Indicates whether a particular CanNm channel shall be
+        initialized (TRUE) or not (FALSE). If this parameter is set to
+        FALSE the respective NM instance shall not be used during
+        runtime.
     :ivar nm_immediate_nm_cycle_time: Defines the immediate NmPdu cycle
         time in seconds which is used for nmImmediateNmTransmissions
         NmPdu transmissions. This parameter is only valid if
@@ -150,8 +160,10 @@ class CanNmCluster:
         seconds. Defines the time how long the NM shall stay in the
         Repeat Message State.
     :ivar nm_user_data_length: Defines the length of the user data
-        contained in the NmPdu. Please note that this attribute is
-        deprecated and will be removed in future.
+        contained in the NmPdu.
+
+        Please note that this attribute is deprecated and will be
+        removed in future.
     :ivar nm_wait_bus_sleep_time: Timeout for bus calm down phase in
         seconds. It denotes the time how long the CanNm shall stay in
         the Prepare Bus-Sleep Mode before transition into Bus-Sleep Mode
@@ -169,7 +181,7 @@ class CanNmCluster:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

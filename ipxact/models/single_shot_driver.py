@@ -16,10 +16,9 @@ class SingleShotDriver:
     """
     Describes a driven one-shot port.
 
-    :ivar single_shot_offset: Time in nanoseconds until start of one-
-        shot.
-    :ivar single_shot_value: Value of port after first  edge of one-
-        shot.
+    :ivar single_shot_offset: Time in nanoseconds until start of
+        one-shot.
+    :ivar single_shot_value: Value of port after first edge of one-shot.
     :ivar single_shot_duration: Duration in nanoseconds of the one shot.
     """
 

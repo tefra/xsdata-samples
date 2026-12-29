@@ -30,7 +30,9 @@ class AbstractDistributorItemStructure(AbstractItemStructure):
         SERVICE JOURNEY INTERCHANGE takes place. A reference associated
         with known feeder arrival and distributor departure STOP POINTs.
     :ivar stop_point_ref: Reference to a STOP POINT within CONNECTION
-        link from which distributor leaves. Reference to a STOP POINT.
+        link from which distributor leaves.
+
+        Reference to a STOP POINT.
     :ivar distributor_visit_number: Order of visit to a stop within
         JOURNEY PATTERN of distributor VEHICLE JOURNEY.
     :ivar distributor_order: For implementations for which Order is not

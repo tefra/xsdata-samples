@@ -23,7 +23,7 @@ class Tel(Url):
     and purpose.
 
     :ivar useable_period: Specifies the periods of time during which the
-        telecommunication address can be used.  For a telephone number,
+        telecommunication address can be used. For a telephone number,
         this can indicate the time of day in which the party can be
         reached on that telephone. For a web address, it may specify a
         time range in which the web content is promised to be available

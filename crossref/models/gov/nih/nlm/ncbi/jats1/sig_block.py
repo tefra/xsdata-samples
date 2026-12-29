@@ -34,7 +34,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class SigBlock:
     """
-    <div> <h3>Signature Block</h3> </div>.
+    Signature Block.
     """
 
     class Meta:

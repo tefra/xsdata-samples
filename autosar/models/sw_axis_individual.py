@@ -32,11 +32,11 @@ class SwAxisIndividual:
 
     :ivar max_gradient: This attribute defines the maximum permissible
         gradient for an adjustable object (curve, map or cuboid) with
-        respect to a specific axis. MaxGrad  =  maximum( absolute((Value
+        respect to a specific axis. MaxGrad = maximum( absolute((Value
         i,k - Value i-1,k)/(Axis Point i - Axis Point i-1)) )
     :ivar monotony: This attribute specifies the monotony constraint for
         an adjustable object (curve, map or cuboid) with respect to a
-        specific axis. This information can be used by MCD  system to
+        specific axis. This information can be used by MCD system to
         verify whether the monotony constraint is fulfilled and to
         prevent from changes violating the constraint.
     :ivar input_variable_type_ref: This is the datatype of the input
@@ -44,20 +44,24 @@ class SwAxisIndividual:
         where the input value is finalized at the access point.
     :ivar sw_variable_refs: Refers to input variables of the axis. It is
         possible to specify more than one variable. Here the following
-        is valid: * The variable with the highest priority shall be
-        given first. It is used in the generation of the code and is
-        also displayed first in the application system. * All variables
-        referenced shall be of the same physical nature. This is usually
-        detected in that the conversion formulae affected refer back to
-        the same SI-units. In AUTOSAR this ensured by the constraint,
-        that the referenced input variables shall use a type compatible
-        to "inputVariableType". * This multiple referencing allows a
-        base point distribution for more than one input variable to be
-        used. One example of this are the temperature curves which can
-        depend both on the induction air temperature and the engine
-        temperature. These variables can be displayed simultaneously by
-        MCD systems (adjustment systems), enabling operating points to
-        be shown in the curves.
+        is valid:
+
+        * The variable with the highest priority shall be given first.
+          It is used in the generation of the code and is also displayed
+          first in the application system.
+        * All variables referenced shall be of the same physical nature.
+          This is usually detected in that the conversion formulae
+          affected refer back to the same SI-units. In AUTOSAR this
+          ensured by the constraint, that the referenced input variables
+          shall use a type compatible to "inputVariableType".
+        * This multiple referencing allows a base point distribution for
+          more than one input variable to be used. One example of this
+          are the temperature curves which can depend both on the
+          induction air temperature and the engine temperature.
+
+        These variables can be displayed simultaneously by MCD systems
+        (adjustment systems), enabling operating points to be shown in
+        the curves.
     :ivar compu_method_ref: This is the compuMethod which is expected
         for the axis. It is used in early stages if the particular
         input-value is not yet available.

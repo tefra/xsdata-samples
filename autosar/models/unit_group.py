@@ -28,14 +28,17 @@ class UnitGroup:
 
     In this way, e.g. country-specific unit systems (CATEGORY="COUNTRY")
     can be defined as well as specific unit systems for certain application
-    domains. In the same way a group of equivalent units, can be defined
-    which are used in different countries, by setting
-    CATEGORY="EQUIV_UNITS". KmPerHour and MilesPerHour could such be
-    combined to one group named "vehicle_speed". The unit MeterPerSec would
-    not belong to this group because it is normally not used for vehicle
-    speed. But all of the mentioned units could be combined to one group
-    named "speed". Note that the UnitGroup does not ensure the physical
-    compliance of the units. This is maintained by the physical dimension.
+    domains.
+
+    In the same way a group of equivalent units, can be defined which are
+    used in different countries, by setting CATEGORY="EQUIV_UNITS".
+    KmPerHour and MilesPerHour could such be combined to one group named
+    "vehicle_speed". The unit MeterPerSec would not belong to this group
+    because it is normally not used for vehicle speed. But all of the
+    mentioned units could be combined to one group named "speed".
+
+    Note that the UnitGroup does not ensure the physical compliance of the
+    units. This is maintained by the physical dimension.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -48,8 +51,10 @@ class UnitGroup:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -82,7 +87,7 @@ class UnitGroup:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

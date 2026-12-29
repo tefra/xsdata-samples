@@ -34,12 +34,13 @@ class DynamicFeatureCollection(DynamicFeatureCollectionType):
     properties of the feature collection.
 
     Note that the gml:DynamicFeatureCollection may be one of the following:
+
     1. A feature collection which consists of static feature members
-    (members do not change in time) but which has properties of the
-    collection object as a whole that do change in time . 2. A feature
-    collection which consists of dynamic feature members (the members are
-    gml:DynamicFeatures) but which also has properties of the collection as
-    a whole that vary in time.
+       (members do not change in time) but which has properties of the
+       collection object as a whole that do change in time .
+    2. A feature collection which consists of dynamic feature members (the
+       members are gml:DynamicFeatures) but which also has properties of
+       the collection as a whole that vary in time.
     """
 
     class Meta:

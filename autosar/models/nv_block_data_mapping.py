@@ -29,8 +29,8 @@ class NvBlockDataMapping:
         a RAM Block.
     :ivar read_nv_data: Reference to a VariableDataPrototype of a pPort
         of the NvBlockComponent providing read access to the RAM
-        Block.If there is no PortPrototype providing read access (write-
-        only) the reference can be omitted.
+        Block.If there is no PortPrototype providing read access
+        (write-only) the reference can be omitted.
     :ivar written_nv_data: Reference to a VariableDataPrototype of a
         rPort of the NvBlockComponent providing write access to the RAM
         Block. If there is no port providing write access (read-only)

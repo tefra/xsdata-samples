@@ -54,8 +54,8 @@ class StateDependentStartupConfig:
     :ivar process_execution_error_ref: This reference is used to
         identify the applicable execution error.
     :ivar resource_consumption: This aggregation provides the ability to
-        define resource consumption boundaries on a per-process-startup-
-        config basis.
+        define resource consumption boundaries on a
+        per-process-startup-config basis.
     :ivar resource_group_ref: Reference to an applicable resource group.
     :ivar scheduling_policy: This attribute represents the ability to
         define the scheduling policy for the initial thread of the

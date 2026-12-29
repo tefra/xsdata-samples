@@ -12,15 +12,10 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class TimeType:
     """
-    <ns1:DictionaryEntryName
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Time.
-
-    Type</ns1:DictionaryEntryName> <ns1:Version
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">2.00</ns1:Version>
-    <ns1:Definition
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">A
-    time.</ns1:Definition> <ns1:PrimitiveType
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Time</ns1:PrimitiveType>.
+    - DictionaryEntryName: Time. Type
+    - Version: 2.00
+    - Definition: A time.
+    - PrimitiveType: Time
     """
 
     value: XmlTime = field()

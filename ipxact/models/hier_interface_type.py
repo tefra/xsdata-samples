@@ -18,7 +18,7 @@ class HierInterfaceType:
 
     :ivar description:
     :ivar vendor_extensions:
-    :ivar bus_ref: Reference to the components  bus interface
+    :ivar bus_ref: Reference to the components bus interface
     :ivar id:
     """
 

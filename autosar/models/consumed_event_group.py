@@ -47,8 +47,10 @@ class ConsumedEventGroup:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -75,21 +77,23 @@ class ConsumedEventGroup:
         one system to allow service discovery.
     :ivar event_multicast_addresss: This reference defines the multicast
         address or a multicast address resource where the events of the
-        event group are received. If the multicast address is determined
-        via configuration and not at runtime via service discovery this
-        reference points to the multicast address over which the events
-        will be received. If the multicast address is determined at
-        runtime via service discovery this reference shall be used to
-        define the necessary local multicast address resources, i.e. RAM
-        space in the TcpIp module in which the multicast address is
-        stored at runtime. Please note that in this case the referenced
-        address may be defined as ANY UDP port and ANY IP address since
-        the multicast address will be received at runtime. If several
-        multicast addresses are considered to be used the
-        ConsumedEventGroup shall point to different ApplicationEndpoint
-        objects to reserve the necessary resources in the configuration.
-        This property was modified due to atpVariation
-        (DirectedAssociationPattern).
+        event group are received.
+
+        If the multicast address is determined via configuration and not
+        at runtime via service discovery this reference points to the
+        multicast address over which the events will be received.
+
+        If the multicast address is determined at runtime via service
+        discovery this reference shall be used to define the necessary
+        local multicast address resources, i.e. RAM space in the TcpIp
+        module in which the multicast address is stored at runtime.
+        Please note that in this case the referenced address may be
+        defined as ANY UDP port and ANY IP address since the multicast
+        address will be received at runtime. If several multicast
+        addresses are considered to be used the ConsumedEventGroup shall
+        point to different ApplicationEndpoint objects to reserve the
+        necessary resources in the configuration. This property was
+        modified due to atpVariation (DirectedAssociationPattern).
     :ivar instance_identifier: Instance identifier. Can be used for e.g.
         service discovery to identify the instance of the event group.
     :ivar pdu_activation_routing_groups: The ServiceDiscovery module is
@@ -125,7 +129,7 @@ class ConsumedEventGroup:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

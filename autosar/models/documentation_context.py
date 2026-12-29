@@ -18,8 +18,8 @@ class DocumentationContext:
     This class represents the ability to denote a context of a so called
     standalone documentation.
 
-    Note that this is an &lt;&lt;atpMixed&gt;&gt;. The contents needs to be
-    considered as ordered.
+    Note that this is an <<atpMixed>>. The contents needs to be considered
+    as ordered.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -28,9 +28,9 @@ class DocumentationContext:
         Referrable.shortName is composed of several shortNameFragments.
     :ivar long_name: This specifies the long name of the object. Long
         name is targeted to human readers and acts like a headline.
-    :ivar feature_iref: This refers to a particular  feature (instance
-        in the M0 model) to which is the context of the documentation.
-        This aggregation contains a variation point although it is not
+    :ivar feature_iref: This refers to a particular feature (instance in
+        the M0 model) to which is the context of the documentation. This
+        aggregation contains a variation point although it is not
         variant. Therefore, this variation point shall not exist in
         models. See constr_2638.
     :ivar identifiable_ref: This is an identifiable object which is part

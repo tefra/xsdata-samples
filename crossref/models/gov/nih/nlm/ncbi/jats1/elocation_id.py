@@ -8,7 +8,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class ElocationId:
     """
-    <div> <h3>Electronic Location Identifier</h3> </div>.
+    Electronic Location Identifier.
     """
 
     class Meta:

@@ -31,13 +31,17 @@ class EvaluatedVariantSet:
     represents a table of evaluated variants, where each PredefinedVariant
     represents one column. In this column each descendant
     swSystemconstantValue resp. postbuildVariantCriterionValue represents
-    one entry. In a graphical representation each swSystemconstantValueSet
-    / postBuildVariantCriterionValueSet could be used as an intermediate
-    headline in the table column. If the approvalStatus is "APPROVED" it
-    expresses that the collection of CollectableElements is known be valid
-    for the given evaluatedVariants. Note that the EvaluatedVariantSet is a
-    CollectableElement. This allows to establish a hierarchy of
-    EvaluatedVariantSets.
+    one entry.
+
+    In a graphical representation each swSystemconstantValueSet /
+    postBuildVariantCriterionValueSet could be used as an intermediate
+    headline in the table column.
+
+    If the approvalStatus is "APPROVED" it expresses that the collection of
+    CollectableElements is known be valid for the given evaluatedVariants.
+
+    Note that the EvaluatedVariantSet is a CollectableElement. This allows
+    to establish a hierarchy of EvaluatedVariantSets.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -50,8 +54,10 @@ class EvaluatedVariantSet:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -70,11 +76,13 @@ class EvaluatedVariantSet:
         DiagnosticMasterToSlaveEventMappingSet.masterToSlaveEventMapping
         Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar approval_status: Defines the approval status of a predefined
-        variant. Two values are predefined: "APPROVED" and "REJECTED": *
-        Approved variants are known to work. * Rejected variants are
-        known NOT to work. Further values can be approved on a per-
-        company basis; within AUTOSAR only "APPROVED" and "REJECTED"
-        should be recognized.
+        variant. Two values are predefined: "APPROVED" and "REJECTED":
+
+        * Approved variants are known to work.
+        * Rejected variants are known NOT to work.
+
+        Further values can be approved on a per-company basis; within
+        AUTOSAR only "APPROVED" and "REJECTED" should be recognized.
     :ivar evaluated_element_refs: This represents a particular element
         which is evaluated in context of the EvaluatedVariants. The
         approvalStatus applies to this element (and all of its
@@ -96,7 +104,7 @@ class EvaluatedVariantSet:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

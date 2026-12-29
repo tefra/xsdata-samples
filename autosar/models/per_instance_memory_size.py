@@ -23,7 +23,7 @@ class PerInstanceMemorySize:
     because they are supposed to be allocated by the RTE.
 
     :ivar alignment: Required alignment (1,2,4,...) of the referenced
-        PerInstanceMemory.  Unit: byte.
+        PerInstanceMemory. Unit: byte.
     :ivar per_instance_memory_ref: This represents the referenced
         PerInstanceMemory.
     :ivar size: Size (in bytes) of the reference perInstanceMemory. The

@@ -14,11 +14,10 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class FaultTypeFailures:
     """
-    :ivar failure: <description xmlns="">A component that describes
-        individual failures within the fault. This component is used to
-        support multiple causes to the fault, i.e. where the fault is
-        generated from one or more API calls or one or more validation
-        failures.</description>
+    :ivar failure: A component that describes individual failures within
+        the fault. This component is used to support multiple causes to
+        the fault, i.e. where the fault is generated from one or more
+        API calls or one or more validation failures.
     """
 
     class Meta:

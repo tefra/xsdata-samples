@@ -47,8 +47,10 @@ class Process:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -75,8 +77,11 @@ class Process:
         functional cluster the Process is affiliated with.
     :ivar number_of_restart_attempts: This attribute defines how often a
         process shall be restarted if the start fails.
+
         numberOfRestartAttempts = “0” OR Attribute not existing, start
-        once numberOfRestartAttempts = “1”,  start a second time
+        once
+
+        numberOfRestartAttempts = “1”, start a second time
     :ivar posix_user_ref: This reference identifies the POSIX user ID
         under which the Process shall be launched.
     :ivar pre_mapping: This attribute describes whether the executable
@@ -113,7 +118,7 @@ class Process:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

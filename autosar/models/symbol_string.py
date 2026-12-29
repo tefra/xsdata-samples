@@ -28,8 +28,9 @@ class SymbolString:
         AUTOSAR tools to manage the timestamp.
     :ivar name_pattern: This attribute represents a pattern which shall
         be used to define the value of the identifier if the CIdentifier
-        in question is part of a blueprint. For more details refer to
-        TPS_StandardizationTemplate.
+        in question is part of a blueprint.
+
+        For more details refer to TPS_StandardizationTemplate.
     """
 
     class Meta:

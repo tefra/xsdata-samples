@@ -15,11 +15,9 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbm/technical/v1"
 @dataclass(kw_only=True)
 class TransmissionRequestType(BaseGbmheaderType):
     """
-    <description xmlns="">The definition of the message used to retrieve an
-    agreement</description>.
+    The definition of the message used to retrieve an agreement.
 
-    :ivar payload: <description xmlns="">The business object to
-        retrieve</description>
+    :ivar payload: The business object to retrieve
     """
 
     payload: PayloadType = field(

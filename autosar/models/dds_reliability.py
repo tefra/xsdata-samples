@@ -15,7 +15,9 @@ class DdsReliability:
 
     :ivar reliability_kind: See "RELIABILITY" chapter of DDS.
     :ivar reliability_max_blocking_time: See "RELIABILITY" chapter of
-        DDS. Time given in seconds.
+        DDS.
+
+        Time given in seconds.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

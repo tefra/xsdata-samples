@@ -9,7 +9,7 @@ class ShowResourceCategoryEnumSimple(StrEnum):
     """
     :cvar NO_SHOW_CATEGORY: The category of the target is '''not'''
         rendered at the place of the reference.
-    :cvar SHOW_CATEGORY: The category of the target is  rendered at the
+    :cvar SHOW_CATEGORY: The category of the target is rendered at the
         place of the reference.
     """
 

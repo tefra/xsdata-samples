@@ -18,7 +18,9 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class Table:
     """
     This class implements an exchange table according to OASIS Technical
-    Resolution TR 9503:1995. http://www.oasis-open.org/specs/a503.htm.
+    Resolution TR 9503:1995.
+
+    http://www.oasis-open.org/specs/a503.htm.
 
     :ivar table_caption: This element specifies the table heading.
     :ivar tgroup: A table can be built of individual segments. Such a
@@ -58,11 +60,14 @@ class Table:
         defined by the applied help system respectively help system
         generator.
     :ivar orient: Indicate whether a table should be represented as
-        landscape or portrait. * land : landscape * port : portrait
+        landscape or portrait.
+
+        * land : landscape
+        * port : portrait
     :ivar pgwide: Used to indicate whether the figure should take the
         complete page width (value = "pgwide") or not (value =
         "noPgwide").
-    :ivar rowsep: Indicates if by default  a line should be drawn at the
+    :ivar rowsep: Indicates if by default a line should be drawn at the
         bottom of table rows.
     :ivar tabstyle: Indicates an external table style.
     """

@@ -21,7 +21,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class Back:
     """
-    <div> <h3>Back Matter</h3> </div>.
+    Back Matter.
     """
 
     class Meta:

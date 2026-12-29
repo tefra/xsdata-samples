@@ -14,7 +14,7 @@ class EthernetPhysicalLayerTypeEnumSimple(StrEnum):
     :cvar VALUE_1000_BASE_T1: Ethernet Standard (IEEE 802.3bp) to
         support 1Gbit/s over a single twisted pair cable.
     :cvar VALUE_100_BASE_T1: Ethernet Standard (IEEE 802.3bw) to support
-        100Mbit/s over a single twisted pair cable.  100BASE-T1 is the
+        100Mbit/s over a single twisted pair cable. 100BASE-T1 is the
         IEEE Standardized version of BroadRReach.
     :cvar VALUE_100_BASE_TX: Ethernet Standard (IEEE 802.3u) to support
         100Mbit/s over two twisted pairs.
@@ -32,8 +32,10 @@ class EthernetPhysicalLayerTypeEnumSimple(StrEnum):
         layer
     :cvar X_MII: Media Independent Interface (MII) physical layer
     :cvar X_MMI: This enumeration literal is set to obsolete and will be
-        removed in future. Please use xMII instead. Old description:
-        Media Independent Interface (MII) physical layer
+        removed in future. Please use xMII instead.
+
+        Old description: Media Independent Interface (MII) physical
+        layer
     """
 
     VALUE_10000_BASE_T1 = "10000BASE-T1"

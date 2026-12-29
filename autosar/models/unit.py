@@ -27,14 +27,21 @@ class Unit:
     This is a physical measurement unit.
 
     All units that might be defined should stem from SI units. In order to
-    convert one unit into another factor and offset are defined. For the
-    calculation from SI-unit to the defined unit the factor (factorSiToUnit
-    ) and the offset (offsetSiToUnit ) are applied as follows: x [{unit}]
-    := y * {siUnit} * factorSiToUnit [{unit}/{siUnit}] + offsetSiToUnit
-    [{unit}] For the calculation from a unit to SI-unit the reciprocal of
-    the factor (factorSiToUnit ) and the negation of the offset
-    (offsetSiToUnit ) are applied. y [{siUnit}] := (x*{unit} -
-    offsetSiToUnit [{unit}]) / factorSiToUnit [{unit}/{siUnit}].
+    convert one unit into another factor and offset are defined.
+
+    For the calculation from SI-unit to the defined unit the factor
+    (factorSiToUnit ) and the offset (offsetSiToUnit ) are applied as
+    follows:
+
+    x [{unit}] := y * {siUnit} * factorSiToUnit [{unit}/{siUnit}] +
+    offsetSiToUnit [{unit}]
+
+    For the calculation from a unit to SI-unit the reciprocal of the factor
+    (factorSiToUnit ) and the negation of the offset (offsetSiToUnit ) are
+    applied.
+
+    y [{siUnit}] := (x*{unit} - offsetSiToUnit [{unit}]) / factorSiToUnit
+    [{unit}/{siUnit}].
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -47,8 +54,10 @@ class Unit:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -70,8 +79,9 @@ class Unit:
         in documents or in user interfaces of tools.The displayName
         corresponds to the Unit.Display in an ASAM MCD-2MC file.
     :ivar factor_si_to_unit: This is the factor for the conversion from
-        SI Units to units. The inverse is used for conversion from units
-        to SI Units.
+        SI Units to units.
+
+        The inverse is used for conversion from units to SI Units.
     :ivar offset_si_to_unit: This is the offset for the conversion from
         and to siUnits.
     :ivar physical_dimension_ref: This association represents the
@@ -91,7 +101,7 @@ class Unit:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

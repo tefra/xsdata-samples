@@ -30,7 +30,7 @@ class IndentSample:
         meaning for an AUTOSAR model and there is no requirement for
         AUTOSAR tools to manage the timestamp.
     :ivar item_label_pos: The position of the label in case the label is
-        too long. The default is  "NO-NEWLINE"
+        too long. The default is "NO-NEWLINE"
     """
 
     class Meta:

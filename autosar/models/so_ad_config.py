@@ -17,8 +17,9 @@ class SoAdConfig:
 
     :ivar connections: This aggregation is obsolete and will be removed
         in the future. The connectionGroup aggregation with
-        bundledConnections shall be used instead. Old description:
-        Collection of socket connections.
+        bundledConnections shall be used instead.
+
+        Old description: Collection of socket connections.
     :ivar connection_bundles: Collection of SocketConnectionBundles.
     :ivar logic_addresss: Collection of DoIp Addresses.
     :ivar socket_addresss: Collection of SoAdAddresses.

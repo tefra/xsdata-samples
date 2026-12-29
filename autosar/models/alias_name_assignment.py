@@ -22,8 +22,9 @@ class AliasNameAssignment:
 
     The usage of this name is defined outside of AUTOSAR. For example this
     name can be used by MCD tools or as a name for component instances in
-    the ECU extract. Note that flatInstance and identifiable are mutually
-    exclusive.
+    the ECU extract.
+
+    Note that flatInstance and identifiable are mutually exclusive.
 
     :ivar short_label: This attribute represents the alias name. It is
         modeled as string because the alias name is used outside of

@@ -20,6 +20,7 @@ class ComponentSeparation:
     depending on the defined mappingScope attribute.
 
     If mappingScope is not specified then mappingScopeEcu shall be assumed.
+
     If a SW component (e.g. A) is a composition, none of the atomic SW
     components making up the A composition shall be mapped together with
     any of the atomic SW components making up the B composition.

@@ -37,8 +37,10 @@ class DiagnosticEnableConditionNeeds:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -56,13 +58,15 @@ class DiagnosticEnableConditionNeeds:
         documentation but also subsequent audience specific
         implementation.
     :ivar diag_requirement: This denotes the requirement identifier to
-        which the object can be linked to. Note that with the
-        implementation of a generic tracing concept in AUTOSAR this
-        attribute might become obsolete.
+        which the object can be linked to.
+
+        Note that with the implementation of a generic tracing concept
+        in AUTOSAR this attribute might become obsolete.
     :ivar security_access_level: This attribute denotes the level of
         security which is touched by the diagnostic object. The higher
-        the level the more relevance for the security exists. This level
-        shall be mapped to the security level in the ECU.
+        the level the more relevance for the security exists.
+
+        This level shall be mapped to the security level in the ECU.
     :ivar initial_status: Defines the initial status for enable or
         disable of acceptance of event reports of a diagnostic event.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -78,7 +82,7 @@ class DiagnosticEnableConditionNeeds:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

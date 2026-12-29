@@ -15,7 +15,7 @@ class HigherOrderSignature:
     """
     :ivar variable_type_info: type for free variables
     :ivar function_symbol_type_info: a higher-order symbol f with
-        children types t1,...,tn,t has type: (t1,...,tn) -&gt; t
+        children types t1,...,tn,t has type: (t1,...,tn) -> t
     """
 
     class Meta:

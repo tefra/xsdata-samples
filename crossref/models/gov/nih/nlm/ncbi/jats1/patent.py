@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class Patent:
     """
-    <div> <h3>Patent Number, Cited</h3> </div>.
+    Patent Number, Cited.
     """
 
     class Meta:

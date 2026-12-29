@@ -13,10 +13,10 @@ class Ipv4AutoIpProps:
     Specifies the configuration options for Auto-IP (automatic private IP
     addressing).
 
-    :ivar tcp_ip_auto_ip_init_timeout: This attribute specifies the
-        time in seconds Auto-IP waits at startup, before beginning with
-        ARP probing. This delay is used to give DHCP time to acquire a
-        lease in case a DHCP server is present.
+    :ivar tcp_ip_auto_ip_init_timeout: This attribute specifies the time
+        in seconds Auto-IP waits at startup, before beginning with ARP
+        probing. This delay is used to give DHCP time to acquire a lease
+        in case a DHCP server is present.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

@@ -55,7 +55,7 @@ class RegisterFileDefinitions:
             multiple registerFile elements contain the exact same
             information except for the elements in the
             registerFileInstanceGroup.
-        :ivar range: The range of a register file.  Expressed as the
+        :ivar range: The range of a register file. Expressed as the
             number of addressable units accessible to the block.
             Specified in units of addressUnitBits.
         :ivar access_policies:

@@ -14,21 +14,16 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class BaseSystemTraceabilityType(BaseHeaderType):
     """
-    <description xmlns="">The base type for the source and destination
-    system information in the header.</description>.
+    The base type for the source and destination system information in the
+    header.
 
-    :ivar country_code: <description xmlns="">The ISO3166-2 country
-        code.</description>
-    :ivar country_name: <description xmlns="">The name of the country in
-        which the system resides.</description>
-    :ivar language_code: <description xmlns="">The ISO639-1 language
-        code.</description>
-    :ivar operator_name: <description xmlns="">The organisation that
-        operates the system.</description>
-    :ivar system_id: <description xmlns="">The logical identifier of the
-        system.</description>
-    :ivar system_name: <description xmlns="">The logical name of the
-        system.</description>
+    :ivar country_code: The ISO3166-2 country code.
+    :ivar country_name: The name of the country in which the system
+        resides.
+    :ivar language_code: The ISO639-1 language code.
+    :ivar operator_name: The organisation that operates the system.
+    :ivar system_id: The logical identifier of the system.
+    :ivar system_name: The logical name of the system.
     """
 
     country_code: str | None = field(

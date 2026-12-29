@@ -34,7 +34,7 @@ class File:
         augment any default builders at a higher level.
     :ivar dependency:
     :ivar define: Specifies define symbols that are used in the source
-        file.  The ipxact:name element gives the name to be defined and
+        file. The ipxact:name element gives the name to be defined and
         the text content of the ipxact:value element holds the value.
         This element supports full configurability.
     :ivar image_type: Relates the current file to a certain executable

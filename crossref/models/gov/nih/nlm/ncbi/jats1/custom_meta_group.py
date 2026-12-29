@@ -11,7 +11,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class CustomMetaGroup:
     """
-    <div> <h3>Custom Metadata Group</h3> </div>.
+    Custom Metadata Group.
     """
 
     class Meta:

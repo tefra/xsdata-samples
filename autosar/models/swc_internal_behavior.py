@@ -77,8 +77,10 @@ class SwcInternalBehavior:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -92,13 +94,17 @@ class SwcInternalBehavior:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar constant_memorys: Describes a read only memory object
-        containing characteristic value(s)  implemented by this
-        InternalBehavior. The shortName of ParameterDataPrototype has to
-        be equal to the ''C' identifier of the described constant. The
-        characteristic value(s) might be shared between
-        SwComponentPrototypes of the same SwComponentType. The
-        aggregation of constantMemory is subject to variability with the
-        purpose to support variability in the software component or
+        containing characteristic value(s) implemented by this
+        InternalBehavior.
+
+        The shortName of ParameterDataPrototype has to be equal to the
+        ''C' identifier of the described constant.
+
+        The characteristic value(s) might be shared between
+        SwComponentPrototypes of the same SwComponentType.
+
+        The aggregation of constantMemory is subject to variability with
+        the purpose to support variability in the software component or
         module implementations. Typically different algorithms in the
         implementation are requiring different number of memory objects.
     :ivar constant_value_mapping_refs: Reference to the
@@ -119,30 +125,38 @@ class SwcInternalBehavior:
         software component. The term "static" is used in the meaning of
         "non-temporary" and does not necessarily specify a linker
         encapsulation. This kind of memory is only supported if
-        supportsMultipleInstantiation is FALSE. The shortName of the
-        VariableDataPrototype has to be equal with the ''C' identifier
-        of the described variable. The aggregation of staticMemory is
-        subject to variability with the purpose to support variability
-        in the software component's implementations. Typically different
-        algorithms in the implementation are requiring different number
-        of memory objects.
+        supportsMultipleInstantiation is FALSE.
+
+        The shortName of the VariableDataPrototype has to be equal with
+        the ''C' identifier of the described variable.
+
+        The aggregation of staticMemory is subject to variability with
+        the purpose to support variability in the software component's
+        implementations.
+
+        Typically different algorithms in the implementation are
+        requiring different number of memory objects.
     :ivar ar_typed_per_instance_memorys: Defines an AUTOSAR typed
         memory-block that needs to be available for each instance of the
-        SW-component. This is typically only useful if
-        supportsMultipleInstantiation is set to "true" or if the
-        component defines NVRAM access via permanent blocks. The
-        aggregation of arTypedPerInstanceMemory is subject to
+        SW-component.
+
+        This is typically only useful if supportsMultipleInstantiation
+        is set to "true" or if the component defines NVRAM access via
+        permanent blocks.
+
+        The aggregation of arTypedPerInstanceMemory is subject to
         variability with the purpose to support variability in the
         software component's implementations. Typically different
         algorithms in the implementation are requiring different number
         of memory objects.
     :ivar events: This is a RTEEvent specified for the particular
-        SwcInternalBehavior. The aggregation of RTEEvent is subject to
-        variability with the purpose to support the conditional
-        existence of RTEEvents. Note: the number of RTEEvents might vary
-        due to the conditional existence of PortPrototypes using
-        DataReceivedEvents or due to different scheduling needs of
-        algorithms.
+        SwcInternalBehavior.
+
+        The aggregation of RTEEvent is subject to variability with the
+        purpose to support the conditional existence of RTEEvents. Note:
+        the number of RTEEvents might vary due to the conditional
+        existence of PortPrototypes using DataReceivedEvents or due to
+        different scheduling needs of algorithms.
     :ivar exclusive_area_policys: Options how to generate the
         ExclusiveArea related APIs. When no SwcExclusiveAreaPolicy is
         specified for an ExclusiveArea the default values apply.
@@ -170,8 +184,8 @@ class SwcInternalBehavior:
     :ivar included_mode_declaration_group_sets: This aggregation
         represents the included ModeDeclarationGroups
     :ivar instantiation_data_def_propss: The purpose of this is that
-        within the context  of a given SwComponentType some data def
-        properties of individual instantiations can be  modified. The
+        within the context of a given SwComponentType some data def
+        properties of individual instantiations can be modified. The
         aggregation of InstantiationDataDefProps is subject to
         variability with the purpose to support the conditional
         existence of PortPrototypes and component local memories like
@@ -196,23 +210,28 @@ class SwcInternalBehavior:
         The aggregation of PortPrototypes is subject to variability with
         the purpose to support the conditional existence of ports.
     :ivar runnables: This is a RunnableEntity specified for the
-        particular SwcInternalBehavior. The aggregation of
-        RunnableEntity is subject to variability with the purpose to
-        support the conditional existence of RunnableEntitys. Note: the
-        number of RunnableEntitys might vary due to the conditional
-        existence of PortPrototypes using DataReceivedEvents or due to
-        different scheduling needs of algorithms.
+        particular SwcInternalBehavior.
+
+        The aggregation of RunnableEntity is subject to variability with
+        the purpose to support the conditional existence of
+        RunnableEntitys. Note: the number of RunnableEntitys might vary
+        due to the conditional existence of PortPrototypes using
+        DataReceivedEvents or due to different scheduling needs of
+        algorithms.
     :ivar service_dependencys: Defines the requirements on AUTOSAR
-        Services for a particular item. The aggregation of
-        SwcServiceDependency is subject to variability with the purpose
-        to support the conditional existence of ports as well as the
-        conditional existence of ServiceNeeds. The SwcServiceDependency
-        owned by an SwcInternalBehavior can be located in a different
-        physical file in order to support that SwcServiceDependency
-        might be provided in later development steps or even by
-        different expert domain (e.g OBD expert for Obd related  Service
-        Needs) tools. Therefore the aggregation is
-        &lt;&lt;atpSplitable&gt;&gt;.
+        Services for a particular item.
+
+        The aggregation of SwcServiceDependency is subject to
+        variability with the purpose to support the conditional
+        existence of ports as well as the conditional existence of
+        ServiceNeeds.
+
+        The SwcServiceDependency owned by an SwcInternalBehavior can be
+        located in a different physical file in order to support that
+        SwcServiceDependency might be provided in later development
+        steps or even by different expert domain (e.g OBD expert for Obd
+        related Service Needs) tools. Therefore the aggregation is
+        <<atpSplitable>>.
     :ivar shared_parameters: Defines parameter(s) or characteristic
         value(s) shared between SwComponentPrototypes of the same
         SwComponentType The aggregation of sharedParameter is subject to
@@ -243,7 +262,7 @@ class SwcInternalBehavior:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

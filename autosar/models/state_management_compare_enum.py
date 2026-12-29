@@ -13,7 +13,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 class StateManagementCompareEnum:
     """
     Enumeration for the type of a comparison of values usually expressed by
-    the following operators: ==, !=, &lt;, &lt;=, &gt;, &gt;=.
+    the following operators: ==, !=, <, <=, >, >=.
 
     :ivar value:
     :ivar s: Checksum calculated by the user's tool environment for an

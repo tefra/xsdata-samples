@@ -44,8 +44,10 @@ class ImplementationDataType:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -62,13 +64,17 @@ class ImplementationDataType:
         blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
-        elements. As of now it is modeled as a String.  In general it
-        should follow the pattern: pattern = (placeholder | namePart)*
-        placeholder = "{" namePart "}" namePart = identifier | "_" This
-        is subject to be refined in subsequent versions. Note that this
-        is marked as obsolete. Use the xml attribute namePattern instead
-        as it applies to Identifier and CIdentifier (shortName, symbol
-        etc.)
+        elements. As of now it is modeled as a String. In general it
+        should follow the pattern:
+
+        pattern = (placeholder | namePart)* placeholder = "{" namePart
+        "}" namePart = identifier | "_"
+
+        This is subject to be refined in subsequent versions.
+
+        Note that this is marked as obsolete. Use the xml attribute
+        namePattern instead as it applies to Identifier and CIdentifier
+        (shortName, symbol etc.)
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for: ARPackage.element Not
         Applicable for:
@@ -82,15 +88,18 @@ class ImplementationDataType:
         array will follow in case this data type is a variable size
         array.
     :ivar is_struct_with_optional_element: This attribute is only valid
-        if the attribute category is set to STRUCTURE. If set to true,
-        this attribute indicates that the ImplementationDataType has
-        been created with the intention to define at least one element
-        of the structure as optional.
+        if the attribute category is set to STRUCTURE.
+
+        If set to true, this attribute indicates that the
+        ImplementationDataType has been created with the intention to
+        define at least one element of the structure as optional.
     :ivar sub_elements: Specifies an element of an array, struct, or
-        union data type. The aggregation of
-        ImplementationDataTypeElement is subject to variability with the
-        purpose to support the conditional existence of elements inside
-        a ImplementationDataType representing a structure.
+        union data type.
+
+        The aggregation of ImplementationDataTypeElement is subject to
+        variability with the purpose to support the conditional
+        existence of elements inside a ImplementationDataType
+        representing a structure.
     :ivar symbol_props: This represents the SymbolProps for the
         ImplementationDataType.
     :ivar type_emitter: This attribute is used to control which part of
@@ -109,7 +118,7 @@ class ImplementationDataType:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

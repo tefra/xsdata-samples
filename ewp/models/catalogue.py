@@ -12,26 +12,33 @@ class OtherHeiIdType(StrEnum):
     """
     :cvar PREVIOUS_SCHAC: A previously used SCHAC identifier. Servers
         MUST provide all SCHAC identifiers their HEI have used in the
-        past. https://github.com/erasmus-without-paper/ewp-specs-api-
-        discovery/issues/4
+        past.
+
+        https://github.com/erasmus-without-paper/ewp-specs-api-discovery/issues/4
     :cvar PIC: PIC identifier.
+
         https://ec.europa.eu/research/participants/portal/desktop/en/organisations/register.html
     :cvar ERASMUS: Erasmus institutional code.
     :cvar EUC: DEPRECATED, use "erasmus-charter" instead. Erasmus
-        University Charter number (aka EUC number). - Newer clients
-        SHOULD treat this as an alias for "erasmus-charter" (for
-        backward compatibility). - Servers MAY still publish "euc"
-        identifiers in their manifests. They also MAY decide not to
-        publish any "euc" identifiers, and only publish "erasmus-
-        charter" identifiers. - If the server decides to publish "euc"
-        identifiers, it still SHOULD NOT publish newer Erasmus Charter
-        numbers (such as ECHE numbers) under the "euc" identifier type.
-        It is RECOMMENDED to publish them via "erasmus-charter" instead,
-        to avoid confusion. See this thread: https://github.com/erasmus-
-        without-paper/ewp-specs-api-registry/issues/3
-    :cvar ERASMUS_CHARTER: Erasmus Charter number (EUC/ECHE/etc.) This
-        MAY contain both EUC numbers (Erasmus University Charter) or
-        ECHE numbers (Erasmus Charter for Higher Education). In the
+        University Charter number (aka EUC number).
+
+        - Newer clients SHOULD treat this as an alias for
+          "erasmus-charter" (for backward compatibility).
+        - Servers MAY still publish "euc" identifiers in their
+          manifests. They also MAY decide not to publish any "euc"
+          identifiers, and only publish "erasmus-charter" identifiers.
+        - If the server decides to publish "euc" identifiers, it still
+          SHOULD NOT publish newer Erasmus Charter numbers (such as ECHE
+          numbers) under the "euc" identifier type. It is RECOMMENDED to
+          publish them via "erasmus-charter" instead, to avoid
+          confusion.
+
+        See this thread:
+        https://github.com/erasmus-without-paper/ewp-specs-api-registry/issues/3
+    :cvar ERASMUS_CHARTER: Erasmus Charter number (EUC/ECHE/etc.)
+
+        This MAY contain both EUC numbers (Erasmus University Charter)
+        or ECHE numbers (Erasmus Charter for Higher Education). In the
         future, it also MAY contain other similar identifiers, if the
         European Commission decides to replace ECHE numbers with such.
     """
@@ -57,13 +64,15 @@ class ApisImplemented:
 
     :ivar other_element: Manifest entries for each of the APIs are
         defined in separate schemas, within repositories describing
-        these APIs (usually in a file named `manifest-entry.xsd`). We
-        encourage you to include non-EWP-related APIs too, if you think
-        that other partners in the EWP Network might make use of them!
-        It is RECOMMENDED (but NOT strictly required) that all such API
-        descriptions extend the `ApiEntry` complexType defined in
-        common-types.xsd schema: https://github.com/erasmus-without-
-        paper/ewp-specs-architecture/blob/stable-v1/common-types.xsd
+        these APIs (usually in a file named `manifest-entry.xsd`).
+
+        We encourage you to include non-EWP-related APIs too, if you
+        think that other partners in the EWP Network might make use of
+        them! It is RECOMMENDED (but NOT strictly required) that all
+        such API descriptions extend the `ApiEntry` complexType defined
+        in common-types.xsd schema:
+
+        https://github.com/erasmus-without-paper/ewp-specs-architecture/blob/stable-v1/common-types.xsd
     """
 
     class Meta:
@@ -100,9 +109,10 @@ class MultilineString:
     paragraphs).
 
     The values still MUST be in plaintext though (no HTML is allowed).
+
     Clients which process data of this type SHOULD respect line breaks when
     they display the data to the end user (e.g. replace CRs and LFs with
-    &lt;br&gt;s when rendering to HTML).
+    <br>s when rendering to HTML).
     """
 
     class Meta:
@@ -187,8 +197,10 @@ class HttpwithOptionalLang:
 
     :ivar value:
     :ivar lang: If given, it contains the language code the client
-        should expect the website content to be in. Also see comments on
-        xml:lang attribute in StringWithOptionalLang type.
+        should expect the website content to be in.
+
+        Also see comments on xml:lang attribute in
+        StringWithOptionalLang type.
     """
 
     class Meta:
@@ -249,10 +261,13 @@ class StringWithOptionalLang:
         `tlh-Kore-AQ-fonipa`. Most often, you will need to parse only
         the first component, but in some cases other components might
         also be pretty useful (like the script subtag - "Latn", "Cyrl",
-        etc.). The `xml:language` datatype is defined here:
-        https://www.ietf.org/rfc/bcp/bcp47.txt You can also discuss this
-        tag in context of EWP here: https://github.com/erasmus-without-
-        paper/ewp-specs-architecture/issues/11
+        etc.).
+
+        The `xml:language` datatype is defined here:
+        https://www.ietf.org/rfc/bcp/bcp47.txt
+
+        You can also discuss this tag in context of EWP here:
+        https://github.com/erasmus-without-paper/ewp-specs-architecture/issues/11
     """
 
     class Meta:
@@ -296,23 +311,28 @@ class Hei:
         described below) is the primary HEI identifier, but manifest
         authors are encouraged to provide all identifiers they can think
         of. (Otherwise, other EWP Hosts may not be able to recognize
-        their HEIs.) Note that there can be multiple IDs given, even
-        within a single type. This won't happen often, but you should be
-        aware of this. It is safer for the Registry to include both
+        their HEIs.)
+
+        Note that there can be multiple IDs given, even within a single
+        type. This won't happen often, but you should be aware of this.
+        It is safer for the Registry to include both conflicting values
+        (as they were found in the manifest files), than pick one at
+        random.
+    :ivar name: The name of the institution. Multiple values may be
+        provided, and in multiple languages.
+
+        Note that there can be multiple names given even *for the same
+        language*. This won't happen often, but you should be aware of
+        this. It is safer for the Registry to include both such
         conflicting values (as they were found in the manifest files),
         than pick one at random.
-    :ivar name: The name of the institution. Multiple values may be
-        provided, and in multiple languages. Note that there can be
-        multiple names given even *for the same language*. This won't
-        happen often, but you should be aware of this. It is safer for
-        the Registry to include both such conflicting values (as they
-        were found in the manifest files), than pick one at random.
     :ivar id: SCHAC identifier of this HEI. As described in the SCHAC
         documentation for the "schacHomeOrganization" element (e.g.
-        "uw.edu.pl"). This attribute is REQUIRED. Manifest authors need
-        to acquire a proper SCHAC identifier for all HEIs they intend to
-        add to their manifest (acquiring them manually is usually quite
-        simple).
+        "uw.edu.pl").
+
+        This attribute is REQUIRED. Manifest authors need to acquire a
+        proper SCHAC identifier for all HEIs they intend to add to their
+        manifest (acquiring them manually is usually quite simple).
     """
 
     class Meta:
@@ -349,7 +369,9 @@ class ManifestApiEntryBase:
     We declare it here (as opposed to declaring in the Discovery API's
     namespace) because it is shared between all the APIs - we want it to
     stay backwards-compatible when new releases of the Discovery API are
-    published. IMPORTANT: Clients MUST NOT assume that all children of
+    published.
+
+    IMPORTANT: Clients MUST NOT assume that all children of
     `apis-implemented` will "inherit" these properties. It is true that
     most EWP-related APIs do, but manifest files may contain references to
     *any* APIs.
@@ -359,21 +381,26 @@ class ManifestApiEntryBase:
         *with this particular API* (e.g. malformed responses, etc.).
         Multiple `admin-email` elements may be provided.
     :ivar admin_notes: Additional information provided by host
-        developers for the client developers. E.g. "We are currently not
-        delivering &lt;description&gt; elements because our model is
-        incompatible with the `1.1.3` schema. We will start to deliver
-        them once we upgrade to the `1.2.0` schema."
+        developers for the client developers.
+
+        E.g. "We are currently not delivering <description> elements
+        because our model is incompatible with the `1.1.3` schema. We
+        will start to deliver them once we upgrade to the `1.2.0`
+        schema."
     :ivar version: The API version number the host claims its
         implementation of this API conforms to. Host implementers MUST
         make sure that this number is kept in sync with their
-        implementations. E.g. If you have used the `1.1.3` release of
-        some API when you have implemented your endpoint, then you
-        SHOULD put `1.1.3` here. If you put `1.2.0` here later on, then
-        it means that you have just implemented some new `1.2.0`
-        features (and you want to let other clients know that you have
-        implemented them). Use `0.0.0` when you're implementing a draft
-        API, which has not been officially released yet and doesn't have
-        any version number yet.
+        implementations.
+
+        E.g. If you have used the `1.1.3` release of some API when you
+        have implemented your endpoint, then you SHOULD put `1.1.3`
+        here. If you put `1.2.0` here later on, then it means that you
+        have just implemented some new `1.2.0` features (and you want to
+        let other clients know that you have implemented them).
+
+        Use `0.0.0` when you're implementing a draft API, which has not
+        been officially released yet and doesn't have any version number
+        yet.
     """
 
     class Meta:
@@ -411,29 +438,37 @@ class ErrorResponse:
     Servers SHOULD return this element as the body of all their HTTP 4xx
     and HTTP 5xx responses.
 
-    :ivar developer_message: A message for the client developer. In case
-        of client errors (HTTP 4xx responses) it should describe what
-        the client did wrong (e.g. a required parameter is missing,
-        etc.). In case of server errors (HTTP 5xx responses) it's
-        usually much harder for the server to determine what went wrong,
-        so this element will probably contain just some generic message
-        in such cases (e.g. "Something went wrong. Administrators have
-        been notified. We'll try to fix it ASAP.").
-    :ivar user_message: A message for the client user. This message will
-        usually be provided only in case of some very specific client
-        errors (HTTP 4xx responses) - the ones that the client actually
-        *expects* to happen sometimes. For example, if the specification
-        explicitly states that some parameter values can be rejected by
-        the server, but it doesn't state which ones (because it's up to
-        the server implementers to decide). In such cases, the "wrong"
-        values are usually provided by the end user. And this error
-        message should contain the explanation why the server believes
-        they're "wrong". For example: '''University of Warsaw doesn't
-        currently allow receiving institutions to propose changes to the
-        content of the 'Recognition at the Sending Institution' table.
-        Please contact the sending coordinator by email to propose this
-        change.''' User messages MAY be provided in multiple languages.
-        English SHOULD be among them.
+    :ivar developer_message: A message for the client developer.
+
+        In case of client errors (HTTP 4xx responses) it should describe
+        what the client did wrong (e.g. a required parameter is missing,
+        etc.).
+
+        In case of server errors (HTTP 5xx responses) it's usually much
+        harder for the server to determine what went wrong, so this
+        element will probably contain just some generic message in such
+        cases (e.g. "Something went wrong. Administrators have been
+        notified. We'll try to fix it ASAP.").
+    :ivar user_message: A message for the client user.
+
+        This message will usually be provided only in case of some very
+        specific client errors (HTTP 4xx responses) - the ones that the
+        client actually *expects* to happen sometimes. For example, if
+        the specification explicitly states that some parameter values
+        can be rejected by the server, but it doesn't state which ones
+        (because it's up to the server implementers to decide).
+
+        In such cases, the "wrong" values are usually provided by the
+        end user. And this error message should contain the explanation
+        why the server believes they're "wrong". For example:
+
+        '''University of Warsaw doesn't currently allow receiving
+        institutions to propose changes to the content of the
+        'Recognition at the Sending Institution' table. Please contact
+        the sending coordinator by email to propose this change.'''
+
+        User messages MAY be provided in multiple languages. English
+        SHOULD be among them.
     """
 
     class Meta:
@@ -462,18 +497,22 @@ class SuccessUserMessage(MultilineStringWithOptionalLang):
 
     This serves as an equivalent of the `user-message` element introduced
     in the `error-response` above, but this one is for HTTP 200 responses
-    (not error responses). If the server includes this element in the
-    response, then it indicates that it wants this message to be displayed
-    for the human who had initiated the request. If it's given, then
-    clients SHOULD display this message for their end users (if it is
-    possible to display it). In case of most APIs no such extra message is
-    necessary, because HTTP 200 means "success" in itself. However, in
-    cases of some other APIs, the server is allowed some more flexibility
-    in how the request is being processed. This element allows developers
-    to inform end users about irregularities in this process. In places
-    where we expect this element to appear, it will be referred to in a
-    proper `response.xsd` file, along with some additional explanations.
-    Usually it will be used along with minOccurs="0" and
+    (not error responses).
+
+    If the server includes this element in the response, then it indicates
+    that it wants this message to be displayed for the human who had
+    initiated the request. If it's given, then clients SHOULD display this
+    message for their end users (if it is possible to display it).
+
+    In case of most APIs no such extra message is necessary, because HTTP
+    200 means "success" in itself. However, in cases of some other APIs,
+    the server is allowed some more flexibility in how the request is being
+    processed. This element allows developers to inform end users about
+    irregularities in this process.
+
+    In places where we expect this element to appear, it will be referred
+    to in a proper `response.xsd` file, along with some additional
+    explanations. Usually it will be used along with minOccurs="0" and
     maxOccurs="unbounded" attributes, in order to allow servers to provide
     the message in multiple languages. It is RECOMMENDED for the server to
     provide it at least in English.
@@ -490,62 +529,77 @@ class Host:
     :ivar admin_email: REQUIRED element. Address of a developer or
         server administrator who may be contacted in case of problems
         (e.g. invalid Manifest file, invalid certificates, server
-        errors, etc.). Multiple addresses may be provided. Please note,
-        that additional `admin-email` elements can also be included
-        inside specific APIs sections (this allows you to add extra
-        admins to specific APIs). Please also note, that this address
-        MUST NOT be associated with any person because of GDPR. You MUST
-        use company aliases.
+        errors, etc.). Multiple addresses may be provided.
+
+        Please note, that additional `admin-email` elements can also be
+        included inside specific APIs sections (this allows you to add
+        extra admins to specific APIs).
+
+        Please also note, that this address MUST NOT be associated with
+        any person because of GDPR. You MUST use company aliases.
     :ivar admin_provider: REQUIRED element. Name of the EWP host
         provider and optionally name of the system software in
-        parentheses. Must be provided in English. E.g. "MUCI (USOS)",
-        "Gent University (OASIS)", "Masaryk University (ISOIS)".
+        parentheses. Must be provided in English.
+
+        E.g. "MUCI (USOS)", "Gent University (OASIS)", "Masaryk
+        University (ISOIS)".
     :ivar admin_notes: Additional information provided by administrators
         and/or developers of this host for Registry maintainers and
-        client developers. Must be provided in English. E.g. "This host
-        is a DEMO server. We plan to keep it online for testing.".
+        client developers. Must be provided in English.
+
+        E.g. "This host is a DEMO server. We plan to keep it online for
+        testing.".
     :ivar apis_implemented:
     :ivar institutions_covered: A list of HEIs (Higher Education
         Institutions) that are covered by this host. **As of version
-        5.1.0 this list MUST consist of no more than one HEI**. In
-        conjunction with `apis-implemented`, enlisting a HEI here
+        5.1.0 this list MUST consist of no more than one HEI**.
+
+        In conjunction with `apis-implemented`, enlisting a HEI here
         indicates that the partner wants to receive specific HEI-related
         API queries regarding this HEI, and that it will be able to
-        understand them. In conjunction with `client-credentials-in-
-        use`, enlisting a HEI here indicates that these credentials can
-        be used to request resources "in the name of" this HEI. Be
-        advised, that the Registry Service MAY ignore some (or all) of
-        the items published here, for example if it believes that this
-        HEI does not *want* to be covered by you. If, for some reason,
-        your items are not being imported, and you're not sure why,
-        please contact the Registry Service maintainers. You can also
-        take a look at this thread: https://github.com/erasmus-without-
-        paper/ewp-specs-api-discovery/issues/12
+        understand them.
+
+        In conjunction with `client-credentials-in-use`, enlisting a HEI
+        here indicates that these credentials can be used to request
+        resources "in the name of" this HEI.
+
+        Be advised, that the Registry Service MAY ignore some (or all)
+        of the items published here, for example if it believes that
+        this HEI does not *want* to be covered by you. If, for some
+        reason, your items are not being imported, and you're not sure
+        why, please contact the Registry Service maintainers. You can
+        also take a look at this thread:
+        https://github.com/erasmus-without-paper/ewp-specs-api-discovery/issues/12
     :ivar client_credentials_in_use: The list of client credentials used
-        by this host to make requests to other EWP hosts. You should
-        have this element present if you intend to perform requests
-        within the EWP Network. However, it's worth noting, that not
-        having it is also valid (if you want your EWP Host to be "server
-        only"). Be advised, that the Registry Service MAY ignore some
-        (or all) of the credentials submitted here, for example if it
-        finds they do not meet proper security standards. If, for some
-        reason, your credentials are not being imported, and you're not
-        sure why, please contact the Registry Service administrators.
+        by this host to make requests to other EWP hosts.
+
+        You should have this element present if you intend to perform
+        requests within the EWP Network. However, it's worth noting,
+        that not having it is also valid (if you want your EWP Host to
+        be "server only").
+
+        Be advised, that the Registry Service MAY ignore some (or all)
+        of the credentials submitted here, for example if it finds they
+        do not meet proper security standards. If, for some reason, your
+        credentials are not being imported, and you're not sure why,
+        please contact the Registry Service administrators.
     :ivar server_credentials_in_use: The list of server credentials used
         by this host to authenticate its servers when communicating to
         other EWP hosts. Note, that only *some* methods of server
-        authentication make use of these credentials. As opposed to
-        client authentication, the keys used in server authentication
-        are bound to specific endpoints (URLs). This means that - if you
-        create multiple manifests - then each of your endpoints MAY use
-        a different key for signing its responses. However, in most
-        cases, you will want to use only a single key for all your APIs
-        and endpoints. Be advised, that the Registry Service MAY ignore
-        some (or all) of the credentials submitted here, for example if
-        it finds they do not meet proper security standards. If, for
-        some reason, your credentials are not being imported, and you're
-        not sure why, please contact the Registry Service
-        administrators.
+        authentication make use of these credentials.
+
+        As opposed to client authentication, the keys used in server
+        authentication are bound to specific endpoints (URLs). This
+        means that - if you create multiple manifests - then each of
+        your endpoints MAY use a different key for signing its
+        responses. However, in most cases, you will want to use only a
+        single key for all your APIs and endpoints.
+
+        Be advised, that the Registry Service MAY ignore some (or all)
+        of the credentials submitted here, for example if it finds they
+        do not meet proper security standards. If, for some reason, your
+        credentials are not being imported, and you're not sure why,
+        please contact the Registry Service administrators.
     """
 
     class Meta:
@@ -621,11 +675,15 @@ class Host:
         """
         :ivar rsa_public_key: Base64-encoded RSA public key used by the
             partner for HTTP Signature Client Authentication, as
-            described here: https://github.com/erasmus-without-
-            paper/ewp-specs-sec-cliauth-httpsig If your private key is
-            compromised, you MUST immediately remove all public keys
-            related to this key from your manifest. **Public key MUST be
-            unique in the whole EWP network**.
+            described here:
+
+            https://github.com/erasmus-without-paper/ewp-specs-sec-cliauth-httpsig
+
+            If your private key is compromised, you MUST immediately
+            remove all public keys related to this key from your
+            manifest.
+
+            **Public key MUST be unique in the whole EWP network**.
         """
 
         rsa_public_key: list[bytes] = field(
@@ -642,10 +700,13 @@ class Host:
         """
         :ivar rsa_public_key: Base64-encoded RSA public key used by the
             partner for HTTP Signature Server Authentication, as
-            described here: https://github.com/erasmus-without-
-            paper/ewp-specs-sec-cliauth-httpsig If your private key is
-            compromised, you MUST immediately remove all public keys
-            related to this key from your manifest.
+            described here:
+
+            https://github.com/erasmus-without-paper/ewp-specs-sec-cliauth-httpsig
+
+            If your private key is compromised, you MUST immediately
+            remove all public keys related to this key from your
+            manifest.
         """
 
         rsa_public_key: list[bytes] = field(
@@ -670,10 +731,15 @@ class Catalogue:
 
     :ivar host: This element describes a single EWP Host.
     :ivar institutions: The list of institutions referenced in the
-        `host` sections above. The list is using the Manifest's XML
-        namespace, but the actual data MAY come from other sources too.
-    :ivar binaries: This elements keeps a map of binaries. Each binary
-        object on this list is identified by its own SHA-256 digest.
+        `host` sections above.
+
+        The list is using the Manifest's XML namespace, but the actual
+        data MAY come from other sources too.
+    :ivar binaries: This elements keeps a map of binaries.
+
+        Each binary object on this list is identified by its own SHA-256
+        digest.
+
         Note, that is would be possible for the Registry Service to
         simply include the actual binary content wherever it is referred
         to, but this would mean that the content might be duplicated
@@ -717,34 +783,41 @@ class Catalogue:
             Institutions) covered by this host. The hosts states that
             all of its implemented institution-related APIs will be able
             to understand requests regarding all institutions listed
-            here. IMPORTANT: A single institution can be covered by
-            multiple hosts. E.g. If you are looking for a particular API
+            here.
+
+            IMPORTANT: A single institution can be covered by multiple
+            hosts. E.g. If you are looking for a particular API
             implementation for a particular institution, then you MUST
             use both of these selectors in your XPath query. Also, keep
             in mind, that a single API may be served in multiple
-            versions, as described here: https://github.com/erasmus-
-            without-paper/ewp-specs-architecture/issues/6. Note, that
-            this element is not the same element as the one used in the
-            Discovery Manifest API (it has the same name, but a
-            different namespace and contents).
+            versions, as described here:
+            https://github.com/erasmus-without-paper/ewp-specs-architecture/issues/6.
+
+            Note, that this element is not the same element as the one
+            used in the Discovery Manifest API (it has the same name,
+            but a different namespace and contents).
         :ivar client_credentials_in_use: A list of client credentials
             used by this host to make requests to other EWP hosts in the
-            name of all of the covered institutions. Note, that this
-            element is not the same element as the one used in the
-            Discovery Manifest API (it has the same name, but a
-            different namespace and contents).
+            name of all of the covered institutions.
+
+            Note, that this element is not the same element as the one
+            used in the Discovery Manifest API (it has the same name,
+            but a different namespace and contents).
         :ivar server_credentials_in_use: A list of credentials used by
             this host's server endpoints (URLs) for authenticating
             themselves. Note, that only *some* methods of server
-            authentication make use of these credentials. As opposed to
-            client authentication, the keys used in server
+            authentication make use of these credentials.
+
+            As opposed to client authentication, the keys used in server
             authentication are bound to specific endpoints (URLs), **not
             HEIs**. Clients can make use of these credentials for
             authenticating the servers when connecting to any of the
             APIs implemented by this host (in the `../apis-implemented`
-            element). Note, that this element is not the same element as
-            the one used in the Discovery Manifest API (it has the same
-            name, but a different namespace and contents).
+            element).
+
+            Note, that this element is not the same element as the one
+            used in the Discovery Manifest API (it has the same name,
+            but a different namespace and contents).
         """
 
         admin_email: list[AdminEmail] = field(
@@ -830,26 +903,30 @@ class Catalogue:
                 which the client has been allowed to make requests
                 within the network using the TLS Client Certificate
                 Authentication described here:
-                https://github.com/erasmus-without-paper/ewp-specs-sec-
-                cliauth-tlscert The client which signs his communication
-                with the private key matching this certificate is
-                allowed to make requests in the name of the institutions
-                listed in the adjacent `institutions-covered` element.
+                https://github.com/erasmus-without-paper/ewp-specs-sec-cliauth-tlscert
+
+                The client which signs his communication with the
+                private key matching this certificate is allowed to make
+                requests in the name of the institutions listed in the
+                adjacent `institutions-covered` element.
+
                 Note, that the Registry does NOT serve the actual
                 certificate. Servers MUST use the `sha-256` attribute to
                 match certificates the client actually uses.
             :ivar rsa_public_key: Identifies an RSA key-pair which has
                 been allowed to make requests within the network using
                 the HTTP Signature Client Authentication described here:
-                https://github.com/erasmus-without-paper/ewp-specs-sec-
-                cliauth-httpsig The client who is in possession of the
-                private part of this key is allowed to make requests in
-                the name of the institutions listed in the adjacent
-                `institutions-covered` element. Please note, that the
-                Registry also serves the *actual content* of the public
-                part for this key-pair, but this content is not included
-                here. Instead, you can look up it's SHA-256 digest in
-                the `binaries` section below.
+                https://github.com/erasmus-without-paper/ewp-specs-sec-cliauth-httpsig
+
+                The client who is in possession of the private part of
+                this key is allowed to make requests in the name of the
+                institutions listed in the adjacent
+                `institutions-covered` element.
+
+                Please note, that the Registry also serves the *actual
+                content* of the public part for this key-pair, but this
+                content is not included here. Instead, you can look up
+                it's SHA-256 digest in the `binaries` section below.
             """
 
             certificate: list[
@@ -905,15 +982,18 @@ class Catalogue:
                 been allowed to be used to sign HTTP responses from APIs
                 listed in the `../apis-implemented` element, as part of
                 the HTTP Signature Server Authentication described here:
-                https://github.com/erasmus-without-paper/ewp-specs-sec-
-                cliauth-httpsig Clients which intend to authenticate the
-                server behind the URL X via this method, MUST verify if
-                the response is signed with *any* of the keys supplied
-                here. The list of valid keys MUST be extracted only from
-                the single `host` entry being the parent of the element
-                in the URL X has been discovered - the client MUST NOT
-                treat keys found in other hosts as valid, even if these
-                hosts claim to serve their APIs at the same URL as X.
+
+                https://github.com/erasmus-without-paper/ewp-specs-sec-cliauth-httpsig
+
+                Clients which intend to authenticate the server behind
+                the URL X via this method, MUST verify if the response
+                is signed with *any* of the keys supplied here. The list
+                of valid keys MUST be extracted only from the single
+                `host` entry being the parent of the element in the URL
+                X has been discovered - the client MUST NOT treat keys
+                found in other hosts as valid, even if these hosts claim
+                to serve their APIs at the same URL as X.
+
                 Please note, that the Registry also serves the *actual
                 content* of the public part for this key-pair, but this
                 content is not included here. Instead, you can look up
@@ -973,9 +1053,11 @@ class Catalogue:
             """
             :ivar value:
             :ivar sha_256: The SHA-256 digest of the key's binary
-                content. You might have noticed that this is information
-                is kind of redundant (because it can be evaluated from
-                the content itself). However, the Registry publishes it
+                content.
+
+                You might have noticed that this is information is kind
+                of redundant (because it can be evaluated from the
+                content itself). However, the Registry publishes it
                 nonetheless (e.g. to reduce the work required to perform
                 by the clients, and to make it easier for manual
                 matching by humans when debugging XML).

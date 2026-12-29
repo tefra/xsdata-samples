@@ -13,7 +13,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class Email:
     """
-    <div> <h3>Email Address</h3> </div>.
+    Email Address.
     """
 
     class Meta:

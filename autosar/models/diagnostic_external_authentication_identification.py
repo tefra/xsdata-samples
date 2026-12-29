@@ -22,13 +22,13 @@ class DiagnosticExternalAuthenticationIdentification:
         logical address of the tester that starts the communication.
         This element is able to define a source address range (without
         gaps) with the two attributes sourceAddressRangeStart and
-        sourceAddressRangeEnd.  This attribute defines the end of the
+        sourceAddressRangeEnd. This attribute defines the end of the
         range.
     :ivar source_address_range_start: The source address defines the
         logical address of the tester that starts the communication.
         This element is able to define a source address range (without
         gaps) with the two attributes sourceAddressRangeStart and
-        sourceAddressRangeEnd.  This attribute defines the start of the
+        sourceAddressRangeEnd. This attribute defines the start of the
         range.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if

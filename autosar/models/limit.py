@@ -17,8 +17,9 @@ class Limit:
     This class represents the ability to express a numerical limit.
 
     Note that this is in fact a NumericalValuationPoint but has the
-    additional attribute intervalType. Note that the xml.name is "LIMIT"
-    for backward compatibility reasons.
+    additional attribute intervalType.
+
+    Note that the xml.name is "LIMIT" for backward compatibility reasons.
 
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
@@ -31,11 +32,12 @@ class Limit:
         meaning for an AUTOSAR model and there is no requirement for
         AUTOSAR tools to manage the timestamp.
     :ivar binding_time: This is the binding time in which the attribute
-        value needs to be bound. If this attribute is missing, the
-        attribute is not a variation point. In particular this means
-        that It needs to be a single value according to the type
-        specified in the pure model. It is an error if it is still a
-        formula.
+        value needs to be bound.
+
+        If this attribute is missing, the attribute is not a variation
+        point. In particular this means that It needs to be a single
+        value according to the type specified in the pure model. It is
+        an error if it is still a formula.
     :ivar blueprint_value: This represents a description that documents
         how the value shall be defined when deriving objects from the
         blueprint.

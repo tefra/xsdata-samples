@@ -11,45 +11,31 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class AmountType:
     """
-    <ns1:UniqueID
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">UNDT000001</ns1:UniqueID>
-    <ns1:Acronym
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">CCT</ns1:Acronym>
-    <ns1:DictionaryEntryName
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Amount.
-
-    Type</ns1:DictionaryEntryName> <ns1:Version
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">2.01</ns1:Version>
-    <ns1:Definition
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">A
-    number of monetary units specified in a currency where the unit of the
-    currency is explicit or implied.</ns1:Definition>
-    <ns1:PrimaryRepresentationTerm
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Amount</ns1:PrimaryRepresentationTerm>
-    <ns1:PrimitiveType
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">decimal</ns1:PrimitiveType>.
+    - UniqueID: UNDT000001
+    - Acronym: CCT
+    - DictionaryEntryName: Amount. Type
+    - Version: 2.01
+    - Definition: A number of monetary units specified in a currency where
+      the unit of the currency is explicit or implied.
+    - PrimaryRepresentationTerm: Amount
+    - PrimitiveType: decimal
 
     :ivar value:
-    :ivar currency_id: <ns1:Name
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Amount.
-        Currency. Identifier</ns1:Name> <ns1:Definition
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">The
-        currency of the amount.</ns1:Definition> <ns1:PrimitiveType
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">string</ns1:PrimitiveType>
-    :ivar currency_code_list_version_id: <ns1:Name
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Amount
-        Currency. Code List Version. Identifier</ns1:Name>
-        <ns1:Definition
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">The
-        VersionID of the UN/ECE Rec9 code list.</ns1:Definition>
-        <ns1:PrimitiveType
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">string</ns1:PrimitiveType>
-    :ivar unit_code: <ns1:Name
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Amount.
-        Unit Code</ns1:Name> <ns1:Definition
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">The
-        unit of the amount.</ns1:Definition> <ns1:PrimitiveType
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">string</ns1:PrimitiveType>
+    :ivar currency_id:
+
+        - Name: Amount. Currency. Identifier
+        - Definition: The currency of the amount.
+        - PrimitiveType: string
+    :ivar currency_code_list_version_id:
+
+        - Name: Amount Currency. Code List Version. Identifier
+        - Definition: The VersionID of the UN/ECE Rec9 code list.
+        - PrimitiveType: string
+    :ivar unit_code:
+
+        - Name: Amount. Unit Code
+        - Definition: The unit of the amount.
+        - PrimitiveType: string
     """
 
     value: Decimal | None = field(

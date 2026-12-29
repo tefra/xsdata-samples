@@ -13,7 +13,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class ContribId:
     """
-    <div> <h3>Contributor Identifier</h3> </div>.
+    Contributor Identifier.
     """
 
     class Meta:

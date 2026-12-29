@@ -9,7 +9,7 @@ class BswCallTypeSimple(StrEnum):
     """
     :cvar CALLBACK: Callback (i.e. the caller specifies the signature)
     :cvar CALLOUT: Callout - provide defined means to extend the
-        functionality of an existing module.  In this case caller
+        functionality of an existing module. In this case caller
         specifies the signature.
     :cvar INTERRUPT: Interrupt routine
     :cvar REGULAR: Regular API call

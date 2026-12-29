@@ -24,7 +24,7 @@ class ExternalTypeDefinitions:
     :ivar short_description:
     :ivar description:
     :ivar type_definitions_ref: References a type definitions to be
-        found in an external file.  The four attributes define the VLNV
+        found in an external file. The four attributes define the VLNV
         of the referenced document.
     :ivar view_links:
     :ivar mode_links:

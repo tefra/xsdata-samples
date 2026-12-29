@@ -24,11 +24,13 @@ class ModeAccessPoint:
     by the RTE) of a ModeDeclarationGroupPrototype's ModeDeclarationGroup.
 
     :ivar ident: The aggregation in the role ident provides the ability
-        to make the ModeAccessPoint identifiable. From the semantical
-        point of view, the ModeAccessPoint is considered a first-class
-        Identifiable and therefore the aggregation in the role ident
-        shall always exist (until it may be possible to let
-        ModeAccessPoint directly inherit from Identifiable).
+        to make the ModeAccessPoint identifiable.
+
+        From the semantical point of view, the ModeAccessPoint is
+        considered a first-class Identifiable and therefore the
+        aggregation in the role ident shall always exist (until it may
+        be possible to let ModeAccessPoint directly inherit from
+        Identifiable).
     :ivar mode_group_iref: The mode declaration group that is accessed
         by this runnable.
     :ivar variation_point: This element was generated/modified due to an

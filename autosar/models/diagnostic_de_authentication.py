@@ -42,8 +42,10 @@ class DiagnosticDeAuthentication:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -67,9 +69,11 @@ class DiagnosticDeAuthentication:
     :ivar authentication_class_ref: This represents the corresponding
         "class", i.e. this meta-class provides properties that are
         shared among all instances of applicable sub-classes of
-        DiagnosticServiceInstance. The subclasses that affected by this
-        pattern implement references to the applicable "class"-role that
-        substantiate this abstract reference.
+        DiagnosticServiceInstance.
+
+        The subclasses that affected by this pattern implement
+        references to the applicable "class"-role that substantiate this
+        abstract reference.
     :ivar authentication_timeout: This attribute defines the time that
         the authentication state is maintained in default-session if
         there is no communication from the authenticated client.
@@ -86,7 +90,7 @@ class DiagnosticDeAuthentication:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

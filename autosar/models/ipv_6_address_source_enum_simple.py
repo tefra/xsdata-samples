@@ -11,8 +11,8 @@ class Ipv6AddressSourceEnumSimple(StrEnum):
         of a client.
     :cvar FIXED: The IP Address shall be declared manually.
     :cvar LINK_LOCAL: LinkLocal is intended only for communications
-        within the segment of a local network (a link) or a point-to-
-        point connection that a host is connected to.
+        within the segment of a local network (a link) or a
+        point-to-point connection that a host is connected to.
     :cvar LINK_LOCAL_DOIP: Linklocal IPv6 Address Assignment using DoIP
         Parameters
     :cvar ROUTER_ADVERTISEMENT: IPv6 Stateless Autoconfiguration.

@@ -41,8 +41,10 @@ class ISignalToIPduMapping:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -59,15 +61,19 @@ class ISignalToIPduMapping:
         mapped into the SignalIPdu. If an ISignalToIPduMapping for an
         ISignalGroup is defined, only the UpdateIndicationBitPosition
         and the transferProperty is relevant. The startPosition and the
-        packingByteOrder shall be ignored. Each ISignal contained in the
-        ISignalGroup shall be mapped into an IPdu by an own
-        ISignalToIPduMapping. The references to the ISignal and to the
-        ISignalGroup in an ISignalToIPduMapping are mutually exclusive.
+        packingByteOrder shall be ignored.
+
+        Each ISignal contained in the ISignalGroup shall be mapped into
+        an IPdu by an own ISignalToIPduMapping. The references to the
+        ISignal and to the ISignalGroup in an ISignalToIPduMapping are
+        mutually exclusive.
     :ivar i_signal_ref: Reference to a ISignal that is mapped into the
-        ISignalIPdu. Each ISignal contained in the ISignalGroup shall be
-        mapped into an IPdu by an own ISignalToIPduMapping. The
-        references to the ISignal and to the ISignalGroup in an
-        ISignalToIPduMapping are mutually exclusive.
+        ISignalIPdu.
+
+        Each ISignal contained in the ISignalGroup shall be mapped into
+        an IPdu by an own ISignalToIPduMapping. The references to the
+        ISignal and to the ISignalGroup in an ISignalToIPduMapping are
+        mutually exclusive.
     :ivar packing_byte_order: This parameter defines the order of the
         bytes of the signal and the packing into the SignalIPdu. The
         byte ordering "Little Endian" (MostSignificantByteLast), "Big
@@ -75,8 +81,10 @@ class ISignalToIPduMapping:
         For opaque data endianness conversion shall be configured to
         Opaque. The value of this attribute impacts the absolute
         position of the signal into the SignalIPdu (see the
-        startPosition attribute description). For an ISignalGroup the
-        packingByteOrder is irrelevant and shall be ignored.
+        startPosition attribute description).
+
+        For an ISignalGroup the packingByteOrder is irrelevant and shall
+        be ignored.
     :ivar start_position: This parameter is necessary to describe the
         bitposition of a signal within an SignalIPdu. It denotes the
         least significant bit for "Little Endian" and the most
@@ -85,10 +93,13 @@ class ISignalToIPduMapping:
         AUTOSAR the bit counting is always set to "sawtooth" and the bit
         order is set to "Decreasing". The bit counting in byte 0 starts
         with bit 0 (least significant bit). The most significant bit in
-        byte 0 is bit 7. Please note that the way the bytes will be
-        actually sent on the bus does not impact this representation:
-        they will always be seen by the software as a byte array. If a
-        mapping for the ISignalGroup is defined, this attribute is
+        byte 0 is bit 7.
+
+        Please note that the way the bytes will be actually sent on the
+        bus does not impact this representation: they will always be
+        seen by the software as a byte array.
+
+        If a mapping for the ISignalGroup is defined, this attribute is
         irrelevant and shall be ignored.
     :ivar transfer_property: Defines how the referenced ISignal
         contributes to the send triggering of the ISignalIPdu.
@@ -98,6 +109,7 @@ class ISignalToIPduMapping:
         UpdateIndicationBitPosition attribute describes the position of
         the update bit within the SignalIPdu. For Signals of a
         ISignalGroup this attribute is irrelevant and shall be ignored.
+
         Note that the exact bit position of the
         updateIndicationBitPosition is linked to the value of the
         attribute packingByteOrder because the method of finding the bit
@@ -106,14 +118,16 @@ class ISignalToIPduMapping:
         packingByteOrder is changed while the value of
         updateIndicationBitPosition remains unchanged the exact bit
         position of updateIndicationBitPosition within the enclosing
-        ISignalIPdu still undergoes a change. This attribute denotes the
-        least significant bit for "Little Endian" and the most
-        significant bit for "Big Endian" packed signals within the IPdu
-        (see the description of the packingByteOrder attribute). In
-        AUTOSAR the bit counting is always set to "sawtooth" and the bit
-        order is set to "Decreasing". The bit counting in byte 0 starts
-        with bit 0 (least significant bit). The most significant bit in
-        byte 0 is bit 7.
+        ISignalIPdu still undergoes a change.
+
+        This attribute denotes the least significant bit for "Little
+        Endian" and the most significant bit for "Big Endian" packed
+        signals within the IPdu (see the description of the
+        packingByteOrder attribute). In AUTOSAR the bit counting is
+        always set to "sawtooth" and the bit order is set to
+        "Decreasing". The bit counting in byte 0 starts with bit 0
+        (least significant bit). The most significant bit in byte 0 is
+        bit 7.
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for:
         ISignalIPdu.iSignalToPduMapping Not Applicable for:
@@ -131,7 +145,7 @@ class ISignalToIPduMapping:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

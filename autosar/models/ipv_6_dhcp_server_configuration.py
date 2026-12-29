@@ -24,8 +24,10 @@ class Ipv6DhcpServerConfiguration:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Describable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -35,7 +37,7 @@ class Ipv6DhcpServerConfiguration:
     :ivar admin_data: This represents the administrative data for the
         describable object.
     :ivar address_range_lower_bound: Lower range of IP addresses to be
-        issued to DHCP clients.  IPv6 Address. Notation: FFFF:...:FFFF.
+        issued to DHCP clients. IPv6 Address. Notation: FFFF:...:FFFF.
     :ivar address_range_upper_bound: Upper range of IP addresses to be
         issued to DHCP clients. IPv6 Address. Notation: FFFF:...:FFFF.
     :ivar default_gateway: IP address of the default gateway. Notation

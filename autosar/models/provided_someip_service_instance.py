@@ -52,8 +52,10 @@ class ProvidedSomeipServiceInstance:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -93,21 +95,24 @@ class ProvidedSomeipServiceInstance:
         that are provided by the ServiceInstance.
     :ivar load_balancing_priority: This attribute is used to specify the
         priority in the load balancing option of SOME/IP that is added
-        to the OfferService. When a client searches for all service
-        instances of a service, the client shall choose the service
-        instance with highest priority if one is defined.
+        to the OfferService.
+
+        When a client searches for all service instances of a service,
+        the client shall choose the service instance with highest
+        priority if one is defined.
     :ivar load_balancing_weight: This attribute is used to specify the
         weight in the load balancing option of SOME/IP that is added to
-        the OfferService. When a client searches for all service
-        instances of a service, the client shall choose the service
-        instance with highest priority if one is defined. If several
-        service instances exist with the highest priority the service
-        instance shall be chosen based on the weights of the service
-        instances.
+        the OfferService.
+
+        When a client searches for all service instances of a service,
+        the client shall choose the service instance with highest
+        priority if one is defined. If several service instances exist
+        with the highest priority the service instance shall be chosen
+        based on the weights of the service instances.
     :ivar method_response_propss: Configuration settings for individual
         methods that are provided by the ServiceInstance.
     :ivar priority: This attribute defines the VLAN frame priority for
-        SOME/IP messages  that are resulting from this
+        SOME/IP messages that are resulting from this
         ProvidedSomeipServiceInstance (Method and Event communication).
         Values from 0 (best effort) to 7 (highest) are allowed.
     :ivar provided_event_groups: List of EventGroups that are provided
@@ -116,8 +121,10 @@ class ProvidedSomeipServiceInstance:
         relevant for the SOME/IP service discovery.
     :ivar service_instance_id: Identification number that is used by
         SOME/IP service discovery to identify the instance of the
-        service. The value 65535 for service instance id is reserved and
-        should not be used.
+        service.
+
+        The value 65535 for service instance id is reserved and should
+        not be used.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -131,7 +138,7 @@ class ProvidedSomeipServiceInstance:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

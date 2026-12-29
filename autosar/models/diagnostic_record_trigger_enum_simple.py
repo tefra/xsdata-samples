@@ -14,7 +14,7 @@ class DiagnosticRecordTriggerEnumSimple(StrEnum):
     :cvar TEST_FAILED: capture on "Test Failed"
     :cvar TEST_FAILED_THIS_OPERATION_CYCLE: Test Failed This Operation
         Cycle.
-    :cvar TEST_PASSED: Capture on testFailed bit transition 1 --&gt; 0.
+    :cvar TEST_PASSED: Capture on testFailed bit transition 1 --> 0.
     """
 
     CONFIRMED = "CONFIRMED"

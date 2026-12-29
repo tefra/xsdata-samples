@@ -35,10 +35,10 @@ class McSupportData:
         system constants have been specified with "swCalibrationAccess"
         = readonly.
     :ivar rpt_support_data: The rapid prototyping support data belonging
-        to this implementation. The aggregtion is
-        &lt;&lt;atpSplitable&gt;&gt; because in case of an already
-        exisiting BSW Implementation model, this description will be
-        added later in the process, namely at code generation time.
+        to this implementation. The aggregtion is <<atpSplitable>>
+        because in case of an already exisiting BSW Implementation
+        model, this description will be added later in the process,
+        namely at code generation time.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

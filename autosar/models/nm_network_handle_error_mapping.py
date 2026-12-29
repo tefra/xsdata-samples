@@ -27,8 +27,10 @@ class NmNetworkHandleErrorMapping:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Describable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -42,7 +44,7 @@ class NmNetworkHandleErrorMapping:
         to transition the state of the NM network handle failed.
     :ivar nm_network_management_error_ref: This reference identifies the
         ApApplicationError to be raised if a request to transition an NM
-        state  failed.
+        state failed.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

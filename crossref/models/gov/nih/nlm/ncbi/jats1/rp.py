@@ -8,7 +8,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class Rp:
     """
-    <div> <h3>Ruby Parenthesis</h3> </div>.
+    Ruby Parenthesis.
     """
 
     class Meta:

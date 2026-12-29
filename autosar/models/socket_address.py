@@ -55,8 +55,10 @@ class SocketAddress:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -86,9 +88,9 @@ class SocketAddress:
         that have not been classified.
     :ivar flow_label: The 20-bit Flow Label field in the IPv6 header may
         be used by a source to label sequences of packets for which it
-        requests special handling by the IPv6 routers, such as non-
-        default quality of service. If not set a Flow Label of zero is
-        used to indicate packets that have not been labeled.
+        requests special handling by the IPv6 routers, such as
+        non-default quality of service. If not set a Flow Label of zero
+        is used to indicate packets that have not been labeled.
     :ivar ip_address: This attribute is deprecated and will be removed
         in future. It is replaced by the aggregated NetworkEndpoint.
     :ivar multicast_connector_refs: Association to a
@@ -138,7 +140,7 @@ class SocketAddress:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

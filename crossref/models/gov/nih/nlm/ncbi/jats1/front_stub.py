@@ -71,7 +71,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class FrontStub:
     """
-    <div> <h3>Stub Front Metadata</h3> </div>.
+    Stub Front Metadata.
     """
 
     class Meta:

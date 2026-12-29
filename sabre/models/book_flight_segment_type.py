@@ -21,19 +21,18 @@ class BookFlightSegmentType:
         departure_airport: Departure point of flight segment.
         arrival_airport: Arrival point of flight segment.
         operating_airline: The operating airline of the flight if it is
-            a codeshare  flight.
-        equipment: The type of equipment  used for the  flight..
+            a codeshare flight.
+        equipment: The type of equipment used for the flight..
         marketing_airline: The marketing airline. This is required for
             use with scheduled airline messages but may be omitted for
             requests by tour operators.
         disclosure_airline: The disclosure airline. This is required by
             the DOT mandate.
         marriage_grp: Many airlines link connection flights together by
-            terming them married segments.  When two or more segments
-            are married, they must be processed as one unit. The
-            segments must be moved, cancelled, and/or priced together.
-            The value of the marriage group must be the same for all
-            segments.
+            terming them married segments. When two or more segments are
+            married, they must be processed as one unit. The segments
+            must be moved, cancelled, and/or priced together. The value
+            of the marriage group must be the same for all segments.
         stop_airports:
         departure_time_zone:
         arrival_time_zone:
@@ -265,8 +264,8 @@ class BookFlightSegmentType:
         class StopAirport(ResponseLocationType):
             """
             Attributes:
-                arrival_date_time: This date should be of the form YYYY-
-                    MM-DDTHH:MM:SS
+                arrival_date_time: This date should be of the form
+                    YYYY-MM-DDTHH:MM:SS
                 departure_date_time: This date should be of the form
                     YYYY-MM-DDTHH:MM:SS
                 elapsed_time: Elapsed Time in minutes

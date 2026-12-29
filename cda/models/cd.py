@@ -187,18 +187,18 @@ class Cr(AnyType):
     primary code "leg" to construct the meaning "left leg".
 
     :ivar name: Specifies the manner in which the concept role value
-        contributes to the meaning of a code phrase.  For example, if
-        SNOMED RT defines a concept "leg", a role relation "has-
-        laterality", and another concept "left", the concept role
+        contributes to the meaning of a code phrase. For example, if
+        SNOMED RT defines a concept "leg", a role relation
+        "has-laterality", and another concept "left", the concept role
         relation allows to add the qualifier "has-laterality: left" to a
-        primary code "leg" to construct the meaning "left leg".  In this
+        primary code "leg" to construct the meaning "left leg". In this
         example "has-laterality" is .
     :ivar value: The concept that modifies the primary code of a code
-        phrase through the role relation.  For example, if SNOMED RT
+        phrase through the role relation. For example, if SNOMED RT
         defines a concept "leg", a role relation "has-laterality", and
         another concept "left", the concept role relation allows adding
         the qualifier "has-laterality: left" to a primary code "leg" to
-        construct the meaning "left leg".  In this example "left" is .
+        construct the meaning "left leg". In this example "left" is .
     :ivar inverted: Indicates if the sense of the role name is inverted.
         This can be used in cases where the underlying code system
         defines inversion but does not provide reciprocal pairs of role

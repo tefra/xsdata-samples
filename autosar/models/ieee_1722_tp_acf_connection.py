@@ -43,8 +43,10 @@ class Ieee1722TpAcfConnection:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -90,7 +92,9 @@ class Ieee1722TpAcfConnection:
     :ivar collection_timeout: When this timeout expires the IEEE1722Tp
         ACF message is triggered for sending. The respective timer is
         started when the first Pdu is put into the IEEE1722Tp ACF
-        message. Defined in seconds.
+        message.
+
+        Defined in seconds.
     :ivar mixed_bus_type_collection: Defines if this ACF-stream is
         allowed to collect ACF-messages of different bus kinds (i.e.
         whether it is allowed to collect CAN and LIN ACF-messages in one
@@ -108,7 +112,7 @@ class Ieee1722TpAcfConnection:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

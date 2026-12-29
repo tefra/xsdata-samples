@@ -12,6 +12,5 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 @dataclass(kw_only=True)
 class TelephoneNumberCountryCodeType(TextType):
     """
-    <description xmlns=""> <description>The definition Country Code part of
-    a Telephone Number.</description> </description>.
+    The definition Country Code part of a Telephone Number.
     """

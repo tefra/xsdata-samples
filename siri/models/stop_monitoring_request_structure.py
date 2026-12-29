@@ -59,8 +59,7 @@ class StopMonitoringRequestStructure(
         Interval are returned. The MinimumStopVisits parameter can be
         used to reduce the the number of entries for each LINE within
         the total returned.
-    :ivar
-        minimum_stop_visits_per_line_or_minimum_stop_visits_per_line_via:
+    :ivar minimum_stop_visits_per_line_or_minimum_stop_visits_per_line_via:
     :ivar maximum_text_length: Maximum length of text to return for text
         elements. Default is 30.
     :ivar stop_monitoring_detail_level: Level of detail to include in

@@ -17,7 +17,9 @@ class DdsDurabilityService:
     Describes the DDS DURABILITY_SERVICE QoS policy.
 
     :ivar durability_service_cleanup_delay: See "DURABILITY_SERVICE"
-        chapter in DDS. Time given in seconds.
+        chapter in DDS.
+
+        Time given in seconds.
     :ivar durability_service_history_depth: See "DURABILITY_SERVICE"
         chapter in DDS.
     :ivar durability_service_history_kind: See "DURABILITY_SERVICE"

@@ -29,7 +29,9 @@ class AffectedInterchangeStructure:
         affected by a SITUATION.
     :ivar interchange_stop_point_ref: Identifier of STOP POINT of a stop
         at which VEHICLE JOURNEY meets for interchange If blank, same
-        stop as destination. Reference to a STOP POINT.
+        stop as destination.
+
+        Reference to a STOP POINT.
     :ivar interchange_stop_point_name: Name of other Connecting STOP
         POINT of a connection. Derivable from InterchangeStopRef.
         (Unbounded since SIRI 2.0)

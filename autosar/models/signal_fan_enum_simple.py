@@ -16,7 +16,7 @@ class SignalFanEnumSimple(StrEnum):
     :cvar SINGLE: The connections internally in the
         CompositionSwComponentType via DelegationSwConnectors and
         AssemblySwConnectors are defined in a way that each
-        VariableDataPrototype  present in the S/R interface or
+        VariableDataPrototype present in the S/R interface or
         ClientServerOperation in the C/S interface of the outer
         PortPrototype is involved in a 1:1 communication pattern only.
     """

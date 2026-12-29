@@ -12,13 +12,12 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 @dataclass(kw_only=True)
 class BaseReferenceComponentTypeIds:
     """
-    :ivar id: <description xmlns="">The identifier of the business
-        object or component. This should be used to identify instances
-        of a business object or component. Where the component is being
-        used to reference another business object then this is the
-        "primary key" of the target object. Use the attributes
-        @schemeName and @schemeAgencyName to identify type of
-        Identifier.</description>
+    :ivar id: The identifier of the business object or component. This
+        should be used to identify instances of a business object or
+        component. Where the component is being used to reference
+        another business object then this is the "primary key" of the
+        target object. Use the attributes @schemeName and
+        @schemeAgencyName to identify type of Identifier.
     """
 
     class Meta:

@@ -27,7 +27,7 @@ class EcuResourceEstimation:
         for.
     :ivar rte_resource_estimation: Estimation for the resource
         consumption of the run time environment.
-    :ivar sw_comp_to_ecu_mapping_refs: References to  SwcToEcuMappings
+    :ivar sw_comp_to_ecu_mapping_refs: References to SwcToEcuMappings
         that have been taken into account for the resource estimations.
         This way it is possible to define dfferent
         EcuResourceEstimations with diifferent mappings, e.g. before and

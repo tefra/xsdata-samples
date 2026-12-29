@@ -54,14 +54,19 @@ class AdminData:
 
     This administration information is to be treated as meta-data such as
     revision id or state of the file. There are basically the following
-    kinds of meta-data * The language and/or used languages. * Revision
-    information covering e.g. revision number, state, release date,
-    changes. Note that this information can be given in general as well as
-    related to a particular company. * Document meta-data specific for a
-    company Beside that a custom extension of model-data is possible by *
-    Special data.
+    kinds of meta-data
 
-    :ivar language: This attribute  specifies the master language of the
+    * The language and/or used languages.
+    * Revision information covering e.g. revision number, state, release
+      date, changes. Note that this information can be given in general as
+      well as related to a particular company.
+    * Document meta-data specific for a company
+
+    Beside that a custom extension of model-data is possible by
+
+    * Special data
+
+    :ivar language: This attribute specifies the master language of the
         document or the document fragment. The master language is the
         one in which the document is maintained and from which the other
         languages are derived from. In particular in case of
@@ -75,11 +80,12 @@ class AdminData:
         for illustration of the language. The used language itself
         depends on the language attribute in the entry.
     :ivar doc_revisions: This allows to denote information about the
-        current revision of the object. Note that information about
-        previous revisions can also be logged here. The entries shall be
-        sorted descendant by date in order to reflect the history.
-        Therefore the most recent entry representing the current version
-        is denoted first.
+        current revision of the object.
+
+        Note that information about previous revisions can also be
+        logged here. The entries shall be sorted descendant by date in
+        order to reflect the history. Therefore the most recent entry
+        representing the current version is denoted first.
     :ivar sdgs: This property allows to keep special data which is not
         represented by the standard model. It can be utilized to keep
         e.g. tool specific data. This aggregation contains a variation
@@ -736,10 +742,11 @@ class Sdg:
 
     Sdg can have various contents as defined by sdgContentsType. Special
     Data should only be used moderately since all elements should be
-    defined in the meta-model. Thereby SDG should be considered as a
-    temporary solution when no explicit model is available. If an
-    sdgCaption is available, it is possible to establish a reference to the
-    sdg structure.
+    defined in the meta-model.
+
+    Thereby SDG should be considered as a temporary solution when no
+    explicit model is available. If an sdgCaption is available, it is
+    possible to establish a reference to the sdg structure.
 
     :ivar sdg_caption: This aggregation allows to assign the properties
         of Identifiable to the sdg. By this, a shortName etc. can be
@@ -1068,22 +1075,25 @@ class VariationPoint:
         variation point.
     :ivar blueprint_condition: This represents a description that
         documents how the variation point shall be resolved when
-        deriving objects from the blueprint. Note that variationPoints
-        are not allowed within a blueprintCondition.
+        deriving objects from the blueprint.
+
+        Note that variationPoints are not allowed within a
+        blueprintCondition.
     :ivar formal_blueprint_condition: This denotes a formal
         blueprintCondition. This shall be not in contradiction with
         blueprintCondition or formalBlueprintGenerator. It is
         recommended only to use one of the two.
     :ivar formal_blueprint_generator: This represents a description that
         documents how the variation point shall be resolved when
-        deriving objects from the blueprint by using ARMQL. Note that
-        variationPoints are not allowed within a
+        deriving objects from the blueprint by using ARMQL.
+
+        Note that variationPoints are not allowed within a
         formalBlueprintGenerator.
     :ivar sw_syscond: This condition acts as Binding Function for the
         VariationPoint. Note that the multiplicity is 0..1 in order to
         support pure postBuild variants.
     :ivar post_build_variant_conditions: This is the set of post build
-        variant conditions which all  shall be fulfilled in order to
+        variant conditions which all shall be fulfilled in order to
         (postbuild) bind the variation point.
     :ivar sdg: An optional special data group is attached to every
         variation point. These data can be used by external software
@@ -1462,7 +1472,9 @@ class StructuredReq:
     This represents a structured requirement.
 
     This is intended for a case where specific requirements for features
-    are collected. Note that this can be rendered as a labeled list.
+    are collected.
+
+    Note that this can be rendered as a labeled list.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -1475,8 +1487,10 @@ class StructuredReq:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -1491,9 +1505,10 @@ class StructuredReq:
         design notes.
     :ivar trace_refs: This association represents the ability to trace
         to upstream requirements / constraints. This supports for
-        example  the bottom up tracing ProjectObjectives &lt;-
-        MainRequirements &lt;- Features &lt;- RequirementSpecs &lt;-
-        BSW/AI
+        example the bottom up tracing
+
+        ProjectObjectives <- MainRequirements <- Features <-
+        RequirementSpecs <- BSW/AI
     :ivar date: This represents the date when the requirement was
         initiated.
     :ivar issued_by: This represents the person, organization or
@@ -1540,7 +1555,7 @@ class StructuredReq:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally
@@ -1893,11 +1908,11 @@ class MlFigure:
     :ivar figure_caption: This element specifies the title of an
         illustration.
     :ivar l_graphic:
-    :ivar verbatim: &lt;verbatim&gt; is a paragraph in which white-space
-        (in particular blanks and line feeds) is obeyed. This enables
-        basic preformatting to be carried out, which can even be
-        displayed on simple devices. Behavior is the same as PRE in HTML
-        . This aggregation contains a variation point although it is not
+    :ivar verbatim: <verbatim> is a paragraph in which white-space (in
+        particular blanks and line feeds) is obeyed. This enables basic
+        preformatting to be carried out, which can even be displayed on
+        simple devices. Behavior is the same as PRE in HTML . This
+        aggregation contains a variation point although it is not
         variant. Therefore, this variation point shall not exist in
         models. See constr_2638.
     :ivar variation_point: This element was generated/modified due to an
@@ -1926,11 +1941,14 @@ class MlFigure:
         policy. In particular it defines if the containing text block
         shall be kept together with the previous block.
     :ivar frame: Used to defined the frame line around a figure. It can
-        assume the following values: * TOP - Border at the top of the
-        figure * BOTTOM - Border at the bottom of the figure * TOPBOT -
-        Borders at the top and bottom of  the figure * ALL - Borders all
-        around the figure * SIDES - Borders at the sides of the figure *
-        NONE - No borders around the figure
+        assume the following values:
+
+        * TOP - Border at the top of the figure
+        * BOTTOM - Border at the bottom of the figure
+        * TOPBOT - Borders at the top and bottom of the figure
+        * ALL - Borders all around the figure
+        * SIDES - Borders at the sides of the figure
+        * NONE - No borders around the figure
     :ivar help_entry: This specifies an entry point in an online help
         system to be linked with the parent class. The syntax shall be
         defined by the applied help system respectively help system
@@ -2056,11 +2074,12 @@ class MlFormula:
     :ivar formula_caption: This element specifies the identification or
         heading of a formula.
     :ivar l_graphic:
-    :ivar verbatim: this represents a formula using only text and white-
-        space. It can be used to denote the formula in a kind of pseudo
-        code or whatever appears approprate. This aggregation contains a
-        variation point although it is not variant. Therefore, this
-        variation point shall not exist in models. See constr_2638.
+    :ivar verbatim: this represents a formula using only text and
+        white-space. It can be used to denote the formula in a kind of
+        pseudo code or whatever appears approprate. This aggregation
+        contains a variation point although it is not variant.
+        Therefore, this variation point shall not exist in models. See
+        constr_2638.
     :ivar tex_math: this is the TeX representation of TeX formula. A TeX
         formula can be processed by a TeX or a LaTeX processor.
     :ivar generic_math: this rpresents the semantic and mathematical
@@ -2964,9 +2983,13 @@ class TraceableText:
     establish tracing.
 
     It supports specific tracing of document items as specified in
-    TPS_STDT_00098. The following approach applies: * shortName: represents
-    the tag for tracing * longName: represents the headline * category:
-    represents the kind of the tagged text.
+    TPS_STDT_00098.
+
+    The following approach applies:
+
+    * shortName: represents the tag for tracing
+    * longName: represents the headline
+    * category: represents the kind of the tagged text
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -2979,8 +3002,10 @@ class TraceableText:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -2995,9 +3020,10 @@ class TraceableText:
         design notes.
     :ivar trace_refs: This association represents the ability to trace
         to upstream requirements / constraints. This supports for
-        example  the bottom up tracing ProjectObjectives &lt;-
-        MainRequirements &lt;- Features &lt;- RequirementSpecs &lt;-
-        BSW/AI
+        example the bottom up tracing
+
+        ProjectObjectives <- MainRequirements <- Features <-
+        RequirementSpecs <- BSW/AI
     :ivar choice:
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for:
@@ -3015,7 +3041,7 @@ class TraceableText:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

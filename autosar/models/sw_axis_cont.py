@@ -20,12 +20,17 @@ class SwAxisCont:
     map).
 
     For standard and fix axes, SwAxisCont contains the values of the axis
-    directly. The axis values of SwAxisCont with the category COM_AXIS,
-    RES_AXIS are for display only. For editing and processing, only the
-    values in the related GroupAxis are binding.
+    directly.
 
-    :ivar category: This category specifies the particular axis types: *
-        STD_AXIS * COM_AXIS * RES_AXIS  (swArraysize necessary)
+    The axis values of SwAxisCont with the category COM_AXIS, RES_AXIS are
+    for display only. For editing and processing, only the values in the
+    related GroupAxis are binding.
+
+    :ivar category: This category specifies the particular axis types:
+
+        * STD_AXIS
+        * COM_AXIS
+        * RES_AXIS (swArraysize necessary)
     :ivar unit_ref: This represents the physical unit of the provided
         values.
     :ivar unit_display_name: This represents the display name which is
@@ -36,7 +41,9 @@ class SwAxisCont:
         the axis association from the sequence of the parent.
     :ivar sw_arraysize: For multidimensional compound primitivies
         (curve, map ...) it is necessary to know the dimensions.They are
-        specified using swArraySize. * RES_AXIS
+        specified using swArraySize.
+
+        * RES_AXIS
     :ivar sw_values_phys: swValuesPhys represents the values in the
         physical domain.
     :ivar s: Checksum calculated by the user's tool environment for an

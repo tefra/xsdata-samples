@@ -61,8 +61,10 @@ class BswImplementation:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -90,15 +92,15 @@ class BswImplementation:
     :ivar generated_artifacts: Relates to an artifact that will be
         generated during the integration of this Implementation by an
         associated generator tool. Note that this is an optional
-        information since it might  not always be in the scope of a
-        single module or component  to provide this information.
+        information since it might not always be in the scope of a
+        single module or component to provide this information.
     :ivar hw_element_refs: The hardware elements (e.g. the processor)
         required for this implementation.
     :ivar linkers: Specifies the linker for which this implementation
         has been released.
-    :ivar mc_support: The measurement &amp; calibration support data
-        belonging to this implementation. The measurement &amp;
-        calibration support data belonging to this implementation.
+    :ivar mc_support: The measurement & calibration support data
+        belonging to this implementation. The measurement & calibration
+        support data belonging to this implementation.
     :ivar programming_language: Programming language the implementation
         was created in.
     :ivar required_artifacts: Specifies that this Implementation depends
@@ -111,15 +113,15 @@ class BswImplementation:
         generator tool in order to generate additional artifacts during
         integration.
     :ivar resource_consumption: All static and dynamic resources for
-        each implementation are described  within the
-        ResourceConsumption class.
+        each implementation are described within the ResourceConsumption
+        class.
     :ivar sw_version: Software version of this implementation. The
         numbering contains three levels (like major, minor, patch), its
         values are vendor specific.
     :ivar swc_bsw_mapping_ref: This allows a mapping between an SWC and
         a BSW behavior to be attached to an implementation description
         (for AUTOSAR Service, ECU Abstraction and Complex Driver
-        Components).  It is up to the methodology to define whether this
+        Components). It is up to the methodology to define whether this
         reference has to be set for the Swc- or BswImplementtion or for
         both.
     :ivar used_code_generator: Optional: code generator used.
@@ -128,21 +130,26 @@ class BswImplementation:
     :ivar ar_release_version: Version of the AUTOSAR Release on which
         this implementation is based. The numbering contains three
         levels (major, minor, revision) which are defined by AUTOSAR.
-    :ivar behavior_ref: The behavior of this implementation. This
-        relation is made as an association because * it follows the
-        pattern of the SWCT * since ARElement cannot be split, but we
-        want supply the implementation later, the BswImplementation is
-        not aggregated in BswBehavior
+    :ivar behavior_ref: The behavior of this implementation.
+
+        This relation is made as an association because
+
+        * it follows the pattern of the SWCT
+        * since ARElement cannot be split, but we want supply the
+          implementation later, the BswImplementation is not aggregated
+          in BswBehavior
     :ivar debug_infos: Collects the debug info for this implementation.
         The upper multiplicity of this role has been increased to * due
         to resolving an atpVariation stereotype. The previous value was
         1.
     :ivar preconfigured_configuration_refs: Reference to the set of
         preconfigured (i.e. fixed) configuration values for this
-        BswImplementation. If the BswImplementation represents a cluster
-        of several modules, more than one EcucModuleConfigurationValues
-        element can be referred (at most one per module), otherwise at
-        most one such element can be referred.
+        BswImplementation.
+
+        If the BswImplementation represents a cluster of several
+        modules, more than one EcucModuleConfigurationValues element can
+        be referred (at most one per module), otherwise at most one such
+        element can be referred.
     :ivar recommended_configuration_refs: Reference to one or more sets
         of recommended configuration values for this module or module
         cluster.
@@ -152,20 +159,27 @@ class BswImplementation:
         keywords are extended by the vendorId and a vendor specific
         name. This parameter is used to specify the vendor specific
         name. In total, the implementation specific API name is
-        generated as follows: &lt;ModuleName&gt;_&lt;vendorId&gt;_
-        &lt;vendorApiInfix&gt;_&lt;API name from SWS&gt;. E.g.  assuming
-        that the vendorId of the implementer is 123 and the implementer
-        chose a vendorApiInfix of "v11r456" an API name Can_Write
-        defined in the SWS will translate to Can_123_v11r456_Write. This
-        attribute is mandatory for all modules with upper multiplicity
-        &gt; 1. It shall not be used for modules with upper multiplicity
-        =1. See also SWS_BSW_00102.
-    :ivar vendor_specific_module_def_refs: Reference to * the vendor
-        specific EcucModuleDef used in this BswImplementation if it
-        represents a single module * several EcucModuleDefs used in this
-        BswImplementation if it  represents a cluster of modules * one
-        or no EcucModuleDefs used in this BswImplementation if it
-        represents a library
+        generated as follows: <ModuleName>_<vendorId>_
+        <vendorApiInfix>_<API name from SWS>.
+
+        E.g. assuming that the vendorId of the implementer is 123 and
+        the implementer chose a vendorApiInfix of "v11r456" an API name
+        Can_Write defined in the SWS will translate to
+        Can_123_v11r456_Write.
+
+        This attribute is mandatory for all modules with upper
+        multiplicity > 1. It shall not be used for modules with upper
+        multiplicity =1.
+
+        See also SWS_BSW_00102.
+    :ivar vendor_specific_module_def_refs: Reference to
+
+        * the vendor specific EcucModuleDef used in this
+          BswImplementation if it represents a single module
+        * several EcucModuleDefs used in this BswImplementation if it
+          represents a cluster of modules
+        * one or no EcucModuleDefs used in this BswImplementation if it
+          represents a library
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -179,7 +193,7 @@ class BswImplementation:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

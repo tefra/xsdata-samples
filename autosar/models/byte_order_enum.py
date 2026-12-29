@@ -15,8 +15,10 @@ class ByteOrderEnum:
 
     If the least significant byte is stored at the lowest address, this
     architecture is called little endian and otherwise it is called big
-    endian. ByteOrder is very important in case of communication between
-    different PUs or ECUs.
+    endian.
+
+    ByteOrder is very important in case of communication between different
+    PUs or ECUs.
 
     :ivar value:
     :ivar s: Checksum calculated by the user's tool environment for an

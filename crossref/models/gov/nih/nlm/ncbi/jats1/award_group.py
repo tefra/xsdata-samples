@@ -26,7 +26,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class AwardGroup:
     """
-    <div> <h3>Award Group</h3> </div>.
+    Award Group.
     """
 
     class Meta:

@@ -38,8 +38,10 @@ class DiagnosticExtendedDataRecordElement:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -55,10 +57,12 @@ class DiagnosticExtendedDataRecordElement:
     :ivar number_of_elements: The existence of this attribute turns the
         data instance into a fixed-size array of data. The attribute
         determines the size of the array in terms of how many elements
-        the array shall take. The aggregation of SwDataDefProps
-        (especially with respect to SwBaseType) applies specifically to
-        an element of the array (as a representation of all array
-        elements) instead of the entire array itself!
+        the array shall take.
+
+        The aggregation of SwDataDefProps (especially with respect to
+        SwBaseType) applies specifically to an element of the array (as
+        a representation of all array elements) instead of the entire
+        array itself!
     :ivar sw_data_def_props: This aggregation allows for the
         specification of various properties for the enclosing element.
         This aggregation contains a variation point although it is not
@@ -77,7 +81,7 @@ class DiagnosticExtendedDataRecordElement:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

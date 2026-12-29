@@ -42,8 +42,10 @@ class LinSporadicFrame:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -63,19 +65,27 @@ class LinSporadicFrame:
         Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar frame_length: The used length (in bytes) of the referencing
         frame. Should not be confused with a static byte length reserved
-        for each frame by some platforms (e.g. FlexRay). The frameLength
-        of zero bytes is allowed. Please consider also TPS_SYST_02255.
+        for each frame by some platforms (e.g. FlexRay).
+
+        The frameLength of zero bytes is allowed.
+
+        Please consider also TPS_SYST_02255.
     :ivar pdu_to_frame_mappings: A frames layout as a sequence of Pdus.
+
         atpVariation: The content of a frame can be variable.
     :ivar substituted_frame_refs: Reference to a group of unconditional
         frames that share the same frame slot. In case that more than
         one of the declared frames needs to be transferred, the one
-        first listed shall be chosen. Within a channel a LIN Frame shall
-        be referenced by only one FrameTriggering. This allows a
-        derivation of the identifier of a substituted Frame. The
-        identifier is specified in FrameTriggering element. A
-        LinUnconditionalFrame associated with a LinSporadicFrame may not
-        be allocated in the same LinScheduleTable as the sporadic frame.
+        first listed shall be chosen.
+
+        Within a channel a LIN Frame shall be referenced by only one
+        FrameTriggering. This allows a derivation of the identifier of a
+        substituted Frame. The identifier is specified in
+        FrameTriggering element.
+
+        A LinUnconditionalFrame associated with a LinSporadicFrame may
+        not be allocated in the same LinScheduleTable as the sporadic
+        frame.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -89,7 +99,7 @@ class LinSporadicFrame:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

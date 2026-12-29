@@ -11,7 +11,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class X:
     """
-    <div> <h3>X - Generated Text and Punctuation</h3> </div>.
+    X - Generated Text and Punctuation.
     """
 
     class Meta:

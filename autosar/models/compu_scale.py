@@ -31,16 +31,19 @@ class CompuScale:
         get a C identifier for the CompuScale. The name will be used as
         is for the code generation, therefore it needs to be unique
         within the generation context.
-    :ivar desc: &lt;desc&gt; represents a general but brief description
-        of the object in question.
+    :ivar desc: <desc> represents a general but brief description of the
+        object in question.
     :ivar mask: In difference to all the other computational methods
         every COMPU-SCALE will be applied including the bit MASK.
         Therefore it is allowed for this type of COMPU-METHOD, that
-        COMPU-SCALES overlap. To calculate the string reverse to a
-        value, the string has to be split and the according value for
-        each substring has to be summed up. The sum is finally
-        transmitted. The processing has to be done in order of the
-        COMPU-SCALE elements.
+        COMPU-SCALES overlap.
+
+        To calculate the string reverse to a value, the string has to be
+        split and the according value for each substring has to be
+        summed up. The sum is finally transmitted.
+
+        The processing has to be done in order of the COMPU-SCALE
+        elements.
     :ivar lower_limit: This specifies the lower limit of the scale.
     :ivar upper_limit: This specifies the upper limit of a of the scale.
     :ivar compu_inverse_value: This is the inverse value of the

@@ -20,12 +20,13 @@ class EndToEndProtectionISignalIPdu:
 
     For each ISignalGroup to be protected, a separate
     EndToEndProtectionISignalIPdu element shall be created within the
-    EndToEndProtectionSet. The EndToEndProtectionISignalIPdu element refers
-    to the ISignalGroup that is to be protected and to the ISignalIPdu that
-    transmits the protected ISignalGroup. The information how the
-    referenced ISignalGroup shall be protected (through which E2E Profile
-    and with which E2E settings) is defined in the EndToEndDescription
-    element.
+    EndToEndProtectionSet.
+
+    The EndToEndProtectionISignalIPdu element refers to the ISignalGroup
+    that is to be protected and to the ISignalIPdu that transmits the
+    protected ISignalGroup. The information how the referenced ISignalGroup
+    shall be protected (through which E2E Profile and with which E2E
+    settings) is defined in the EndToEndDescription element.
 
     :ivar data_offset: This attribute defines the beginning offset (in
         bits) of the Array representation of the Signal Group (including

@@ -18,15 +18,13 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 @dataclass(kw_only=True)
 class EmailAddressType:
     """
-    <description xmlns="">A Email Address conforming to RFC5321 and
-    RFC5322.</description>.
+    A Email Address conforming to RFC5321 and RFC5322.
 
-    :ivar full_address_text: <description xmlns="">The full email
-        address e.g. peter.jackson@vodafone.com</description>
-    :ivar domain_part_text: <description xmlns="">The domain e.g.
-        vodafone.com, without the @ symbol.</description>
-    :ivar local_part_text: <description xmlns="">The username e.g.
-        peter.jackson</description>
+    :ivar full_address_text: The full email address e.g.
+        peter.jackson@vodafone.com
+    :ivar domain_part_text: The domain e.g. vodafone.com, without the @
+        symbol.
+    :ivar local_part_text: The username e.g. peter.jackson
     """
 
     full_address_text: EmailAddressFullType = field(

@@ -31,8 +31,9 @@ class LGraphic:
     :ivar l: 'This attribute denotes the language in which the language
         specific document entity is given. Note that "FOR-ALL" means,
         that the entity is applicable to all languages. It is language
-        neutral. It follows ISO 639-1:2002 and is specified in upper
-        case.
+        neutral.
+
+        It follows ISO 639-1:2002 and is specified in upper case.
     """
 
     class Meta:

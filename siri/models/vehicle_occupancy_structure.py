@@ -51,8 +51,8 @@ class VehicleOccupancyStructure:
         departing the STOP POINT.
     :ivar pushchairs_onboard_count: Total number of pushchairs on-board
         after departing the STOP POINT.
-    :ivar wheelchairs_onboard_count: Total number of wheelchairs on-
-        board after departing the STOP POINT.
+    :ivar wheelchairs_onboard_count: Total number of wheelchairs
+        on-board after departing the STOP POINT.
     :ivar prams_onboard_count: Total number of prams on-board after
         departing the STOP POINT.
     :ivar bicycle_onboard_count: Total number of bicycles on-board,

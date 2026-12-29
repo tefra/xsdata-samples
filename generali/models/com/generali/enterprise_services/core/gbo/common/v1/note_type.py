@@ -21,14 +21,11 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 @dataclass(kw_only=True)
 class NoteType(BaseSimpleComponentType):
     """
-    <description xmlns="">Notes related to the entity</description>.
+    Notes related to the entity.
 
-    :ivar text: <description xmlns="">Textual content of the
-        Note</description>
-    :ivar last_modified_date_time: <description xmlns="">Last Modified
-        time of the notes</description>
-    :ivar agent_id: <description xmlns="">Agent or user who updated or
-        created the notes</description>
+    :ivar text: Textual content of the Note
+    :ivar last_modified_date_time: Last Modified time of the notes
+    :ivar agent_id: Agent or user who updated or created the notes
     """
 
     text: TextType = field(

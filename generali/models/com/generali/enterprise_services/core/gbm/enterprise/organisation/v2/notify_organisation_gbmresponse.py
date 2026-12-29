@@ -12,9 +12,8 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbm/enterprise/org
 @dataclass(kw_only=True)
 class NotifyOrganisationGbmresponse(NotifyOrganisationGbmresponseType):
     """
-    <description xmlns="">The definition of the response message that
-    supports acknowledgement for an Organisation
-    notification</description>.
+    The definition of the response message that supports acknowledgement
+    for an Organisation notification.
     """
 
     class Meta:

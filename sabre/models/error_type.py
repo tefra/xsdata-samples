@@ -19,7 +19,7 @@ class ErrorType(FreeTextType):
             that uses a recommended set of values to indicate the error
             type. The validating XSD can expect to accept values that it
             has NOT been explicitly coded for and process them by using
-            Type ="Unknown".  Refer to OTA Code List Error Warning Type
+            Type ="Unknown". Refer to OTA Code List Error Warning Type
             (EWT).
         short_text:
         code: If present, this refers to a table of coded values
@@ -45,10 +45,10 @@ class ErrorType(FreeTextType):
             amongst a group of records.
         message_class: If present specify the message class.
         node_list: An XPath expression that selects all the nodes whose
-            data caused this error.  Further, this expression should
-            have an   additional contraint which contains the data of
-            the node.  This will provide the offending data back to
-            systems that cannot maintain the original message.
+            data caused this error. Further, this expression should have
+            an additional contraint which contains the data of the node.
+            This will provide the offending data back to systems that
+            cannot maintain the original message.
     """
 
     type_value: str = field(

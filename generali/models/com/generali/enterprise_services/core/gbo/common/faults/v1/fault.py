@@ -14,8 +14,7 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class Fault(FaultType):
     """
-    <description xmlns="">The fault object used to hold values for an
-    error.</description>.
+    The fault object used to hold values for an error.
     """
 
     class Meta:

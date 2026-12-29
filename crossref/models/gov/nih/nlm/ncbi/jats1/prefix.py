@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class Prefix:
     """
-    <div> <h3>Prefix</h3> </div>.
+    Prefix.
     """
 
     class Meta:

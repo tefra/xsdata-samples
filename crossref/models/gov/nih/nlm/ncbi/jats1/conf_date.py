@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class ConfDate:
     """
-    <div> <h3>Conference Date</h3> </div>.
+    Conference Date.
     """
 
     class Meta:

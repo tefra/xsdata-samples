@@ -51,8 +51,10 @@ class BswModuleEntry:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -74,20 +76,24 @@ class BswModuleEntry:
         blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
-        elements. As of now it is modeled as a String.  In general it
-        should follow the pattern: pattern = (placeholder | namePart)*
-        placeholder = "{" namePart "}" namePart = identifier | "_" This
-        is subject to be refined in subsequent versions. Note that this
-        is marked as obsolete. Use the xml attribute namePattern instead
-        as it applies to Identifier and CIdentifier (shortName, symbol
-        etc.)
+        elements. As of now it is modeled as a String. In general it
+        should follow the pattern:
+
+        pattern = (placeholder | namePart)* placeholder = "{" namePart
+        "}" namePart = identifier | "_"
+
+        This is subject to be refined in subsequent versions.
+
+        Note that this is marked as obsolete. Use the xml attribute
+        namePattern instead as it applies to Identifier and CIdentifier
+        (shortName, symbol etc.)
     :ivar function_prototype_emitter: This attribute is used to control
         the generation of function prototypes. If set to "RTE", the RTE
-        generates the  function prototypes in the Module Interlink
-        Header File.
+        generates the function prototypes in the Module Interlink Header
+        File.
     :ivar service_id: Refers to the service identifier of the
-        Standardized Interfaces of AUTOSAR basic software. For non-
-        standardized interfaces, it can optionally be used for
+        Standardized Interfaces of AUTOSAR basic software. For
+        non-standardized interfaces, it can optionally be used for
         proprietary identification.
     :ivar role: Specifies the role of the entry in the given context. It
         shall be equal to the standardized name of the service call,
@@ -96,13 +102,19 @@ class BswModuleEntry:
         sufficient because it maybe vendor specific (e.g. for callbacks
         which can have more than one instance).
     :ivar is_reentrant: Reentrancy from the viewpoint of function
-        callers: * true: Enables the service to be invoked again, before
-        the service has finished. * false: It is prohibited to invoke
-        the service again before is has finished.
+        callers:
+
+        * true: Enables the service to be invoked again, before the
+          service has finished.
+        * false: It is prohibited to invoke the service again before is
+          has finished.
     :ivar is_synchronous: Synchronicity from the viewpoint of function
-        callers: * true: This calls a synchronous service, i.e. the
-        service is completed when the call returns. * false: The service
-        (on semantical level) may not be complete when the call returns.
+        callers:
+
+        * true: This calls a synchronous service, i.e. the service is
+          completed when the call returns.
+        * false: The service (on semantical level) may not be complete
+          when the call returns.
     :ivar call_type: The type of call associated with this service.
     :ivar execution_context: Specifies the execution context which is
         required (in case of entries into this module) or guaranteed (in
@@ -132,7 +144,7 @@ class BswModuleEntry:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

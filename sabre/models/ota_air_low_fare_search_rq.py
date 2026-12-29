@@ -80,8 +80,8 @@ class OtaAirLowFareSearchRq:
             message is indicated by a decimal value.
         transaction_identifier: A unique identifier to relate all
             messages within a transaction (e.g. this would be sent in
-            all request and response messages that are part of an on-
-            going transaction).
+            all request and response messages that are part of an
+            on-going transaction).
         sequence_nmbr: Used to identify the sequence number of the
             transaction as assigned by the sending system; allows for an
             application to process messages in a certain order or to
@@ -508,11 +508,12 @@ class OtaAirLowFareSearchRq:
         class MultiTicket:
             """
             Attributes:
-                display_policy: Display Option Policy, takes values: -
-                    SOW - Show OneWays separately - GOW2RT - Group
-                    OneWays and match to RoundTrip - SCHS - Group
-                    OneWays, match to RoundTrip and show cheaper
-                    solution
+                display_policy: Display Option Policy, takes values:
+
+                    - SOW - Show OneWays separately
+                    - GOW2RT - Group OneWays and match to RoundTrip
+                    - SCHS - Group OneWays, match to RoundTrip and show
+                      cheaper solution
             """
 
             display_policy: MultiTicketDisplayPolicy | None = field(
@@ -1385,7 +1386,7 @@ class OtaAirLowFareSearchRq:
         class DepartureDateTime(GlobalDateTimeType):
             """
             Attributes:
-                week_days: Specify which days of week  to consider for
+                week_days: Specify which days of week to consider for
                     departure. Value format: First letter of the name of
                     the day or '_', eg. 'SMT___S' means we are
                     interested in departing at Saturday, Sunday, Monday

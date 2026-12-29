@@ -16,7 +16,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class AuthorNotes:
     """
-    <div> <h3>Author Note Group</h3> </div>.
+    Author Note Group.
     """
 
     class Meta:

@@ -12,7 +12,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class Front:
     """
-    <div> <h3>Front Matter</h3> </div>.
+    Front Matter.
     """
 
     class Meta:

@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class History:
     """
-    <div> <h3>History: Document History</h3> </div>.
+    History: Document History.
     """
 
     class Meta:

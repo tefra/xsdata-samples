@@ -20,27 +20,31 @@ class EndToEndDescription:
         concrete E2E profile. The applicable values are specified in a
         semantic constraint and determine the applicable attributes of
         EndToEndDescription.
-    :ivar data_ids: This represents a unique numerical identifier. Note:
-        ID is used for protection against masquerading. The details
-        concerning the maximum number of values (this information is
-        specific for each E2E profile) applicable for this attribute are
-        controlled by a semantic constraint that depends on the category
-        of the EndToEndProtection.
+    :ivar data_ids: This represents a unique numerical identifier.
+
+        Note: ID is used for protection against masquerading. The
+        details concerning the maximum number of values (this
+        information is specific for each E2E profile) applicable for
+        this attribute are controlled by a semantic constraint that
+        depends on the category of the EndToEndProtection.
     :ivar data_id_mode: There are three inclusion modes how the implicit
-        two-byte Data ID is included in the one-byte CRC: * dataIDMode =
-        0: Two bytes are included in the CRC (double ID configuration)
-        This is used in variant 1A. * dataIDMode = 1: One of the two
-        bytes byte is included, alternating high and low byte, depending
-        on parity of the counter (alternating ID configuration). For
-        even counter low byte is included; For odd counters the high
-        byte is included. This is used in variant 1B. * dataIDMode = 2:
-        Only low byte is included, high byte is never used. This is
-        applicable if the IDs in a particular system are 8 bits. *
-        dataIdMode = 3: The low byte is included in the implicit CRC
-        calculation, the low nibble of the high byte is transmitted
-        along with the data (i.e. it is explicitly included), the high
-        nibble of the high byte is not used. This is applicable for the
-        IDs up to 12 bits.
+        two-byte Data ID is included in the one-byte CRC:
+
+        * dataIDMode = 0: Two bytes are included in the CRC (double ID
+          configuration) This is used in variant 1A.
+        * dataIDMode = 1: One of the two bytes byte is included,
+          alternating high and low byte, depending on parity of the
+          counter (alternating ID configuration). For even counter low
+          byte is included; For odd counters the high byte is included.
+          This is used in variant 1B.
+        * dataIDMode = 2: Only low byte is included, high byte is never
+          used. This is applicable if the IDs in a particular system are
+          8 bits.
+        * dataIdMode = 3: The low byte is included in the implicit CRC
+          calculation, the low nibble of the high byte is transmitted
+          along with the data (i.e. it is explicitly included), the high
+          nibble of the high byte is not used. This is applicable for
+          the IDs up to 12 bits.
     :ivar data_length: This attribute represents the length of the Array
         representation of the Signal Group/VariableDataPrototype
         including CRC and Counter in bits.
@@ -49,9 +53,11 @@ class EndToEndDescription:
         i.e. how many subsequent lost data is accepted. For example, if
         the receiver gets Data with counter 1 and MaxDeltaCounterInit is
         1, then at the next reception the receiver can accept Counters
-        with values 2 and 3, but not 4. Note that if the receiver does
-        not receive new Data at a consecutive read, then the receiver
-        increments the tolerance by 1.
+        with values 2 and 3, but not 4.
+
+        Note that if the receiver does not receive new Data at a
+        consecutive read, then the receiver increments the tolerance by
+        1.
     :ivar crc_offset: Bit offset of CRC from the beginning of the Array
         representation of the Signal Group/VariableDataPrototype (MSB
         order, bit numbering: bit 0 is the least important). The offset

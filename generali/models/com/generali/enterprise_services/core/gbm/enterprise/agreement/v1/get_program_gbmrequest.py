@@ -14,8 +14,8 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class GetProgramGbmrequest(GetProgramGbmrequestType):
     """
-    <description xmlns="">The definition of the request message that
-    supports retrieval of a agreement</description>.
+    The definition of the request message that supports retrieval of a
+    agreement.
     """
 
     class Meta:

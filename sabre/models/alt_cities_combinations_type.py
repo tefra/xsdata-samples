@@ -13,9 +13,7 @@ __NAMESPACE__ = "http://www.opentravel.org/OTA/2003/05"
 class AltCitiesCombinationsType:
     """
     Which (if any) alt cities locations should be handled in a special way
-    (i.e.
-
-    Validate instead of precomputed path).
+    (i.e. Validate instead of precomputed path).
 
     Attributes:
         origins: Which origins to process in live path (All or Main

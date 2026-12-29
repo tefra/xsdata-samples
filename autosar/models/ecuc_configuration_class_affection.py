@@ -23,8 +23,8 @@ class EcucConfigurationClassAffection:
     :ivar affected_refs: Optional reference to parameters or references
         which are affected by the ConfigurationClassAffection.
     :ivar affection_kind: Specifies which affect do changes in this
-        parameter have on other parameters.  This attribute is
-        deprecated and will be removed in future versions.
+        parameter have on other parameters. This attribute is deprecated
+        and will be removed in future versions.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

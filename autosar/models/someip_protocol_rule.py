@@ -18,15 +18,15 @@ class SomeipProtocolRule:
     :ivar length_verification: Defines whether length verification is
         performed or not.
     :ivar major_version: Filter for SOME/IP messages in which the
-        majorVersion  in the SOME/IP header matches.
+        majorVersion in the SOME/IP header matches.
     :ivar message_type: Filter for SOME/IP messages in which the
         messageType in the SOME/IP header matches.
     :ivar method_id: Filter for SOME/IP messages in which the methodId
         in the SOME/IP header matches.
     :ivar protocol_version: Filter for SOME/IP messages in which the
-        protocolVersion  in the SOME/IP header matches.
+        protocolVersion in the SOME/IP header matches.
     :ivar return_code: Filter for SOME/IP messages in which the
-        returnCode  in the SOME/IP header matches.
+        returnCode in the SOME/IP header matches.
     :ivar service_interface_id: Filter for SOME/IP messages in which the
         serviceInterfaceId in the SOME/IP header matches.
     :ivar s: Checksum calculated by the user's tool environment for an

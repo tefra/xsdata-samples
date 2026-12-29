@@ -16,8 +16,9 @@ class TtcanAbsolutelyScheduledTiming:
     Each frame in TTCAN is identified by its slot id and communication
     cycle.
 
-    A description is provided by the usage of AbsolutelyScheduledTiming. A
-    frame can be sent multiple times within one communication cycle. For
+    A description is provided by the usage of AbsolutelyScheduledTiming.
+
+    A frame can be sent multiple times within one communication cycle. For
     describing this case multiple AbsolutelyScheduledTimings have to be
     used. The main use case would be that a frame is sent twice within one
     communication cycle.

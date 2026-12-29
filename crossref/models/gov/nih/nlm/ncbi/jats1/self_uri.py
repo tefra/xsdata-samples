@@ -13,7 +13,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class SelfUri:
     """
-    <div> <h3>Uri For This Same Article Online</h3> </div>.
+    Uri For This Same Article Online.
     """
 
     class Meta:

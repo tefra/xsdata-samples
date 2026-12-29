@@ -33,7 +33,7 @@ class ActionsStructure:
     :ivar notify_by_pager_action:
     :ivar notify_user_action:
     :ivar publishing_action: Description of the whole action to be
-        published. &gt;SIRI 2.0
+        published. >SIRI 2.0
     :ivar extensions: Extension point.
     """
 

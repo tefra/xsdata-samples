@@ -10,10 +10,14 @@ class Ref:
     """
     This primitive denotes a name based reference.
 
-    For detailed syntax see the xsd.pattern. * first slash (relative or
-    absolute reference) [optional] * Identifier [required] * a sequence of
-    slashes and Identifiers [optional] This primitive is used by the
-    meta-model tools to create the references.
+    For detailed syntax see the xsd.pattern.
+
+    * first slash (relative or absolute reference) [optional]
+    * Identifier [required]
+    * a sequence of slashes and Identifiers [optional]
+
+    This primitive is used by the meta-model tools to create the
+    references.
 
     :ivar value:
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -33,8 +37,9 @@ class Ref:
         blueprint.
     :ivar index: This attribute supports the use case to point on
         specific elements in an array. This is in particular required if
-        arrays are used to implement particular data objects. The
-        counting of array indices starts with the value 0, i.e. the
+        arrays are used to implement particular data objects.
+
+        The counting of array indices starts with the value 0, i.e. the
         index of the first array element is 0.
     """
 

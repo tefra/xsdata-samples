@@ -1582,8 +1582,8 @@ class TRetConsReciNFe:
     :ivar c_stat: Código do status da mensagem enviada.
     :ivar x_motivo: Descrição literal do status do serviço solicitado.
     :ivar c_uf: código da UF de atendimento
-    :ivar dh_recbto: Data e hora de processamento, no formato AAAA-MM-
-        DDTHH:MM:SSTZD. Em caso de Rejeição, com data e hora do
+    :ivar dh_recbto: Data e hora de processamento, no formato
+        AAAA-MM-DDTHH:MM:SSTZD. Em caso de Rejeição, com data e hora do
         recebimento do Lote de NF-e enviado.
     :ivar c_msg: Código da Mensagem (v2.0) alterado para tamanho
         variavel 1-4. (NT2011/004)
@@ -1709,8 +1709,8 @@ class TRetEnviNFe:
     :ivar c_stat: Código do status da mensagem enviada.
     :ivar x_motivo: Descrição literal do status do serviço solicitado.
     :ivar c_uf: código da UF de atendimento
-    :ivar dh_recbto: Data e hora do recebimento, no formato AAAA-MM-
-        DDTHH:MM:SSTZD
+    :ivar dh_recbto: Data e hora do recebimento, no formato
+        AAAA-MM-DDTHH:MM:SSTZD
     :ivar inf_rec: Dados do Recibo do Lote
     :ivar prot_nfe: Protocolo de status resultado do processamento
         sincrono da NFC-e
@@ -1924,7 +1924,7 @@ class TNFe:
             Pagamento
         :ivar inf_adic: Informações adicionais da NF-e
         :ivar exporta: Informações de exportação
-        :ivar compra: Informações de compras  (Nota de Empenho, Pedido e
+        :ivar compra: Informações de compras (Nota de Empenho, Pedido e
             Contrato)
         :ivar cana: Informações de registro aquisições de cana
         :ivar inf_resp_tec: Informações do Responsável Técnico pela
@@ -2191,8 +2191,8 @@ class TNFe:
             :ivar ver_proc: versão do aplicativo utilizado no processo
                 de emissão
             :ivar dh_cont: Informar a data e hora de entrada em
-                contingência contingência no formato  (AAAA-MM-
-                DDThh:mm:ssTZD) ex.: 2012-09-01T13:00:00-03:00.
+                contingência contingência no formato
+                (AAAA-MM-DDThh:mm:ssTZD) ex.: 2012-09-01T13:00:00-03:00.
             :ivar x_just: Informar a Justificativa da entrada
             :ivar nfref: Grupo de infromações da NF referenciada
             :ivar g_compra_gov: Grupo de Compras Governamentais
@@ -2627,7 +2627,7 @@ class TNFe:
                     :ivar cpf: CPF do emitente da NF de produtor
                     :ivar ie: IE do emitente da NF de Produtor
                     :ivar mod: Código do modelo do Documento Fiscal -
-                        utilizar 04 para NF de produtor  ou 01 para NF
+                        utilizar 04 para NF de produtor ou 01 para NF
                         Avulsa
                     :ivar serie: Série do Documento Fiscal, informar
                         zero se inexistentesérie
@@ -3321,8 +3321,8 @@ class TNFe:
                 :ivar nve: Nomenclatura de Valor aduaneio e Estatístico
                 :ivar cest: Codigo especificador da Substuicao
                     Tributaria - CEST, que identifica a mercadoria
-                    sujeita aos regimes de  substituicao tributária e de
-                    antecipação do recolhimento  do imposto
+                    sujeita aos regimes de substituicao tributária e de
+                    antecipação do recolhimento do imposto
                 :ivar ind_escala:
                 :ivar cnpjfab: CNPJ do Fabricante da Mercadoria,
                     obrigatório para produto em escala NÃO relevante.
@@ -3334,9 +3334,9 @@ class TNFe:
                 :ivar extipi: Código EX TIPI (3 posições)
                 :ivar cfop: Cfop
                 :ivar u_com: Unidade comercial
-                :ivar q_com: Quantidade Comercial  do produto, alterado
+                :ivar q_com: Quantidade Comercial do produto, alterado
                     para aceitar de 0 a 4 casas decimais e 11 inteiros.
-                :ivar v_un_com: Valor unitário de comercialização  -
+                :ivar v_un_com: Valor unitário de comercialização -
                     alterado para aceitar 0 a 10 casas decimais e 11
                     inteiros
                 :ivar v_prod: Valor bruto do produto ou serviço.
@@ -3360,7 +3360,7 @@ class TNFe:
                 :ivar v_outro: Outras despesas acessórias
                 :ivar ind_tot: Este campo deverá ser preenchido com: 0 –
                     o valor do item (vProd) não compõe o valor total da
-                    NF-e (vProd) 1  – o valor do item (vProd) compõe o
+                    NF-e (vProd) 1 – o valor do item (vProd) compõe o
                     valor total da NF-e (vProd)
                 :ivar ind_bem_movel_usado: Indicador de fornecimento de
                     bem móvel usado: 1-Bem Móvel Usado
@@ -3871,13 +3871,13 @@ class TNFe:
                     """
                     :ivar n_di: Número do Documento de Importação (DI,
                         DSI, DIRE, DUImp) (NT2011/004)
-                    :ivar d_di: Data de registro da DI/DSI/DA (AAAA-MM-
-                        DD)
+                    :ivar d_di: Data de registro da DI/DSI/DA
+                        (AAAA-MM-DD)
                     :ivar x_loc_desemb: Local do desembaraço aduaneiro
                     :ivar ufdesemb: UF onde ocorreu o desembaraço
                         aduaneiro
-                    :ivar d_desemb: Data do desembaraço aduaneiro (AAAA-
-                        MM-DD)
+                    :ivar d_desemb: Data do desembaraço aduaneiro
+                        (AAAA-MM-DD)
                     :ivar tp_via_transp: Via de transporte internacional
                         informada na DI ou na Declaração Única de
                         Importação (DUImp):
@@ -4296,8 +4296,8 @@ class TNFe:
                     :ivar tp_op: Tipo da Operação (1 - Venda
                         concessionária; 2 - Faturamento direto; 3 -
                         Venda direta; 0 - Outros)
-                    :ivar chassi: Chassi do veículo - VIN (código-
-                        identificação-veículo)
+                    :ivar chassi: Chassi do veículo - VIN
+                        (código-identificação-veículo)
                     :ivar c_cor: Cor do veículo (código de cada
                         montadora)
                     :ivar x_cor: Descrição da cor
@@ -4581,7 +4581,7 @@ class TNFe:
                 class Med:
                     """
                     :ivar c_prod_anvisa: Utilizar o número do registro
-                        ANVISA  ou preencher com o literal “ISENTO”, no
+                        ANVISA ou preencher com o literal “ISENTO”, no
                         caso de medicamento isento de registro na
                         ANVISA.
                     :ivar x_motivo_isencao: Obs.: Para medicamento
@@ -4706,9 +4706,9 @@ class TNFe:
                         quilograma sem ICMS.
                     :ivar codif: Código de autorização / registro do
                         CODIF. Informar apenas quando a UF utilizar o
-                        CODIF (Sistema de Controle do
-                        Diferimento do Imposto nas Operações com AEAC -
-                        Álcool Etílico Anidro Combustível).
+                        CODIF (Sistema de Controle do Diferimento do
+                        Imposto nas Operações com AEAC - Álcool Etílico
+                        Anidro Combustível).
                     :ivar q_temp: Quantidade de combustível faturada à
                         temperatura ambiente. Informar quando a
                         quantidade faturada informada no campo qCom
@@ -4856,7 +4856,7 @@ class TNFe:
                         """
                         :ivar q_bcprod: BC do CIDE ( Quantidade
                             comercializada)
-                        :ivar v_aliq_prod: Alíquota do CIDE  (em reais)
+                        :ivar v_aliq_prod: Alíquota do CIDE (em reais)
                         :ivar v_cide: Valor do CIDE
                         """
 
@@ -5226,7 +5226,7 @@ class TNFe:
                             03 - Operação Tributável - Base de Calculo =
                             Quantidade Vendida x Alíquota por Unidade de
                             Produto;
-                        :ivar q_bcprod: Quantidade Vendida  (NT2011/004)
+                        :ivar q_bcprod: Quantidade Vendida (NT2011/004)
                         :ivar v_aliq_prod: Alíquota do PIS (em reais)
                             (NT2011/004)
                         :ivar v_pis: Valor do PIS
@@ -5686,31 +5686,31 @@ class TNFe:
                             de Aquisição Vinculada Exclusivamente a
                             Receita Tributada no Mercado Interno 61 -
                             Crédito Presumido - Operação de Aquisição
-                            Vinculada Exclusivamente a Receita Não-
-                            Tributada no Mercado Interno 62 - Crédito
-                            Presumido - Operação de Aquisição Vinculada
-                            Exclusivamente a Receita de Exportação 63 -
+                            Vinculada Exclusivamente a Receita
+                            Não-Tributada no Mercado Interno 62 -
                             Crédito Presumido - Operação de Aquisição
-                            Vinculada a Receitas Tributadas e Não-
-                            Tributadas no Mercado Interno 64 - Crédito
-                            Presumido - Operação de Aquisição Vinculada
-                            a Receitas Tributadas no Mercado Interno e
-                            de Exportação 65 - Crédito Presumido -
-                            Operação de Aquisição Vinculada a Receitas
-                            Não-Tributadas no Mercado Interno e de
-                            Exportação 66 - Crédito Presumido - Operação
+                            Vinculada Exclusivamente a Receita de
+                            Exportação 63 - Crédito Presumido - Operação
                             de Aquisição Vinculada a Receitas Tributadas
-                            e Não-Tributadas no Mercado Interno, e de
-                            Exportação 67 - Crédito Presumido - Outras
-                            Operações 70 - Operação de Aquisição sem
-                            Direito a Crédito 71 - Operação de Aquisição
-                            com Isenção 72 - Operação de Aquisição com
-                            Suspensão 73 - Operação de Aquisição a
-                            Alíquota Zero 74 - Operação de Aquisição sem
-                            Incidência da Contribuição 75 - Operação de
-                            Aquisição por Substituição Tributária 98 -
-                            Outras Operações de Entrada 99 - Outras
-                            Operações.
+                            e Não-Tributadas no Mercado Interno 64 -
+                            Crédito Presumido - Operação de Aquisição
+                            Vinculada a Receitas Tributadas no Mercado
+                            Interno e de Exportação 65 - Crédito
+                            Presumido - Operação de Aquisição Vinculada
+                            a Receitas Não-Tributadas no Mercado Interno
+                            e de Exportação 66 - Crédito Presumido -
+                            Operação de Aquisição Vinculada a Receitas
+                            Tributadas e Não-Tributadas no Mercado
+                            Interno, e de Exportação 67 - Crédito
+                            Presumido - Outras Operações 70 - Operação
+                            de Aquisição sem Direito a Crédito 71 -
+                            Operação de Aquisição com Isenção 72 -
+                            Operação de Aquisição com Suspensão 73 -
+                            Operação de Aquisição a Alíquota Zero 74 -
+                            Operação de Aquisição sem Incidência da
+                            Contribuição 75 - Operação de Aquisição por
+                            Substituição Tributária 98 - Outras
+                            Operações de Entrada 99 - Outras Operações.
                         :ivar v_bc: Valor da BC do COFINS
                         :ivar p_cofins: Alíquota do COFINS (em
                             percentual)
@@ -5866,8 +5866,8 @@ class TNFe:
                         envolvidas: - 4% alíquota interestadual para
                         produtos importados; - 7% para os Estados de
                         origem do Sul e Sudeste (exceto ES), destinado
-                        para os Estados do Norte e Nordeste  ou ES; -
-                        12% para os demais casos.
+                        para os Estados do Norte e Nordeste ou ES; - 12%
+                        para os demais casos.
                     :ivar p_icmsinter_part: Percentual de partilha para
                         a UF do destinatário: - 40% em 2016; - 60% em
                         2017; - 80% em 2018; - 100% a partir de 2019.
@@ -5999,7 +5999,7 @@ class TNFe:
                     :ivar icmspart: Partilha do ICMS entre a UF de
                         origem e UF de destino ou a UF definida na
                         legislação Operação interestadual para
-                        consumidor final com partilha do ICMS  devido na
+                        consumidor final com partilha do ICMS devido na
                         operação entre a UF de origem e a UF do
                         destinatário ou ou a UF definida na legislação.
                         (Ex. UF da concessionária de entrega do
@@ -6735,7 +6735,7 @@ class TNFe:
                             ICMS:3-Uso na agropecuária;9-Outros;
                             10=Deficiente Condutor (Convênio ICMS
                             38/12); 11=Deficiente Não Condutor (Convênio
-                            ICMS 38/12);  12-Fomento agropecuário
+                            ICMS 38/12); 12-Fomento agropecuário
                         :ivar ind_deduz_deson: Indica se o valor do ICMS
                             desonerado (vICMSDeson) deduz do valor do
                             item (vProd): 0=Valor do ICMS desonerado
@@ -8324,7 +8324,7 @@ class TNFe:
                         :ivar v_fcpst: Valor do FCP retido por
                             substituição tributária.
                         :ivar p_bcop: Percentual para determinação do
-                            valor  da Base de Cálculo da operação
+                            valor da Base de Cálculo da operação
                             própria.
                         :ivar ufst: Sigla da UF para qual é devido o
                             ICMS ST da operação.
@@ -8767,7 +8767,7 @@ class TNFe:
                             (v2.0)
                         :ivar csosn: 102- Tributada pelo Simples
                             Nacional sem permissão de crédito. 103 –
-                            Isenção do ICMS  no Simples Nacional para
+                            Isenção do ICMS no Simples Nacional para
                             faixa de receita bruta. 300 – Imune. 400 –
                             Não tributda pelo Simples Nacional (v.2.0)
                             (v.2.0)
@@ -8809,7 +8809,7 @@ class TNFe:
                         :ivar p_mvast: Percentual da Margem de Valor
                             Adicionado ICMS ST (v2.0)
                         :ivar p_red_bcst: Percentual de redução da BC
-                            ICMS ST  (v2.0)
+                            ICMS ST (v2.0)
                         :ivar v_bcst: Valor da BC do ICMS ST (v2.0)
                         :ivar p_icmsst: Alíquota do ICMS ST (v2.0)
                         :ivar v_icmsst: Valor do ICMS ST (v2.0)
@@ -8954,10 +8954,10 @@ class TNFe:
                         :ivar csosn: 202- Tributada pelo Simples
                             Nacional sem permissão de crédito e com
                             cobrança do ICMS por Substituição
-                            Tributária; 203-  Isenção do ICMS nos
-                            Simples Nacional para faixa de receita bruta
-                            e com cobrança do ICMS por Substituição
-                            Tributária (v.2.0)
+                            Tributária; 203- Isenção do ICMS nos Simples
+                            Nacional para faixa de receita bruta e com
+                            cobrança do ICMS por Substituição Tributária
+                            (v.2.0)
                         :ivar mod_bcst: Modalidade de determinação da BC
                             do ICMS ST: 0 – Preço tabelado ou máximo
                             sugerido; 1 - Lista Negativa (valor); 2 -
@@ -8967,7 +8967,7 @@ class TNFe:
                         :ivar p_mvast: Percentual da Margem de Valor
                             Adicionado ICMS ST (v2.0)
                         :ivar p_red_bcst: Percentual de redução da BC
-                            ICMS ST  (v2.0)
+                            ICMS ST (v2.0)
                         :ivar v_bcst: Valor da BC do ICMS ST (v2.0)
                         :ivar p_icmsst: Alíquota do ICMS ST (v2.0)
                         :ivar v_icmsst: Valor do ICMS ST (v2.0)
@@ -9095,7 +9095,7 @@ class TNFe:
                         :ivar v_icmssubstituto: Valor do ICMS próprio do
                             substituto
                         :ivar v_icmsstret: Valor do ICMS ST retido
-                            anteriormente  (v2.0)
+                            anteriormente (v2.0)
                         :ivar v_bcfcpstret: Valor da Base de cálculo do
                             FCP retido anteriormente.
                         :ivar p_fcpstret: Percentual de FCP retido
@@ -10249,14 +10249,14 @@ class TNFe:
             @dataclass(kw_only=True)
             class ISSQNtot:
                 """
-                :ivar v_serv: Valor Total dos Serviços sob não-
-                    incidência ou não tributados pelo ICMS
+                :ivar v_serv: Valor Total dos Serviços sob
+                    não-incidência ou não tributados pelo ICMS
                 :ivar v_bc: Base de Cálculo do ISS
                 :ivar v_iss: Valor Total do ISS
                 :ivar v_pis: Valor do PIS sobre serviços
                 :ivar v_cofins: Valor do COFINS sobre serviços
-                :ivar d_compet: Data da prestação do serviço  (AAAA-MM-
-                    DD)
+                :ivar d_compet: Data da prestação do serviço
+                    (AAAA-MM-DD)
                 :ivar v_deducao: Valor dedução para redução da base de
                     cálculo
                 :ivar v_outro: Valor outras retenções
@@ -10482,7 +10482,7 @@ class TNFe:
                 próprio por conta do destinatário; 9- Sem Ocorrência de
                 transporte.
             :ivar transporta: Dados do transportador
-            :ivar ret_transp: Dados da retenção  ICMS do Transporte
+            :ivar ret_transp: Dados da retenção ICMS do Transporte
             :ivar veic_transp: Dados do veículo
             :ivar reboque: Dados do reboque/Dolly (v2.0)
             :ivar vagao: Identificação do vagão (v2.0)
@@ -10899,8 +10899,8 @@ class TNFe:
             class Dup:
                 """
                 :ivar n_dup: Número da duplicata
-                :ivar d_venc: Data de vencimento da duplicata (AAAA-MM-
-                    DD)
+                :ivar d_venc: Data de vencimento da duplicata
+                    (AAAA-MM-DD)
                 :ivar v_dup: Valor da duplicata
                 """
 
@@ -11193,7 +11193,7 @@ class TNFe:
             :ivar obs_fisco: Campo de uso exclusivo do Fisco informar o
                 nome do campo no atributo xCampo e o conteúdo do campo
                 no xTexto
-            :ivar proc_ref: Grupo de informações do  processo
+            :ivar proc_ref: Grupo de informações do processo
                 referenciado
             """
 
@@ -11438,7 +11438,7 @@ class TNFe:
             :ivar q_tot_ant: Total Anterior
             :ivar q_tot_ger: Total Geral
             :ivar deduc: Deduções - Taxas e Contribuições
-            :ivar v_for: Valor  dos fornecimentos
+            :ivar v_for: Valor dos fornecimentos
             :ivar v_tot_ded: Valor Total das Deduções
             :ivar v_liq_for: Valor Líquido dos fornecimentos
             """
@@ -11738,6 +11738,7 @@ class TNFe:
             class PAASignature:
                 """
                 :ivar signature_value: Assinatura digital padrão RSA
+
                     Converter o atributo Id do DFe para array de bytes e
                     assinar com a chave privada do RSA com algoritmo
                     SHA1 gerando um valor no formato base64.

@@ -26,14 +26,11 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class ActorRoleReferenceType(BaseReferenceComponentType):
     """
-    <description xmlns="">A component defining a reference to a Party
-    indicating the Role being undertaken by the Individual or
-    Organisation.</description>.
+    A component defining a reference to a Party indicating the Role being
+    undertaken by the Individual or Organisation.
 
-    :ivar organisation: <description xmlns="">The details of the
-        organisation actor.</description>
-    :ivar individual: <description xmlns="">The details of the
-        individual actor.</description>
+    :ivar organisation: The details of the organisation actor.
+    :ivar individual: The details of the individual actor.
     :ivar thing: The details of the thing actor.
     :ivar contact_points:
     """

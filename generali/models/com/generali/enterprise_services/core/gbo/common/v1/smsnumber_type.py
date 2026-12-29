@@ -12,11 +12,9 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 @dataclass(kw_only=True)
 class SmsnumberType:
     """
-    <description xmlns=""> <description>The definition for an SMS
-    number.</description> </description>.
+    The definition for an SMS number.
 
-    :ivar full_number_text: <description xmlns=""> <description>The full
-        SMS number.</description> </description>
+    :ivar full_number_text: The full SMS number.
     """
 
     class Meta:

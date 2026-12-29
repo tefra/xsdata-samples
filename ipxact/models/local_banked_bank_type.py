@@ -29,7 +29,7 @@ class LocalBankedBankType:
     :ivar description:
     :ivar access_handles:
     :ivar address_block_or_bank:
-    :ivar usage: Indicates the usage of this block.  Possible values are
+    :ivar usage: Indicates the usage of this block. Possible values are
         'memory', 'register' and 'reserved'.
     :ivar volatile:
     :ivar access_policies:

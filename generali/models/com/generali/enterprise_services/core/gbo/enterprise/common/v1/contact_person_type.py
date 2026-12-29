@@ -20,12 +20,9 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class ContactPersonType(BaseIdentifiedComponentType):
     """
-    <description xmlns=""/>.
-
-    :ivar individual: <description xmlns="">The details of the
-        individual who is the contact.</description>
-    :ivar contact_points: <description xmlns="">The set of contact
-        points for the contact person.</description>
+    :ivar individual: The details of the individual who is the contact.
+    :ivar contact_points: The set of contact points for the contact
+        person.
     """
 
     individual: IndividualActorType = field(

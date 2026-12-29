@@ -10,7 +10,7 @@ class GraphicNotationEnumSimple(StrEnum):
     :cvar BMP: bitmap image
     :cvar EPS: Encapsulated Postscript
     :cvar GIF: Graphics Interchange Format
-    :cvar JPG: "Joint Photographic Experts Group"  format
+    :cvar JPG: "Joint Photographic Experts Group" format
     :cvar PDF: Portable Document Format
     :cvar PNG: Portable Network Graphics
     :cvar SVG: scalable vector graphic

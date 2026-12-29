@@ -18,9 +18,10 @@ class ExternalTriggeringPoint:
     raise an ExternalTriggerOccurredEvent.
 
     :ivar ident: The aggregation in the role ident provides the ability
-        to make the ExternalTriggeringPoint identifiable. From the
-        semantical point of view, the ExternalTriggeringPoint is
-        considered a first-class Identifiable and therefore the
+        to make the ExternalTriggeringPoint identifiable.
+
+        From the semantical point of view, the ExternalTriggeringPoint
+        is considered a first-class Identifiable and therefore the
         aggregation in the role ident shall always exist (until it may
         be possible to let ModeAccessPoint directly inherit from
         Identifiable).

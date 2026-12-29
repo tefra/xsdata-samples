@@ -48,8 +48,10 @@ class ApmcFunctionalClusterDef:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -66,13 +68,17 @@ class ApmcFunctionalClusterDef:
         blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
-        elements. As of now it is modeled as a String.  In general it
-        should follow the pattern: pattern = (placeholder | namePart)*
-        placeholder = "{" namePart "}" namePart = identifier | "_" This
-        is subject to be refined in subsequent versions. Note that this
-        is marked as obsolete. Use the xml attribute namePattern instead
-        as it applies to Identifier and CIdentifier (shortName, symbol
-        etc.)
+        elements. As of now it is modeled as a String. In general it
+        should follow the pattern:
+
+        pattern = (placeholder | namePart)* placeholder = "{" namePart
+        "}" namePart = identifier | "_"
+
+        This is subject to be refined in subsequent versions.
+
+        Note that this is marked as obsolete. Use the xml attribute
+        namePattern instead as it applies to Identifier and CIdentifier
+        (shortName, symbol etc.)
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for: ARPackage.element Not
         Applicable for:
@@ -83,9 +89,9 @@ class ApmcFunctionalClusterDef:
         existence.
     :ivar related_trace_item_ref: This contains a sloppy reference to
         the formal ID of the element.
-    :ivar lower_multiplicity: This attribute  specifies the lower
+    :ivar lower_multiplicity: This attribute specifies the lower
         multiplicity of the respective model element.
-    :ivar upper_multiplicity: This attribute  specifies the upper
+    :ivar upper_multiplicity: This attribute specifies the upper
         multiplicity of the respective model element.
     :ivar upper_multiplicity_is_infinite: This attribute indicates (if
         set to true) that the upper multiplicity is set to "infinite".
@@ -105,7 +111,7 @@ class ApmcFunctionalClusterDef:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

@@ -24,7 +24,7 @@ class IncludedModeDeclarationGroupSet:
     :ivar prefix: The prefix shall be used by the RTE generator as a
         prefix for the creation of symbols related to the referenced
         ModeDeclarationGroups, e.g
-        RTE_TRANSITION_&lt;ModeDeclarationGroup&gt;.
+        RTE_TRANSITION_<ModeDeclarationGroup>.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

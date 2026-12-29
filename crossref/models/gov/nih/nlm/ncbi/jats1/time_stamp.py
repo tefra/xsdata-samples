@@ -8,7 +8,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class TimeStamp:
     """
-    <div> <h3>Time Stamp For Cited Work</h3> </div>.
+    Time Stamp For Cited Work.
     """
 
     class Meta:

@@ -44,8 +44,10 @@ class ApmcUpstreamDocInstanceReferenceValue:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -63,7 +65,7 @@ class ApmcUpstreamDocInstanceReferenceValue:
         the collection carries a dedicated semantics
     :ivar definition_ref: This reference implements the concrete
         relation of container element configuration on the "value" side
-        to container element  configuration on the "definition" side in
+        to container element configuration on the "definition" side in
         the abstract structure of the machine configuration model.
     :ivar value_iref: This instanceRef identifies an AtpFeature outside
         of the target-configuration that sparked the existence of the
@@ -83,7 +85,7 @@ class ApmcUpstreamDocInstanceReferenceValue:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

@@ -17,10 +17,10 @@ class SeparateSignalPath:
     """
     The SeparateSignalPath describes that two SwcToSwcSignals and/or
     SwcToSwcOperationArguments shall not take the same way (Signal Path) in
-    the topology (e.g.
+    the topology (e.g. Redundancy).
 
-    Redundancy). This means that the signals are not allowed to share even
-    a single physical channel in their path.
+    This means that the signals are not allowed to share even a single
+    physical channel in their path.
 
     :ivar introduction: This represents introductory documentation about
         the signal path constraint.

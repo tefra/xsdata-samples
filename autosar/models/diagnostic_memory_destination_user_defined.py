@@ -53,8 +53,10 @@ class DiagnosticMemoryDestinationUserDefined:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -74,18 +76,25 @@ class DiagnosticMemoryDestinationUserDefined:
         Not Applicable for: FlexrayArTpChannel.pduPool
     :ivar aging_requires_tested_cycle: Defines whether the aging cycle
         counter is processed every aging cycles or else only tested
-        aging cycle are considered. If the attribute is set to TRUE:
-        only tested aging cycle are considered for aging cycle counter.
+        aging cycle are considered.
+
+        If the attribute is set to TRUE: only tested aging cycle are
+        considered for aging cycle counter.
+
         If the attribute is set to FALSE: aging cycle counter is
-        processed every aging cycle. '''begin restrict to AP''' On the
-        adaptive platform, the value of this attribute can be different
-        for each DiagnosticMemoryDestination. '''begin restrict to AP'''
-        '''begin restrict to CP''' On the classic platform, the value of
-        this attribute has to be identical for each
+        processed every aging cycle.
+
+        '''begin restrict to AP''' On the adaptive platform, the value
+        of this attribute can be different for each
+        DiagnosticMemoryDestination. '''begin restrict to AP''' '''begin
+        restrict to CP''' On the classic platform, the value of this
+        attribute has to be identical for each
         DiagnosticMemoryDestination. '''begin restrict to CP'''
     :ivar clear_dtc_limitation: Defines the scope of the DEM_ClearDTC
-        Api. '''begin restrict to AP''' On the adaptive platform, the
-        value of this attribute can be different for each
+        Api.
+
+        '''begin restrict to AP''' On the adaptive platform, the value
+        of this attribute can be different for each
         DiagnosticMemoryDestination. '''begin restrict to AP''' '''begin
         restrict to CP''' On the classic platform, the value of this
         attribute has to be identical for each
@@ -102,6 +111,7 @@ class DiagnosticMemoryDestinationUserDefined:
     :ivar status_bit_handling_test_failed_since_last_clear: This
         attribute defines, whether the aging and displacement mechanism
         shall be applied to the "TestFailedSinceLastClear" status bits.
+
         '''begin restrict to AP''' On the adaptive platform, the value
         of this attribute can be different for each
         DiagnosticMemoryDestination. '''begin restrict to AP''' '''begin
@@ -110,18 +120,23 @@ class DiagnosticMemoryDestinationUserDefined:
         DiagnosticMemoryDestination. '''begin restrict to CP'''
     :ivar status_bit_storage_test_failed: This parameter is used to
         activate/deactivate the permanent storage of the "TestFailed"
-        status bits. true: storage activated false: storage deactivated
+        status bits.
+
+        true: storage activated
+
+        false: storage deactivated
     :ivar type_of_freeze_frame_record_numeration: This attribute defines
-        the type of assigning freeze frame record numbers for event-
-        specific freeze frame records.
+        the type of assigning freeze frame record numbers for
+        event-specific freeze frame records.
     :ivar affected_by_control_dtc_setting: This attribute configures how
         the content of the memory is affected by an active
-        ControlDTCSetting or not: * If the attribute is set to
-        '''true''', the user-defined fault memory is '''not''' updated
-        if ControlDTCSetting is off. * If the attribute is set to
-        '''false''', the user defined fault memory is updated even if
-        ControlDTCSetting is off.
-    :ivar auth_role_refs: This reference identifies the  collection of
+        ControlDTCSetting or not:
+
+        * If the attribute is set to '''true''', the user-defined fault
+          memory is '''not''' updated if ControlDTCSetting is off.
+        * If the attribute is set to '''false''', the user defined fault
+          memory is updated even if ControlDTCSetting is off.
+    :ivar auth_role_refs: This reference identifies the collection of
         applicable DiagnosticAuthRole
     :ivar authentication_enabled: The existence of this aggregation
         indicates that an authentication is foreseen. The details are
@@ -144,7 +159,7 @@ class DiagnosticMemoryDestinationUserDefined:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

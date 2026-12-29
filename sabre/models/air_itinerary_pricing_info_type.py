@@ -523,7 +523,7 @@ class AirItineraryPricingInfoType:
                 booked in different inventories.
             promo_offer: Promotional offer
             fare_note:
-            promo_redemption: Populated if  "Coupon Redemption" rule has
+            promo_redemption: Populated if "Coupon Redemption" rule has
                 been hit. This had been developed for Travelocity but
                 never used.
             rule: Describes a rule that was hit.

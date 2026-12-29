@@ -21,17 +21,14 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 @dataclass(kw_only=True)
 class BaseGbopartsType(BaseComponentType):
     """
-    <description xmlns="">The base type for the business object parts
-    components.</description>.
+    The base type for the business object parts components.
 
-    :ivar notes: <description xmlns="">The set of notes or comments for
-        the parent context.</description>
-    :ivar characteristics: <description xmlns="">A type that provides a
-        specification for the parent context. This is the set of
-        characteristics (name-value pairs) used to specify the parent
-        context.</description>
-    :ivar status_history: <description xmlns="">The history of the
-        lifecycle of the parent context.</description>
+    :ivar notes: The set of notes or comments for the parent context.
+    :ivar characteristics: A type that provides a specification for the
+        parent context. This is the set of characteristics (name-value
+        pairs) used to specify the parent context.
+    :ivar status_history: The history of the lifecycle of the parent
+        context.
     """
 
     class Meta:

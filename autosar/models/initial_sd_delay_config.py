@@ -24,14 +24,14 @@ class InitialSdDelayConfig:
         find message (if aggregated in role initialFindBehavior by
         SomeipSdClientServiceInstanceConfig). '''end restrict to AP'''
     :ivar initial_delay_min_value: '''begin restrict to CP''' Min Value
-        in seconds to delay randomly the first offer  or the
-        transmission of a find message (if aggregated by
-        SdClientConfig). '''end restrict to CP''' '''begin restrict to
-        AP''' Min Value in seconds to delay randomly the first offer (if
-        aggregated in role initialOfferBehavior by
-        SomeipSdServerServiceInstanceConfig) or the transmission of a
-        find message  (if aggregated in role initialFindBehavior by
-        SomeipSdClientServiceInstanceConfig). '''end restrict to AP'''
+        in seconds to delay randomly the first offer or the transmission
+        of a find message (if aggregated by SdClientConfig). '''end
+        restrict to CP''' '''begin restrict to AP''' Min Value in
+        seconds to delay randomly the first offer (if aggregated in role
+        initialOfferBehavior by SomeipSdServerServiceInstanceConfig) or
+        the transmission of a find message (if aggregated in role
+        initialFindBehavior by SomeipSdClientServiceInstanceConfig).
+        '''end restrict to AP'''
     :ivar initial_repetitions_base_delay: '''begin restrict to CP''' The
         base delay for offer repetitions (if aggregated by
         SdServerConfig) or find repetitions (if aggregated by
@@ -48,7 +48,7 @@ class InitialSdDelayConfig:
         SdServerConfig) or the maximum amount of find repetitions (if
         aggregated by SdClientConfig). '''end restrict to CP''' '''begin
         restrict to AP''' Describes the maximum amount of offer
-        repetitions  (if aggregated in role initialOfferBehavior by
+        repetitions (if aggregated in role initialOfferBehavior by
         SomeipSdServerServiceInstanceConfig) or the maximum amount of
         find repetitions (if aggregated in role initialFindBehavior by
         SomeipSdClientServiceInstanceConfig). '''end restrict to AP'''

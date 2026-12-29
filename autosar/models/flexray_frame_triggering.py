@@ -42,8 +42,10 @@ class FlexrayFrameTriggering:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -57,9 +59,10 @@ class FlexrayFrameTriggering:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar frame_port_refs: References to the FramePort on every ECU of
-        the system which sends and/or receives the frame. References for
-        both the sender and the receiver side shall be included when the
-        system is completely defined.
+        the system which sends and/or receives the frame.
+
+        References for both the sender and the receiver side shall be
+        included when the system is completely defined.
     :ivar frame_ref: One frame can be triggered several times, e.g. on
         different channels. If a frame has no frame triggering, it won't
         be sent at all. A frame triggering has assigned exactly one
@@ -75,8 +78,10 @@ class FlexrayFrameTriggering:
     :ivar allow_dynamic_l_sdu_length: Allows L-PDU length reduction and
         indicates that the related CC buffer has to be reconfigured for
         the actual length and Header-CRC before transmission of the
-        L-PDU. If this attribute is set to true than the referenced
-        Frame length attribute defines the max. length.
+        L-PDU.
+
+        If this attribute is set to true than the referenced Frame
+        length attribute defines the max. length.
     :ivar message_id: The first two bytes of the payload segment of the
         FlexRay frame format for frames transmitted in the dynamic
         segment can be used as receiver filterable data called the
@@ -96,7 +101,7 @@ class FlexrayFrameTriggering:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

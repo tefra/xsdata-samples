@@ -13,7 +13,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class LongDesc:
     """
-    <div> <h3>Long Description</h3> </div>.
+    Long Description.
     """
 
     class Meta:

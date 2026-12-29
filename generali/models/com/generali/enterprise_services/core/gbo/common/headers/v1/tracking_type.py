@@ -14,18 +14,15 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class TrackingType(BaseHeaderType):
     """
-    <description xmlns="">Holds in-flight tracking
-    information.</description>.
+    Holds in-flight tracking information.
 
-    :ivar tracking_id: <description xmlns="">A identifier used to track
-        a set of messages across a number of individual request/response
-        interactions. This ID may exceed a process
-        boundary.</description>
-    :ivar conversation_id: <description xmlns="">A identifier used to
-        track a set of messages across a number of individual
-        request/response interactions within a process, identifies the
-        process instance. This ID may not exceed a process
-        boundary.</description>
+    :ivar tracking_id: A identifier used to track a set of messages
+        across a number of individual request/response interactions.
+        This ID may exceed a process boundary.
+    :ivar conversation_id: A identifier used to track a set of messages
+        across a number of individual request/response interactions
+        within a process, identifies the process instance. This ID may
+        not exceed a process boundary.
     """
 
     tracking_id: str = field(

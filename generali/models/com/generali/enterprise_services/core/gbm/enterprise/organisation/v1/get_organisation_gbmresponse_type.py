@@ -15,11 +15,10 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbm/enterprise/org
 @dataclass(kw_only=True)
 class GetOrganisationGbmresponseType(BaseGbmheaderType):
     """
-    <description xmlns="">The definition of the response message that
-    supports retrieval of an Organisation</description>.
+    The definition of the response message that supports retrieval of an
+    Organisation.
 
-    :ivar organisation_gbo: <description xmlns="">The business object to
-        retrieve</description>
+    :ivar organisation_gbo: The business object to retrieve
     """
 
     class Meta:

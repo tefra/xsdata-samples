@@ -24,7 +24,7 @@ class DoIpConfig:
         DoIP independently. I.e. DoIP functionalities on each IP
         interface are isolated from each other.
     :ivar logic_address: Describes the logical address of the DoIP
-        entity,  i.e. the Local Address that will route diagnostic
+        entity, i.e. the Local Address that will route diagnostic
         requests to the Dcm of the DoIP entity.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if

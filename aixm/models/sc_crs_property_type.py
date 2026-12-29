@@ -1622,10 +1622,12 @@ class UsesTemporalDatum(TemporalDatumPropertyType):
 class EngineeringCrs(EngineeringCrstype):
     """
     gml:EngineeringCRS is a contextually local coordinate reference system
-    which can be divided into two broad categories: - earth-fixed systems
-    applied to engineering activities on or near the surface of the earth;
+    which can be divided into two broad categories:
+
+    - earth-fixed systems applied to engineering activities on or near the
+      surface of the earth;
     - CRSs on moving platforms such as road vehicles, vessels, aircraft, or
-    spacecraft, see ISO 19111 8.3.
+      spacecraft, see ISO 19111 8.3.
     """
 
     class Meta:

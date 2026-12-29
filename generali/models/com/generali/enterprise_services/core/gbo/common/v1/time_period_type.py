@@ -15,18 +15,17 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 @dataclass(kw_only=True)
 class TimePeriodType:
     """
-    <description xmlns="">A component that states the date and time from
-    which this business object is effective (or valid) and the date and
-    time to which it is effective.
+    A component that states the date and time from which this business
+    object is effective (or valid) and the date and time to which it is
+    effective.
 
-    Again the ISO8601 standard must be used.</description>.
+    Again the ISO8601 standard must be used.
 
-    :ivar from_date_time: <description xmlns="">The timestamp from which
-        the business object or component is effective.</description>
-    :ivar to_date_time: <description xmlns="">The timestamp to which the
-        business object or component is effective.</description>
-    :ivar duration: <description xmlns="">The duration from the start
-        date of the time period.</description>
+    :ivar from_date_time: The timestamp from which the business object
+        or component is effective.
+    :ivar to_date_time: The timestamp to which the business object or
+        component is effective.
+    :ivar duration: The duration from the start date of the time period.
     """
 
     from_date_time: DateTimeType | None = field(

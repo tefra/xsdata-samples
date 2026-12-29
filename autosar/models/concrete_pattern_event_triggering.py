@@ -41,8 +41,10 @@ class ConcretePatternEventTriggering:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -57,9 +59,10 @@ class ConcretePatternEventTriggering:
         design notes.
     :ivar trace_refs: This association represents the ability to trace
         to upstream requirements / constraints. This supports for
-        example  the bottom up tracing ProjectObjectives &lt;-
-        MainRequirements &lt;- Features &lt;- RequirementSpecs &lt;-
-        BSW/AI
+        example the bottom up tracing
+
+        ProjectObjectives <- MainRequirements <- Features <-
+        RequirementSpecs <- BSW/AI
     :ivar timing_condition_ref: A timing condition the timing constraint
         depends on. In other words it specifies the condition the timing
         constraint holds.
@@ -75,7 +78,7 @@ class ConcretePatternEventTriggering:
     :ivar pattern_period: The time distance between the beginnings of
         subsequent repetitions of the given concrete pattern.
     :ivar offsets: The offset for each occurrence of the event in the
-        specified time interval.  A list of point-in-times in the time
+        specified time interval. A list of point-in-times in the time
         interval given by the parameter patternLength at which the event
         occurs.
     :ivar pattern_length: The duration of the time interval within which
@@ -94,7 +97,7 @@ class ConcretePatternEventTriggering:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

@@ -25,11 +25,14 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 @dataclass(kw_only=True)
 class SwcToEcuMapping:
     """
-    This meta-class is used: * to map SwComponentPrototypes to a specific
-    ECU Instance unit, * optionally to map SwComponentPrototypes to a
-    HwElement with category ProcessingUnit, * optionally to map
-    SwComponentPrototypes typed by SensorActuatorSwComponentType to a
-    HwElement with category SensorActuator.
+    This meta-class is used:
+
+    * to map SwComponentPrototypes to a specific ECU Instance unit,
+    * optionally to map SwComponentPrototypes to a HwElement with category
+      ProcessingUnit,
+    * optionally to map SwComponentPrototypes typed by
+      SensorActuatorSwComponentType to a HwElement with category
+      SensorActuator.
 
     For each combination of ECUInstance and the optional ProcessingUnit and
     the optional SensorActuator only one SwcToEcuMapping shall be used.
@@ -45,8 +48,10 @@ class SwcToEcuMapping:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -63,9 +68,11 @@ class SwcToEcuMapping:
         instances that are mapped to the referenced ECUInstance. If the
         component prototype referenced is a composition, this indicates
         that all atomic software components within the composition are
-        mapped to the ECU. If there is aditionally a mapping of some
-        SwComponentPrototype INSIDE the Composition to another ECU
-        Instance the inner mapping overrides the outer mapping.
+        mapped to the ECU.
+
+        If there is aditionally a mapping of some SwComponentPrototype
+        INSIDE the Composition to another ECU Instance the inner mapping
+        overrides the outer mapping.
     :ivar controlled_hw_element_ref: Optional mapping of
         SwComponentPrototypes that are typed by
         SensorActuatorSwComponentType to a HwElement with category
@@ -74,11 +81,12 @@ class SwcToEcuMapping:
         description.
     :ivar partition_ref: This reference has the status "removed" and is
         replaced by the SwcToApplicationPartitionMapping and
-        ApplicationPartitionToEcuPartitionMapping. Old description: An
-        optional mapping of SWCs to Partitions. With this mapping an OEM
-        has the option to predefine an allocation in the System Design
-        phase. The final and complete assignment is described in the OS
-        Configuration.
+        ApplicationPartitionToEcuPartitionMapping.
+
+        Old description: An optional mapping of SWCs to Partitions. With
+        this mapping an OEM has the option to predefine an allocation in
+        the System Design phase. The final and complete assignment is
+        described in the OS Configuration.
     :ivar processing_unit_ref: Optional mapping of software components
         to individual microcontroller cores residing in one ECU. A
         microcontroller core is described in the ECU Resource Template
@@ -98,7 +106,7 @@ class SwcToEcuMapping:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

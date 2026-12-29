@@ -581,8 +581,7 @@ class ComponentType:
                 :ivar display_name:
                 :ivar short_description:
                 :ivar description:
-                :ivar
-                    address_space_ref_or_memory_map_ref_or_memory_remap_ref:
+                :ivar address_space_ref_or_memory_map_ref_or_memory_remap_ref:
                 :ivar bank_ref:
                 :ivar address_block_ref:
                 :ivar register_file_ref:
@@ -739,8 +738,8 @@ class ComponentType:
         """
         :ivar clearbox_element: A clearboxElement is a useful way to
             identify elements of a component that can not be identified
-            through other means such as internal signals and non-
-            software accessible registers.
+            through other means such as internal signals and
+            non-software accessible registers.
         """
 
         clearbox_element: list[ClearboxElementType] = field(

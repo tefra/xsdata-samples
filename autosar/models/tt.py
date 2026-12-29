@@ -27,7 +27,7 @@ class Tt:
     :ivar tex_render: This attribute holds information how the content
         (represented by attribute "term") of the particular technical
         term is rendered using LaTeX. This allows to inject specific
-        LaTeX commands such as \\sep{}.  An example is to render
+        LaTeX commands such as \\sep{}. An example is to render
         "MyClass" as "My\\sep{}Class". Default is the value of the
         attribute "term".
     :ivar type_value: This attribute specifies the type of the technical

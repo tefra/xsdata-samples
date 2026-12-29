@@ -18,11 +18,12 @@ class DataPrototypeInServiceInterfaceRef:
     This meta-class represents the ability to refer to an AUTOSAR
     DataPrototype in the context of a ServiceInterface.
 
-    :ivar data_prototype_iref: This element represents the ability to: *
-        refer to a DataPrototype in the context of a ServiceInterface. *
-        refer to the internal structure of a DataPrototype in which is
-        typed by an ApplicationDatatype the context of a
-        ServiceInterface.
+    :ivar data_prototype_iref: This element represents the ability to:
+
+        * refer to a DataPrototype in the context of a ServiceInterface.
+        * refer to the internal structure of a DataPrototype in which is
+          typed by an ApplicationDatatype the context of a
+          ServiceInterface.
     :ivar element_in_impl_datatype: This element represents the ability
         to refer to the internal structure of an AutosarDataPrototype
         which is typed by an ImplementationDatatype in the context of a

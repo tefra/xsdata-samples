@@ -33,12 +33,17 @@ class FlatInstanceDescriptor:
 
     The purpose of this element is to map the various nested
     representations of this instance to a flat representation and assign a
-    unique name (shortName) to it. Use cases: * Specify unique names of
-    measurable data to be used by MCD tools * Specify unique names of
-    calibration data to be used by MCD tool * Specify a unique name for an
-    instance of a component prototype in the ECU extract of the system
-    description Note that in addition it is possible to assign alias names
-    via AliasNameAssignment.
+    unique name (shortName) to it.
+
+    Use cases:
+
+    * Specify unique names of measurable data to be used by MCD tools
+    * Specify unique names of calibration data to be used by MCD tool
+    * Specify a unique name for an instance of a component prototype in the
+      ECU extract of the system description
+
+    Note that in addition it is possible to assign alias names via
+    AliasNameAssignment.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -51,8 +56,10 @@ class FlatInstanceDescriptor:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -73,8 +80,9 @@ class FlatInstanceDescriptor:
         BswImplementation that is defined by the
         FlatInstanceDescriptor.bswImplementation reference.
     :ivar role: The role denotes the particular role of the downstream
-        memory location described by this FlatInstanceDescriptor. It
-        applies to use case where one upstream object results in
+        memory location described by this FlatInstanceDescriptor.
+
+        It applies to use case where one upstream object results in
         multiple downstream objects, e.g. ModeDeclarationGroupPrototypes
         which are measurable. In this case the RTE will provide
         locations for current mode, previous mode and next mode.
@@ -91,31 +99,33 @@ class FlatInstanceDescriptor:
         basic software module description (in this case only the target
         reference of the AnyInstanceRef is needed), or (if a flat map is
         used in preliminary context) a description of an atomic
-        component or composition. This reference is optional in case the
-        flat map is used in ECU context. The reference shall be such
-        that it uniquely defines the object instance in the given
-        context. For example, if a data prototype is declared as a role
-        within an SwcInternal Behavior, it is not enough to state the
-        SwcInternal Behavior as context and the aggregated data
-        prototype as target. In addition, the reference shall also
-        include the complete path identifying the instance of the
-        component prototype that contains the particular instance of Swc
-        InternalBehavior. This aggregation contains a variation point
-        although it is not variant. Therefore, this variation point
-        shall not exist in models. See constr_2638.
+        component or composition.
+
+        This reference is optional in case the flat map is used in ECU
+        context. The reference shall be such that it uniquely defines
+        the object instance in the given context. For example, if a data
+        prototype is declared as a role within an SwcInternal Behavior,
+        it is not enough to state the SwcInternal Behavior as context
+        and the aggregated data prototype as target. In addition, the
+        reference shall also include the complete path identifying the
+        instance of the component prototype that contains the particular
+        instance of Swc InternalBehavior. This aggregation contains a
+        variation point although it is not variant. Therefore, this
+        variation point shall not exist in models. See constr_2638.
     :ivar ecu_extract_reference_iref: Refers to the instance in the ECU
         extract. This is valid only, if the FlatMap is used in the
-        context of an ECU extract. The reference shall be such that it
-        uniquely defines the object instance. For example, if a data
-        prototype is declared as a role within an SwcInternalBehavior,
-        it is not enough to state the SwcInternalBehavior as context and
-        the aggregated data prototype as target. In addition, the
-        reference shall also include the complete path identifying
-        instance of the component prototype and the
-        AtomicSoftwareComponentType, which is refered by the particular
-        SwcInternalBehavior. This aggregation contains a variation point
-        although it is not variant. Therefore, this variation point
-        shall not exist in models. See constr_2638.
+        context of an ECU extract.
+
+        The reference shall be such that it uniquely defines the object
+        instance. For example, if a data prototype is declared as a role
+        within an SwcInternalBehavior, it is not enough to state the
+        SwcInternalBehavior as context and the aggregated data prototype
+        as target. In addition, the reference shall also include the
+        complete path identifying instance of the component prototype
+        and the AtomicSoftwareComponentType, which is refered by the
+        particular SwcInternalBehavior. This aggregation contains a
+        variation point although it is not variant. Therefore, this
+        variation point shall not exist in models. See constr_2638.
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for: FlatMap.instance
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -131,7 +141,7 @@ class FlatInstanceDescriptor:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

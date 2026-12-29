@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class State:
     """
-    <div> <h3>State or Province: in an Address</h3> </div>.
+    State or Province: in an Address.
     """
 
     class Meta:

@@ -16,7 +16,7 @@ class CompanyNamePrefType(CompanyNameType):
 
     Attributes:
         prefer_level:
-        type_value: Specify what type  of carrier it comes to.
+        type_value: Specify what type of carrier it comes to.
     """
 
     prefer_level: PreferLevelType = field(

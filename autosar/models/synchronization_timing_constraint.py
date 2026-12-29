@@ -35,27 +35,32 @@ class SynchronizationTimingConstraint:
     This constraint is used to restrict the timing behavior of different,
     but correlated events or event chains, with regard to synchronization.
 
-    Two scenarios are supported: * If
-    (synchronizationConstraintType==responseSynchronization) **
-    TimingDescriptionEvents: An arbitrary number of correlated events which
-    play the role of responses shall occur synchronously with respect to a
-    predefined tolerance. ** TimingDescriptionEventChains: An arbitrary
-    number of correlated event chains with a common stimulus, but different
-    responses, where the responses shall occur synchronously with respect
-    to a predefined tolerance. * If
-    (synchronizationConstraintType==stimulusSynchronization) **
-    TimingDescriptionEvents:An arbitrary number of correlated events which
-    play the role of stimuli shall occur synchronously with respect to a
-    predefined tolerance. ** TimingDescriptionEventChains: An arbitrary
-    number of correlated event chains with a common response, but different
-    stimuli, where the stimuli shall occur synchronously with respect to a
-    predefined tolerance. In case the constraint is imposed on events the
-    following two scenarios are supported: * If
-    (eventOccurrenceKind==singleOccurrence): any of the events shall occur
-    only once in the given time interval. * If
-    (eventOccurrenceKind==multipleOccurrences): any of the events may occur
-    more than once in the given time interval. In other words multiple
-    occurrences of an event within the given time interval are permitted.
+    Two scenarios are supported:
+
+    * If (synchronizationConstraintType==responseSynchronization) **
+      TimingDescriptionEvents: An arbitrary number of correlated events
+      which play the role of responses shall occur synchronously with
+      respect to a predefined tolerance. ** TimingDescriptionEventChains:
+      An arbitrary number of correlated event chains with a common
+      stimulus, but different responses, where the responses shall occur
+      synchronously with respect to a predefined tolerance.
+    * If (synchronizationConstraintType==stimulusSynchronization) **
+      TimingDescriptionEvents:An arbitrary number of correlated events
+      which play the role of stimuli shall occur synchronously with respect
+      to a predefined tolerance. ** TimingDescriptionEventChains: An
+      arbitrary number of correlated event chains with a common response,
+      but different stimuli, where the stimuli shall occur synchronously
+      with respect to a predefined tolerance.
+
+    In case the constraint is imposed on events the following two scenarios
+    are supported:
+
+    * If (eventOccurrenceKind==singleOccurrence): any of the events shall
+      occur only once in the given time interval.
+    * If (eventOccurrenceKind==multipleOccurrences): any of the events may
+      occur more than once in the given time interval. In other words
+      multiple occurrences of an event within the given time interval are
+      permitted.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -68,8 +73,10 @@ class SynchronizationTimingConstraint:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -84,9 +91,10 @@ class SynchronizationTimingConstraint:
         design notes.
     :ivar trace_refs: This association represents the ability to trace
         to upstream requirements / constraints. This supports for
-        example  the bottom up tracing ProjectObjectives &lt;-
-        MainRequirements &lt;- Features &lt;- RequirementSpecs &lt;-
-        BSW/AI
+        example the bottom up tracing
+
+        ProjectObjectives <- MainRequirements <- Features <-
+        RequirementSpecs <- BSW/AI
     :ivar timing_condition_ref: A timing condition the timing constraint
         depends on. In other words it specifies the condition the timing
         constraint holds.
@@ -98,15 +106,14 @@ class SynchronizationTimingConstraint:
         shall occur only once (single occurrence) or multiple times
         (multiple occurrences) in the given time interval.
     :ivar scope_event_refs: The events that are in the scope of the
-        constraint.  Mutually exclusive to scope, see (constr_4522)
+        constraint. Mutually exclusive to scope, see (constr_4522)
     :ivar scope_refs: The event chains that are in the scope of the
-        constraint.  Mutually exclusive to scopeEvent, see
-        (constr_4522).
+        constraint. Mutually exclusive to scopeEvent, see (constr_4522).
     :ivar synchronization_constraint_type: Indicates whether the
         associated events of the SynchronizationTimingConstraint have a
         common stimulus or response.
     :ivar tolerance: The maximum time interval, within which the
-        synchronized events shall occur.  The events may occur in any
+        synchronized events shall occur. The events may occur in any
         order within this time interval. The time interval starts at the
         point-in-time when one of the referenced events occurs.
     :ivar s: Checksum calculated by the user's tool environment for an
@@ -122,7 +129,7 @@ class SynchronizationTimingConstraint:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

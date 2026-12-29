@@ -8,7 +8,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class TableCount:
     """
-    <div> <h3>Table Count</h3> </div>.
+    Table Count.
     """
 
     class Meta:

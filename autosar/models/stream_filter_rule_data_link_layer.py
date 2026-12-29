@@ -19,12 +19,14 @@ class StreamFilterRuleDataLinkLayer:
         field in the Ethernet frame.
     :ivar source_mac_address: Filter to match packets with the source
         MAC address/mask.
-    :ivar vlan_id: Filter of packets with a VlanId. Note: for double
-        tagged Ethernet frames the filter rule primitive will be applied
-        to the C-Tag.
-    :ivar vlan_priority: Filter of packets with a Vlan priority. Note:
-        for double tagged Ethernet frames the filter rule primitive will
-        be applied to the C-Tag.
+    :ivar vlan_id: Filter of packets with a VlanId.
+
+        Note: for double tagged Ethernet frames the filter rule
+        primitive will be applied to the C-Tag.
+    :ivar vlan_priority: Filter of packets with a Vlan priority.
+
+        Note: for double tagged Ethernet frames the filter rule
+        primitive will be applied to the C-Tag.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

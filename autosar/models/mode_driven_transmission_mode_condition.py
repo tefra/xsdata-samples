@@ -15,8 +15,10 @@ class ModeDrivenTransmissionModeCondition:
     referenced modeDeclarations (OR associated) is active.
 
     All referenced modeDeclarations shall be from the same
-    ModeDeclarationGroup. The condition is used to define which
-    TransmissionMode shall be activated using Com_SwitchIpduTxMode.
+    ModeDeclarationGroup.
+
+    The condition is used to define which TransmissionMode shall be
+    activated using Com_SwitchIpduTxMode.
 
     :ivar mode_declaration_refs: Reference to one modeDeclaration which
         is OR associated in the context of the

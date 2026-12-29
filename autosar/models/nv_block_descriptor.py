@@ -50,8 +50,10 @@ class NvBlockDescriptor:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -69,7 +71,9 @@ class NvBlockDescriptor:
         for which kind of service or notification. In case of
         notifications one common callback function is provided by the
         RTE for each individual kind of notification defined by the
-        "role". The aggregation of RoleBasedPortAssignment is subject to
+        "role".
+
+        The aggregation of RoleBasedPortAssignment is subject to
         variability with the purpose to support the conditional
         existence of ports.
     :ivar constant_value_mapping_refs: Reference to the
@@ -80,26 +84,33 @@ class NvBlockDescriptor:
     :ivar instantiation_data_def_propss: The purpose of
         InstantiationDataDefProps are the refinement of some data def
         properties of individual instantiations within the context of a
-        NvBlockSwComponentType. The aggregation of
-        InstantiationDataDefProps is subject to variability with the
-        purpose to support the conditional existence of ports, component
-        internal memory objects and those attributes.
+        NvBlockSwComponentType.
+
+        The aggregation of InstantiationDataDefProps is subject to
+        variability with the purpose to support the conditional
+        existence of ports, component internal memory objects and those
+        attributes.
     :ivar mode_switch_event_triggered_activitys: This represents the
         collection of ModeSwitchEventTriggeredActivities related to the
         enclosing NvBlockDescriptor.
     :ivar nv_block_data_mappings: Defines the mapping between the
         VariableDataPrototypes in the NvBlockComponents ports and the
-        VariableDataPrototypes of the RAM Block. The aggregation of
-        NvBlockDataMapping is subject to variability with the purpose to
-        support the conditional existence of nv data ports.
+        VariableDataPrototypes of the RAM Block.
+
+        The aggregation of NvBlockDataMapping is subject to variability
+        with the purpose to support the conditional existence of nv data
+        ports.
     :ivar nv_block_needs: Specifies the abstract needs on the
         configuration of the NVRAM Manager for the single NVRAM Block
-        described by this NvBlockDescriptor. In addition, it may define
-        requirements for writing strategies in an implementation of an
-        NvBlockSwComponentType by the RTE. Please note that the
-        attributes nDataSets and nRomBlocks are not relevant for this
-        aggregation because the RTE will allocate just one block anyway.
-        In a different context, however, they do make sense.
+        described by this NvBlockDescriptor.
+
+        In addition, it may define requirements for writing strategies
+        in an implementation of an NvBlockSwComponentType by the RTE.
+
+        Please note that the attributes nDataSets and nRomBlocks are not
+        relevant for this aggregation because the RTE will allocate just
+        one block anyway. In a different context, however, they do make
+        sense.
     :ivar ram_block: Defines the RAM Block of the NVRAM Block provided
         by NvBlockSwComponentType. This aggregation contains a variation
         point although it is not variant. Therefore, this variation
@@ -140,7 +151,7 @@ class NvBlockDescriptor:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

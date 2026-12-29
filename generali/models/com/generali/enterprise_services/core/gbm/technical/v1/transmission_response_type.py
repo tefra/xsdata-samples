@@ -12,8 +12,8 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbm/technical/v1"
 @dataclass(kw_only=True)
 class TransmissionResponseType(BaseGbmtype):
     """
-    <description xmlns="">The definition of the response message that
-    supports retrieve of a agreement</description>.
+    The definition of the response message that supports retrieve of a
+    agreement.
     """
 
     status: str = field(

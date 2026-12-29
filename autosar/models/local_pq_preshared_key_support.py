@@ -20,9 +20,9 @@ class LocalPqPresharedKeySupport:
         PPK ) and their post-quantum pre-shared key identifiers (
         PKK_IDs ).
     :ivar remote_pq_preshared_key_mandatory_support: This boolean
-        attribute defines whether the usage of the post-quantum pre-
-        shared keys is mandatory or not for communication with the local
-        node.
+        attribute defines whether the usage of the post-quantum
+        pre-shared keys is mandatory or not for communication with the
+        local node.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

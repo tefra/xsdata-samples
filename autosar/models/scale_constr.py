@@ -21,8 +21,8 @@ class ScaleConstr:
         specific messages of a constraint checker. The constraints
         cannot be associated in the meta-model, therefore shortLabel is
         somehow a substitute for shortName.
-    :ivar desc: &lt;desc&gt; represents a general but brief description
-        of the object in question.
+    :ivar desc: <desc> represents a general but brief description of the
+        object in question.
     :ivar lower_limit: This specifies the lower limit of the scale.
     :ivar upper_limit: This specifies the upper limit of a the scale.
     :ivar s: Checksum calculated by the user's tool environment for an

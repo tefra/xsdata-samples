@@ -32,10 +32,11 @@ class RptContainer:
     Additionally it may contain further rptContainers if the byPassPoint is
     not atomic. For example a byPassPoint referencing to a RunnableEntity
     may contain rptContainers referring to the data access points of the
-    RunnableEntity. The RptContainer structure on M1 shall follow the M1
-    structure of the Software Component Descriptions. The category
-    attribute denotes which level of the Software Component Description is
-    annotated.
+    RunnableEntity.
+
+    The RptContainer structure on M1 shall follow the M1 structure of the
+    Software Component Descriptions. The category attribute denotes which
+    level of the Software Component Description is annotated.
 
     :ivar short_name: This specifies an identifying shortName for the
         object. It needs to be unique within its context and is intended
@@ -48,8 +49,10 @@ class RptContainer:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -63,12 +66,12 @@ class RptContainer:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar by_pass_point_irefs: byPassPoint describes the required
-        preparation of the host ECU. At a byPassPoint  the host ECU
-        shall be capable to communicate with a RPT System in order to
-        support the execution of the rapid prototyping algorithms with
-        the original data calculated by the host system and to replace
-        dedicated results of  the host system by the results of the
-        rapid prototyping algorithm.
+        preparation of the host ECU. At a byPassPoint the host ECU shall
+        be capable to communicate with a RPT System in order to support
+        the execution of the rapid prototyping algorithms with the
+        original data calculated by the host system and to replace
+        dedicated results of the host system by the results of the rapid
+        prototyping algorithm.
     :ivar explicit_rpt_profile_selection_refs: This attribute defines
         the applicable RptProfiles for the specific RptContainer. If not
         any references to a specific RptProfile is defined, all
@@ -105,7 +108,7 @@ class RptContainer:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

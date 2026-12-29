@@ -8,7 +8,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class Fax:
     """
-    <div> <h3>Fax Number: in an Address</h3> </div>.
+    Fax Number: in an Address.
     """
 
     class Meta:

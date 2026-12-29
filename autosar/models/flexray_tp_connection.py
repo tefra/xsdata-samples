@@ -23,17 +23,18 @@ class FlexrayTpConnection:
     A connection identifies the sender and the receiver of this particular
     communication.
 
-    The FlexRayTp module routes a Pdu through this connection. In a System
-    Description the references to the PduPools are mandatory. In an ECU
-    Extract these references can be optional: On unicast connections these
-    references are always mandatory. On multicast the txPduPool is
-    mandatory on the sender side. The rxPduPool is mandatory on the
-    receiver side. On Gateway ECUs both references are mandatory.
+    The FlexRayTp module routes a Pdu through this connection.
+
+    In a System Description the references to the PduPools are mandatory.
+    In an ECU Extract these references can be optional: On unicast
+    connections these references are always mandatory. On multicast the
+    txPduPool is mandatory on the sender side. The rxPduPool is mandatory
+    on the receiver side. On Gateway ECUs both references are mandatory.
 
     :ivar ident: This adds the ability to become referrable to
         TpConnection.
     :ivar bandwidth_limitation: Specifies whether the connection
-        requires a  bandwidth limitation or not.
+        requires a bandwidth limitation or not.
     :ivar direct_tp_sdu_ref: Reference to the IPdu that is segmented by
         the Transport Protocol.
     :ivar multicast_ref: TP address for 1:n connections.
@@ -44,21 +45,25 @@ class FlexrayTpConnection:
         the additional second direction.
     :ivar rx_pdu_pool_ref: A connection has a reference to a set of
         NPdus (FrTpRxPduPool) which are defined for receiving data via
-        this particular connection. The following constraint is valid
-        only for the System Extract/ECU Extract: In case this connection
-        is applied to the transmitter the rxPduPool holds the actually
-        received NPdus. In case this connection is applied to the
-        receiver the rxPduPool holds the actually sent NPdus.
+        this particular connection.
+
+        The following constraint is valid only for the System
+        Extract/ECU Extract: In case this connection is applied to the
+        transmitter the rxPduPool holds the actually received NPdus. In
+        case this connection is applied to the receiver the rxPduPool
+        holds the actually sent NPdus.
     :ivar tp_connection_control_ref: Reference to the connection
         control.
     :ivar transmitter_ref: The source of the TP connection.
     :ivar tx_pdu_pool_ref: A connection has a reference to a set of
         NPdus (FrTpTxPduPool) which are defined for sending data via
-        this particular connection. The following constraint is valid
-        only for the System Extract/ECU Extract: In case this connection
-        is applied to the transmitter the txPduPool holds the actually
-        sent NPdus. In case this connection is applied to the receiver
-        the txPduPool holds the actually received NPdus.
+        this particular connection.
+
+        The following constraint is valid only for the System
+        Extract/ECU Extract: In case this connection is applied to the
+        transmitter the txPduPool holds the actually sent NPdus. In case
+        this connection is applied to the receiver the txPduPool holds
+        the actually received NPdus.
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for:
         FlexrayTpConfig.tpConnection

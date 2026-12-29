@@ -44,8 +44,10 @@ class SenderReceiverInterface:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -67,21 +69,29 @@ class SenderReceiverInterface:
         blueprintable element will be modifiable or not modifiable.
     :ivar short_name_pattern: This attribute represents the pattern
         which shall be used to build the shortName of the derived
-        elements. As of now it is modeled as a String.  In general it
-        should follow the pattern: pattern = (placeholder | namePart)*
-        placeholder = "{" namePart "}" namePart = identifier | "_" This
-        is subject to be refined in subsequent versions. Note that this
-        is marked as obsolete. Use the xml attribute namePattern instead
-        as it applies to Identifier and CIdentifier (shortName, symbol
-        etc.)
+        elements. As of now it is modeled as a String. In general it
+        should follow the pattern:
+
+        pattern = (placeholder | namePart)* placeholder = "{" namePart
+        "}" namePart = identifier | "_"
+
+        This is subject to be refined in subsequent versions.
+
+        Note that this is marked as obsolete. Use the xml attribute
+        namePattern instead as it applies to Identifier and CIdentifier
+        (shortName, symbol etc.)
     :ivar is_service: This flag is set if the PortInterface is to be
-        used for communication between an * ApplicationSwComponentType
-        or * ServiceProxySwComponentType or *
-        SensorActuatorSwComponentType or *
-        ComplexDeviceDriverSwComponentType * ServiceSwComponentType *
-        EcuAbstractionSwComponentType and a ServiceSwComponentType
-        (namely an AUTOSAR Service) located on the same ECU. Otherwise
-        the flag is not set.
+        used for communication between an
+
+        * ApplicationSwComponentType or
+        * ServiceProxySwComponentType or
+        * SensorActuatorSwComponentType or
+        * ComplexDeviceDriverSwComponentType
+        * ServiceSwComponentType
+        * EcuAbstractionSwComponentType
+
+        and a ServiceSwComponentType (namely an AUTOSAR Service) located
+        on the same ECU. Otherwise the flag is not set.
     :ivar namespaces: This represents the SymbolProps used for the
         definition of a hierarchical namespace applicable for the
         generation of code artifacts out of the definition of a
@@ -110,7 +120,7 @@ class SenderReceiverInterface:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

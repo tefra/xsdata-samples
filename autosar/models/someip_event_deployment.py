@@ -60,8 +60,10 @@ class SomeipEventDeployment:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -97,20 +99,23 @@ class SomeipEventDeployment:
     :ivar event_reception_default_value: Value used to fill the Event
         data on the receiver side, if less data than expected is
         received. The value is expected to cover the entire expected
-        event network payload. The value specification is supposed to
-        take the order of serialized representation of the data on the
-        network, as opposed to the order of elements in a data type
-        description. This aggregation contains a variation point
-        although it is not variant. Therefore, this variation point
-        shall not exist in models. See constr_2638.
+        event network payload.
+
+        The value specification is supposed to take the order of
+        serialized representation of the data on the network, as opposed
+        to the order of elements in a data type description. This
+        aggregation contains a variation point although it is not
+        variant. Therefore, this variation point shall not exist in
+        models. See constr_2638.
     :ivar maximum_segment_length: This attribute describes the length in
         bytes of the SOME/IP segment. This includes 8 bytes for the
         Request ID, Protocol Version, Interface Version, Message Type
-        and Return Code and 4 additional SOME/IP TP bytes. If this
-        attribute is set to a value and the data length is larger than
-        maximumSegmentLength then the corresponding SOME/IP message will
-        be segmented into smaller parts that are transmitted over the
-        network.
+        and Return Code and 4 additional SOME/IP TP bytes.
+
+        If this attribute is set to a value and the data length is
+        larger than maximumSegmentLength then the corresponding SOME/IP
+        message will be segmented into smaller parts that are
+        transmitted over the network.
     :ivar segment_reception_timeout_time: Timer to monitor the
         successful reception of segments (in seconds) in SOME/IP.
     :ivar separation_time: Sets the duration of the minimum time in
@@ -133,7 +138,7 @@ class SomeipEventDeployment:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

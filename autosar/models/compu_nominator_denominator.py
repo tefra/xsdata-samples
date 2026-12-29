@@ -14,8 +14,8 @@ class CompuNominatorDenominator:
     Nominator or as Denominator.
 
     :ivar v: this is the list of polynomial factors. Note that the first
-        vf represents the power=0.  The polynomial is v[0] * x^0 + v[1]
-        * x^1 ...
+        vf represents the power=0. The polynomial is v[0] * x^0 + v[1] *
+        x^1 ...
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

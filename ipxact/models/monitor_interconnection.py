@@ -25,14 +25,16 @@ class MonitorInterconnection:
     :ivar short_description:
     :ivar description:
     :ivar monitored_active_interface: Describes an active interface of
-        the design that all the monitors will be connected to. The
-        componentInterfaceRef and busRef attributes indicate the
+        the design that all the monitors will be connected to.
+
+        The componentInterfaceRef and busRef attributes indicate the
         instance name and bus interface name. The optional path
         attribute indicates the hierarchical instance name path to the
         component.
     :ivar monitor_interface: Describes a list of monitor interfaces that
-        are connected to the single active interface. The
-        componentInterfaceRef and busRef attributes indicate the
+        are connected to the single active interface.
+
+        The componentInterfaceRef and busRef attributes indicate the
         instance name and bus interface name. The optional path
         attribute indicates the hierarchical instance name path to the
         component.

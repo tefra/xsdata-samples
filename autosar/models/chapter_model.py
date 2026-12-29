@@ -35,8 +35,13 @@ class ChapterModel:
     This is the basic content model of a chapter except the Chapter title.
 
     This can be utilized in general chapters as well as in predefined
-    chapters. A chapter has content on three levels: 1. chapter content 2.
-    topics 3. subchapters.
+    chapters.
+
+    A chapter has content on three levels:
+
+    1. chapter content
+    2. topics
+    3. subchapters
 
     :ivar choice:
     :ivar topic_1_or_msr_query_topic_1:

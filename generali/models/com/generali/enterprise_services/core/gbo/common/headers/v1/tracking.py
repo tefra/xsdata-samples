@@ -14,8 +14,7 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class Tracking(TrackingType):
     """
-    <description xmlns="">Holds in-flight tracking
-    information.</description>.
+    Holds in-flight tracking information.
     """
 
     class Meta:

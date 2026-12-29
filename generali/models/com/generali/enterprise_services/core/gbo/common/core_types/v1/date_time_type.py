@@ -12,24 +12,14 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class DateTimeType:
     """
-    <ns1:UniqueID
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">UNDT000004</ns1:UniqueID>
-    <ns1:Acronym
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">CCT</ns1:Acronym>
-    <ns1:DictionaryEntryName
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Date
-    Time.
-
-    Type</ns1:DictionaryEntryName> <ns1:Version
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">2.01</ns1:Version>
-    <ns1:Definition
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">A
-    particular point in the progression of time together with the relevant
-    supplementary information.</ns1:Definition>
-    <ns1:PrimaryRepresentationTerm
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Date
-    Time</ns1:PrimaryRepresentationTerm> <ns1:PrimitiveType
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">dateTime</ns1:PrimitiveType>.
+    - UniqueID: UNDT000004
+    - Acronym: CCT
+    - DictionaryEntryName: Date Time. Type
+    - Version: 2.01
+    - Definition: A particular point in the progression of time together
+      with the relevant supplementary information.
+    - PrimaryRepresentationTerm: Date Time
+    - PrimitiveType: dateTime
     """
 
     value: XmlDateTime = field()

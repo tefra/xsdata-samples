@@ -21,7 +21,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class VolumeIssueGroup:
     """
-    <div> <h3>Translated Title Group</h3> </div>.
+    Translated Title Group.
     """
 
     class Meta:

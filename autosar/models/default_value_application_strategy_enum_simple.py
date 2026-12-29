@@ -14,7 +14,7 @@ class DefaultValueApplicationStrategyEnumSimple(StrEnum):
         processing.
     :cvar DEFAULT_IF_UNDEFINED: If the AUTOSAR model does not explicitly
         specify a value, then the apply the AUTOSAR defined default
-        value  before further validation or processing.
+        value before further validation or processing.
     :cvar NO_DEFAULT: do not apply the AUTOSAR defined default value
     """
 

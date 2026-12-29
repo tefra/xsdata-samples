@@ -12,10 +12,11 @@ class NmtokenString:
 
     Typical usages are, for example, the names of type emitters, protocols,
     or profiles. For details see NMTOKEN definition on the W3C website
-    (https://www.w3.org/TR/xml/#NT-Nmtoken). Note: Although NameToken
-    supports a wide range of characters, the actually allowed patterns for
-    a certain attribute typed by NameToken may be further restricted by the
-    specification of that attribute.
+    (https://www.w3.org/TR/xml/#NT-Nmtoken).
+
+    Note: Although NameToken supports a wide range of characters, the
+    actually allowed patterns for a certain attribute typed by NameToken
+    may be further restricted by the specification of that attribute.
 
     :ivar value:
     :ivar s: Checksum calculated by the user's tool environment for an

@@ -42,8 +42,10 @@ class LinTpNode:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -57,10 +59,11 @@ class LinTpNode:
         Values). These are not intended as documentation but are mere
         design notes.
     :ivar connector_ref: Association to a CommunicationConnector in the
-        topology description. In a System Description this reference is
-        mandatory. In an ECU Extract this reference is optional
-        (references to ECUs that are not part of the ECU Extract shall
-        be avoided).
+        topology description.
+
+        In a System Description this reference is mandatory. In an ECU
+        Extract this reference is optional (references to ECUs that are
+        not part of the ECU Extract shall be avoided).
     :ivar drop_not_requested_nad: Configures if TP Frames of not
         requested LIN-Slaves are dropped or not.
     :ivar max_number_of_resp_pending_frames: Configures the maximum
@@ -86,7 +89,7 @@ class LinTpNode:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

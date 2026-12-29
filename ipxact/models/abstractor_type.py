@@ -35,14 +35,20 @@ class AbstractorType:
     :ivar short_description:
     :ivar description:
     :ivar abstractor_mode: Define the mode for the interfaces on this
-        abstractor. For initiator the first interface connects to the
-        initiator, the second connects to the mirroredInitiator For
-        target the first interface connects to the mirroredTarget the
-        second connects to the target For direct the first interface
-        connects to the initiator, the second connects to the target For
-        system the first interface connects to the system, the second
-        connects to the mirroredSystem. For system the group attribute
-        is required
+        abstractor.
+
+        For initiator the first interface connects to the initiator, the
+        second connects to the mirroredInitiator
+
+        For target the first interface connects to the mirroredTarget
+        the second connects to the target
+
+        For direct the first interface connects to the initiator, the
+        second connects to the target
+
+        For system the first interface connects to the system, the
+        second connects to the mirroredSystem. For system the group
+        attribute is required
     :ivar bus_type: The bus type of both interfaces. Refers to bus
         definition using vendor, library, name, version attributes.
     :ivar abstractor_interfaces: The interfaces supported by this

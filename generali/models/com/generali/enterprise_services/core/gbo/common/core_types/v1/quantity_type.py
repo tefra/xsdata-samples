@@ -11,50 +11,38 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class QuantityType:
     """
-    <ns1:UniqueID
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">UNDT000009</ns1:UniqueID>
-    <ns1:Acronym
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">CCT</ns1:Acronym>
-    <ns1:DictionaryEntryName
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Quantity.
-
-    Type</ns1:DictionaryEntryName> <ns1:Version
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">2.01</ns1:Version>
-    <ns1:Definition
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">A
-    counted number of non-monetary units possibly including
-    fractions.</ns1:Definition> <ns1:PrimaryRepresentationTerm
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Quantity</ns1:PrimaryRepresentationTerm>
-    <ns1:PrimitiveType
-    xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">decimal</ns1:PrimitiveType>.
+    - UniqueID: UNDT000009
+    - Acronym: CCT
+    - DictionaryEntryName: Quantity. Type
+    - Version: 2.01
+    - Definition: A counted number of non-monetary units possibly including
+      fractions.
+    - PrimaryRepresentationTerm: Quantity
+    - PrimitiveType: decimal
 
     :ivar value:
-    :ivar unit_code: <ns1:Name
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Quantity.
-        Unit. Code</ns1:Name> <ns1:Definition
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">The
-        unit of the quantity</ns1:Definition> <ns1:PrimitiveType
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">string</ns1:PrimitiveType>
-    :ivar unit_code_list_id: <ns1:Name
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Quantity
-        Unit. Code List. Identifier</ns1:Name> <ns1:Definition
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">The
-        quantity unit code list.</ns1:Definition> <ns1:PrimitiveType
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">string</ns1:PrimitiveType>
-    :ivar unit_code_list_agency_id: <ns1:Name
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Quantity
-        Unit. Code List Agency. Identifier</ns1:Name> <ns1:Definition
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">The
-        identification of the agency that maintains the quantity unit
-        code list</ns1:Definition> <ns1:PrimitiveType
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">string</ns1:PrimitiveType>
-    :ivar unit_code_list_agency_name: <ns1:Name
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">Quantity
-        Unit. Code List Agency. Name</ns1:Name> <ns1:Definition
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">The
-        name of the agency which maintains the quantity unit code
-        list.</ns1:Definition> <ns1:PrimitiveType
-        xmlns:ns1="urn:un:unece:uncefact:documentation:standard:CoreComponentsTechnicalSpecification:2">string</ns1:PrimitiveType>
+    :ivar unit_code:
+
+        - Name: Quantity. Unit. Code
+        - Definition: The unit of the quantity
+        - PrimitiveType: string
+    :ivar unit_code_list_id:
+
+        - Name: Quantity Unit. Code List. Identifier
+        - Definition: The quantity unit code list.
+        - PrimitiveType: string
+    :ivar unit_code_list_agency_id:
+
+        - Name: Quantity Unit. Code List Agency. Identifier
+        - Definition: The identification of the agency that maintains
+          the quantity unit code list
+        - PrimitiveType: string
+    :ivar unit_code_list_agency_name:
+
+        - Name: Quantity Unit. Code List Agency. Name
+        - Definition: The name of the agency which maintains the
+          quantity unit code list.
+        - PrimitiveType: string
     """
 
     value: Decimal = field()

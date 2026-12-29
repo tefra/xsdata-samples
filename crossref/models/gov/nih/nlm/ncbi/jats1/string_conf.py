@@ -50,7 +50,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class StringConf:
     """
-    <div> <h3>String Conference Name</h3> </div>.
+    String Conference Name.
     """
 
     class Meta:

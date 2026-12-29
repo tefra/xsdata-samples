@@ -12,7 +12,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class PrivateChar:
     """
-    <div> <h3>Private Character (Custom or Unicode)</h3> </div>.
+    Private Character (Custom or Unicode).
     """
 
     class Meta:

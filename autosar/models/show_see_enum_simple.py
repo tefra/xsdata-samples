@@ -7,7 +7,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
 class ShowSeeEnumSimple(StrEnum):
     """
-    :cvar NO_SHOW_SEE: The word "see" is '''not''' rendered before  the
+    :cvar NO_SHOW_SEE: The word "see" is '''not''' rendered before the
         reference.
     :cvar SHOW_SEE: The word "see"is rendered before the reference.
     """

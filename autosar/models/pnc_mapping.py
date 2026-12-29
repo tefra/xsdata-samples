@@ -48,8 +48,10 @@ class PncMapping:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Describable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -61,8 +63,8 @@ class PncMapping:
     :ivar dynamic_pnc_mapping_pdu_group_refs: Reference to an
         ISignalIPduGroup that allows mapping of this PNC without
         statically mapping this PNC directly to a channel. This is
-        needed to describe dynamic PNCs that can be learned only at run-
-        time and which have also a relation to an ISignalIPduGroup.
+        needed to describe dynamic PNCs that can be learned only at
+        run-time and which have also a relation to an ISignalIPduGroup.
     :ivar ident: This adds the ability to become referrable to
         PncMapping.
     :ivar physical_channel_refs: This reference maps the partial network

@@ -26,7 +26,7 @@ class MacSecLocalKayProps:
         (Integrity Check Value).
     :ivar global_kay_props_ref: Reference to properties that are shared
         between MAC Security Key Agreement Entities.
-    :ivar key_server_priority: This attribute defines the  key-server
+    :ivar key_server_priority: This attribute defines the key-server
         priority.
     :ivar mka_participant_refs: Reference to MKA participant settings
         supported on the CouplingPort.

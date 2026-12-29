@@ -8,7 +8,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class UnderlineEnd:
     """
-    <div> <h3>Underline End</h3> </div>.
+    Underline End.
     """
 
     class Meta:

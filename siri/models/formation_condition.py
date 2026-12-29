@@ -12,10 +12,8 @@ __NAMESPACE__ = "http://www.siri.org.uk/siri"
 @dataclass(kw_only=True)
 class FormationCondition(FormationConditionStructure):
     """
-    Information about a change of the formation (e.g.
-
-    TRAIN composition) or changes of vehicles within the formation. (since
-    SIRI 2.1).
+    Information about a change of the formation (e.g. TRAIN composition) or
+    changes of vehicles within the formation. (since SIRI 2.1).
     """
 
     class Meta:

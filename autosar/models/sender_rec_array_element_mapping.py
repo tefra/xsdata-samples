@@ -27,13 +27,15 @@ class SenderRecArrayElementMapping:
     SenderReceiverToSignalGroupMapping is typed by an ApplicationDataType
     the reference to the ApplicationArrayElement shall be used. If the
     VariableDataPrototype is typed by the ImplementationDataType the
-    reference to the ImplementationArrayElement shall be used. If the
-    element is composite, there will be no mapping to the SystemSignal
-    (multiplicity 0). In this case the ArrayElementMapping element will
-    aggregate the TypeMapping element. In that way also the composite
-    datatypes can be mapped to SystemSignals. Regardless whether composite
-    or primitive array element is mapped the indexed element always needs
-    to be specified.
+    reference to the ImplementationArrayElement shall be used.
+
+    If the element is composite, there will be no mapping to the
+    SystemSignal (multiplicity 0). In this case the ArrayElementMapping
+    element will aggregate the TypeMapping element. In that way also the
+    composite datatypes can be mapped to SystemSignals.
+
+    Regardless whether composite or primitive array element is mapped the
+    indexed element always needs to be specified.
 
     :ivar complex_type_mapping: This aggregation will be used if the
         element is composite.
@@ -232,7 +234,9 @@ class SenderRecRecordElementMapping:
     VariableDataPrototype is typed by the ImplementationDataType the
     reference implementationRecordElement shall be used. Either the
     implementationRecordElement or applicationRecordElement reference shall
-    be used. If the element is composite, there will be no mapping to the
+    be used.
+
+    If the element is composite, there will be no mapping to the
     SystemSignal (multiplicity 0). In this case the RecordElementMapping
     element will aggregate the complexTypeMapping element. In that way also
     the composite datatypes can be mapped to SystemSignals.

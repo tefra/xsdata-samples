@@ -12,7 +12,7 @@ class FrameEnumSimple(StrEnum):
     :cvar NONE: No borders around the table
     :cvar SIDES: Borders at the sides of the table
     :cvar TOP: Border at the top of the table
-    :cvar TOPBOT: Borders at the top and bottom of  the table
+    :cvar TOPBOT: Borders at the top and bottom of the table
     """
 
     ALL = "ALL"

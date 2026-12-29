@@ -15,12 +15,12 @@ class FlexrayNmScheduleVariantSimple(StrEnum):
         PDU corresponds to the NM-Vote
     :cvar SCHEDULE_VARIANT_3: NM-Vote and NM-Data are transmitted in the
         static segment in separate PDUs. This alternative is not
-        recommended =&gt; Alternative 1 should be used instead.
+        recommended => Alternative 1 should be used instead.
     :cvar SCHEDULE_VARIANT_4: NM-Vote transmitted in static and NM-Data
         transmitted in dynamic segment.
-    :cvar SCHEDULE_VARIANT_5: NM-Vote is transmitted in dynamic and NM-
-        Data is transmitted in static segment. This alternative is not
-        recommended =&gt; Variants 2 or 6 should be used instead.
+    :cvar SCHEDULE_VARIANT_5: NM-Vote is transmitted in dynamic and
+        NM-Data is transmitted in static segment. This alternative is
+        not recommended => Variants 2 or 6 should be used instead.
     :cvar SCHEDULE_VARIANT_6: NM-Vote and NM-Data are transmitted in
         dynamic segment in separate PDUs.
     :cvar SCHEDULE_VARIANT_7: NM-Vote and a copy of the CBV are

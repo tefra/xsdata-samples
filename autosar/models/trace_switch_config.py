@@ -38,8 +38,10 @@ class TraceSwitchConfig:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -65,8 +67,12 @@ class TraceSwitchConfig:
         TraceSwitchConfig.
     :ivar trace_message_ref: Reference to the DltMessage that has to be
         routed in the trace switch.
-    :ivar trace_switch: Defines how the message is routed, either to *
-        ARTI trace, * Logger (default), * ARTI trace and logger * None
+    :ivar trace_switch: Defines how the message is routed, either to
+
+        * ARTI trace,
+        * Logger (default),
+        * ARTI trace and logger
+        * None
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning
@@ -80,7 +86,7 @@ class TraceSwitchConfig:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

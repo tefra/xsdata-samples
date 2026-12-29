@@ -14,8 +14,7 @@ __NAMESPACE__ = (
 @dataclass(kw_only=True)
 class QueryResult(QueryResultType):
     """
-    <description xmlns="">A header providing meta-data about the result of
-    a query.</description>.
+    A header providing meta-data about the result of a query.
     """
 
     class Meta:

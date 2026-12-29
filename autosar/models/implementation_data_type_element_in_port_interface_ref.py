@@ -28,7 +28,7 @@ class ImplementationDataTypeElementInPortInterfaceRef:
 
     :ivar tag_id: This attribute represents the ability to specify a
         tag-id for the serialization of a specific DataPrototype in the
-        context of a (potentially deeply-nested) composite  data
+        context of a (potentially deeply-nested) composite data
         structure.
     :ivar root_data_prototype_ref: This refers to the
         AutosarDataPrototype which is typed by the

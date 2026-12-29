@@ -53,8 +53,10 @@ class DiagnosticComControlClass:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -82,17 +84,21 @@ class DiagnosticComControlClass:
         necessary to refer to individual CommunicatuionClusters because
         there could be private CommunicationClusters in the System
         Extract that are not subject to the service "communication
-        control". By referring to the applicable CommunicationClusters
-        it can be made sure that only the affected CommunicationClusters
-        are accessed.
+        control".
+
+        By referring to the applicable CommunicationClusters it can be
+        made sure that only the affected CommunicationClusters are
+        accessed.
     :ivar all_physical_channels: This reference represents the semantics
         that all available channels shall be affected. It is still
         necessary to refer to individual EthernetPhysicalChannels
         because there could be private VLANs (and thus private
         EthernetPhysicalChannels) in the System Extract that are not
-        subject to the service "communication control". By referring to
-        the applicable EthernetPhysicalChannels it can be made sure that
-        only the affected EthernetPhysicalChannels are accessed.
+        subject to the service "communication control".
+
+        By referring to the applicable EthernetPhysicalChannels it can
+        be made sure that only the affected EthernetPhysicalChannels are
+        accessed.
     :ivar specific_channels: This represents the ability to add
         additional attributes to the case that only specific channels
         are supposed to be considered,
@@ -113,7 +119,7 @@ class DiagnosticComControlClass:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

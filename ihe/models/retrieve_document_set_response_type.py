@@ -44,12 +44,12 @@ class RetrieveDocumentSetResponseType:
         new_repository_unique_id
             This identifies the Document Repository that will support
             retrieval of the document created as a result of retrieval of
-            the On-Demand Document.  This is required when the On-Demand
+            the On-Demand Document. This is required when the On-Demand
             Document Source supports the Persistence of Retrieved Documents
             Option.
         new_document_unique_id
             This identifies the document returned in the response when
-            retrieval is of an On-Demand Document.  This is required when
+            retrieval is of an On-Demand Document. This is required when
             retrieval is of an On-Demand Document.
         mime_type
         document

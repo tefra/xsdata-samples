@@ -43,8 +43,8 @@ class MetadataSetType(MetadataSetBaseType):
     :ivar reporting_end_date: The reportingEndDate indicates the
         inclusive end time of the data reported in the data or metadata
         set.
-    :ivar publication_year: The publicationYear holds the ISO 8601 four-
-        digit year.
+    :ivar publication_year: The publicationYear holds the ISO 8601
+        four-digit year.
     :ivar publication_period: The publicationPeriod specifies the period
         of publication of the data or metadata in terms of whatever
         provisioning agreements might be in force (i.e., "Q1 2005" if

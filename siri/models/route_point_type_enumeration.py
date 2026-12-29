@@ -27,8 +27,8 @@ class RoutePointTypeEnumeration(StrEnum):
         value 'origin' (TPEG Pti15_1 - start point).
     :cvar STOP: DEPRECATED since SIRI 2.1 (TPEG Pti15_3 - stop)
     :cvar VIA: DEPRECATED since SIRI 2.1 (TPEG Pti15_4 - via)
-    :cvar NOT_STOPPING: DEPRECATED since SIRI 2.1 (TPEG Pti15_5 - not-
-        stopping)
+    :cvar NOT_STOPPING: DEPRECATED since SIRI 2.1 (TPEG Pti15_5 -
+        not-stopping)
     :cvar TEMPORARY_STOP: DEPRECATED since SIRI 2.1 (TPEG Pti15_6 -
         temporary stop)
     :cvar TEMPORARILY_NOT_STOPPING: DEPRECATED since SIRI 2.1 (TPEG

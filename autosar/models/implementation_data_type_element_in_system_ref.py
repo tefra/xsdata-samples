@@ -33,7 +33,7 @@ class ImplementationDataTypeElementInSystemRef:
 
     :ivar tag_id: This attribute represents the ability to specify a
         tag-id for the serialization of a specific DataPrototype in the
-        context of a (potentially deeply-nested) composite  data
+        context of a (potentially deeply-nested) composite data
         structure.
     :ivar base_ref: System that defines the context in which the
         ImplementationDataTypeElement is defined.

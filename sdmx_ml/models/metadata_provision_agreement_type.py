@@ -20,9 +20,9 @@ class MetadataProvisionAgreementType(MetadataProvisionAgreementBaseType):
     describe how the registry must behave when data or metadata is
     registered against this provision agreement are supplied.
 
-    :ivar metadataflow: Metadataflow provides a reference to a pre-
-        existing metadataflow in the registry. The reference is provided
-        via a URN and/or a full set of reference fields.
+    :ivar metadataflow: Metadataflow provides a reference to a
+        pre-existing metadataflow in the registry. The reference is
+        provided via a URN and/or a full set of reference fields.
     :ivar metadata_provider: MetadataProvider provides a reference to a
         pre-existing metadata provider in the registry. The reference is
         provided via a URN and/or a full set of reference fields.

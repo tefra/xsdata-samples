@@ -13,6 +13,7 @@ class DdsLatencyBudget:
     Describes the DDS LATENCY_BUDGET QoS policy.
 
     :ivar latency_budget_duration: See "LATENCY_BUDGET" chapter of DDS.
+
         Time given in seconds.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if

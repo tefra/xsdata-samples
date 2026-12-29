@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class Rt:
     """
-    <div> <h3>Ruby Textual Annotation</h3> </div>.
+    Ruby Textual Annotation.
     """
 
     class Meta:

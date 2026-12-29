@@ -12,7 +12,7 @@ __NAMESPACE__ = "http://www.ncbi.nlm.nih.gov/JATS1"
 @dataclass(kw_only=True)
 class RestrictedBy:
     """
-    <div> <h3>Restricted-by Model</h3> </div>.
+    Restricted-by Model.
     """
 
     class Meta:

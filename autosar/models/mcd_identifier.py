@@ -12,11 +12,13 @@ class McdIdentifier:
     systems and shall follow the restrictions for an ASAM ASAP2 ident.
 
     For detailed syntax see the xsd.pattern. The size limitations are not
-    captured. McdIdentifiers are random names which may contain characters
-    A through Z, a through z, underscore (_), numerals 0 through 9, points
-    (‘.’) and brackets ( ‘[‘,’]’ ). However, the following limitations
-    apply: the first character shall be a letter or an underscore, brackets
-    shall occur in pairs at the end of a partial string and shall contain a
+    captured.
+
+    McdIdentifiers are random names which may contain characters A through
+    Z, a through z, underscore (_), numerals 0 through 9, points (‘.’) and
+    brackets ( ‘[‘,’]’ ). However, the following limitations apply: the
+    first character shall be a letter or an underscore, brackets shall
+    occur in pairs at the end of a partial string and shall contain a
     number or an alpha-numerical string (description of the index of an
     array element).
 

@@ -48,8 +48,10 @@ class CanControllerConfiguration:
         inside the limits defined by the Phase Buffer Segments to
         compensate for edge phase errors.
     :ivar time_seg_1: Specifies phase segment 1 in time quantas.
+
         timeSeg1 = Phase_Seg1
     :ivar time_seg_2: Specifies phase segment 2 in time quantas.
+
         timeSeg2 = Phase_Seg2
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if

@@ -17,7 +17,7 @@ class TextTableValuePair:
         to a Primitive data element. Note that the numerical value is a
         variant, it can be computed by a formula.
     :ivar second_value: Value of second DataPrototype provided similar
-        to a numerical  ValueSpecification which is intended to be
+        to a numerical ValueSpecification which is intended to be
         assigned to a Primitive data element. Note that the numerical
         value is a variant, it can be computed by a formula.
     :ivar s: Checksum calculated by the user's tool environment for an

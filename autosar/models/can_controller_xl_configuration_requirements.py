@@ -22,9 +22,11 @@ class CanControllerXlConfigurationRequirements:
 
     :ivar error_signaling_enabled: Specifies if error signaling shall be
         enabled. This is not possible when the transceiver is switched
-        to PWM mode (trcvPwmModeEnabled set to TRUE). TRUE: Error
-        signaling shall be enabled. FALSE: Error signaling shall be
-        disabled.
+        to PWM mode (trcvPwmModeEnabled set to TRUE).
+
+        TRUE: Error signaling shall be enabled.
+
+        FALSE: Error signaling shall be disabled.
     :ivar max_number_of_time_quanta_per_bit: Maximum number of time
         quanta in the bit time.
     :ivar max_pwm_l: Specifies the maximum PWM long phase length.
@@ -56,8 +58,11 @@ class CanControllerXlConfigurationRequirements:
         Transceiver Delay Compensation Offset in seconds. If not
         specified Transceiver Delay Compensation is disabled.
     :ivar trcv_pwm_mode_enabled: Specifies if the transceiver shall be
-        set to the PWM mode. TRUE: The transceiver shall be switched to
-        PWM mode. FALSE: The transceiver shall work in classic CAN mode.
+        set to the PWM mode.
+
+        TRUE: The transceiver shall be switched to PWM mode.
+
+        FALSE: The transceiver shall work in classic CAN mode.
     :ivar s: Checksum calculated by the user's tool environment for an
         ArObject. May be used in an own tool environment to determine if
         an ArObject has changed. The checksum has no semantic meaning

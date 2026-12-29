@@ -18,8 +18,11 @@ class PostBuildVariantCondition:
     variant criterion in order to bind the variation point.
 
     If multiple criterion/value pairs are specified, they shall all match
-    to bind the variation point. In other words binding can be represented
-    by (criterion1 == value1) &amp;&amp; (condition2 == value2) ...
+    to bind the variation point.
+
+    In other words binding can be represented by
+
+    (criterion1 == value1) && (condition2 == value2) ...
 
     :ivar matching_criterion_ref: This is the criterion which needs to
         match the value in order to make the PostbuildVariantCondition

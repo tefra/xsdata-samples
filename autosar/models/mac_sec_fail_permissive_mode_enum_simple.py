@@ -13,10 +13,13 @@ class MacSecFailPermissiveModeEnumSimple(StrEnum):
     :cvar TIMEOUT: The controlled port will be set to enabled and MACsec
         will not be used in the port if the timeout value
         (onFailPermissiveModeTimeout) is reached and the following
-        conditions apply: - A participant belonging to the same CA was
-        recognized and authenticated. - A secure channel could be
-        established. - Both participants can transmit and receive MACsec
-        protected traffic through the SC.
+        conditions apply:
+
+        - A participant belonging to the same CA was recognized and
+          authenticated.
+        - A secure channel could be established.
+        - Both participants can transmit and receive MACsec protected
+          traffic through the SC.
     """
 
     NEVER = "NEVER"

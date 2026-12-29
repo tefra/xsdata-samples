@@ -8,7 +8,7 @@ __NAMESPACE__ = "http://www.niso.org/schemas/ali/1.0/"
 @dataclass(kw_only=True)
 class FreeToRead:
     """
-    <div> <h3>Free to Read (Niso Ali)</h3> </div>.
+    Free to Read (Niso Ali).
     """
 
     class Meta:

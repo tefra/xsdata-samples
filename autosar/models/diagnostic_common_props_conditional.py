@@ -60,14 +60,17 @@ class DiagnosticCommonPropsConditional:
 
     :ivar aging_requires_tested_cycle: Defines whether the aging cycle
         counter is processed every aging cycles or else only tested
-        aging cycle are considered. If the attribute is set to TRUE:
-        only tested aging cycle are considered for aging cycle counter.
+        aging cycle are considered.
+
+        If the attribute is set to TRUE: only tested aging cycle are
+        considered for aging cycle counter.
+
         If the attribute is set to FALSE: aging cycle counter is
         processed every aging cycle.
     :ivar authentication_timeout: This attribute defines the time (in
-        seconds) that the authentication state is maintained in default-
-        session if there is no communication from the authenticated
-        client.
+        seconds) that the authentication state is maintained in
+        default-session if there is no communication from the
+        authenticated client.
     :ivar clear_dtc_limitation: Defines the scope of the DEM_ClearDTC
         Api.
     :ivar debounce_algorithm_propss: Defines the used debounce
@@ -121,18 +124,23 @@ class DiagnosticCommonPropsConditional:
         parameter needs to be set to "false".
     :ivar response_on_all_request_sids: If set to FALSE the DCM will not
         respond to diagnostic request that contains a service ID which
-        is in the range from 0x40 to 0x7F or in the  range from 0xC0 to
+        is in the range from 0x40 to 0x7F or in the range from 0xC0 to
         0xFF (Response IDs).
     :ivar response_on_second_declined_request: Defines the reaction upon
         a second request (ClientB) that can not be processed (e.g. due
-        to priority assessment). TRUE: when the second request (Client
-        B) can not be processed, it shall be answered with NRC21
-        BusyRepeatRequest. FALSE: when the second request (Client B) can
-        not be processed, it shall not be responded.
+        to priority assessment).
+
+        TRUE: when the second request (Client B) can not be processed,
+        it shall be answered with NRC21 BusyRepeatRequest.
+
+        FALSE: when the second request (Client B) can not be processed,
+        it shall not be responded.
     :ivar security_delay_time_on_boot: Start delay timer on power on in
-        seconds. This delay indicates the time at ECU boot power-on time
-        where the Dcm remains in the default session and does not accept
-        a security access.
+        seconds.
+
+        This delay indicates the time at ECU boot power-on time where
+        the Dcm remains in the default session and does not accept a
+        security access.
     :ivar sovd_properties: This aggregation contains the definition of
         common properties that are specific for SOVD.
     :ivar status_bit_handling_test_failed_since_last_clear: This
@@ -140,15 +148,19 @@ class DiagnosticCommonPropsConditional:
         shall be applied to the "TestFailedSinceLastClear" status bits.
     :ivar status_bit_storage_test_failed: This parameter is used to
         activate/deactivate the permanent storage of the "TestFailed"
-        status bits. true: storage activated false: storage deactivated
+        status bits.
+
+        true: storage activated
+
+        false: storage deactivated
     :ivar type_of_dtc_supported: This attribute defines the format
         returned by Dem_DcmGetTranslationType and does not relate
         to/influence the supported Dem functionality.
     :ivar type_of_event_combination_supported: Select type of Event
         Combination support.
     :ivar type_of_freeze_frame_record_numeration: This attribute defines
-        the type of assigning freeze frame record numbers for event-
-        specific freeze frame records.
+        the type of assigning freeze frame record numbers for
+        event-specific freeze frame records.
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype.
     :ivar s: Checksum calculated by the user's tool environment for an

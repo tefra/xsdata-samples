@@ -26,8 +26,9 @@ class DataPrototypeMapping:
     If the semantic is unequal, the following rules apply: The
     textTableMapping is only applicable if the referred DataPrototypes are
     typed by AutosarDataType referring to CompuMethods of category
-    TEXTTABLE, SCALE_LINEAR_AND_TEXTTABLE or BITFIELD_TEXTTABLE. In the
-    case that the DataPrototypes are typed by AutosarDataType either
+    TEXTTABLE, SCALE_LINEAR_AND_TEXTTABLE or BITFIELD_TEXTTABLE.
+
+    In the case that the DataPrototypes are typed by AutosarDataType either
     referring to CompuMethods of category LINEAR, IDENTICAL or referring to
     no CompuMethod (which is similar as IDENTICAL) the linear conversion
     factor is calculated out of the factorSiToUnit and offsetSiToUnit
@@ -35,28 +36,27 @@ class DataPrototypeMapping:
     compuInternalToPhys of the referred CompuMethods.
 
     :ivar first_data_prototype_ref: First to be mapped DataPrototype in
-        context of a  SenderReceiverInterface, NvDataInterface,
+        context of a SenderReceiverInterface, NvDataInterface,
         ParameterInterface or Operation.
     :ivar first_to_second_data_transformation_ref: This reference
         defines the need to execute the DataTransformation
-        &lt;Mip&gt;_&lt;transformerId&gt; functions of the
-        transformation chain when communicating from the
-        DataPrototypeMapping.firstDataPrototype to the
-        DataPrototypeMapping.secondDataPrototype. This reference also
-        specifies the reverse DataTransformation
-        &lt;Mip&gt;_Inv_&lt;transformerId&gt; functions of the
-        transformation chain (i.e. from the
-        DataPrototypeMapping.secondDataPrototype to the
+        <Mip>_<transformerId> functions of the transformation chain when
+        communicating from the DataPrototypeMapping.firstDataPrototype
+        to the DataPrototypeMapping.secondDataPrototype.
+
+        This reference also specifies the reverse DataTransformation
+        <Mip>_Inv_<transformerId> functions of the transformation chain
+        (i.e. from the DataPrototypeMapping.secondDataPrototype to the
         DataPrototypeMapping.firstDataPrototype) if the referenced
         DataTransformation is symmetric, i.e. attribute
         DataTransformation.dataTransformationKind is set to symmetric.
     :ivar second_data_prototype_ref: Second to be mapped DataPrototype
-        in context of a  SenderReceiverInterface, NvDataInterface,
+        in context of a SenderReceiverInterface, NvDataInterface,
         ParameterInterface or Operation.
     :ivar second_to_first_data_transformation_ref: This defines the need
         to execute the reverse DataTransformation
-        &lt;Mip&gt;_Inv_&lt;transformerId&gt; functions of the
-        transformation chain when communicating from the
+        <Mip>_Inv_<transformerId> functions of the transformation chain
+        when communicating from the
         DataPrototypeMapping.secondDataPrototype to the
         DataPrototypeMapping.firstDataPrototype.
     :ivar sub_element_mappings: This represents the owned

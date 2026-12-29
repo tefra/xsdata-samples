@@ -53,8 +53,10 @@ class TlsCryptoCipherSuite:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -97,8 +99,8 @@ class TlsCryptoCipherSuite:
         details for the TLS Cipher Suite.
     :ivar psk_identity: Pre-shared key identity shared during the
         handshake among the communication parties, to establish a TLS
-        connection if the handshake is based on the existence of a pre-
-        shared key.
+        connection if the handshake is based on the existence of a
+        pre-shared key.
     :ivar remote_certificate_ref: This reference identifies the
         applicable remote certificate.
     :ivar signature_scheme_refs: This reference points to the properties
@@ -118,7 +120,7 @@ class TlsCryptoCipherSuite:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

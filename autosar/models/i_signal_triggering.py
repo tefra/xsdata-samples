@@ -38,8 +38,10 @@ class ISignalTriggering:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Identifiable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -54,10 +56,11 @@ class ISignalTriggering:
         design notes.
     :ivar i_signal_group_ref: This reference shall be used if an
         ISignalGroup is transported on the PhysicalChannel. This
-        reference forms an XOR relationship with the ISignalTriggering-
-        ISignal reference.
+        reference forms an XOR relationship with the
+        ISignalTriggering-ISignal reference.
     :ivar i_signal_port_refs: References to the ISignalPort on every ECU
         of the system which sends and/or receives the ISignal.
+
         References for both the sender and the receiver side shall be
         included when the system is completely defined.
     :ivar i_signal_ref: This reference shall be used if an ISignal is
@@ -79,7 +82,7 @@ class ISignalTriggering:
     :ivar uuid: The purpose of this attribute is to provide a globally
         unique identifier for an instance of a meta-class. The values of
         this attribute should be globally unique strings prefixed by the
-        type of identifier.  For example, to include a DCE UUID as
+        type of identifier. For example, to include a DCE UUID as
         defined by The Open Group, the UUID would be preceded by "DCE:".
         The values of this attribute may be used to support merging of
         different AUTOSAR models. The form of the UUID (Universally

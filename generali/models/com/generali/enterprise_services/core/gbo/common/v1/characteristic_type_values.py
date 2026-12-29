@@ -12,8 +12,7 @@ __NAMESPACE__ = "http://generali.com/enterprise-services/core/gbo/common/v1"
 @dataclass(kw_only=True)
 class CharacteristicTypeValues:
     """
-    :ivar value: <description xmlns="">A value of the
-        characteristic.</description>
+    :ivar value: A value of the characteristic.
     """
 
     class Meta:

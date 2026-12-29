@@ -29,8 +29,10 @@ class HwElementConnector:
         description what the object in question is about. It is only one
         paragraph! Desc is intended to be collected into overview
         tables. This property helps a human reader to identify the
-        object in question. More elaborate documentation, (in particular
-        how the object is built or used) should go to "introduction".
+        object in question.
+
+        More elaborate documentation, (in particular how the object is
+        built or used) should go to "introduction".
     :ivar category: The category is a keyword that specializes the
         semantics of the Describable. It affects the expected existence
         of attributes and the applicability of constraints.
@@ -44,10 +46,10 @@ class HwElementConnector:
     :ivar hw_pin_group_connections: This represents one particular
         connection between two hardware pin groups.
     :ivar hw_pin_connections: This represents one particular connection
-        between two hardware pins. This connection shall be used if pin-
-        to-pin-connection is to be described but no description of the
-        connection between the hierarchical composition of HwPinGroups
-        (using HwPinGroupConnector) is required.
+        between two hardware pins. This connection shall be used if
+        pin-to-pin-connection is to be described but no description of
+        the connection between the hierarchical composition of
+        HwPinGroups (using HwPinGroupConnector) is required.
     :ivar variation_point: This element was generated/modified due to an
         atpVariation stereotype. Applicable for:
         HwElement.hwElementConnection

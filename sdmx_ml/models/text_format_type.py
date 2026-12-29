@@ -40,7 +40,7 @@ class TextFormatType:
     :ivar start_value: The startValue attribute is used in conjunction
         with the isSequence and interval attributes (which must be set
         in order to use this attribute). This attribute is used for a
-        numeric sequence, and indicates the starting  point of the
+        numeric sequence, and indicates the starting point of the
         sequence. This value is mandatory for a numeric sequence to be
         expressed.
     :ivar end_value: The endValue attribute is used in conjunction with

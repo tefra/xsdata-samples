@@ -13,11 +13,14 @@ class TALCZFMCBS:
     """
     Tipo Operações em areas incentivadas com CBS Zero.
 
-    :ivar p_aliq_efet_reg_cbs: Percentual efetivo sem a redução Alíquota
-        efetiva de referência da CBS aplicável à operação fora de áreas
-        ou regimes incentivados.
-    :ivar v_trib_reg_cbs: Valor efetivo sem a redução Valor da CBS
-        calculado para a operação fora de áreas ou regimes incentivado
+    :ivar p_aliq_efet_reg_cbs: Percentual efetivo sem a redução
+
+        Alíquota efetiva de referência da CBS aplicável à operação fora
+        de áreas ou regimes incentivados.
+    :ivar v_trib_reg_cbs: Valor efetivo sem a redução
+
+        Valor da CBS calculado para a operação fora de áreas ou regimes
+        incentivado
     """
 
     p_aliq_efet_reg_cbs: str = field(
@@ -238,8 +241,9 @@ class TIBSCBSMonoTot:
     :ivar v_bcibscbs: Total Base de Calculo
     :ivar g_ibs: Totalização do IBS
     :ivar g_cbs: Totalização da CBS
-    :ivar g_mono: Totais da Monofasia Só deverá ser utilizado para DFe
-        modelos 55 e 65
+    :ivar g_mono: Totais da Monofasia
+
+        Só deverá ser utilizado para DFe modelos 55 e 65
     :ivar g_estorno_cred: Totalização do estorno de crédito
     :ivar g_trib_sn: Grupo de totais da composição do valor do IBS e da
         CBS para o Simples Nacional
@@ -1709,12 +1713,16 @@ class TOperCompraGov(StrEnum):
 @dataclass(kw_only=True)
 class TPagRef:
     """
-    Tipo Pagamento que ocorre em DFe emitdo anteriormente Informado para
-    abater as parcelas de antecipação de pagamento, conforme art. 10 §4.
+    Tipo Pagamento que ocorre em DFe emitdo anteriormente
+
+    Informado para abater as parcelas de antecipação de pagamento, conforme
+    art. 10 §4.
 
     :ivar ref_dfe: Chave de acesso do documento fiscal de antecipação de
-        pagamento Obs: esse DFe deverá ter o indAntecipacaoPgto marcado
-        no grupo ide
+        pagamento
+
+        Obs: esse DFe deverá ter o indAntecipacaoPgto marcado no grupo
+        ide
     """
 
     ref_dfe: list[str] = field(
@@ -1754,10 +1762,13 @@ class TPgtoVinc:
         """
         :ivar tp_meio_pgto: Código do meio de pagamento (ver IT DFe
             2026.001)
-        :ivar cnpjreceb: CNPJ do recebedor do pagamento Informar zeros
-            não significativos
+        :ivar cnpjreceb: CNPJ do recebedor do pagamento
+
+            Informar zeros não significativos
         :ivar cnpjbase_psp: CNPJ base da instituição financeira ou de
-            pagamento Informar zeros não significativos
+            pagamento
+
+            Informar zeros não significativos
         :ivar n_pag: Número sequencial do pagamento
         :ivar id_transacao: Identificador da transação financeira, de
             acordo com a transação de pagamento
@@ -1958,27 +1969,36 @@ class TTribRegular:
     """
     Tipo Tributação Regular.
 
-    :ivar cstreg: Código da Situação Tributária do IBS e CBS Informar
-        qual seria o CST caso não cumprida a condição
+    :ivar cstreg: Código da Situação Tributária do IBS e CBS
+
+        Informar qual seria o CST caso não cumprida a condição
         resolutória/suspensiva
     :ivar c_class_trib_reg: Informar qual seria o cClassTrib caso não
         cumprida a condição resolutória/suspensiva
-    :ivar p_aliq_efet_reg_ibsuf: Alíquota do IBS da UF Informar como
-        seria a Alíquota caso não cumprida a condição
+    :ivar p_aliq_efet_reg_ibsuf: Alíquota do IBS da UF
+
+        Informar como seria a Alíquota caso não cumprida a condição
         resolutória/suspensiva
-    :ivar v_trib_reg_ibsuf: Valor do IBS da UF Informar como seria o
-        valor do Tributo caso não cumprida a condição
+    :ivar v_trib_reg_ibsuf: Valor do IBS da UF
+
+        Informar como seria o valor do Tributo caso não cumprida a
+        condição resolutória/suspensiva
+    :ivar p_aliq_efet_reg_ibsmun: Alíquota do IBS do Município
+
+        Informar como seria a Alíquota caso não cumprida a condição
         resolutória/suspensiva
-    :ivar p_aliq_efet_reg_ibsmun: Alíquota do IBS do Município Informar
-        como seria a Alíquota caso não cumprida a condição
+    :ivar v_trib_reg_ibsmun: Valor do IBS do Município
+
+        Informar como seria o valor do Tributo caso não cumprida a
+        condição resolutória/suspensiva
+    :ivar p_aliq_efet_reg_cbs: Alíquota da CBS
+
+        Informar como seria a Alíquota caso não cumprida a condição
         resolutória/suspensiva
-    :ivar v_trib_reg_ibsmun: Valor do IBS do Município Informar como
-        seria o valor do Tributo caso não cumprida a condição
-        resolutória/suspensiva
-    :ivar p_aliq_efet_reg_cbs: Alíquota da CBS Informar como seria a
-        Alíquota caso não cumprida a condição resolutória/suspensiva
-    :ivar v_trib_reg_cbs: Valor da CBS Informar como seria o valor do
-        Tributo caso não cumprida a condição resolutória/suspensiva
+    :ivar v_trib_reg_cbs: Valor da CBS
+
+        Informar como seria o valor do Tributo caso não cumprida a
+        condição resolutória/suspensiva
     """
 
     cstreg: str = field(
@@ -2145,11 +2165,14 @@ class TALCZFMCBSNFe:
     :ivar tp_alczfmcbs: Tipo de aplicação da alíquota zero da CBS.
     :ivar n_proc_suframa: Número do processo na Suframa para o item
         comercializado.
-    :ivar p_aliq_efet_reg_cbs: Percentual efetivo sem a redução Alíquota
-        efetiva de referência da CBS aplicável à operação fora de áreas
-        ou regimes incentivados.
-    :ivar v_trib_reg_cbs: Valor efetivo sem a redução Valor da CBS
-        calculado para a operação fora de áreas ou regimes incentivado
+    :ivar p_aliq_efet_reg_cbs: Percentual efetivo sem a redução
+
+        Alíquota efetiva de referência da CBS aplicável à operação fora
+        de áreas ou regimes incentivados.
+    :ivar v_trib_reg_cbs: Valor efetivo sem a redução
+
+        Valor da CBS calculado para a operação fora de áreas ou regimes
+        incentivado
     """
 
     class Meta:
@@ -2277,12 +2300,13 @@ class TCIBS:
         :ivar g_dev_trib: Grupo de Informações da devolução de tributos
         :ivar g_red: Grupo de campos da redução de aliquota
         :ivar g_alczfmcbs: Grupo de operações em áreas incentivadas
-            (ALC/ZFM) - CBS (alíquota zero) Grupo de informações para
-            identificação de operações em áreas incentivadas (ALC/ZFM)
-            com alíquota zero da CBS, conforme arts. 451 e 466 da LC
-            214/2025, quando fornecedor e destinatário estiverem nessas
-            áreas, distinguindo a existência de processo aprovado na
-            Suframa.
+            (ALC/ZFM) - CBS (alíquota zero)
+
+            Grupo de informações para identificação de operações em
+            áreas incentivadas (ALC/ZFM) com alíquota zero da CBS,
+            conforme arts. 451 e 466 da LC 214/2025, quando fornecedor e
+            destinatário estiverem nessas áreas, distinguindo a
+            existência de processo aprovado na Suframa.
         :ivar v_cbs: Valor da CBS
         """
 
@@ -2448,8 +2472,9 @@ class TCIBS:
 @dataclass(kw_only=True)
 class TCompraGov:
     """
-    Tipo Compras Governamentais Cada DFe que utilizar deverá utilizar esses
-    tipo no grupo ide.
+    Tipo Compras Governamentais
+
+    Cada DFe que utilizar deverá utilizar esses tipo no grupo ide.
 
     :ivar tp_ente_gov: Para administração pública direta e suas
         autarquias e fundações: 1=União 2=Estados 3=Distrito Federal
@@ -2462,10 +2487,15 @@ class TCompraGov:
         pagamento já realizado; 4 – Recebimento do pagamento com
         fornecimento posterior;
     :ivar ref_dfe_ant: Chave de acesso do documento fiscal anterior.
+
         Deverá ser informado para tpOperGov 2 e 3 e vedado para os tipos
-        1 e 4. No caso do tpOperGov 2 aceitará apenas uma chave
-        referenciada, no tipo 3 poderá aceitar múltiplas chaves Obs: a
-        chave de acesso deverá ser de um emitente com o mesmo CNPJ base
+        1 e 4.
+
+        No caso do tpOperGov 2 aceitará apenas uma chave referenciada,
+        no tipo 3 poderá aceitar múltiplas chaves
+
+        Obs: a chave de acesso deverá ser de um emitente com o mesmo
+        CNPJ base
     """
 
     tp_ente_gov: TEnteGov = field(
@@ -2508,8 +2538,9 @@ class TCompraGov:
 @dataclass(kw_only=True)
 class TCompraGovReduzido:
     """
-    Tipo Compras Governamentais Cada DFe que utilizar deverá utilizar esses
-    tipo no grupo ide.
+    Tipo Compras Governamentais
+
+    Cada DFe que utilizar deverá utilizar esses tipo no grupo ide.
 
     :ivar tp_ente_gov: Para administração pública direta e suas
         autarquias e fundações: 1=União 2=Estados 3=Distrito Federal
@@ -2517,15 +2548,23 @@ class TCompraGovReduzido:
     :ivar p_redutor: Percentual de redução de aliquota em compra
         governamental
     :ivar tp_oper_gov: Tipo da operação com ente governamental: 1 –
-        Fornecimento com pagamento posterior; 2 - Recebimento do
-        pagamento com fornecimento já realizado; 3 – Fornecimento com
-        pagamento já realizado; 4 – Recebimento do pagamento com
-        fornecimento posterior;
+        Fornecimento com pagamento posterior;
+
+        2 - Recebimento do pagamento com fornecimento já realizado;
+
+        3 – Fornecimento com pagamento já realizado;
+
+        4 – Recebimento do pagamento com fornecimento posterior;
     :ivar ref_dfe_ant: Chave de acesso do documento fiscal anterior.
+
         Deverá ser informado para tpOperGov 2 e 3 e vedado para os tipos
-        1 e 4. No caso do tpOperGov 2 aceitará apenas uma chave
-        referenciada, no tipo 3 poderá aceitar múltiplas chaves Obs: a
-        chave de acesso deverá ser de um emitente com o mesmo CNPJ base
+        1 e 4.
+
+        No caso do tpOperGov 2 aceitará apenas uma chave referenciada,
+        no tipo 3 poderá aceitar múltiplas chaves
+
+        Obs: a chave de acesso deverá ser de um emitente com o mesmo
+        CNPJ base
     """
 
     tp_ente_gov: TEnteGov = field(
@@ -2574,12 +2613,13 @@ class TCredPresIBSZFM:
     :ivar compet_apur: Ano e mês referência do período de apuração
         (AAAA-MM)
     :ivar tp_cred_pres_ibszfm: Classificação de acordo com o art. 450, §
-        1º, da LC 214/25 para o cálculo do crédito presumido na ZFM 0 -
-        Sem crédito presumido; 1 - Bens de consumo final (55%); 2 - Bens
-        de capital (75%); 3 - Bens intermediários (90,25%); 4 - Bens de
-        informática e outros definidos em legislação (100%). OBS:
-        Percentuais definidos no art. 450, § 1º, da LC 214/25 para o
-        cálculo do crédito presumido
+        1º, da LC 214/25 para o cálculo do crédito presumido na ZFM
+
+        0 - Sem crédito presumido; 1 - Bens de consumo final (55%); 2 -
+        Bens de capital (75%); 3 - Bens intermediários (90,25%); 4 -
+        Bens de informática e outros definidos em legislação (100%).
+        OBS: Percentuais definidos no art. 450, § 1º, da LC 214/25 para
+        o cálculo do crédito presumido
     :ivar v_cred_pres_ibszfm: Valor do crédito presumido calculado sobre
         o saldo devedor apurado
     """
@@ -2746,12 +2786,13 @@ class TCIBSNFe:
         :ivar g_dev_trib: Grupo de Informações da devolução de tributos
         :ivar g_red: Grupo de campos da redução de aliquota
         :ivar g_alczfmcbs: Grupo de operações em áreas incentivadas
-            (ALC/ZFM) - CBS (alíquota zero) Grupo de informações para
-            identificação de operações em áreas incentivadas (ALC/ZFM)
-            com alíquota zero da CBS, conforme arts. 451 e 466 da LC
-            214/2025, quando fornecedor e destinatário estiverem nessas
-            áreas, distinguindo a existência de processo aprovado na
-            Suframa.
+            (ALC/ZFM) - CBS (alíquota zero)
+
+            Grupo de informações para identificação de operações em
+            áreas incentivadas (ALC/ZFM) com alíquota zero da CBS,
+            conforme arts. 451 e 466 da LC 214/2025, quando fornecedor e
+            destinatário estiverem nessas áreas, distinguindo a
+            existência de processo aprovado na Suframa.
         :ivar v_cbs: Valor da CBS
         """
 
