@@ -28,3 +28,6 @@
 [submodule "musicxml/musicxmlTestSuite"]
 	path = musicxml/musicxmlTestSuite
 	url = https://github.com/w3c-cg/musicxmlTestSuite.git
+[submodule "mathml/mathml-schema"]
+	path = mathml/mathml-schema
+	url = https://github.com/w3c/mathml-schema.git

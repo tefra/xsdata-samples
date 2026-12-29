@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+  <set>
+    <bvar>
+      <ci type="set">S</ci>
+    </bvar>
+    <condition>
+      <apply>
+        <in/>
+        <ci>S</ci>
+        <ci type="list">T</ci>
+      </apply>
+    </condition>
+    <ci>S</ci>
+  </set>
+</math>

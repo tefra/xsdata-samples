@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML">
+  <bind>
+    <ci>x</ci>
+    <bvar>
+      <semantics>
+        <ci xref="var-x">x</ci>
+        <annotation/>
+      </semantics>
+    </bvar>
+  </bind>
+  <mi>x</mi>
+</math>
