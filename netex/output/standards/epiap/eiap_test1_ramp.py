@@ -4050,11 +4050,13 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='ch:1:Asset:8509000-111-70'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='ch:1:Level:8509000--1'
-                                                        )
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='ch:1:Level:8509000--1'
+                                                            ),
+                                                        ]
                                                     ),
                                                     to=SitePathLinkEndStructure(
                                                         choice=PlaceRefStructure(
@@ -4062,11 +4064,13 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='ch:1:Asset:8509000-111-4'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='ch:1:Level:8509000-0'
-                                                        )
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='ch:1:Level:8509000-0'
+                                                            ),
+                                                        ]
                                                     ),
                                                     minimum_width=Decimal('2.7'),
                                                     allowed_use=PathDirectionEnumeration.ONE_WAY,
@@ -11998,11 +12002,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:AccessSpace:8509000:70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -12010,11 +12016,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-121-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -12032,11 +12040,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-121-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -12044,11 +12054,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-121-80'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.STAIRS
@@ -12248,11 +12260,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-121-80'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -12260,12 +12274,12 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:StopPlace:8509000'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -12354,11 +12368,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:AccessSpace:8509000:70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -12366,11 +12382,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-127-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -12388,11 +12406,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-127-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -12400,11 +12420,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-127-82'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.LIFT
@@ -12478,11 +12500,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-127-82'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -12490,12 +12514,12 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:StopPlace:8509000'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -12578,11 +12602,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:AccessSpace:8509000:70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -12590,11 +12616,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-105-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -12612,11 +12640,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-105-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -12624,11 +12654,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-105-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.LIFT
@@ -12678,11 +12710,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-105-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -12690,11 +12724,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8509000:1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.LIFT,
@@ -12765,11 +12801,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:AccessSpace:8509000:70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -12777,11 +12815,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-109-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -12799,11 +12839,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-109-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -12811,11 +12853,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-109-2'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.RAMP
@@ -13021,11 +13065,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-109-2'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -13033,11 +13079,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8509000:2'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.RAMP,
@@ -13108,11 +13156,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:AccessSpace:8509000:70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -13120,11 +13170,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-110-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -13142,11 +13194,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-110-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -13154,11 +13208,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-110-3'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.RAMP
@@ -13376,11 +13432,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-110-3'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -13388,11 +13446,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8509000:3'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.RAMP,
@@ -13463,11 +13523,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:AccessSpace:8509000:70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -13475,11 +13537,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-111-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -13706,11 +13770,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-111-4'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -13718,11 +13784,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8509000:4'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.RAMP,
@@ -13793,11 +13861,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:AccessSpace:8509000:70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -13805,11 +13875,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-112-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -13827,11 +13899,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-112-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -13839,11 +13913,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-112-5'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.RAMP
@@ -14073,11 +14149,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-112-5'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -14085,11 +14163,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8509000:5'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.RAMP,
@@ -14160,11 +14240,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:AccessSpace:8509000:70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -14172,11 +14254,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-107-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -14194,11 +14278,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-107-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -14206,11 +14292,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-107-6'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.STAIRS
@@ -14278,11 +14366,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-107-6'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -14290,11 +14380,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8509000:6'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.STAIRS,
@@ -14475,11 +14567,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:AccessSpace:8509000:70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -14487,11 +14581,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-99-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -14509,11 +14605,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-99-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -14521,11 +14619,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-99-7'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.ESCALATOR,
@@ -14584,11 +14684,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-99-7'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -14596,11 +14698,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8509000:7'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.ESCALATOR,
@@ -14803,12 +14907,12 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:StopPlace:8509000'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -14822,11 +14926,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-121-80'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -14844,11 +14950,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-121-80'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -14856,11 +14964,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-121-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.STAIRS
@@ -14928,11 +15038,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-121-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -14940,11 +15052,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:AccessSpace:8509000:70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.STAIRS,
@@ -15021,12 +15135,12 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:StopPlace:8509000'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -15040,11 +15154,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-127-82'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -15062,11 +15178,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-127-82'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -15074,11 +15192,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-127-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.LIFT
@@ -15158,11 +15278,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-127-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -15170,11 +15292,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:AccessSpace:8509000:70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.LIFT,
@@ -15251,7 +15375,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:StopPlace:8509000'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -15341,7 +15465,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:StopPlace:8575112'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -15431,7 +15555,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:StopPlace:8575112'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -15599,12 +15723,12 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:StopPlace:8575112'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-0'
-                                            ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-0'
+                                                ),
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -15618,11 +15742,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-113-2'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -15640,11 +15766,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-113-2'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -15652,11 +15780,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-113-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.STAIRS
@@ -15688,11 +15818,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-113-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -15700,11 +15832,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8575112:1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.STAIRS
@@ -15778,11 +15912,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8509000:1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -15790,11 +15926,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-105-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -15812,11 +15950,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-105-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -15824,11 +15964,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-105-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.LIFT
@@ -15878,11 +16020,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-105-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -15890,11 +16034,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:AccessSpace:8509000:70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.LIFT,
@@ -15978,7 +16124,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:StopPlace:8575112'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -16401,11 +16547,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8509000:1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -16413,11 +16561,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-188-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -16435,11 +16585,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-188-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -16447,11 +16599,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-188-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.LIFT
@@ -16483,11 +16637,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-188-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -16495,11 +16651,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8575112:1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.LIFT,
@@ -16854,11 +17012,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8509000:2'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -16866,11 +17026,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-109-2'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -16888,11 +17050,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-109-2'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -16900,11 +17064,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-109-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.RAMP
@@ -16972,11 +17138,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-109-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -16984,11 +17152,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:AccessSpace:8509000:70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.RAMP,
@@ -17053,11 +17223,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8509000:2'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -17065,11 +17237,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-191-2'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -17087,11 +17261,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-191-2'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -17099,11 +17275,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-191-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.LIFT
@@ -17135,11 +17313,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-191-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -17147,11 +17327,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8575112:1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.LIFT,
@@ -17372,11 +17554,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8509000:3'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -17384,11 +17568,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-110-3'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -17406,11 +17592,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-110-3'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -17418,11 +17606,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-110-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.RAMP
@@ -17490,11 +17680,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-110-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -17502,11 +17694,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:AccessSpace:8509000:70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.RAMP,
@@ -17667,11 +17861,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8509000:3'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -17679,11 +17875,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-194-3'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -17701,11 +17899,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-194-3'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -17713,11 +17913,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-194-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.LIFT
@@ -17749,11 +17951,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-194-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -17761,11 +17965,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8575112:1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.LIFT,
@@ -17992,11 +18198,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8509000:4'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -18004,11 +18212,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-111-4'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -18026,11 +18236,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-111-4'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -18038,11 +18250,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-111-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.RAMP
@@ -18110,11 +18324,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-111-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -18122,11 +18338,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:AccessSpace:8509000:70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.RAMP,
@@ -18293,11 +18511,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8509000:4'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -18305,11 +18525,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-197-4'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -18327,11 +18549,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-197-4'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -18339,11 +18563,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-197-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.LIFT
@@ -18375,11 +18601,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-197-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -18387,11 +18615,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8575112:1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.LIFT,
@@ -18624,11 +18854,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8509000:5'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -18636,11 +18868,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-112-5'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -18658,11 +18892,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-112-5'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -18670,11 +18906,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-112-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.RAMP
@@ -18742,11 +18980,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-112-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -18754,11 +18994,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:AccessSpace:8509000:70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.RAMP,
@@ -18931,11 +19173,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8509000:5'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -18943,11 +19187,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-199-5'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -18965,11 +19211,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-199-5'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -18977,11 +19225,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-199-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.STAIRS
@@ -19013,11 +19263,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-199-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -19025,11 +19277,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8575112:1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.STAIRS,
@@ -19100,11 +19354,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8509000:6'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -19112,11 +19368,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-107-6'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -19134,11 +19392,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-107-6'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -19146,11 +19406,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-107-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.STAIRS
@@ -19218,11 +19480,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-107-70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -19230,11 +19494,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:AccessSpace:8509000:70'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000--1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000--1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.STAIRS,
@@ -19736,7 +20002,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:StopPlace:8575112'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -19777,11 +20043,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8575112:1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -19789,11 +20057,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-113-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH
@@ -19808,11 +20078,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-113-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -19820,11 +20092,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-113-2'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.STAIRS
@@ -19976,11 +20250,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-113-2'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -19988,12 +20264,12 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:StopPlace:8575112'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-0'
-                                            ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-0'
+                                                ),
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -20034,11 +20310,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8575112:1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -20046,11 +20324,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-188-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -20068,11 +20348,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-188-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -20080,11 +20362,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-188-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.LIFT
@@ -20236,11 +20520,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-188-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -20248,11 +20534,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8509000:1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.LIFT,
@@ -20287,11 +20575,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8575112:1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -20299,11 +20589,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-191-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -20321,11 +20613,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-191-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -20333,11 +20627,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-191-2'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.LIFT
@@ -20399,11 +20695,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-191-2'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -20411,11 +20709,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8509000:2'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.LIFT,
@@ -20450,11 +20750,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8575112:1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -20462,11 +20764,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-194-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -20484,11 +20788,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-194-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -20496,11 +20802,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-194-3'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.LIFT
@@ -20658,11 +20966,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-194-3'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -20670,11 +20980,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8509000:3'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.LIFT,
@@ -20709,11 +21021,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8575112:1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -20721,11 +21035,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-197-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -20743,11 +21059,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-197-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -20755,11 +21073,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-197-4'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.LIFT
@@ -20923,11 +21243,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-197-4'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -20935,11 +21257,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8509000:4'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.LIFT,
@@ -20974,11 +21298,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8575112:1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -20986,11 +21312,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-199-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.FOOTPATH,
@@ -21008,11 +21336,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8575112-199-1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8575112-1'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8575112-1'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -21020,11 +21350,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-199-5'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.STAIRS
@@ -21194,11 +21526,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Asset:8509000-199-5'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PlaceRefStructure(
@@ -21206,11 +21540,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:Quay:8509000:5'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='ch:1:Level:8509000-0'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='ch:1:Level:8509000-0'
+                                                ),
+                                            ]
                                         ),
                                         allowed_use=PathDirectionEnumeration.ONE_WAY,
                                         access_feature_type=AccessFeatureEnumeration.STAIRS,
@@ -21294,7 +21630,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:StopPlace:8509000'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',

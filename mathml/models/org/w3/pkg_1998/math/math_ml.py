@@ -5883,37 +5883,13 @@ class Cerror:
         name = "cerror"
         namespace = "http://www.w3.org/1998/Math/MathML"
 
-    choice: list[Csymbol | Apply | Bind | Ci | Cn] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
-                {
-                    "name": "csymbol",
-                    "type": ForwardRef("Csymbol"),
-                },
-                {
-                    "name": "apply",
-                    "type": ForwardRef("Apply"),
-                },
-                {
-                    "name": "bind",
-                    "type": ForwardRef("Bind"),
-                },
-                {
-                    "name": "ci",
-                    "type": ForwardRef("Ci"),
-                },
-                {
-                    "name": "cn",
-                    "type": ForwardRef("Cn"),
-                },
-            ),
-            "min_occurs": 1,
-        },
-    )
-    choice_1: list[
-        Cbytes
+    choice: list[
+        Csymbol
+        | Apply
+        | Bind
+        | Ci
+        | Cn
+        | Cbytes
         | Cerror
         | Cs
         | Share
@@ -6051,6 +6027,26 @@ class Cerror:
         metadata={
             "type": "Elements",
             "choices": (
+                {
+                    "name": "csymbol",
+                    "type": ForwardRef("Csymbol"),
+                },
+                {
+                    "name": "apply",
+                    "type": ForwardRef("Apply"),
+                },
+                {
+                    "name": "bind",
+                    "type": ForwardRef("Bind"),
+                },
+                {
+                    "name": "ci",
+                    "type": ForwardRef("Ci"),
+                },
+                {
+                    "name": "cn",
+                    "type": ForwardRef("Cn"),
+                },
                 {
                     "name": "cbytes",
                     "type": Cbytes,
@@ -6584,6 +6580,7 @@ class Cerror:
                     "type": Exponentiale,
                 },
             ),
+            "min_occurs": 1,
         },
     )
     id: str | None = field(

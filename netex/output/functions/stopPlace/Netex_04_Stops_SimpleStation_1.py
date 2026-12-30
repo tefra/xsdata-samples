@@ -1403,12 +1403,12 @@ obj = PublicationDelivery(
                                                             version='01',
                                                             ref='ztb:bh0023@A1'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='01',
-                                                            ref='ztb:bh0023@Lvl_0'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='01',
+                                                                ref='ztb:bh0023@Lvl_0'
+                                                            ),
                                                             EntranceRefStructure(
                                                                 value='',
                                                                 version='01',
@@ -1422,11 +1422,13 @@ obj = PublicationDelivery(
                                                             version='01',
                                                             ref='ztb:bh0024_Rail@Q1'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='01',
-                                                            ref='ztb:bh0023@Lvl_0'
-                                                        )
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='01',
+                                                                ref='ztb:bh0023@Lvl_0'
+                                                            ),
+                                                        ]
                                                     ),
                                                     accessibility_assessment_ref_or_accessibility_assessment=AccessibilityAssessment(
                                                         id='ztb:bh0023@lnk_A1-E2+Bus-Q1',
@@ -1498,12 +1500,12 @@ obj = PublicationDelivery(
                                                             version='01',
                                                             ref='ztb:bh0023@A1'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='01',
-                                                            ref='ztb:bh0023@Lvl_0'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='01',
+                                                                ref='ztb:bh0023@Lvl_0'
+                                                            ),
                                                             EntranceRefStructure(
                                                                 value='',
                                                                 version='01',
@@ -1517,12 +1519,12 @@ obj = PublicationDelivery(
                                                             version='01',
                                                             ref='ztb:bh0023@A1'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='01',
-                                                            ref='ztb:bh0023@Lvl_0'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='01',
+                                                                ref='ztb:bh0023@Lvl_0'
+                                                            ),
                                                             EntranceRefStructure(
                                                                 value='',
                                                                 version='01',
@@ -1605,12 +1607,12 @@ obj = PublicationDelivery(
                                                             version='01',
                                                             ref='ztb:bh0023@A1'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='01',
-                                                            ref='ztb:bh0023@Lvl_0'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='01',
+                                                                ref='ztb:bh0023@Lvl_0'
+                                                            ),
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -1628,12 +1630,12 @@ obj = PublicationDelivery(
                                                             version='01',
                                                             ref='ztb:bh0023@Rail@Q1'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='01',
-                                                            ref='ztb:bh0023@Lvl_0'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='01',
+                                                                ref='ztb:bh0023@Lvl_0'
+                                                            ),
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -1720,12 +1722,12 @@ obj = PublicationDelivery(
                                                             version='01',
                                                             ref='ztb:bh0023@Rail@Q1'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='01',
-                                                            ref='ztb:bh0023@Lvl_0'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='01',
+                                                                ref='ztb:bh0023@Lvl_0'
+                                                            ),
                                                             EntranceRefStructure(
                                                                 value='',
                                                                 version='01',
@@ -1739,12 +1741,12 @@ obj = PublicationDelivery(
                                                             version='01',
                                                             ref='ztb:bh0023@Rail@Q1'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='01',
-                                                            ref='ztb:bh0023@Lvl_0'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='01',
+                                                                ref='ztb:bh0023@Lvl_0'
+                                                            ),
                                                             EntranceRefStructure(
                                                                 value='',
                                                                 version='01',

@@ -2385,7 +2385,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:StopPlace:8509000:'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2415,7 +2415,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='ch:1:StopPlace:8509000:'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',

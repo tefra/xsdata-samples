@@ -2732,7 +2732,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -2816,7 +2816,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V4_AQUA'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -2860,7 +2860,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V5_WPOL'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -2904,7 +2904,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V5_WPOL'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -2948,7 +2948,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V4_AQUA'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -2985,7 +2985,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -3069,7 +3069,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V9_EMAN'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -3106,7 +3106,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -3157,7 +3157,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -3300,7 +3300,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V7_VELO'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -3344,7 +3344,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V8_BMXT'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -3388,7 +3388,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V6_BKTB'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -3465,7 +3465,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V6_BKTB'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -3740,7 +3740,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V3_HAND'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -3784,7 +3784,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V2_HOCK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -3828,7 +3828,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V2_HOCK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -3865,7 +3865,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -4548,7 +4548,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -4588,7 +4588,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -4606,7 +4606,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V3_HAND'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -4639,7 +4639,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -4657,7 +4657,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V2_HOCK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -4690,7 +4690,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -4708,7 +4708,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V4_AQUA'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -4741,7 +4741,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -4759,7 +4759,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V5_WPOL'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -4792,7 +4792,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -4810,7 +4810,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V6_BKTB'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -4843,7 +4843,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -4861,7 +4861,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V7_VELO'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -4894,7 +4894,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -4912,7 +4912,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V8_BMXT'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5111,7 +5111,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5129,7 +5129,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V9_EMAN'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5162,7 +5162,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5180,7 +5180,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V10_PRSC'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5213,7 +5213,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5260,7 +5260,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5293,7 +5293,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V3_HAND'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5311,7 +5311,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5344,7 +5344,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V2_HOCK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5362,7 +5362,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5395,7 +5395,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V4_AQUA'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5413,7 +5413,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5446,7 +5446,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V5_WPOL'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5464,7 +5464,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5497,7 +5497,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V6_BKTB'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5515,7 +5515,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5548,7 +5548,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V7_VELO'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5566,7 +5566,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5599,7 +5599,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V8_BMXT'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5617,7 +5617,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5816,7 +5816,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V9_EMAN'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5834,7 +5834,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5867,7 +5867,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK_V10_PRSC'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5885,7 +5885,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
@@ -5925,7 +5925,7 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='naptPoi:8100OPK'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=PointOfInterestEntranceRefStructure(
