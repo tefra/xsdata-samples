@@ -4737,7 +4737,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A1'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -4754,7 +4754,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A1'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -4921,7 +4921,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A2'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -4972,7 +4972,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A2'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -5024,7 +5024,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A2'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -5083,7 +5083,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A2'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -5128,7 +5128,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A2'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -5180,7 +5180,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A2'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -5316,7 +5316,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A2'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -5410,7 +5410,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A2'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -5498,7 +5498,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A2'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -5547,7 +5547,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A1'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -5665,12 +5665,12 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A2'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='001',
-                                                            ref='nptg:9100WIMBLDN_Lvl_G0'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='001',
+                                                                ref='nptg:9100WIMBLDN_Lvl_G0'
+                                                            ),
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -5687,12 +5687,12 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='naptStop:9100WIMBLDN_5n6'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='001',
-                                                            ref='nptg:9100WIMBLDN_Lvl_PL'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='001',
+                                                                ref='nptg:9100WIMBLDN_Lvl_PL'
+                                                            ),
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -5774,12 +5774,12 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A2'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='001',
-                                                            ref='nptg:9100WIMBLDN_Lvl_G0'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='001',
+                                                                ref='nptg:9100WIMBLDN_Lvl_G0'
+                                                            ),
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -5796,12 +5796,12 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='naptStop:9100WIMBLDN_7n8'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='001',
-                                                            ref='nptg:9100WIMBLDN_Lvl_PL'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='001',
+                                                                ref='nptg:9100WIMBLDN_Lvl_PL'
+                                                            ),
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -5882,12 +5882,12 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A2'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='001',
-                                                            ref='nptg:9100WIMBLDN_Lvl_G0'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='001',
+                                                                ref='nptg:9100WIMBLDN_Lvl_G0'
+                                                            ),
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -5904,12 +5904,12 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='naptStop:9100WIMBLDN_9n10'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='001',
-                                                            ref='nptg:9100WIMBLDN_Lvl_PL'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='001',
+                                                                ref='nptg:9100WIMBLDN_Lvl_PL'
+                                                            ),
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -5990,12 +5990,12 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_L2'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='001',
-                                                            ref='nptg:9100WIMBLDN_Lvl_G0'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='001',
+                                                                ref='nptg:9100WIMBLDN_Lvl_G0'
+                                                            ),
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -6012,12 +6012,12 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_L2'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='001',
-                                                            ref='nptg:9100WIMBLDN_Lvl_PL'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='001',
+                                                                ref='nptg:9100WIMBLDN_Lvl_PL'
+                                                            ),
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -6139,12 +6139,12 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_L3'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='001',
-                                                            ref='nptg:9100WIMBLDN_Lvl_G0'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='001',
+                                                                ref='nptg:9100WIMBLDN_Lvl_G0'
+                                                            ),
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -6161,12 +6161,12 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_L3'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='001',
-                                                            ref='nptg:9100WIMBLDN_Lvl_PL'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='001',
+                                                                ref='nptg:9100WIMBLDN_Lvl_PL'
+                                                            ),
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -6288,12 +6288,12 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_L4'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='001',
-                                                            ref='nptg:9100WIMBLDN_Lvl_G0'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='001',
+                                                                ref='nptg:9100WIMBLDN_Lvl_G0'
+                                                            ),
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -6310,12 +6310,12 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_L4'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='001',
-                                                            ref='nptg:9100WIMBLDN_Lvl_PL'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='001',
+                                                                ref='nptg:9100WIMBLDN_Lvl_PL'
+                                                            ),
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -6431,7 +6431,7 @@ obj = PublicationDelivery(
                                                             value='',
                                                             ref='nptg:9100WIMBLDN_A2b'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -6480,7 +6480,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A2b'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -6568,7 +6568,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A2b'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -6620,7 +6620,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A2b'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -6672,7 +6672,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A2b'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -6724,7 +6724,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A2b'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -6776,7 +6776,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A2b'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -6828,7 +6828,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A2b'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -6922,7 +6922,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A2'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -6971,12 +6971,12 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A4'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='001',
-                                                            ref='nptg:9100WIMBLDN_Lvl_G0'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='001',
+                                                                ref='nptg:9100WIMBLDN_Lvl_G0'
+                                                            ),
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -6993,12 +6993,12 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A2'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='001',
-                                                            ref='nptg:9100WIMBLDN_Lvl_G0'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='001',
+                                                                ref='nptg:9100WIMBLDN_Lvl_G0'
+                                                            ),
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -11522,12 +11522,12 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_L1'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='001',
-                                                            ref='nptg:9100WIMBLDN_Lvl_G0'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='001',
+                                                                ref='nptg:9100WIMBLDN_Lvl_G0'
+                                                            ),
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -11544,12 +11544,12 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_L1'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='001',
-                                                            ref='nptg:9100WIMBLDN_Lvl_PL'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='001',
+                                                                ref='nptg:9100WIMBLDN_Lvl_PL'
+                                                            ),
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -11654,12 +11654,12 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A2'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='001',
-                                                            ref='nptg:9100WIMBLDN_Lvl_G0'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='001',
+                                                                ref='nptg:9100WIMBLDN_Lvl_G0'
+                                                            ),
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -11735,12 +11735,12 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A5'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='001',
-                                                            ref='nptg:9100WIMBLDN_Lvl_PL'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='001',
+                                                                ref='nptg:9100WIMBLDN_Lvl_PL'
+                                                            ),
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -11802,7 +11802,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A5'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -11819,7 +11819,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='naptStop:4900ZZLUWIM1n2'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -11864,7 +11864,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A5'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -11881,7 +11881,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='naptStop:4900ZZLUWIM3n4'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -11926,7 +11926,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A5'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -11942,7 +11942,7 @@ obj = PublicationDelivery(
                                                             value='',
                                                             ref='naptStop:4900ZZLUWIM1n2'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -11987,7 +11987,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A5'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -12004,7 +12004,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='naptStop:4900ZZLUWIM3n4'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -12049,7 +12049,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A5'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -12066,7 +12066,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='naptStop:4900ZZLUWIM3n4'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(
@@ -13852,7 +13852,7 @@ obj = PublicationDelivery(
                                                             version='001',
                                                             ref='nptg:9100WIMBLDN_A4'
                                                         ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
                                                             DerivedElement(
                                                                 qname='{http://www.netex.org.uk/netex}EntranceRef',
                                                                 value=StopPlaceEntranceRefStructure(

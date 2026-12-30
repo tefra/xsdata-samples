@@ -2481,6 +2481,12 @@ class CtTbl:
         | CtProofErr
         | CtPermStart
         | CtPerm
+        | CtTbl.Ins
+        | CtTbl.Del
+        | CtTbl.MoveFrom
+        | CtTbl.MoveTo
+        | OMathPara
+        | OMath
     ] = field(
         default_factory=list,
         metadata={
@@ -2606,22 +2612,6 @@ class CtTbl:
                     "type": CtPerm,
                     "namespace": "http://schemas.openxmlformats.org/wordprocessingml/2006/main",
                 },
-            ),
-            "min_occurs": 2,
-        },
-    )
-    choice_1: list[
-        CtTbl.Ins
-        | CtTbl.Del
-        | CtTbl.MoveFrom
-        | CtTbl.MoveTo
-        | OMathPara
-        | OMath
-    ] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
                 {
                     "name": "ins",
                     "type": ForwardRef("CtTbl.Ins"),
@@ -2653,6 +2643,7 @@ class CtTbl:
                     "namespace": "http://schemas.openxmlformats.org/officeDocument/2006/math",
                 },
             ),
+            "min_occurs": 2,
         },
     )
 

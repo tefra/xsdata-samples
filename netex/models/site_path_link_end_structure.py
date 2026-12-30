@@ -53,12 +53,6 @@ __NAMESPACE__ = "http://www.netex.org.uk/netex"
 class SitePathLinkEndStructure:
     """
     Type for an OFF SITE PATH LINK END.
-
-    Attributes:
-        choice:
-        level_ref: Reference to a LEVEL on which SITE COMPONENT is
-            found.
-        entrance_ref: Reference to an ENTRANCE of a PLACE.
     """
 
     choice: (
@@ -281,20 +275,25 @@ class SitePathLinkEndStructure:
             ),
         },
     )
-    level_ref: LevelRefStructure | None = field(
-        default=None,
-        metadata={
-            "name": "LevelRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-        },
-    )
-    entrance_ref: Sequence[EntranceRefStructure | EntranceRef] = field(
+    level_ref_or_entrance_ref: Sequence[
+        LevelRefStructure | EntranceRefStructure | EntranceRef
+    ] = field(
         default_factory=list,
         metadata={
-            "name": "EntranceRef",
-            "type": "Element",
-            "namespace": "http://www.netex.org.uk/netex",
-            "max_occurs": 2,
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "LevelRef",
+                    "type": LevelRefStructure,
+                    "namespace": "http://www.netex.org.uk/netex",
+                },
+                {
+                    "name": "EntranceRef",
+                    "type": EntranceRefStructure | EntranceRef,
+                    "namespace": "http://www.netex.org.uk/netex",
+                    "max_occurs": 2,
+                },
+            ),
+            "max_occurs": 3,
         },
     )

@@ -1140,7 +1140,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1184,7 +1184,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1212,7 +1212,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1256,7 +1256,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1284,7 +1284,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1328,7 +1328,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1358,7 +1358,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1402,7 +1402,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1430,7 +1430,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1474,7 +1474,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1502,7 +1502,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1546,7 +1546,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1576,7 +1576,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1620,7 +1620,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1650,7 +1650,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1694,7 +1694,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1724,7 +1724,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1768,7 +1768,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1798,7 +1798,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1842,7 +1842,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1872,7 +1872,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1916,7 +1916,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1946,7 +1946,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1990,7 +1990,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2018,7 +2018,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2062,7 +2062,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2092,7 +2092,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2136,7 +2136,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2164,7 +2164,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2208,7 +2208,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2236,7 +2236,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2280,7 +2280,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2310,7 +2310,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2354,7 +2354,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2384,7 +2384,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2428,7 +2428,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2458,7 +2458,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2502,7 +2502,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2532,7 +2532,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2576,7 +2576,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2606,7 +2606,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2650,7 +2650,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2678,7 +2678,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2722,7 +2722,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2750,7 +2750,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2794,7 +2794,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2822,7 +2822,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2866,7 +2866,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2896,7 +2896,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2940,7 +2940,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -2970,7 +2970,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3014,7 +3014,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3044,7 +3044,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3088,7 +3088,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3118,7 +3118,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3162,7 +3162,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3192,7 +3192,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3236,7 +3236,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3266,7 +3266,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3310,7 +3310,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3340,7 +3340,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3384,7 +3384,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3414,7 +3414,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3458,7 +3458,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3486,7 +3486,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3530,7 +3530,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3558,7 +3558,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3602,7 +3602,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3632,7 +3632,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3676,7 +3676,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3706,7 +3706,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3750,7 +3750,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3780,7 +3780,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3824,7 +3824,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3854,7 +3854,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3898,7 +3898,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3928,7 +3928,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -3972,7 +3972,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -4002,7 +4002,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -4046,7 +4046,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100OPK'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -4523,7 +4523,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -4558,7 +4558,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -4593,7 +4593,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -4628,7 +4628,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -4663,7 +4663,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -4698,7 +4698,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -4740,7 +4740,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -4775,7 +4775,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -4810,7 +4810,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -4845,7 +4845,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -4880,7 +4880,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -4915,7 +4915,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100EXL'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -5292,7 +5292,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100GRP'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -5336,7 +5336,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100GRP'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -5364,7 +5364,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100GRP'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -5408,7 +5408,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100GRP'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -5436,7 +5436,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100GRP'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -5480,7 +5480,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100GRP'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -5697,7 +5697,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100NGA'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -5739,7 +5739,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100NGA'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -6010,7 +6010,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100RAB'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -6054,7 +6054,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100RAB'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -6084,7 +6084,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100RAB'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -6128,7 +6128,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100RAB'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -6345,7 +6345,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100EAR'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -6389,7 +6389,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100EAR'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -6660,7 +6660,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100LCG'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -6704,7 +6704,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100LCG'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -6734,7 +6734,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100LCG'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -6778,7 +6778,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100LCG'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -7125,7 +7125,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100WIM'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -7167,7 +7167,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100WIM'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -7195,7 +7195,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100WIM'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -7237,7 +7237,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100WIM'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -7265,7 +7265,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100WIM'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -7307,7 +7307,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100WIM'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -7640,7 +7640,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100HGP'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -7682,7 +7682,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100HGP'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -7710,7 +7710,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100HGP'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -7752,7 +7752,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100HGP'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -8017,7 +8017,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100MAL'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -8059,7 +8059,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100MAL'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -8087,7 +8087,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100MAL'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -8129,7 +8129,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100MAL'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -8312,7 +8312,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100HYD'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -8354,7 +8354,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100HYD'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -8571,7 +8571,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100WEA'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -8613,7 +8613,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100WEA'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -8796,7 +8796,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100LVC'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -8838,7 +8838,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100LVC'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -9021,7 +9021,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100HAD'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -9063,7 +9063,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100HAD'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -9328,7 +9328,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100ETD'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -9370,7 +9370,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100ETD'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -9398,7 +9398,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100ETD'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -9440,7 +9440,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100ETD'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -9623,7 +9623,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100WAP'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -9665,7 +9665,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100WAP'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -9844,7 +9844,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100WEM'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -9886,7 +9886,7 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='naptPoi:8100WEM'
                                             ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',

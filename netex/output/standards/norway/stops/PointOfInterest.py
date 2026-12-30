@@ -1051,12 +1051,12 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='tbd:POI_23'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='tbd:POI_23_Lvl_01_lower'
-                                            ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='tbd:POI_23_Lvl_01_lower'
+                                                ),
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1070,11 +1070,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='tbd:POI_23_A1-J1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='tbd:POI_23_Lvl_01_lower'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='tbd:POI_23_Lvl_01_lower'
+                                                ),
+                                            ]
                                         ),
                                         accessibility_assessment_ref_or_accessibility_assessment=AccessibilityAssessment(
                                             id='tbd:POI_23_pl_A1-E1_to_A1-J1',
@@ -1140,11 +1142,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='tbd:POI_23_A1-J1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='tbd:POI_23_Lvl_01_lower'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='tbd:POI_23_Lvl_01_lower'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PointOfInterestSpaceRefStructure(
@@ -1152,11 +1156,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='tbd:POI_23_A2'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='tbd:POI_23_Lvl_01_lower'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='tbd:POI_23_Lvl_01_lower'
+                                                ),
+                                            ]
                                         ),
                                         accessibility_assessment_ref_or_accessibility_assessment=AccessibilityAssessment(
                                             id='tbd:POI_23_pl_A1-J1_to_A2',
@@ -1222,11 +1228,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='tbd:POI_23_A1-J1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='tbd:POI_23_Lvl_01_lower'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='tbd:POI_23_Lvl_01_lower'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PointOfInterestSpaceRefStructure(
@@ -1234,11 +1242,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='tbd:POI_23_A3'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='tbd:POI_23_Lvl_02_upper'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='tbd:POI_23_Lvl_02_upper'
+                                                ),
+                                            ]
                                         ),
                                         accessibility_assessment_ref_or_accessibility_assessment=AccessibilityAssessment(
                                             id='tbd:POI_23_pl_A1-J1_to_A3',
@@ -1298,12 +1308,12 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='tbd:POI_23'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='tbd:POI_23_Lvl_01_lower'
-                                            ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='tbd:POI_23_Lvl_01_lower'
+                                                ),
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -1317,11 +1327,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='tbd:POI_23_B1-J1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='tbd:POI_23_Lvl_01_lower'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='tbd:POI_23_Lvl_01_lower'
+                                                ),
+                                            ]
                                         ),
                                         accessibility_assessment_ref_or_accessibility_assessment=AccessibilityAssessment(
                                             id='tbd:POI_23_pl_B1-E1_to_B1-J1',
@@ -1387,11 +1399,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='tbd:POI_23_B1-J1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='tbd:POI_23_Lvl_01_lower'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='tbd:POI_23_Lvl_01_lower'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PointOfInterestSpaceRefStructure(
@@ -1399,11 +1413,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='tbd:POI_23_B2'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='tbd:POI_23_Lvl_01_lower'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='tbd:POI_23_Lvl_01_lower'
+                                                ),
+                                            ]
                                         ),
                                         accessibility_assessment_ref_or_accessibility_assessment=AccessibilityAssessment(
                                             id='tbd:POI_23_pl_B1-J1_to_B2',
@@ -1469,11 +1485,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='tbd:POI_23_B1-J1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='tbd:POI_23_Lvl_01_lower'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='tbd:POI_23_Lvl_01_lower'
+                                                ),
+                                            ]
                                         ),
                                         to=SitePathLinkEndStructure(
                                             choice=PointOfInterestSpaceRefStructure(
@@ -1481,11 +1499,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='tbd:POI_23_B3'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='tbd:POI_23_Lvl_02_upper'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='tbd:POI_23_Lvl_02_upper'
+                                                ),
+                                            ]
                                         ),
                                         accessibility_assessment_ref_or_accessibility_assessment=AccessibilityAssessment(
                                             id='tbd:POI_23_pl_B1-J1_to_B3',

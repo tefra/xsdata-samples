@@ -10140,12 +10140,12 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='xx:AS-station_765@ticket_hall'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='xx:Lv-station_765@lvl_street'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='xx:Lv-station_765@lvl_street'
+                                                            ),
                                                             EntranceRefStructure(
                                                                 value='',
                                                                 version='any',
@@ -10159,11 +10159,13 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='xx:PJ-station_765@ticket_hall_middle'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='xx:Lv-station_765@lvl_street'
-                                                        )
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='xx:Lv-station_765@lvl_street'
+                                                            ),
+                                                        ]
                                                     ),
                                                     number_of_steps=0,
                                                     allowed_use=PathDirectionEnumeration.TWO_WAY,
@@ -10186,11 +10188,13 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='xx:PJ-station_765@ticket_hall_middle'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='xx:Lv-station_765@lvl_street'
-                                                        )
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='xx:Lv-station_765@lvl_street'
+                                                            ),
+                                                        ]
                                                     ),
                                                     to=SitePathLinkEndStructure(
                                                         choice=PlaceRefStructure(
@@ -10198,12 +10202,12 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='xx:AS-station_765@stairs_to_q1_and_q2'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='xx:Lv-station_765@lvl_street'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='xx:Lv-station_765@lvl_street'
+                                                            ),
                                                             EntranceRefStructure(
                                                                 value='',
                                                                 version='any',
@@ -10232,11 +10236,13 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='xx:PJ-station_765@ticket_hall_middle'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='xx:Lv-station_765@lvl_street'
-                                                        )
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='xx:Lv-station_765@lvl_street'
+                                                            ),
+                                                        ]
                                                     ),
                                                     to=SitePathLinkEndStructure(
                                                         choice=PlaceRefStructure(
@@ -10244,12 +10250,12 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='xx:AS-station_765@lift_shaft'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='xx:Lv-station_765@lvl_street'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='xx:Lv-station_765@lvl_street'
+                                                            ),
                                                             EntranceRefStructure(
                                                                 value='',
                                                                 version='any',
@@ -10278,12 +10284,12 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='xx:AS-station_765@ticket_hall'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='xx:Lv-station_765@lvl_street'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='xx:Lv-station_765@lvl_street'
+                                                            ),
                                                             EntranceRefStructure(
                                                                 value='',
                                                                 version='any',
@@ -10297,12 +10303,12 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='xx:Qy-station_765@quay_1_and_2'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='xx:Lv-station_765@lvl_platform'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='xx:Lv-station_765@lvl_platform'
+                                                            ),
                                                             EntranceRefStructure(
                                                                 value='',
                                                                 version='any',
@@ -10337,12 +10343,12 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='xx:AS-station_765@lift_shaft'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='xx:Lv-station_765@lvl_street'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='xx:Lv-station_765@lvl_street'
+                                                            ),
                                                             EntranceRefStructure(
                                                                 value='',
                                                                 version='any',
@@ -10356,12 +10362,12 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='xx:AS-station_765@lift_shaft'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='xx:Lv-station_765@lvl_platform'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='xx:Lv-station_765@lvl_platform'
+                                                            ),
                                                             EntranceRefStructure(
                                                                 value='',
                                                                 version='any',
@@ -10411,12 +10417,12 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='xx:Qy-station_765@quay_1_and_2'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='xx:Lv-station_765@lvl_platform'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='xx:Lv-station_765@lvl_platform'
+                                                            ),
                                                             EntranceRefStructure(
                                                                 value='',
                                                                 version='any',
@@ -10430,11 +10436,13 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='xx:BP-station_765@quay_2@C'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='xx:Lv-station_765@lvl_platform'
-                                                        )
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='xx:Lv-station_765@lvl_platform'
+                                                            ),
+                                                        ]
                                                     ),
                                                     number_of_steps=0,
                                                     allowed_use=PathDirectionEnumeration.TWO_WAY,
@@ -10458,12 +10466,12 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='xx:AS-station_765@lift_shaft'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='xx:Lv-station_765@lvl_platform'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='xx:Lv-station_765@lvl_platform'
+                                                            ),
                                                             EntranceRefStructure(
                                                                 value='',
                                                                 version='any',
@@ -10477,12 +10485,12 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='xx:Qy-station_765@quay_1_and_2'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='xx:Lv-station_765@lvl_platform'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='xx:Lv-station_765@lvl_platform'
+                                                            ),
                                                             EntranceRefStructure(
                                                                 value='',
                                                                 version='any',
@@ -10511,12 +10519,12 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='xx:AS-station_765@lift_shaft'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='xx:Lv-station_765@lvl_platform'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='xx:Lv-station_765@lvl_platform'
+                                                            ),
                                                             EntranceRefStructure(
                                                                 value='',
                                                                 version='any',
@@ -10530,12 +10538,12 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='xx:Qy-station_765@quay_1'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='xx:Lv-station_765@lvl_platform'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='xx:Lv-station_765@lvl_platform'
+                                                            ),
                                                             EntranceRefStructure(
                                                                 value='',
                                                                 version='any',
@@ -10564,12 +10572,12 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='xx:Qy-station_765@quay_1'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='xx:Lv-station_765@lvl_platform'
-                                                        ),
-                                                        entrance_ref=[
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='xx:Lv-station_765@lvl_platform'
+                                                            ),
                                                             EntranceRefStructure(
                                                                 value='',
                                                                 version='any',
@@ -10583,11 +10591,13 @@ obj = PublicationDelivery(
                                                             version='any',
                                                             ref='xx:PJ-station_765@quay_1_middle'
                                                         ),
-                                                        level_ref=LevelRefStructure(
-                                                            value='',
-                                                            version='any',
-                                                            ref='xx:Lv-station_765@lvl_platform'
-                                                        )
+                                                        level_ref_or_entrance_ref=[
+                                                            LevelRefStructure(
+                                                                value='',
+                                                                version='any',
+                                                                ref='xx:Lv-station_765@lvl_platform'
+                                                            ),
+                                                        ]
                                                     ),
                                                     number_of_steps=0,
                                                     allowed_use=PathDirectionEnumeration.TWO_WAY,
@@ -10619,12 +10629,12 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='xx:SPE-station_765@entrance_1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='xx:Lv-station_765@lvl_street'
-                                            ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='xx:Lv-station_765@lvl_street'
+                                                ),
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -10638,11 +10648,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='xx:Qy-station_765@quay_2@C'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='xx:Lv-station_765@lvl_platform'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='xx:Lv-station_765@lvl_platform'
+                                                ),
+                                            ]
                                         ),
                                         summaries=AccessSummariesRelStructure(
                                             access_summary=[
@@ -10750,12 +10762,12 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='xx:SPE-station_765@entrance_1'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='xx:Lv-station_765@lvl_street'
-                                            ),
-                                            entrance_ref=[
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='xx:Lv-station_765@lvl_street'
+                                                ),
                                                 EntranceRefStructure(
                                                     value='',
                                                     version='any',
@@ -10769,11 +10781,13 @@ obj = PublicationDelivery(
                                                 version='any',
                                                 ref='xx:Qy-station_765@quay_2@C'
                                             ),
-                                            level_ref=LevelRefStructure(
-                                                value='',
-                                                version='any',
-                                                ref='xx:Lv-station_765@lvl_platform'
-                                            )
+                                            level_ref_or_entrance_ref=[
+                                                LevelRefStructure(
+                                                    value='',
+                                                    version='any',
+                                                    ref='xx:Lv-station_765@lvl_platform'
+                                                ),
+                                            ]
                                         ),
                                         summaries=AccessSummariesRelStructure(
                                             access_summary=[
