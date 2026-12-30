@@ -7,6 +7,7 @@ import pytest
 from lxml import etree
 from xsdata.formats.dataclass.context import XmlContext
 from xsdata.formats.dataclass.parsers import JsonParser, XmlParser
+from xsdata.formats.dataclass.parsers.config import ParserConfig
 from xsdata.formats.dataclass.serializers import (
     JsonSerializer,
     PycodeSerializer,
@@ -86,7 +87,8 @@ def serializer_config():
 
 @pytest.fixture
 def xml_parser(xml_context):
-    return XmlParser(context=xml_context)
+    config = ParserConfig(fail_on_unknown_attributes=True)
+    return XmlParser(context=xml_context, config=config)
 
 
 @pytest.fixture
