@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<tns:NotifyProgramGBMRequest xmlns:tns="http://generali.com/enterprise-services/core/gbm/enterprise/agreement/v1" xmlns:tns1="http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1" tns1:tns1="tns1" xmlns:tns2="http://generali.com/enterprise-services/core/gbo/enterprise/common/v1" tns2:tns2="tns2" xmlns:tns3="http://generali.com/enterprise-services/core/gbo/common/v1" tns3:tns3="tns3" xmlns:tns4="http://generali.com/enterprise-services/core/gbo/common/core-types/v1" tns4:tns4="tns4">
+<tns:NotifyProgramGBMRequest xmlns:tns="http://generali.com/enterprise-services/core/gbm/enterprise/agreement/v1" xmlns:tns1="http://generali.com/enterprise-services/core/gbo/enterprise/agreement/v1" xmlns:tns2="http://generali.com/enterprise-services/core/gbo/enterprise/common/v1" xmlns:tns3="http://generali.com/enterprise-services/core/gbo/common/v1" xmlns:tns4="http://generali.com/enterprise-services/core/gbo/common/core-types/v1">
   <tns3:Header>
     <tns3:SourceSystem>GeR</tns3:SourceSystem>
     <tns3:ConversationID>SUB-230701-D9H0L9--47653</tns3:ConversationID>
