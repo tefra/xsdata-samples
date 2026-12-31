@@ -5,7 +5,7 @@ from enum import StrEnum
 __NAMESPACE__ = "http://www.opentravel.org/OTA/2003/05"
 
 
-class SegmentTypeCode(StrEnum):
+class OriginDestinationInformationTpaExtensionsGroupSegmentTypeCode(StrEnum):
     """
     Attributes:
         ARUNK: Arrival unknown

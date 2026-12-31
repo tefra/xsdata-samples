@@ -5,6 +5,7 @@ from ipxact.models.qualifier_type import QualifierType
 from ipxact.models.requires_driver import RequiresDriver
 from ipxact.models.requires_driver_driver_type import RequiresDriverDriverType
 from ipxact.models.wire import Wire
+from ipxact.models.wire_port_width import WirePortWidth
 
 
 obj = AbstractionDefinition(
@@ -27,13 +28,13 @@ obj = AbstractionDefinition(
                         is_clock=True
                     ),
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
@@ -53,13 +54,13 @@ obj = AbstractionDefinition(
                         )
                     ),
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
@@ -74,13 +75,13 @@ obj = AbstractionDefinition(
                 logical_name='TDI',
                 wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
@@ -91,13 +92,13 @@ obj = AbstractionDefinition(
                 logical_name='TDO',
                 wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.OUT
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.OUT
@@ -108,13 +109,13 @@ obj = AbstractionDefinition(
                 logical_name='TMS',
                 wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.OUT
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN

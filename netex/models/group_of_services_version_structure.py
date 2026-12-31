@@ -1,9 +1,7 @@
 from __future__ import annotations
 
-from collections.abc import Sequence
 from dataclasses import dataclass, field
 
-from .day_type_ref_structure import DayTypeRefStructure
 from .destination_display_refs_rel_structure import (
     DestinationDisplayRefsRelStructure,
 )
@@ -12,6 +10,9 @@ from .direction_type import DirectionType
 from .direction_view import DirectionView
 from .group_of_entities_version_structure import (
     GroupOfEntitiesVersionStructure,
+)
+from .group_of_services_common_group_day_types import (
+    GroupOfServicesCommonGroupDayTypes,
 )
 from .group_of_services_end_point_derived_view_structure import (
     GroupOfServicesEndPointDerivedViewStructure,
@@ -45,7 +46,7 @@ class GroupOfServicesVersionStructure(GroupOfEntitiesVersionStructure):
     class Meta:
         name = "GroupOfServices_VersionStructure"
 
-    day_types: GroupOfServicesVersionStructure.DayTypes | None = field(
+    day_types: GroupOfServicesCommonGroupDayTypes | None = field(
         default=None,
         metadata={
             "name": "dayTypes",
@@ -120,21 +121,3 @@ class GroupOfServicesVersionStructure(GroupOfEntitiesVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-
-    @dataclass(kw_only=True)
-    class DayTypes:
-        """
-        Attributes:
-            day_type_ref: The DAY TYPE of all the services in this
-                group.
-        """
-
-        day_type_ref: Sequence[DayTypeRefStructure] = field(
-            default_factory=list,
-            metadata={
-                "name": "DayTypeRef",
-                "type": "Element",
-                "namespace": "http://www.netex.org.uk/netex",
-                "min_occurs": 1,
-            },
-        )

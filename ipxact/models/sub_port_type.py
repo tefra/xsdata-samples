@@ -4,9 +4,6 @@ from dataclasses import dataclass, field
 from typing import ForwardRef
 
 from ipxact.models.arrays import Arrays
-from ipxact.models.component_port_direction_type import (
-    ComponentPortDirectionType,
-)
 from ipxact.models.description import Description
 from ipxact.models.display_name import DisplayName
 from ipxact.models.extended_vectors_type import ExtendedVectorsType
@@ -14,6 +11,9 @@ from ipxact.models.port_access_type_1 import PortAccessType1
 from ipxact.models.port_wire_type import PortWireType
 from ipxact.models.short_description import ShortDescription
 from ipxact.models.struct_port_type_defs import StructPortTypeDefs
+from ipxact.models.struct_type_group_interface import StructTypeGroupInterface
+from ipxact.models.struct_type_group_struct import StructTypeGroupStruct
+from ipxact.models.struct_type_group_union import StructTypeGroupUnion
 from ipxact.models.vendor_extensions import VendorExtensions
 
 __NAMESPACE__ = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
@@ -146,26 +146,24 @@ class PortStructuredType:
         name = "portStructuredType"
 
     struct_or_union_or_interface: (
-        PortStructuredType.Struct
-        | PortStructuredType.Union
-        | PortStructuredType.Interface
+        StructTypeGroupStruct | StructTypeGroupUnion | StructTypeGroupInterface
     ) = field(
         metadata={
             "type": "Elements",
             "choices": (
                 {
                     "name": "struct",
-                    "type": ForwardRef("PortStructuredType.Struct"),
+                    "type": StructTypeGroupStruct,
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
                 {
                     "name": "union",
-                    "type": ForwardRef("PortStructuredType.Union"),
+                    "type": StructTypeGroupUnion,
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
                 {
                     "name": "interface",
-                    "type": ForwardRef("PortStructuredType.Interface"),
+                    "type": StructTypeGroupInterface,
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             ),
@@ -209,50 +207,5 @@ class PortStructuredType:
                 "type": "Element",
                 "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 "min_occurs": 1,
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class Struct:
-        """
-        :ivar direction: The direction of a wire style port. The basic
-            directions for a port are 'in' for input ports, 'out' for
-            output port and 'inout' for bidirectional and tristate
-            ports. A value of 'phantom' is also allowed and define a
-            port that exist on the IP-XACT component but not on the HDL
-            model.
-        """
-
-        direction: ComponentPortDirectionType | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class Union:
-        """
-        :ivar direction: The direction of a wire style port. The basic
-            directions for a port are 'in' for input ports, 'out' for
-            output port and 'inout' for bidirectional and tristate
-            ports. A value of 'phantom' is also allowed and define a
-            port that exist on the IP-XACT component but not on the HDL
-            model.
-        """
-
-        direction: ComponentPortDirectionType | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class Interface:
-        phantom: bool | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
             },
         )

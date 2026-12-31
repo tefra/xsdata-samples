@@ -114,6 +114,7 @@ from netex.models.name_type_enumeration import NameTypeEnumeration
 from netex.models.navigation_path import NavigationPath
 from netex.models.navigation_paths_rel_structure import NavigationPathsRelStructure
 from netex.models.navigation_type_enumeration import NavigationTypeEnumeration
+from netex.models.network_filter_by_value_group_places import NetworkFilterByValueGroupPlaces
 from netex.models.network_filter_by_value_structure import NetworkFilterByValueStructure
 from netex.models.network_frame_topic_structure import NetworkFrameTopicStructure
 from netex.models.organisation_derived_view_structure import OrganisationDerivedViewStructure
@@ -292,7 +293,7 @@ obj = PublicationDelivery(
                     choice=EmptyType2.VALUE,
                     choice_1=[
                         NetworkFilterByValueStructure(
-                            places=NetworkFilterByValueStructure.Places(
+                            places=NetworkFilterByValueGroupPlaces(
                                 choice=[
                                     TopographicPlaceRef(
                                         value='REQUEST',

@@ -27,6 +27,7 @@ from netex.models.service_frame import ServiceFrame
 from netex.models.telecabin_submode import TelecabinSubmode
 from netex.models.telecabin_submode_enumeration import TelecabinSubmodeEnumeration
 from netex.models.timetable_frame_ref import TimetableFrameRef
+from netex.models.topic_temporal_scope_group_selection_validity_conditions import TopicTemporalScopeGroupSelectionValidityConditions
 from netex.models.transport_submode import TransportSubmode
 from netex.models.user_type_enumeration import UserTypeEnumeration
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
@@ -48,7 +49,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice=NetworkFrameTopicStructure.SelectionValidityConditions(
+                    choice=TopicTemporalScopeGroupSelectionValidityConditions(
                         validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='acs:CAL_02',

@@ -4,6 +4,7 @@ from mathml.models.org.w3.pkg_1998.math.math_ml import Bvar
 from mathml.models.org.w3.pkg_1998.math.math_ml import Ci
 from mathml.models.org.w3.pkg_1998.math.math_ml import Lowlimit
 from mathml.models.org.w3.pkg_1998.math.math_ml import Math
+from mathml.models.org.w3.pkg_1998.math.math_ml import SemanticsCiSemantics
 from mathml.models.org.w3.pkg_1998.math.math_ml import Sum
 from mathml.models.org.w3.pkg_1998.math.math_ml import Uplimit
 
@@ -17,7 +18,7 @@ obj = Math(
                 ),
                 Bvar(
                     ci_or_semantics_or_degree=[
-                        Bvar.Semantics(
+                        SemanticsCiSemantics(
                             ci_or_semantics=Ci(
                                 content=[
                                     'x',

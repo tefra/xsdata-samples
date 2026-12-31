@@ -2,9 +2,6 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from siri.models.capability_not_supported_error import (
-    CapabilityNotSupportedError,
-)
 from siri.models.connection_monitoring_distributor_delivery import (
     ConnectionMonitoringDistributorDelivery,
 )
@@ -15,16 +12,17 @@ from siri.models.connection_timetable_delivery import (
     ConnectionTimetableDelivery,
 )
 from siri.models.control_action_delivery import ControlActionDelivery
-from siri.models.error_description_structure import ErrorDescriptionStructure
 from siri.models.estimated_timetable_delivery import EstimatedTimetableDelivery
 from siri.models.facility_monitoring_delivery import FacilityMonitoringDelivery
 from siri.models.general_message_delivery import GeneralMessageDelivery
 from siri.models.included_situation_exchange_delivery import (
     IncludedSituationExchangeDelivery,
 )
-from siri.models.other_error import OtherError
 from siri.models.production_timetable_delivery import (
     ProductionTimetableDelivery,
+)
+from siri.models.service_delivery_request_status_group_error_condition import (
+    ServiceDeliveryRequestStatusGroupErrorCondition,
 )
 from siri.models.situation_exchange_delivery import SituationExchangeDelivery
 from siri.models.stop_monitoring_delivery import StopMonitoringDelivery
@@ -78,7 +76,7 @@ class ServiceDeliveryBodyStructure:
             "empty_value": "true",
         },
     )
-    error_condition: ServiceDeliveryBodyStructure.ErrorCondition | None = (
+    error_condition: ServiceDeliveryRequestStatusGroupErrorCondition | None = (
         field(
             default=None,
             metadata={
@@ -201,38 +199,3 @@ class ServiceDeliveryBodyStructure:
             "type": "Attribute",
         },
     )
-
-    @dataclass(kw_only=True)
-    class ErrorCondition:
-        """
-        :ivar capability_not_supported_error_or_other_error:
-        :ivar description: Text description of error.
-        """
-
-        capability_not_supported_error_or_other_error: (
-            CapabilityNotSupportedError | OtherError
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "CapabilityNotSupportedError",
-                        "type": CapabilityNotSupportedError,
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                    {
-                        "name": "OtherError",
-                        "type": OtherError,
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                ),
-            }
-        )
-        description: ErrorDescriptionStructure | None = field(
-            default=None,
-            metadata={
-                "name": "Description",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )

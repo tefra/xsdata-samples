@@ -54,6 +54,7 @@ from netex.models.timeband_refs_rel_structure import TimebandRefsRelStructure
 from netex.models.timetable_frame import TimetableFrame
 from netex.models.timetable_frame_ref import TimetableFrameRef
 from netex.models.timing_point_status_enumeration import TimingPointStatusEnumeration
+from netex.models.topic_temporal_scope_group_selection_validity_conditions import TopicTemporalScopeGroupSelectionValidityConditions
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
 from xsdata.models.datatype import XmlDateTime
 from xsdata.models.datatype import XmlDuration
@@ -73,7 +74,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice=NetworkFrameTopicStructure.SelectionValidityConditions(
+                    choice=TopicTemporalScopeGroupSelectionValidityConditions(
                         validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='hde:01',

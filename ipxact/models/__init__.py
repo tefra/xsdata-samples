@@ -55,13 +55,13 @@ from ipxact.models.bank_alignment_type import BankAlignmentType
 from ipxact.models.bank_definitions import BankDefinitions
 from ipxact.models.bank_ref import BankRef
 from ipxact.models.banked_bank_type import (
+    BankBaseBank,
     BankedBankType,
-    BankedBankTypeBank,
 )
 from ipxact.models.banked_block_type import BankedBlockType
 from ipxact.models.banked_definition_bank_type import (
+    BankDefinitionBaseBank,
     BankedDefinitionBankType,
-    BankedDefinitionBankTypeBank,
 )
 from ipxact.models.banked_subspace_type import BankedSubspaceType
 from ipxact.models.base_address import BaseAddress
@@ -148,10 +148,31 @@ from ipxact.models.field_access_policy_definitions import (
 from ipxact.models.field_access_properties_type import (
     FieldAccessPropertiesType,
 )
+from ipxact.models.field_data_field_access_policies import (
+    FieldDataFieldAccessPolicies,
+)
+from ipxact.models.field_definition_group_alias_of import (
+    FieldDefinitionGroupAliasOf,
+)
+from ipxact.models.field_definition_group_resets import (
+    FieldDefinitionGroupResets,
+)
 from ipxact.models.field_definitions import FieldDefinitions
 from ipxact.models.field_map import FieldMap
 from ipxact.models.field_maps import FieldMaps
 from ipxact.models.field_ref import FieldRef
+from ipxact.models.field_reference_group_address_space_ref import (
+    FieldReferenceGroupAddressSpaceRef,
+)
+from ipxact.models.field_reference_group_memory_map_ref import (
+    FieldReferenceGroupMemoryMapRef,
+)
+from ipxact.models.field_slice_reference_group_address_space_ref import (
+    FieldSliceReferenceGroupAddressSpaceRef,
+)
+from ipxact.models.field_slice_reference_group_memory_map_ref import (
+    FieldSliceReferenceGroupMemoryMapRef,
+)
 from ipxact.models.field_type import FieldType
 from ipxact.models.file import File
 from ipxact.models.file_builder_type import FileBuilderType
@@ -190,6 +211,19 @@ from ipxact.models.instance_generator_type_scope import (
 from ipxact.models.instance_name import InstanceName
 from ipxact.models.interconnection import Interconnection
 from ipxact.models.interconnections import Interconnections
+from ipxact.models.interface_mode_initiator import InterfaceModeInitiator
+from ipxact.models.interface_mode_mirrored_system import (
+    InterfaceModeMirroredSystem,
+)
+from ipxact.models.interface_mode_mirrored_target import (
+    InterfaceModeMirroredTarget,
+)
+from ipxact.models.interface_mode_monitor import InterfaceModeMonitor
+from ipxact.models.interface_mode_monitor_interface_mode import (
+    InterfaceModeMonitorInterfaceMode,
+)
+from ipxact.models.interface_mode_system import InterfaceModeSystem
+from ipxact.models.interface_mode_target import InterfaceModeTarget
 from ipxact.models.interface_type import InterfaceType
 from ipxact.models.ipxact_file_type import IpxactFileType
 from ipxact.models.ipxact_files_type import IpxactFilesType
@@ -232,7 +266,6 @@ from ipxact.models.module_parameter_type_usage_type import (
     ModuleParameterTypeUsageType,
 )
 from ipxact.models.monitor_interconnection import MonitorInterconnection
-from ipxact.models.monitor_interface_mode import MonitorInterfaceMode
 from ipxact.models.monitor_interface_type import MonitorInterfaceType
 from ipxact.models.name_value_pair_type import NameValuePairType
 from ipxact.models.other_clock_driver import OtherClockDriver
@@ -278,6 +311,7 @@ from ipxact.models.read_action import ReadAction
 from ipxact.models.read_action_type import ReadActionType
 from ipxact.models.read_response import ReadResponse
 from ipxact.models.real_expression import RealExpression
+from ipxact.models.register_data_register import RegisterDataRegister
 from ipxact.models.register_definitions import RegisterDefinitions
 from ipxact.models.register_file import RegisterFile
 from ipxact.models.register_file_definitions import RegisterFileDefinitions
@@ -307,6 +341,9 @@ from ipxact.models.slices_type import SlicesType
 from ipxact.models.stride import Stride
 from ipxact.models.string_expression import StringExpression
 from ipxact.models.struct_port_type_defs import StructPortTypeDefs
+from ipxact.models.struct_type_group_interface import StructTypeGroupInterface
+from ipxact.models.struct_type_group_struct import StructTypeGroupStruct
+from ipxact.models.struct_type_group_union import StructTypeGroupUnion
 from ipxact.models.sub_port_reference import SubPortReference
 from ipxact.models.sub_port_type import (
     PortStructuredType,
@@ -362,6 +399,7 @@ from ipxact.models.view_links import ViewLinks
 from ipxact.models.view_ref import ViewRef
 from ipxact.models.volatile import Volatile
 from ipxact.models.wire import Wire
+from ipxact.models.wire_port_width import WirePortWidth
 from ipxact.models.wire_power_constraint_type import WirePowerConstraintType
 from ipxact.models.wire_type_def import WireTypeDef
 from ipxact.models.wire_type_defs import WireTypeDefs
@@ -413,13 +451,13 @@ __all__ = [
     "Assertions",
     "Bank",
     "BankAlignmentType",
+    "BankBaseBank",
+    "BankDefinitionBaseBank",
     "BankDefinitions",
     "BankRef",
     "BankedBankType",
-    "BankedBankTypeBank",
     "BankedBlockType",
     "BankedDefinitionBankType",
-    "BankedDefinitionBankTypeBank",
     "BankedSubspaceType",
     "BaseAddress",
     "BitStride",
@@ -489,10 +527,17 @@ __all__ = [
     "FieldAccessPolicyDefinitionRef",
     "FieldAccessPolicyDefinitions",
     "FieldAccessPropertiesType",
+    "FieldDataFieldAccessPolicies",
+    "FieldDefinitionGroupAliasOf",
+    "FieldDefinitionGroupResets",
     "FieldDefinitions",
     "FieldMap",
     "FieldMaps",
     "FieldRef",
+    "FieldReferenceGroupAddressSpaceRef",
+    "FieldReferenceGroupMemoryMapRef",
+    "FieldSliceReferenceGroupAddressSpaceRef",
+    "FieldSliceReferenceGroupMemoryMapRef",
     "FieldType",
     "File",
     "FileBuilderType",
@@ -527,6 +572,13 @@ __all__ = [
     "InstanceName",
     "Interconnection",
     "Interconnections",
+    "InterfaceModeInitiator",
+    "InterfaceModeMirroredSystem",
+    "InterfaceModeMirroredTarget",
+    "InterfaceModeMonitor",
+    "InterfaceModeMonitorInterfaceMode",
+    "InterfaceModeSystem",
+    "InterfaceModeTarget",
     "InterfaceType",
     "IpxactFileType",
     "IpxactFilesType",
@@ -565,7 +617,6 @@ __all__ = [
     "ModuleParameterType",
     "ModuleParameterTypeUsageType",
     "MonitorInterconnection",
-    "MonitorInterfaceMode",
     "MonitorInterfaceType",
     "NameValuePairType",
     "OtherClockDriver",
@@ -610,6 +661,7 @@ __all__ = [
     "ReadActionType",
     "ReadResponse",
     "RealExpression",
+    "RegisterDataRegister",
     "RegisterDefinitions",
     "RegisterFile",
     "RegisterFileDefinitions",
@@ -640,6 +692,9 @@ __all__ = [
     "Stride",
     "StringExpression",
     "StructPortTypeDefs",
+    "StructTypeGroupInterface",
+    "StructTypeGroupStruct",
+    "StructTypeGroupUnion",
     "SubPortReference",
     "SubPortType",
     "SubspaceMap",
@@ -673,6 +728,7 @@ __all__ = [
     "ViewRef",
     "Volatile",
     "Wire",
+    "WirePortWidth",
     "WirePowerConstraintType",
     "WireTypeDef",
     "WireTypeDefs",

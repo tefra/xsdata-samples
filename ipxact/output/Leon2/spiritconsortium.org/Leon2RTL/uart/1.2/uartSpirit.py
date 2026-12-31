@@ -3,10 +3,8 @@ from ipxact.models.access import Access
 from ipxact.models.access_policies import AccessPolicies
 from ipxact.models.access_type import AccessType
 from ipxact.models.address_block import AddressBlock
-from ipxact.models.address_block_type import AddressBlockType
 from ipxact.models.base_address import BaseAddress
 from ipxact.models.bus_interface import BusInterface
-from ipxact.models.bus_interface_type import BusInterfaceType
 from ipxact.models.bus_interfaces import BusInterfaces
 from ipxact.models.choices import Choices
 from ipxact.models.clock_driver import ClockDriver
@@ -26,6 +24,8 @@ from ipxact.models.edge_value_type import EdgeValueType
 from ipxact.models.enumerated_value_type import EnumeratedValueType
 from ipxact.models.enumerated_values import EnumeratedValues
 from ipxact.models.extended_vectors_type import ExtendedVectorsType
+from ipxact.models.field_data_field_access_policies import FieldDataFieldAccessPolicies
+from ipxact.models.field_definition_group_resets import FieldDefinitionGroupResets
 from ipxact.models.field_type import FieldType
 from ipxact.models.file import File
 from ipxact.models.file_set import FileSet
@@ -33,6 +33,8 @@ from ipxact.models.file_set_ref import FileSetRef
 from ipxact.models.file_sets import FileSets
 from ipxact.models.file_type import FileType
 from ipxact.models.format_type import FormatType
+from ipxact.models.interface_mode_initiator import InterfaceModeInitiator
+from ipxact.models.interface_mode_target import InterfaceModeTarget
 from ipxact.models.ipxact_uri import IpxactUri
 from ipxact.models.language_type import LanguageType
 from ipxact.models.left import Left
@@ -50,6 +52,7 @@ from ipxact.models.parameter_resolve_att_resolve import ParameterResolveAttResol
 from ipxact.models.parameters import Parameters
 from ipxact.models.port import Port
 from ipxact.models.port_wire_type import PortWireType
+from ipxact.models.register_data_register import RegisterDataRegister
 from ipxact.models.reset import Reset
 from ipxact.models.right import Right
 from ipxact.models.simple_file_type import SimpleFileType
@@ -103,7 +106,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
 
                 )
             ),
@@ -139,7 +142,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
 
                 )
             ),
@@ -231,7 +234,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
                     memory_map_ref_or_transparent_bridge=[
                         MemoryMapRef(
                             memory_map_ref='ambaAPB'
@@ -272,7 +275,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Initiator(
+                choice=InterfaceModeInitiator(
 
                 )
             ),
@@ -340,7 +343,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Initiator(
+                choice=InterfaceModeInitiator(
 
                 )
             ),
@@ -375,7 +378,7 @@ obj = Component(
                                     ),
                                 ]
                             ),
-                            AddressBlockType.Register(
+                            RegisterDataRegister(
                                 name='data',
                                 description=Description(
                                     value='Data read/write register'
@@ -410,7 +413,7 @@ obj = Component(
                                     ),
                                 ]
                             ),
-                            AddressBlockType.Register(
+                            RegisterDataRegister(
                                 name='status',
                                 description=Description(
                                     value='Status register'
@@ -442,7 +445,7 @@ obj = Component(
                                                 value='1'
                                             ),
                                             True,
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -454,15 +457,15 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_ONLY
                                                             ),
                                                         ],
-                                                        testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
+                                                        testable=FieldDataFieldAccessPolicies.FieldAccessPolicy.Testable(
                                                             value=False
                                                         )
                                                     ),
@@ -483,7 +486,7 @@ obj = Component(
                                                 value='1'
                                             ),
                                             True,
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -495,15 +498,15 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_ONLY
                                                             ),
                                                         ],
-                                                        testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
+                                                        testable=FieldDataFieldAccessPolicies.FieldAccessPolicy.Testable(
                                                             value=False
                                                         )
                                                     ),
@@ -524,7 +527,7 @@ obj = Component(
                                                 value='1'
                                             ),
                                             True,
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -536,15 +539,15 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_ONLY
                                                             ),
                                                         ],
-                                                        testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
+                                                        testable=FieldDataFieldAccessPolicies.FieldAccessPolicy.Testable(
                                                             value=False
                                                         )
                                                     ),
@@ -565,7 +568,7 @@ obj = Component(
                                                 value='1'
                                             ),
                                             True,
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -577,15 +580,15 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
                                                             ),
                                                         ],
-                                                        testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
+                                                        testable=FieldDataFieldAccessPolicies.FieldAccessPolicy.Testable(
                                                             value=False
                                                         )
                                                     ),
@@ -606,7 +609,7 @@ obj = Component(
                                                 value='1'
                                             ),
                                             True,
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -618,15 +621,15 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
                                                             ),
                                                         ],
-                                                        testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
+                                                        testable=FieldDataFieldAccessPolicies.FieldAccessPolicy.Testable(
                                                             value=False
                                                         )
                                                     ),
@@ -647,7 +650,7 @@ obj = Component(
                                                 value='1'
                                             ),
                                             True,
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -659,15 +662,15 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
                                                             ),
                                                         ],
-                                                        testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
+                                                        testable=FieldDataFieldAccessPolicies.FieldAccessPolicy.Testable(
                                                             value=False
                                                         )
                                                     ),
@@ -688,7 +691,7 @@ obj = Component(
                                                 value='1'
                                             ),
                                             True,
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -700,15 +703,15 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
                                                             ),
                                                         ],
-                                                        testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
+                                                        testable=FieldDataFieldAccessPolicies.FieldAccessPolicy.Testable(
                                                             value=False
                                                         )
                                                     ),
@@ -729,7 +732,7 @@ obj = Component(
                                                 value='25'
                                             ),
                                             True,
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -741,15 +744,15 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_ONLY
                                                             ),
                                                         ],
-                                                        testable=FieldType.FieldAccessPolicies.FieldAccessPolicy.Testable(
+                                                        testable=FieldDataFieldAccessPolicies.FieldAccessPolicy.Testable(
                                                             value=False
                                                         )
                                                     ),
@@ -759,7 +762,7 @@ obj = Component(
                                     ),
                                 ]
                             ),
-                            AddressBlockType.Register(
+                            RegisterDataRegister(
                                 name='control',
                                 description=Description(
                                     value='Control register'
@@ -790,7 +793,7 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='1'
                                             ),
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -802,9 +805,9 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
@@ -827,7 +830,7 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='1'
                                             ),
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -839,9 +842,9 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
@@ -864,7 +867,7 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='1'
                                             ),
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -876,9 +879,9 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
@@ -901,7 +904,7 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='1'
                                             ),
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -913,9 +916,9 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
@@ -938,7 +941,7 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='1'
                                             ),
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -950,9 +953,9 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
@@ -997,7 +1000,7 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='1'
                                             ),
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -1009,9 +1012,9 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
@@ -1034,7 +1037,7 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='1'
                                             ),
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -1046,9 +1049,9 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
@@ -1071,7 +1074,7 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='1'
                                             ),
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -1083,9 +1086,9 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
@@ -1108,7 +1111,7 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='1'
                                             ),
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -1120,9 +1123,9 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
@@ -1145,7 +1148,7 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='23'
                                             ),
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -1157,9 +1160,9 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_ONLY
@@ -1172,7 +1175,7 @@ obj = Component(
                                     ),
                                 ]
                             ),
-                            AddressBlockType.Register(
+                            RegisterDataRegister(
                                 name='scalarReload',
                                 description=Description(
                                     value='Scalar Reload register'
@@ -1203,9 +1206,9 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='12'
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
@@ -1228,9 +1231,9 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='20'
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_ONLY

@@ -12,9 +12,7 @@ from ipxact.models.requires_driver import RequiresDriver
 from ipxact.models.unsigned_bit_vector_expression import (
     UnsignedBitVectorExpression,
 )
-from ipxact.models.unsigned_positive_int_expression import (
-    UnsignedPositiveIntExpression,
-)
+from ipxact.models.wire_port_width import WirePortWidth
 
 __NAMESPACE__ = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
 
@@ -123,7 +121,7 @@ class Wire:
                 "type": "Element",
             },
         )
-        width: Wire.OnSystem.Width | None = field(
+        width: WirePortWidth | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -161,22 +159,6 @@ class Wire:
             },
         )
 
-        @dataclass(kw_only=True)
-        class Width(UnsignedPositiveIntExpression):
-            """
-            :ivar all_bits: false: mapping is optional, any number of
-                bits can be mapped. true: mapping is required the full
-                width is supposed to be mapped.
-            """
-
-            all_bits: bool = field(
-                default=False,
-                metadata={
-                    "name": "allBits",
-                    "type": "Attribute",
-                },
-            )
-
     @dataclass(kw_only=True)
     class OnInitiator:
         """
@@ -206,7 +188,7 @@ class Wire:
                 "type": "Element",
             },
         )
-        width: Wire.OnInitiator.Width | None = field(
+        width: WirePortWidth | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -235,22 +217,6 @@ class Wire:
                 },
             )
         )
-
-        @dataclass(kw_only=True)
-        class Width(UnsignedPositiveIntExpression):
-            """
-            :ivar all_bits: false: mapping is optional, any number of
-                bits can be mapped. true: mapping is required the full
-                width is supposed to be mapped.
-            """
-
-            all_bits: bool = field(
-                default=False,
-                metadata={
-                    "name": "allBits",
-                    "type": "Attribute",
-                },
-            )
 
     @dataclass(kw_only=True)
     class OnTarget:
@@ -281,7 +247,7 @@ class Wire:
                 "type": "Element",
             },
         )
-        width: Wire.OnTarget.Width | None = field(
+        width: WirePortWidth | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -310,19 +276,3 @@ class Wire:
                 },
             )
         )
-
-        @dataclass(kw_only=True)
-        class Width(UnsignedPositiveIntExpression):
-            """
-            :ivar all_bits: false: mapping is optional, any number of
-                bits can be mapped. true: mapping is required the full
-                width is supposed to be mapped.
-            """
-
-            all_bits: bool = field(
-                default=False,
-                metadata={
-                    "name": "allBits",
-                    "type": "Attribute",
-                },
-            )

@@ -10,14 +10,6 @@ from .closed_timestamp_range_structure import ClosedTimestampRangeStructure
 from .composite_frame_ref import CompositeFrameRef
 from .driver_schedule_frame_ref import DriverScheduleFrameRef
 from .empty_type_2 import EmptyType2
-from .entity_in_version_structure import (
-    AvailabilityCondition,
-    SimpleAvailabilityCondition,
-    ValidDuring,
-    ValidityCondition,
-    ValidityRuleParameter,
-    ValidityTrigger,
-)
 from .fare_frame_ref import FareFrameRef
 from .fare_price_frame_ref import FarePriceFrameRef
 from .general_frame_ref import GeneralFrameRef
@@ -32,6 +24,9 @@ from .service_frame_ref import ServiceFrameRef
 from .site_frame_ref import SiteFrameRef
 from .timetable_frame_ref import TimetableFrameRef
 from .topic_structure import TopicStructure
+from .topic_temporal_scope_group_selection_validity_conditions import (
+    TopicTemporalScopeGroupSelectionValidityConditions,
+)
 from .type_of_frame_ref import TypeOfFrameRef
 from .vehicle_schedule_frame_ref import VehicleScheduleFrameRef
 
@@ -49,7 +44,7 @@ class NetworkFrameTopicStructure(TopicStructure):
         | NetworkFrameTopicStructure.ChangedSince
         | NetworkFrameTopicStructure.CurrentAt
         | ClosedTimestampRangeStructure
-        | NetworkFrameTopicStructure.SelectionValidityConditions
+        | TopicTemporalScopeGroupSelectionValidityConditions
     ) = field(
         metadata={
             "type": "Elements",
@@ -78,9 +73,7 @@ class NetworkFrameTopicStructure(TopicStructure):
                 },
                 {
                     "name": "selectionValidityConditions",
-                    "type": ForwardRef(
-                        "NetworkFrameTopicStructure.SelectionValidityConditions"
-                    ),
+                    "type": TopicTemporalScopeGroupSelectionValidityConditions,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
@@ -199,55 +192,6 @@ class NetworkFrameTopicStructure(TopicStructure):
             ),
         },
     )
-
-    @dataclass(kw_only=True)
-    class SelectionValidityConditions:
-        validity_condition_dummy: Sequence[
-            SimpleAvailabilityCondition
-            | ValidDuring
-            | AvailabilityCondition
-            | ValidityRuleParameter
-            | ValidityTrigger
-            | ValidityCondition
-        ] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "SimpleAvailabilityCondition",
-                        "type": SimpleAvailabilityCondition,
-                        "namespace": "http://www.netex.org.uk/netex",
-                    },
-                    {
-                        "name": "ValidDuring",
-                        "type": ValidDuring,
-                        "namespace": "http://www.netex.org.uk/netex",
-                    },
-                    {
-                        "name": "AvailabilityCondition",
-                        "type": AvailabilityCondition,
-                        "namespace": "http://www.netex.org.uk/netex",
-                    },
-                    {
-                        "name": "ValidityRuleParameter",
-                        "type": ValidityRuleParameter,
-                        "namespace": "http://www.netex.org.uk/netex",
-                    },
-                    {
-                        "name": "ValidityTrigger",
-                        "type": ValidityTrigger,
-                        "namespace": "http://www.netex.org.uk/netex",
-                    },
-                    {
-                        "name": "ValidityCondition",
-                        "type": ValidityCondition,
-                        "namespace": "http://www.netex.org.uk/netex",
-                    },
-                ),
-                "min_occurs": 1,
-            },
-        )
 
     @dataclass(kw_only=True)
     class ChangedSince:

@@ -3,7 +3,9 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 
 from sabre.models.airline_type import AirlineType
-from sabre.models.fare_details_type import FareDetailsType
+from sabre.models.exchange_origin_destination_flight_fare_group_fare import (
+    ExchangeOriginDestinationFlightFareGroupFare,
+)
 from sabre.models.mileage_display_type import MileageDisplayType
 from sabre.models.plus_up_type import PlusUpType
 from sabre.models.request_location_type import RequestLocationType
@@ -90,7 +92,7 @@ class ExchangeOriginDestinationFlightType:
             "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}(:[0-9]{2})?)$",
         },
     )
-    fare: ExchangeOriginDestinationFlightType.Fare = field(
+    fare: ExchangeOriginDestinationFlightFareGroupFare = field(
         metadata={
             "name": "Fare",
             "type": "Element",
@@ -153,49 +155,3 @@ class ExchangeOriginDestinationFlightType:
             "pattern": r"^(?:[A-Z]{1,2})$",
         }
     )
-
-    @dataclass(kw_only=True)
-    class Fare(FareDetailsType):
-        adjustment: (
-            ExchangeOriginDestinationFlightType.Fare.Adjustment | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "Adjustment",
-                "type": "Element",
-                "namespace": "http://www.opentravel.org/OTA/2003/05",
-            },
-        )
-
-        @dataclass(kw_only=True)
-        class Adjustment:
-            """
-            Attributes:
-                value: Adjustment Value, can be positive or negative,
-                    number or percentage
-                currency: Currency of Adjustment's Value
-                group: Markup/Discount Group
-            """
-
-            value: str = field(
-                metadata={
-                    "name": "Value",
-                    "type": "Attribute",
-                    "pattern": r"^(?:(\+|-)?([0-9]+(\.[0-9]*)?|\.[0-9]+)%?)$",
-                }
-            )
-            currency: str | None = field(
-                default=None,
-                metadata={
-                    "name": "Currency",
-                    "type": "Attribute",
-                    "pattern": r"^(?:[a-zA-Z]{3})$",
-                },
-            )
-            group: int | None = field(
-                default=None,
-                metadata={
-                    "name": "Group",
-                    "type": "Attribute",
-                },
-            )

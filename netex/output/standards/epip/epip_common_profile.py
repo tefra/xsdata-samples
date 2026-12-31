@@ -1,8 +1,9 @@
 from netex.models.administrative_zone_ref_structure import AdministrativeZoneRefStructure
 from netex.models.class_attribute_in_frame import ClassAttributeInFrame
 from netex.models.class_in_frame import ClassInFrame
+from netex.models.class_in_frame_group_attributes import ClassInFrameGroupAttributes
+from netex.models.class_in_frame_group_relationships import ClassInFrameGroupRelationships
 from netex.models.class_in_frame_ref import ClassInFrameRef
-from netex.models.class_in_frame_structure import ClassInFrameStructure
 from netex.models.class_ref_structure import ClassRefStructure
 from netex.models.class_ref_type_enumeration import ClassRefTypeEnumeration
 from netex.models.class_relationship_in_frame import ClassRelationshipInFrame
@@ -236,7 +237,7 @@ obj = PublicationDelivery(
                                                     classes=ClassesInRepositoryRelStructure(
                                                         class_in_frame_ref_or_class_in_frame=[
                                                             ClassInFrame(
-                                                                attributes=ClassInFrameStructure.Attributes(
+                                                                attributes=ClassInFrameGroupAttributes(
                                                                     class_attribute_in_frame=[
                                                                         ClassAttributeInFrame(
                                                                             mandatory=MandatoryEnumeration.REQUIRED,
@@ -264,7 +265,7 @@ obj = PublicationDelivery(
                                                                         ),
                                                                     ]
                                                                 ),
-                                                                relationships=ClassInFrameStructure.Relationships(
+                                                                relationships=ClassInFrameGroupRelationships(
                                                                     class_relationship_in_frame=[
                                                                         ClassRelationshipInFrame(
                                                                             relationship_ref=RelationshipRef(
@@ -325,7 +326,7 @@ obj = PublicationDelivery(
                                                                 name_of_class=NameOfClass.DATA_MANAGED_OBJECT
                                                             ),
                                                             ClassInFrame(
-                                                                attributes=ClassInFrameStructure.Attributes(
+                                                                attributes=ClassInFrameGroupAttributes(
                                                                     class_attribute_in_frame=[
                                                                         ClassAttributeInFrame(
                                                                             mandatory=MandatoryEnumeration.REQUIRED,
@@ -349,7 +350,7 @@ obj = PublicationDelivery(
                                                                         ),
                                                                     ]
                                                                 ),
-                                                                relationships=ClassInFrameStructure.Relationships(
+                                                                relationships=ClassInFrameGroupRelationships(
                                                                     class_relationship_in_frame=[
                                                                         ClassRelationshipInFrame(
                                                                             relationship_ref=RelationshipRef(
@@ -458,7 +459,7 @@ obj = PublicationDelivery(
                                                             ClassInFrame(
                                                                 class_ref_type=ClassRefTypeEnumeration.MEMBER_REFERENCES,
                                                                 mandatory=MandatoryEnumeration.OPTIONAL,
-                                                                attributes=ClassInFrameStructure.Attributes(
+                                                                attributes=ClassInFrameGroupAttributes(
                                                                     class_attribute_in_frame=[
                                                                         ClassAttributeInFrame(
                                                                             mandatory=MandatoryEnumeration.OPTIONAL,
@@ -475,7 +476,7 @@ obj = PublicationDelivery(
                                                                         ),
                                                                     ]
                                                                 ),
-                                                                relationships=ClassInFrameStructure.Relationships(
+                                                                relationships=ClassInFrameGroupRelationships(
                                                                     class_relationship_in_frame=[
                                                                         ClassRelationshipInFrame(
                                                                             relationship_ref=RelationshipRef(
@@ -546,7 +547,7 @@ obj = PublicationDelivery(
                                                             ),
                                                             ClassInFrame(
                                                                 class_ref_type=ClassRefTypeEnumeration.MEMBERS,
-                                                                attributes=ClassInFrameStructure.Attributes(
+                                                                attributes=ClassInFrameGroupAttributes(
                                                                     class_attribute_in_frame=[
                                                                         ClassAttributeInFrame(
                                                                             mandatory=MandatoryEnumeration.REQUIRED,
@@ -563,7 +564,7 @@ obj = PublicationDelivery(
                                                             ClassInFrame(
                                                                 class_ref_type=ClassRefTypeEnumeration.ALL,
                                                                 mandatory=MandatoryEnumeration.REQUIRED,
-                                                                attributes=ClassInFrameStructure.Attributes(
+                                                                attributes=ClassInFrameGroupAttributes(
                                                                     class_attribute_in_frame=[
                                                                         ClassAttributeInFrame(
                                                                             mandatory=MandatoryEnumeration.OPTIONAL,
@@ -616,7 +617,7 @@ obj = PublicationDelivery(
                                                                         ),
                                                                     ]
                                                                 ),
-                                                                relationships=ClassInFrameStructure.Relationships(
+                                                                relationships=ClassInFrameGroupRelationships(
                                                                     class_relationship_in_frame=[
                                                                         ClassRelationshipInFrame(
                                                                             relationship_ref=RelationshipRef(
@@ -742,7 +743,7 @@ obj = PublicationDelivery(
                                                             ClassInFrame(
                                                                 class_ref_type=ClassRefTypeEnumeration.ALL,
                                                                 mandatory=MandatoryEnumeration.OPTIONAL,
-                                                                attributes=ClassInFrameStructure.Attributes(
+                                                                attributes=ClassInFrameGroupAttributes(
                                                                     class_attribute_in_frame=[
                                                                         ClassAttributeInFrame(
                                                                             mandatory=MandatoryEnumeration.OPTIONAL,
@@ -819,7 +820,7 @@ obj = PublicationDelivery(
                                                                         ),
                                                                     ]
                                                                 ),
-                                                                relationships=ClassInFrameStructure.Relationships(
+                                                                relationships=ClassInFrameGroupRelationships(
                                                                     class_relationship_in_frame=[
                                                                         ClassRelationshipInFrame(
                                                                             relationship_ref=RelationshipRef(
@@ -882,7 +883,7 @@ obj = PublicationDelivery(
                                                             ),
                                                             ClassInFrame(
                                                                 mandatory=MandatoryEnumeration.OPTIONAL,
-                                                                attributes=ClassInFrameStructure.Attributes(
+                                                                attributes=ClassInFrameGroupAttributes(
                                                                     class_attribute_in_frame=[
                                                                         ClassAttributeInFrame(
                                                                             mandatory=MandatoryEnumeration.OPTIONAL,
@@ -927,7 +928,7 @@ obj = PublicationDelivery(
                                                                         ),
                                                                     ]
                                                                 ),
-                                                                relationships=ClassInFrameStructure.Relationships(
+                                                                relationships=ClassInFrameGroupRelationships(
                                                                     class_relationship_in_frame=[
                                                                         ClassRelationshipInFrame(
                                                                             relationship_ref=RelationshipRef(
@@ -990,7 +991,7 @@ obj = PublicationDelivery(
                                                             ),
                                                             ClassInFrame(
                                                                 mandatory=MandatoryEnumeration.OPTIONAL,
-                                                                attributes=ClassInFrameStructure.Attributes(
+                                                                attributes=ClassInFrameGroupAttributes(
                                                                     class_attribute_in_frame=[
                                                                         ClassAttributeInFrame(
                                                                             mandatory=MandatoryEnumeration.OPTIONAL,
@@ -1019,7 +1020,7 @@ obj = PublicationDelivery(
                                                                         ),
                                                                     ]
                                                                 ),
-                                                                relationships=ClassInFrameStructure.Relationships(
+                                                                relationships=ClassInFrameGroupRelationships(
                                                                     class_relationship_in_frame=[
                                                                         ClassRelationshipInFrame(
                                                                             relationship_ref=RelationshipRef(
@@ -1048,7 +1049,7 @@ obj = PublicationDelivery(
                                                             ClassInFrame(
                                                                 class_ref_type=ClassRefTypeEnumeration.ALL,
                                                                 mandatory=MandatoryEnumeration.OPTIONAL,
-                                                                attributes=ClassInFrameStructure.Attributes(
+                                                                attributes=ClassInFrameGroupAttributes(
                                                                     class_attribute_in_frame=[
                                                                         ClassAttributeInFrame(
                                                                             mandatory=MandatoryEnumeration.OPTIONAL,
@@ -1056,7 +1057,7 @@ obj = PublicationDelivery(
                                                                         ),
                                                                     ]
                                                                 ),
-                                                                relationships=ClassInFrameStructure.Relationships(
+                                                                relationships=ClassInFrameGroupRelationships(
                                                                     class_relationship_in_frame=[
                                                                         ClassRelationshipInFrame(
                                                                             relationship_ref=RelationshipRef(
@@ -1182,7 +1183,7 @@ obj = PublicationDelivery(
                                                             ClassInFrame(
                                                                 class_ref_type=ClassRefTypeEnumeration.MEMBERS,
                                                                 mandatory=MandatoryEnumeration.OPTIONAL,
-                                                                attributes=ClassInFrameStructure.Attributes(
+                                                                attributes=ClassInFrameGroupAttributes(
                                                                     class_attribute_in_frame=[
                                                                         ClassAttributeInFrame(
                                                                             mandatory=MandatoryEnumeration.OPTIONAL,
@@ -1195,7 +1196,7 @@ obj = PublicationDelivery(
                                                             ClassInFrame(
                                                                 class_ref_type=ClassRefTypeEnumeration.MEMBERS,
                                                                 mandatory=MandatoryEnumeration.OPTIONAL,
-                                                                attributes=ClassInFrameStructure.Attributes(
+                                                                attributes=ClassInFrameGroupAttributes(
                                                                     class_attribute_in_frame=[
                                                                         ClassAttributeInFrame(
                                                                             mandatory=MandatoryEnumeration.REQUIRED,
@@ -1203,7 +1204,7 @@ obj = PublicationDelivery(
                                                                         ),
                                                                     ]
                                                                 ),
-                                                                relationships=ClassInFrameStructure.Relationships(
+                                                                relationships=ClassInFrameGroupRelationships(
                                                                     class_relationship_in_frame=[
                                                                         ClassRelationshipInFrame(
                                                                             relationship_ref=RelationshipRef(
@@ -1222,7 +1223,7 @@ obj = PublicationDelivery(
                                                             ClassInFrame(
                                                                 class_ref_type=ClassRefTypeEnumeration.MEMBERS,
                                                                 mandatory=MandatoryEnumeration.OPTIONAL,
-                                                                attributes=ClassInFrameStructure.Attributes(
+                                                                attributes=ClassInFrameGroupAttributes(
                                                                     class_attribute_in_frame=[
                                                                         ClassAttributeInFrame(
                                                                             mandatory=MandatoryEnumeration.REQUIRED,

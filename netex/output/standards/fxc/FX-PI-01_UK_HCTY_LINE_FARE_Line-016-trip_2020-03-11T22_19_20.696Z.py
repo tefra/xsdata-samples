@@ -96,13 +96,13 @@ from netex.models.name_of_class import NameOfClass
 from netex.models.network_filter_by_value_structure import NetworkFilterByValueStructure
 from netex.models.network_frame_request_policy_structure import NetworkFrameRequestPolicyStructure
 from netex.models.network_frame_topic_structure import NetworkFrameTopicStructure
-from netex.models.object_filter_by_value_structure import ObjectFilterByValueStructure
+from netex.models.object_by_value_group_object_references import ObjectByValueGroupObjectReferences
 from netex.models.object_refs_rel_structure import ObjectRefsRelStructure
 from netex.models.operator import Operator
 from netex.models.operator_ref import OperatorRef
+from netex.models.organisation_group_validity_period import OrganisationGroupValidityPeriod
 from netex.models.organisation_ref_structure import OrganisationRefStructure
 from netex.models.organisation_type_enumeration import OrganisationTypeEnumeration
-from netex.models.organisation_version_structure import OrganisationVersionStructure
 from netex.models.organisations_in_frame_rel_structure import OrganisationsInFrameRelStructure
 from netex.models.output_detail_enumeration import OutputDetailEnumeration
 from netex.models.participant_ref import ParticipantRef
@@ -167,11 +167,12 @@ from netex.models.tariff_zone_ref_structure import TariffZoneRefStructure
 from netex.models.tariffs_in_frame_rel_structure import TariffsInFrameRelStructure
 from netex.models.ticketing_service_facility_enumeration import TicketingServiceFacilityEnumeration
 from netex.models.ticketing_service_facility_list import TicketingServiceFacilityList
+from netex.models.topic_temporal_scope_group_selection_validity_conditions import TopicTemporalScopeGroupSelectionValidityConditions
 from netex.models.topographic_place import TopographicPlace
 from netex.models.topographic_place_descriptor_versioned_child_structure import TopographicPlaceDescriptorVersionedChildStructure
 from netex.models.topographic_place_ref import TopographicPlaceRef
 from netex.models.topographic_places_in_frame_rel_structure import TopographicPlacesInFrameRelStructure
-from netex.models.transport_organisation_version_structure import TransportOrganisationVersionStructure
+from netex.models.transport_organisation_group_address import TransportOrganisationGroupAddress
 from netex.models.type_of_access_right_assignment import TypeOfAccessRightAssignment
 from netex.models.type_of_access_right_assignment_ref import TypeOfAccessRightAssignmentRef
 from netex.models.type_of_concession import TypeOfConcession
@@ -229,7 +230,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice=NetworkFrameTopicStructure.SelectionValidityConditions(
+                    choice=TopicTemporalScopeGroupSelectionValidityConditions(
                         validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='r1',
@@ -245,7 +246,7 @@ obj = PublicationDelivery(
                     ),
                     choice_1=[
                         NetworkFilterByValueStructure(
-                            object_references=ObjectFilterByValueStructure.ObjectReferences(
+                            object_references=ObjectByValueGroupObjectReferences(
                                 choice=[
                                     OperatorRef(
                                         value='noc:137122',
@@ -530,7 +531,7 @@ obj = PublicationDelivery(
                                             ref=IanaCountryTldEnumeration.UK,
                                             ref_principality='iso3166-2:GB-ENG'
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             building_name=MultilingualString(
                                                 content=[
                                                     'Unit 3',
@@ -7905,7 +7906,7 @@ obj = PublicationDelivery(
                                                 'UIC',
                                             ]
                                         ),
-                                        validity_period=OrganisationVersionStructure.ValidityPeriod(
+                                        validity_period=OrganisationGroupValidityPeriod(
                                             from_date=XmlDateTime(2001, 1, 1, 0, 0, 0, 0, 0),
                                             to_date=XmlDateTime(2020, 1, 1, 0, 0, 0, 0, 0)
                                         ),
@@ -7931,7 +7932,7 @@ obj = PublicationDelivery(
                                                 'Network Rail',
                                             ]
                                         ),
-                                        validity_period=OrganisationVersionStructure.ValidityPeriod(
+                                        validity_period=OrganisationGroupValidityPeriod(
                                             from_date=XmlDateTime(2003, 9, 22, 0, 0, 0, 0, 0),
                                             to_date=XmlDateTime(2020, 1, 1, 0, 0, 0, 0, 0)
                                         ),

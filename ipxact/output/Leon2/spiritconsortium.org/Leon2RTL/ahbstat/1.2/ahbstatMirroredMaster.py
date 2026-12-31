@@ -3,10 +3,8 @@ from ipxact.models.access import Access
 from ipxact.models.access_policies import AccessPolicies
 from ipxact.models.access_type import AccessType
 from ipxact.models.address_block import AddressBlock
-from ipxact.models.address_block_type import AddressBlockType
 from ipxact.models.base_address import BaseAddress
 from ipxact.models.bus_interface import BusInterface
-from ipxact.models.bus_interface_type import BusInterfaceType
 from ipxact.models.bus_interfaces import BusInterfaces
 from ipxact.models.component import Component
 from ipxact.models.component_instantiation_type import ComponentInstantiationType
@@ -14,12 +12,17 @@ from ipxact.models.component_port_direction_type import ComponentPortDirectionTy
 from ipxact.models.configurable_library_ref_type import ConfigurableLibraryRefType
 from ipxact.models.description import Description
 from ipxact.models.extended_vectors_type import ExtendedVectorsType
+from ipxact.models.field_data_field_access_policies import FieldDataFieldAccessPolicies
+from ipxact.models.field_definition_group_resets import FieldDefinitionGroupResets
 from ipxact.models.field_type import FieldType
 from ipxact.models.file import File
 from ipxact.models.file_set import FileSet
 from ipxact.models.file_set_ref import FileSetRef
 from ipxact.models.file_sets import FileSets
 from ipxact.models.file_type import FileType
+from ipxact.models.interface_mode_monitor import InterfaceModeMonitor
+from ipxact.models.interface_mode_monitor_interface_mode import InterfaceModeMonitorInterfaceMode
+from ipxact.models.interface_mode_target import InterfaceModeTarget
 from ipxact.models.ipxact_uri import IpxactUri
 from ipxact.models.language_type import LanguageType
 from ipxact.models.left import Left
@@ -28,9 +31,9 @@ from ipxact.models.memory_map_type import MemoryMapType
 from ipxact.models.memory_maps import MemoryMaps
 from ipxact.models.model import Model
 from ipxact.models.model_type import ModelType
-from ipxact.models.monitor_interface_mode import MonitorInterfaceMode
 from ipxact.models.port import Port
 from ipxact.models.port_wire_type import PortWireType
+from ipxact.models.register_data_register import RegisterDataRegister
 from ipxact.models.reset import Reset
 from ipxact.models.right import Right
 from ipxact.models.simple_file_type import SimpleFileType
@@ -80,7 +83,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
 
                 )
             ),
@@ -116,7 +119,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
 
                 )
             ),
@@ -208,8 +211,8 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Monitor(
-                    interface_mode=MonitorInterfaceMode.MIRRORED_INITIATOR
+                choice=InterfaceModeMonitor(
+                    interface_mode=InterfaceModeMonitorInterfaceMode.MIRRORED_INITIATOR
                 )
             ),
             BusInterface(
@@ -300,7 +303,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
                     memory_map_ref_or_transparent_bridge=[
                         MemoryMapRef(
                             memory_map_ref='ambaAPB'
@@ -327,7 +330,7 @@ obj = Component(
                             UnsignedPositiveIntExpression(
                                 value='32'
                             ),
-                            AddressBlockType.Register(
+                            RegisterDataRegister(
                                 name='ahbStatus',
                                 description=Description(
                                     value='This register is updated whenever and AHB error occurs. The newError bit is set. After an error, the newError bit has to be reset by software.'
@@ -359,7 +362,7 @@ obj = Component(
                                                 value='3'
                                             ),
                                             True,
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -371,9 +374,9 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
@@ -397,7 +400,7 @@ obj = Component(
                                                 value='4'
                                             ),
                                             True,
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -409,9 +412,9 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
@@ -435,7 +438,7 @@ obj = Component(
                                                 value='1'
                                             ),
                                             True,
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -447,9 +450,9 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
@@ -473,7 +476,7 @@ obj = Component(
                                                 value='1'
                                             ),
                                             True,
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -485,9 +488,9 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
@@ -510,7 +513,7 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='23'
                                             ),
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -522,9 +525,9 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_ONLY
@@ -537,7 +540,7 @@ obj = Component(
                                     ),
                                 ]
                             ),
-                            AddressBlockType.Register(
+                            RegisterDataRegister(
                                 name='ahbFailedAddress',
                                 description=Description(
                                     value='This register is updated whenever and AHB error occurs. The newError bit is set in register ahbStatus.'
@@ -569,7 +572,7 @@ obj = Component(
                                                 value='32'
                                             ),
                                             True,
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -578,9 +581,9 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE

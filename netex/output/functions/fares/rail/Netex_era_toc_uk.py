@@ -198,10 +198,10 @@ from netex.models.operating_periods_in_frame_rel_structure import OperatingPerio
 from netex.models.operator import Operator
 from netex.models.operator_activities_enumeration import OperatorActivitiesEnumeration
 from netex.models.operator_ref import OperatorRef
+from netex.models.organisation_group_validity_period import OrganisationGroupValidityPeriod
 from netex.models.organisation_ref_structure import OrganisationRefStructure
 from netex.models.organisation_refs_rel_structure import OrganisationRefsRelStructure
 from netex.models.organisation_type_enumeration import OrganisationTypeEnumeration
-from netex.models.organisation_version_structure import OrganisationVersionStructure
 from netex.models.organisations_in_frame_rel_structure import OrganisationsInFrameRelStructure
 from netex.models.participant_ref import ParticipantRef
 from netex.models.payment_method_enumeration import PaymentMethodEnumeration
@@ -331,8 +331,8 @@ from netex.models.topographic_projection import TopographicProjection
 from netex.models.train_restrictions_enumeration import TrainRestrictionsEnumeration
 from netex.models.transferability import Transferability
 from netex.models.transferability_ref import TransferabilityRef
+from netex.models.transport_organisation_group_address import TransportOrganisationGroupAddress
 from netex.models.transport_organisation_refs_rel_structure import TransportOrganisationRefsRelStructure
-from netex.models.transport_organisation_version_structure import TransportOrganisationVersionStructure
 from netex.models.transport_submode import TransportSubmode
 from netex.models.travel_document_ref import TravelDocumentRef
 from netex.models.travel_documents_rel_structure import TravelDocumentsRelStructure
@@ -28227,7 +28227,7 @@ obj = PublicationDelivery(
                                             ref=IanaCountryTldEnumeration.UK,
                                             ref_principality='ENG'
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             house_number='18-20',
                                             street=MultilingualString(
                                                 content=[
@@ -28275,7 +28275,7 @@ obj = PublicationDelivery(
                                             ref=IanaCountryTldEnumeration.UK,
                                             ref_principality='GB-ENG'
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             house_number='14',
                                             building_name=MultilingualString(
                                                 content=[
@@ -30114,7 +30114,7 @@ obj = PublicationDelivery(
                                                 'UIC',
                                             ]
                                         ),
-                                        validity_period=OrganisationVersionStructure.ValidityPeriod(
+                                        validity_period=OrganisationGroupValidityPeriod(
                                             from_date=XmlDateTime(2001, 1, 1, 0, 0, 0, 0, 0),
                                             to_date=XmlDateTime(2020, 1, 1, 0, 0, 0, 0, 0)
                                         ),
@@ -30140,7 +30140,7 @@ obj = PublicationDelivery(
                                                 'Network Rail',
                                             ]
                                         ),
-                                        validity_period=OrganisationVersionStructure.ValidityPeriod(
+                                        validity_period=OrganisationGroupValidityPeriod(
                                             from_date=XmlDateTime(2003, 9, 22, 0, 0, 0, 0, 0),
                                             to_date=XmlDateTime(2020, 1, 1, 0, 0, 0, 0, 0)
                                         ),
@@ -30166,7 +30166,7 @@ obj = PublicationDelivery(
                                                 'UIC',
                                             ]
                                         ),
-                                        validity_period=OrganisationVersionStructure.ValidityPeriod(
+                                        validity_period=OrganisationGroupValidityPeriod(
                                             from_date=XmlDateTime(2001, 1, 1, 0, 0, 0, 0, 0),
                                             to_date=XmlDateTime(2020, 1, 1, 0, 0, 0, 0, 0)
                                         )

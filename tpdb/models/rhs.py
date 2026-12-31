@@ -2,10 +2,10 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from tpdb.models.rhs_funapp import (
-    RhsApplication,
-    RhsFunapp,
-    RhsLambda,
+from tpdb.models.term_funapp import (
+    TermApplication,
+    TermFunapp,
+    TermLambda,
 )
 from tpdb.models.var import Var
 
@@ -23,7 +23,7 @@ class Rhs:
     class Meta:
         name = "rhs"
 
-    funapp: RhsFunapp | None = field(
+    funapp: TermFunapp | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -35,14 +35,14 @@ class Rhs:
             "type": "Element",
         },
     )
-    lambda_value: RhsLambda | None = field(
+    lambda_value: TermLambda | None = field(
         default=None,
         metadata={
             "name": "lambda",
             "type": "Element",
         },
     )
-    application: RhsApplication | None = field(
+    application: TermApplication | None = field(
         default=None,
         metadata={
             "type": "Element",

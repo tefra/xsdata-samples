@@ -5,6 +5,8 @@ from spring.models.org.springframework.schema.beans import Property
 from spring.models.org.springframework.schema.integration import AggregatorType
 from spring.models.org.springframework.schema.integration import BasePollerType
 from spring.models.org.springframework.schema.integration import Chain
+from spring.models.org.springframework.schema.integration import ChainElementsGroupChain
+from spring.models.org.springframework.schema.integration import ChainElementsGroupRecipientListRouter
 from spring.models.org.springframework.schema.integration import Channel
 from spring.models.org.springframework.schema.integration import ClaimCheckInTypeChain
 from spring.models.org.springframework.schema.integration import ClaimCheckOutTypeChain
@@ -158,7 +160,7 @@ obj = Beans(
                     ref='aggregatorBean',
                     method='aggregate'
                 ),
-                Chain.ChainInner(
+                ChainElementsGroupChain(
                     choice=[
                         FilterType(
                             id='filterWithinNestedChain',
@@ -167,7 +169,7 @@ obj = Beans(
                         ServiceActivatorType(
                             ref='testHandler'
                         ),
-                        Chain.ChainInner(
+                        ChainElementsGroupChain(
                             choice=[
                                 FilterType(
                                     id='filterWithinDoubleNestedChain',
@@ -191,7 +193,7 @@ obj = Beans(
                     ref='aggregatorBean',
                     method='aggregate'
                 ),
-                Chain.ChainInner(
+                ChainElementsGroupChain(
                     choice=[
                         FilterType(
                             id='filterWithinNestedChain',
@@ -408,7 +410,7 @@ obj = Beans(
         ),
         Chain(
             choice=[
-                Chain.RecipientListRouter(
+                ChainElementsGroupRecipientListRouter(
                     id='recipientListRouterWithinChain',
                     recipient=[
                         RecipientSelectorExpressionChannelType(

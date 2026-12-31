@@ -17,10 +17,11 @@ from netex.models.general_version_frame_structure import CompositeFrame
 from netex.models.general_version_frame_structure import FramesRelStructure
 from netex.models.multilingual_string import MultilingualString
 from netex.models.name_of_class import NameOfClass
+from netex.models.network_filter_by_value_group_places import NetworkFilterByValueGroupPlaces
 from netex.models.network_filter_by_value_structure import NetworkFilterByValueStructure
 from netex.models.network_frame_request_policy_structure import NetworkFrameRequestPolicyStructure
 from netex.models.network_frame_topic_structure import NetworkFrameTopicStructure
-from netex.models.object_filter_by_value_structure import ObjectFilterByValueStructure
+from netex.models.object_by_value_group_object_references import ObjectByValueGroupObjectReferences
 from netex.models.operator import Operator
 from netex.models.organisation_ref_structure import OrganisationRefStructure
 from netex.models.organisation_type_enumeration import OrganisationTypeEnumeration
@@ -39,8 +40,9 @@ from netex.models.responsibility_set_ref_structure import ResponsibilitySetRefSt
 from netex.models.responsibility_sets_in_frame_rel_structure import ResponsibilitySetsInFrameRelStructure
 from netex.models.responsibility_sets_rel_structure import ResponsibilitySetsRelStructure
 from netex.models.stakeholder_role_type_enumeration import StakeholderRoleTypeEnumeration
+from netex.models.topic_temporal_scope_group_selection_validity_conditions import TopicTemporalScopeGroupSelectionValidityConditions
 from netex.models.topographic_place_ref import TopographicPlaceRef
-from netex.models.transport_organisation_version_structure import TransportOrganisationVersionStructure
+from netex.models.transport_organisation_group_address import TransportOrganisationGroupAddress
 from netex.models.type_of_frame_ref import TypeOfFrameRef
 from netex.models.type_of_organisation import TypeOfOrganisation
 from netex.models.type_of_organisation_ref import TypeOfOrganisationRef
@@ -71,7 +73,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice=NetworkFrameTopicStructure.SelectionValidityConditions(
+                    choice=TopicTemporalScopeGroupSelectionValidityConditions(
                         validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='r1',
@@ -87,7 +89,7 @@ obj = PublicationDelivery(
                     ),
                     choice_1=[
                         NetworkFilterByValueStructure(
-                            object_references=ObjectFilterByValueStructure.ObjectReferences(
+                            object_references=ObjectByValueGroupObjectReferences(
                                 choice=[
                                     AllOrganisationsRef(
                                         value='',
@@ -96,7 +98,7 @@ obj = PublicationDelivery(
                                     ),
                                 ]
                             ),
-                            places=NetworkFilterByValueStructure.Places(
+                            places=NetworkFilterByValueGroupPlaces(
                                 choice=[
                                     TopographicPlaceRef(
                                         value='',
@@ -2513,7 +2515,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='01',
                                             version='any',
                                             town=MultilingualString(
@@ -2566,7 +2568,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='01C',
                                             version='any',
                                             town=MultilingualString(
@@ -2767,7 +2769,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='026',
                                             version='any',
                                             building_name=MultilingualString(
@@ -2816,7 +2818,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='49',
                                             version='any',
                                             building_name=MultilingualString(
@@ -2875,7 +2877,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='060',
                                             version='any',
                                             street=MultilingualString(
@@ -2945,7 +2947,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='132',
                                             version='any',
                                             house_number='14',
@@ -3009,7 +3011,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='135',
                                             version='any',
                                             street=MultilingualString(
@@ -3135,7 +3137,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='183',
                                             version='any',
                                             street=MultilingualString(
@@ -3180,7 +3182,7 @@ obj = PublicationDelivery(
                                                 "Cronin's Coaches Ltd",
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='188',
                                             version='any',
                                             building_name=MultilingualString(
@@ -3234,7 +3236,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='197',
                                             version='any',
                                             town=MultilingualString(
@@ -3299,7 +3301,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='199',
                                             version='any',
                                             town=MultilingualString(
@@ -3353,7 +3355,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='200',
                                             version='any',
                                             town=MultilingualString(
@@ -3402,7 +3404,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='201',
                                             version='any',
                                             house_number='Unit7',
@@ -3489,7 +3491,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='214',
                                             version='any',
                                             town=MultilingualString(
@@ -3543,7 +3545,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='217',
                                             version='any',
                                             street=MultilingualString(
@@ -3601,7 +3603,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='218',
                                             version='any',
                                             street=MultilingualString(
@@ -3667,7 +3669,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='219',
                                             version='any',
                                             province=MultilingualString(
@@ -3711,7 +3713,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='221',
                                             version='any',
                                             house_number='22',
@@ -3773,7 +3775,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='240',
                                             version='any',
                                             town=MultilingualString(
@@ -3829,7 +3831,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='263',
                                             version='any',
                                             town=MultilingualString(
@@ -3899,7 +3901,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='282',
                                             version='any',
                                             town=MultilingualString(
@@ -4018,7 +4020,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='290',
                                             version='any',
                                             town=MultilingualString(
@@ -4082,7 +4084,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='291',
                                             version='any',
                                             street=MultilingualString(
@@ -4150,7 +4152,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='292',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -4209,7 +4211,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='293',
                                             version='any',
                                             street=MultilingualString(
@@ -4272,7 +4274,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='297',
                                             version='any',
                                             street=MultilingualString(
@@ -4340,7 +4342,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='298',
                                             version='any',
                                             town=MultilingualString(
@@ -4401,7 +4403,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='300',
                                             version='any',
                                             street=MultilingualString(
@@ -4460,7 +4462,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='301',
                                             version='any',
                                             street=MultilingualString(
@@ -4539,7 +4541,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='304',
                                             version='any',
                                             house_number='5',
@@ -4594,7 +4596,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='305',
                                             version='any',
                                             street=MultilingualString(
@@ -4663,7 +4665,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='308',
                                             version='any',
                                             street=MultilingualString(
@@ -4724,7 +4726,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='312',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -4820,7 +4822,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='314',
                                             version='any',
                                             town=MultilingualString(
@@ -4881,7 +4883,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='317',
                                             version='any',
                                             town=MultilingualString(
@@ -4984,7 +4986,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='351',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -5050,7 +5052,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='355',
                                             version='any',
                                             building_name=MultilingualString(
@@ -5146,7 +5148,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='359',
                                             version='any',
                                             town=MultilingualString(
@@ -5266,7 +5268,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='363',
                                             version='any',
                                             town=MultilingualString(
@@ -5422,7 +5424,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='391',
                                             version='any',
                                             town=MultilingualString(
@@ -5483,7 +5485,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='392',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -5553,7 +5555,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='397',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -5612,7 +5614,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='408',
                                             version='any',
                                             house_number='4',
@@ -5695,7 +5697,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='429',
                                             version='any',
                                             town=MultilingualString(
@@ -5760,7 +5762,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='0433',
                                             version='any',
                                             street=MultilingualString(
@@ -5849,7 +5851,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='443',
                                             version='any',
                                             house_number='23',
@@ -5906,7 +5908,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='454',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -5972,7 +5974,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='456',
                                             version='any',
                                             house_number='12',
@@ -6034,7 +6036,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='457',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -6142,7 +6144,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='483',
                                             version='any',
                                             street=MultilingualString(
@@ -6231,7 +6233,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='495',
                                             version='any',
                                             town=MultilingualString(
@@ -6353,7 +6355,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='508',
                                             version='any',
                                             house_number='54',
@@ -6424,7 +6426,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='514',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -6499,7 +6501,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='516',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -6567,7 +6569,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='526',
                                             version='any',
                                             house_number='17',
@@ -6655,7 +6657,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='528',
                                             version='any',
                                             town=MultilingualString(
@@ -6760,7 +6762,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='534',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -6828,7 +6830,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='541',
                                             version='any',
                                             town=MultilingualString(
@@ -6883,7 +6885,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='547',
                                             version='any',
                                             town=MultilingualString(
@@ -6968,7 +6970,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='562',
                                             version='any',
                                             town=MultilingualString(
@@ -7031,7 +7033,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='573',
                                             version='any',
                                             town=MultilingualString(
@@ -7087,7 +7089,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='579',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -7155,7 +7157,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='587',
                                             version='any',
                                             building_name=MultilingualString(
@@ -7211,7 +7213,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='589',
                                             version='any',
                                             town=MultilingualString(
@@ -7272,7 +7274,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='590',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -7333,7 +7335,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='591',
                                             version='any',
                                             town=MultilingualString(
@@ -7394,7 +7396,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='593',
                                             version='any',
                                             town=MultilingualString(
@@ -7455,7 +7457,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='594',
                                             version='any',
                                             building_name=MultilingualString(
@@ -7525,7 +7527,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='598',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -7584,7 +7586,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='604',
                                             version='any',
                                             building_name=MultilingualString(
@@ -7645,7 +7647,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='607',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -7713,7 +7715,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='609',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -7779,7 +7781,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='610',
                                             version='any',
                                             town=MultilingualString(
@@ -7840,7 +7842,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='611',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -7906,7 +7908,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='616',
                                             version='any',
                                             building_name=MultilingualString(
@@ -7972,7 +7974,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='619',
                                             version='any',
                                             town=MultilingualString(
@@ -8026,7 +8028,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='620',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -8092,7 +8094,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='625',
                                             version='any',
                                             town=MultilingualString(
@@ -8144,7 +8146,7 @@ obj = PublicationDelivery(
                                                 ]
                                             )
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='629',
                                             version='any',
                                             town=MultilingualString(
@@ -8205,7 +8207,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='631',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -8271,7 +8273,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='632',
                                             version='any',
                                             town=MultilingualString(
@@ -8332,7 +8334,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='637',
                                             version='any',
                                             town=MultilingualString(
@@ -8393,7 +8395,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='640',
                                             version='any',
                                             town=MultilingualString(
@@ -8454,7 +8456,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='643',
                                             version='any',
                                             street=MultilingualString(
@@ -8520,7 +8522,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='646',
                                             version='any',
                                             street=MultilingualString(
@@ -8574,7 +8576,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='650',
                                             version='any',
                                             town=MultilingualString(
@@ -8628,7 +8630,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='663',
                                             version='any',
                                             town=MultilingualString(
@@ -8682,7 +8684,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='665',
                                             version='any',
                                             house_number='18',
@@ -8745,7 +8747,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='669',
                                             version='any',
                                             town=MultilingualString(
@@ -8806,7 +8808,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='676',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -8866,7 +8868,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='685',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -8932,7 +8934,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='686',
                                             version='any',
                                             building_name=MultilingualString(
@@ -8991,7 +8993,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='690',
                                             version='any',
                                             town=MultilingualString(
@@ -9053,7 +9055,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='691',
                                             version='any',
                                             town=MultilingualString(
@@ -9114,7 +9116,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='698',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -9180,7 +9182,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='699',
                                             version='any',
                                             street=MultilingualString(
@@ -9239,7 +9241,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='700',
                                             version='any',
                                             street=MultilingualString(
@@ -9293,7 +9295,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='701',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -9351,7 +9353,7 @@ obj = PublicationDelivery(
                                                 ]
                                             )
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='703',
                                             version='any',
                                             town=MultilingualString(
@@ -9412,7 +9414,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='705',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -9466,7 +9468,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='707',
                                             version='any',
                                             house_number='15',
@@ -9528,7 +9530,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='708',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -9594,7 +9596,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='709',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -9660,7 +9662,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='710',
                                             version='any',
                                             street=MultilingualString(
@@ -9721,7 +9723,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='720',
                                             version='any',
                                             street=MultilingualString(
@@ -9782,7 +9784,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='721',
                                             version='any',
                                             town=MultilingualString(
@@ -9843,7 +9845,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='723',
                                             version='any',
                                             house_number='11',
@@ -9910,7 +9912,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='737',
                                             version='any',
                                             street=MultilingualString(
@@ -9966,7 +9968,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='738',
                                             version='any',
                                             town=MultilingualString(
@@ -10020,7 +10022,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='740',
                                             version='any',
                                             building_name=MultilingualString(
@@ -10070,7 +10072,7 @@ obj = PublicationDelivery(
                                                 'Paddywagon Ltd',
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='742',
                                             version='any',
                                             street=MultilingualString(
@@ -10126,7 +10128,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='744',
                                             version='any',
                                             town=MultilingualString(
@@ -10229,7 +10231,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='748',
                                             version='any',
                                             house_number='1',
@@ -10296,7 +10298,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='749',
                                             version='any',
                                             street=MultilingualString(
@@ -10355,7 +10357,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='752',
                                             version='any',
                                             house_number='Unit52',
@@ -10411,7 +10413,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='753',
                                             version='any',
                                             building_name=MultilingualString(
@@ -10470,7 +10472,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='754',
                                             version='any',
                                             town=MultilingualString(
@@ -10524,7 +10526,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='757',
                                             version='any',
                                             town=MultilingualString(
@@ -10585,7 +10587,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='758',
                                             version='any',
                                             town=MultilingualString(
@@ -10639,7 +10641,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='763',
                                             version='any',
                                             house_number='14',
@@ -10701,7 +10703,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='771',
                                             version='any',
                                             house_number='55',
@@ -10763,7 +10765,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='772',
                                             version='any',
                                             town=MultilingualString(
@@ -10824,7 +10826,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='786',
                                             version='any',
                                             town=MultilingualString(
@@ -10885,7 +10887,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='787',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -10951,7 +10953,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='788',
                                             version='any',
                                             house_number='18',
@@ -11018,7 +11020,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='797',
                                             version='any',
                                             street=MultilingualString(
@@ -11058,7 +11060,7 @@ obj = PublicationDelivery(
                                                 'Furlong Coach and Bus Limited',
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='798',
                                             version='any',
                                             house_number='95',
@@ -11121,7 +11123,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='801',
                                             version='any',
                                             town=MultilingualString(
@@ -11175,7 +11177,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='802',
                                             version='any',
                                             building_name=MultilingualString(
@@ -11232,7 +11234,7 @@ obj = PublicationDelivery(
                                                 ]
                                             )
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='804',
                                             version='any',
                                             house_number='1',
@@ -11300,7 +11302,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='809',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -11359,7 +11361,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='810',
                                             version='any',
                                             town=MultilingualString(
@@ -11429,7 +11431,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='814',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -11500,7 +11502,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='818',
                                             version='any',
                                             town=MultilingualString(
@@ -11562,7 +11564,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='821',
                                             version='any',
                                             street=MultilingualString(
@@ -11616,7 +11618,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='824',
                                             version='any',
                                             house_number='22',
@@ -11678,7 +11680,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='825',
                                             version='any',
                                             street=MultilingualString(
@@ -11746,7 +11748,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='830',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -11856,7 +11858,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='831',
                                             version='any',
                                             street=MultilingualString(
@@ -11908,7 +11910,7 @@ obj = PublicationDelivery(
                                                 ]
                                             )
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='833',
                                             version='any',
                                             town=MultilingualString(
@@ -11964,7 +11966,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='840',
                                             version='any',
                                             house_number='23',
@@ -12027,7 +12029,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='841',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -12086,7 +12088,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='842',
                                             version='any',
                                             town=MultilingualString(
@@ -12138,7 +12140,7 @@ obj = PublicationDelivery(
                                                 ]
                                             )
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='846',
                                             version='any',
                                             town=MultilingualString(
@@ -12187,7 +12189,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='849',
                                             version='any',
                                             town=MultilingualString(
@@ -12258,7 +12260,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='851',
                                             version='any',
                                             town=MultilingualString(
@@ -12319,7 +12321,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='852',
                                             version='any',
                                             house_number='170',
@@ -12377,7 +12379,7 @@ obj = PublicationDelivery(
                                                 ]
                                             )
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='855',
                                             version='any',
                                             town=MultilingualString(
@@ -12438,7 +12440,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='860',
                                             version='any',
                                             house_number='40',
@@ -12500,7 +12502,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='862',
                                             version='any',
                                             building_name=MultilingualString(
@@ -12566,7 +12568,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='865',
                                             version='any',
                                             house_number='14',
@@ -12628,7 +12630,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='866',
                                             version='any',
                                             street=MultilingualString(
@@ -12689,7 +12691,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='867',
                                             version='any',
                                             town=MultilingualString(
@@ -12743,7 +12745,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='868',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -12811,7 +12813,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='870',
                                             version='any',
                                             building_name=MultilingualString(
@@ -12876,7 +12878,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='871',
                                             version='any',
                                             house_number='10',
@@ -12938,7 +12940,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='872',
                                             version='any',
                                             house_number='7',
@@ -13007,7 +13009,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='874',
                                             version='any',
                                             town=MultilingualString(
@@ -13070,7 +13072,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='875',
                                             version='any',
                                             street=MultilingualString(
@@ -13126,7 +13128,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='879',
                                             version='any',
                                             building_name=MultilingualString(
@@ -13192,7 +13194,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='882',
                                             version='any',
                                             house_number='115',
@@ -13254,7 +13256,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='884',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -13320,7 +13322,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='885',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -13386,7 +13388,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='886',
                                             version='any',
                                             town=MultilingualString(
@@ -13447,7 +13449,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='887',
                                             version='any',
                                             house_number='6',
@@ -13514,7 +13516,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='888',
                                             version='any',
                                             street=MultilingualString(
@@ -13556,7 +13558,7 @@ obj = PublicationDelivery(
                                                 ]
                                             )
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='890',
                                             version='any',
                                             street=MultilingualString(
@@ -13617,7 +13619,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='891',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -13676,7 +13678,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='892',
                                             version='any',
                                             town=MultilingualString(
@@ -13730,7 +13732,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='893',
                                             version='any',
                                             building_name=MultilingualString(
@@ -13796,7 +13798,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='894',
                                             version='any',
                                             town=MultilingualString(
@@ -13857,7 +13859,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='896',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -13923,7 +13925,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='901',
                                             version='any',
                                             house_number='3',
@@ -13985,7 +13987,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='903',
                                             version='any',
                                             house_number='7',
@@ -14047,7 +14049,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='904',
                                             version='any',
                                             building_name=MultilingualString(
@@ -14106,7 +14108,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='907',
                                             version='any',
                                             town=MultilingualString(
@@ -14160,7 +14162,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='908',
                                             version='any',
                                             house_number='2',
@@ -14215,7 +14217,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='909',
                                             version='any',
                                             building_name=MultilingualString(
@@ -14282,7 +14284,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='910',
                                             version='any',
                                             town=MultilingualString(
@@ -14327,7 +14329,7 @@ obj = PublicationDelivery(
                                                 'En Espanol Ltd',
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='911',
                                             version='any',
                                             house_number='20',
@@ -14390,7 +14392,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='913',
                                             version='any',
                                             street=MultilingualString(
@@ -14456,7 +14458,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='914',
                                             version='any',
                                             street=MultilingualString(
@@ -14514,7 +14516,7 @@ obj = PublicationDelivery(
                                                 ]
                                             )
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='917',
                                             version='any',
                                             street=MultilingualString(
@@ -14585,7 +14587,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='918',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -14651,7 +14653,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='920',
                                             version='any',
                                             town=MultilingualString(
@@ -14712,7 +14714,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='921',
                                             version='any',
                                             town=MultilingualString(
@@ -14761,7 +14763,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='922',
                                             version='any',
                                             street=MultilingualString(
@@ -14820,7 +14822,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='923',
                                             version='any',
                                             town=MultilingualString(
@@ -14882,7 +14884,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='924',
                                             version='any',
                                             building_name=MultilingualString(
@@ -14937,7 +14939,7 @@ obj = PublicationDelivery(
                                                 ]
                                             )
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='928',
                                             version='any',
                                             house_number='29-30',
@@ -14993,7 +14995,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='929',
                                             version='any',
                                             town=MultilingualString(
@@ -15047,7 +15049,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='930',
                                             version='any',
                                             house_number='Unit3&4',
@@ -15114,7 +15116,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='931',
                                             version='any',
                                             town=MultilingualString(
@@ -15168,7 +15170,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='934',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -15234,7 +15236,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='936',
                                             version='any',
                                             town=MultilingualString(
@@ -15279,7 +15281,7 @@ obj = PublicationDelivery(
                                                 'Rural Sightseeing Tours Ltd',
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='937',
                                             version='any',
                                             house_number='2',
@@ -15344,7 +15346,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='940',
                                             version='any',
                                             street=MultilingualString(
@@ -15410,7 +15412,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='944',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -15476,7 +15478,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='946',
                                             version='any',
                                             house_number='127',
@@ -15538,7 +15540,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='947',
                                             version='any',
                                             house_number='25',
@@ -15605,7 +15607,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='948',
                                             version='any',
                                             house_number='98',
@@ -15667,7 +15669,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='949',
                                             version='any',
                                             house_number='36',
@@ -15729,7 +15731,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='951',
                                             version='any',
                                             street=MultilingualString(
@@ -15795,7 +15797,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='952',
                                             version='any',
                                             house_number='17',
@@ -15858,7 +15860,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='953',
                                             version='any',
                                             town=MultilingualString(
@@ -15919,7 +15921,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='954',
                                             version='any',
                                             house_number='110',
@@ -15975,7 +15977,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='955',
                                             version='any',
                                             house_number='100',
@@ -16030,7 +16032,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='956',
                                             version='any',
                                             town=MultilingualString(
@@ -16091,7 +16093,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='957',
                                             version='any',
                                             house_number='23',
@@ -16146,7 +16148,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='958',
                                             version='any',
                                             house_number='33',
@@ -16209,7 +16211,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='960',
                                             version='any',
                                             building_name=MultilingualString(
@@ -16284,7 +16286,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='961',
                                             version='any',
                                             house_number='29',
@@ -16351,7 +16353,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='964',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -16414,7 +16416,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='965',
                                             version='any',
                                             house_number='33',
@@ -16476,7 +16478,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='966',
                                             version='any',
                                             house_number='20',
@@ -16540,7 +16542,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='967',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -16601,7 +16603,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='968',
                                             version='any',
                                             town=MultilingualString(
@@ -16671,7 +16673,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='969',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -16730,7 +16732,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='972',
                                             version='any',
                                             street=MultilingualString(
@@ -16786,7 +16788,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='974',
                                             version='any',
                                             town=MultilingualString(
@@ -16847,7 +16849,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='975',
                                             version='any',
                                             house_number='3',
@@ -16898,7 +16900,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='976',
                                             version='any',
                                             town=MultilingualString(
@@ -16952,7 +16954,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='978',
                                             version='any',
                                             house_number='59',
@@ -17004,7 +17006,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='979',
                                             version='any',
                                             house_number='87',
@@ -17066,7 +17068,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='980',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -17111,7 +17113,7 @@ obj = PublicationDelivery(
                                                 'Limerick Coach Hire',
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='981',
                                             version='any',
                                             house_number='19',
@@ -17168,7 +17170,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='982',
                                             version='any',
                                             house_number='5',
@@ -17225,7 +17227,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='983',
                                             version='any',
                                             town=MultilingualString(
@@ -17281,7 +17283,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='984',
                                             version='any',
                                             town=MultilingualString(
@@ -17330,7 +17332,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='985',
                                             version='any',
                                             town=MultilingualString(
@@ -17379,7 +17381,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='986',
                                             version='any',
                                             house_number='Unit5',
@@ -17441,7 +17443,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='988',
                                             version='any',
                                             street=MultilingualString(
@@ -17491,7 +17493,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='989',
                                             version='any',
                                             street=MultilingualString(
@@ -17547,7 +17549,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='990',
                                             version='any',
                                             town=MultilingualString(
@@ -17605,7 +17607,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='991',
                                             version='any',
                                             street=MultilingualString(
@@ -17673,7 +17675,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='999',
                                             version='any',
                                             building_name=MultilingualString(
@@ -17735,7 +17737,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1006',
                                             version='any',
                                             street=MultilingualString(
@@ -17800,7 +17802,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1007',
                                             version='any',
                                             town=MultilingualString(
@@ -17865,7 +17867,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1009',
                                             version='any',
                                             building_name=MultilingualString(
@@ -17935,7 +17937,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1011',
                                             version='any',
                                             house_number='44',
@@ -17985,7 +17987,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1013',
                                             version='any',
                                             house_number='17',
@@ -18047,7 +18049,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1014',
                                             version='any',
                                             street=MultilingualString(
@@ -18106,7 +18108,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1015',
                                             version='any',
                                             town=MultilingualString(
@@ -18156,7 +18158,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1016',
                                             version='any',
                                             street=MultilingualString(
@@ -18221,7 +18223,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1018',
                                             version='any',
                                             house_number='28A',
@@ -18271,7 +18273,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1019',
                                             version='any',
                                             town=MultilingualString(
@@ -18320,7 +18322,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1020',
                                             version='any',
                                             house_number='20',
@@ -18375,7 +18377,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1021',
                                             version='any',
                                             house_number='5',
@@ -18430,7 +18432,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1022',
                                             version='any',
                                             house_number='14',
@@ -18480,7 +18482,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1023',
                                             version='any',
                                             house_number='8',
@@ -18537,7 +18539,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1024',
                                             version='any',
                                             town=MultilingualString(
@@ -18587,7 +18589,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1025',
                                             version='any',
                                             town=MultilingualString(
@@ -18636,7 +18638,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1026',
                                             version='any',
                                             house_number='15',
@@ -18702,7 +18704,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1027',
                                             version='any',
                                             building_name=MultilingualString(
@@ -18763,7 +18765,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1028',
                                             version='any',
                                             town=MultilingualString(
@@ -18812,7 +18814,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1029',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -18887,7 +18889,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1030',
                                             version='any',
                                             house_number='29',
@@ -18953,7 +18955,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1032',
                                             version='any',
                                             house_number='1-2',
@@ -19012,7 +19014,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1033',
                                             version='any',
                                             town=MultilingualString(
@@ -19061,7 +19063,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1034',
                                             version='any',
                                             house_number='403',
@@ -19121,7 +19123,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1035',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -19169,7 +19171,7 @@ obj = PublicationDelivery(
                                                 ]
                                             )
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1036',
                                             version='any',
                                             house_number='1',
@@ -19219,7 +19221,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1037',
                                             version='any',
                                             house_number='12a',
@@ -19283,7 +19285,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1038',
                                             version='any',
                                             town=MultilingualString(
@@ -19332,7 +19334,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1039',
                                             version='any',
                                             town=MultilingualString(
@@ -19391,7 +19393,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1040',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -19461,7 +19463,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1041',
                                             version='any',
                                             house_number='2',
@@ -19527,7 +19529,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1042',
                                             version='any',
                                             town=MultilingualString(
@@ -19585,7 +19587,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1043',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -19648,7 +19650,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1044',
                                             version='any',
                                             house_number='125',
@@ -19714,7 +19716,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1045',
                                             version='any',
                                             street=MultilingualString(
@@ -19772,7 +19774,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1046',
                                             version='any',
                                             building_name=MultilingualString(
@@ -19821,7 +19823,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1048',
                                             version='any',
                                             town=MultilingualString(
@@ -19870,7 +19872,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1049',
                                             version='any',
                                             building_name=MultilingualString(
@@ -19933,7 +19935,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1050',
                                             version='any',
                                             building_name=MultilingualString(
@@ -20003,7 +20005,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1051',
                                             version='any',
                                             house_number='71',
@@ -20062,7 +20064,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1052',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -20132,7 +20134,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1053',
                                             version='any',
                                             house_number='Unit4',
@@ -20191,7 +20193,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1054',
                                             version='any',
                                             house_number='1A',
@@ -20250,7 +20252,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1055',
                                             version='any',
                                             town=MultilingualString(
@@ -20308,7 +20310,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1056',
                                             version='any',
                                             house_number='1',
@@ -20374,7 +20376,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1057',
                                             version='any',
                                             town=MultilingualString(
@@ -20430,7 +20432,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1058',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -20489,7 +20491,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1059',
                                             version='any',
                                             street=MultilingualString(
@@ -20545,7 +20547,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1060',
                                             version='any',
                                             building_name=MultilingualString(
@@ -20620,7 +20622,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1061',
                                             version='any',
                                             town=MultilingualString(
@@ -20669,7 +20671,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1062',
                                             version='any',
                                             town=MultilingualString(
@@ -20725,7 +20727,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1064',
                                             version='any',
                                             house_number='223',
@@ -20775,7 +20777,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1065',
                                             version='any',
                                             house_number='UnitB15',
@@ -20838,7 +20840,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1066',
                                             version='any',
                                             street=MultilingualString(
@@ -20908,7 +20910,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1067',
                                             version='any',
                                             town=MultilingualString(
@@ -20964,7 +20966,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1070',
                                             version='any',
                                             building_name=MultilingualString(
@@ -21023,7 +21025,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1071',
                                             version='any',
                                             town=MultilingualString(
@@ -21072,7 +21074,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1073',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -21126,7 +21128,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1074',
                                             version='any',
                                             building_name=MultilingualString(
@@ -21180,7 +21182,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1076',
                                             version='any',
                                             building_name=MultilingualString(
@@ -21239,7 +21241,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1078',
                                             version='any',
                                             house_number='Unit14',
@@ -21300,7 +21302,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1080',
                                             version='any',
                                             town=MultilingualString(
@@ -21356,7 +21358,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1081',
                                             version='any',
                                             house_number='61',
@@ -21408,7 +21410,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1082',
                                             version='any',
                                             town=MultilingualString(
@@ -21464,7 +21466,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1083',
                                             version='any',
                                             house_number='27',
@@ -21530,7 +21532,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1084',
                                             version='any',
                                             street=MultilingualString(
@@ -21586,7 +21588,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1086',
                                             version='any',
                                             house_number='7',
@@ -21636,7 +21638,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1087',
                                             version='any',
                                             house_number='12B',
@@ -21693,7 +21695,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1088',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -21754,7 +21756,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1089',
                                             version='any',
                                             town=MultilingualString(
@@ -21803,7 +21805,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1090',
                                             version='any',
                                             town=MultilingualString(
@@ -21852,7 +21854,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1092',
                                             version='any',
                                             building_name=MultilingualString(
@@ -21911,7 +21913,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1093',
                                             version='any',
                                             town=MultilingualString(
@@ -21967,7 +21969,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1094',
                                             version='any',
                                             house_number='2',
@@ -22027,7 +22029,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1095',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -22087,7 +22089,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1096',
                                             version='any',
                                             town=MultilingualString(
@@ -22137,7 +22139,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1097',
                                             version='any',
                                             house_number='19',
@@ -22197,7 +22199,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1100',
                                             version='any',
                                             street=MultilingualString(
@@ -22253,7 +22255,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1103',
                                             version='any',
                                             town=MultilingualString(
@@ -22302,7 +22304,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1104',
                                             version='any',
                                             building_name=MultilingualString(
@@ -22363,7 +22365,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1105',
                                             version='any',
                                             town=MultilingualString(
@@ -22419,7 +22421,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1106',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -22478,7 +22480,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1107',
                                             version='any',
                                             town=MultilingualString(
@@ -22527,7 +22529,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1108',
                                             version='any',
                                             house_number='22',
@@ -22578,7 +22580,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1109',
                                             version='any',
                                             town=MultilingualString(
@@ -22627,7 +22629,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1110',
                                             version='any',
                                             town=MultilingualString(
@@ -22676,7 +22678,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1111',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -22737,7 +22739,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1112',
                                             version='any',
                                             house_number='5',
@@ -22792,7 +22794,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1116',
                                             version='any',
                                             house_number='58',
@@ -22848,7 +22850,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1117',
                                             version='any',
                                             town=MultilingualString(
@@ -22904,7 +22906,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1118',
                                             version='any',
                                             house_number='218',
@@ -22959,7 +22961,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1120',
                                             version='any',
                                             town=MultilingualString(
@@ -23008,7 +23010,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1122',
                                             version='any',
                                             house_number='110',
@@ -23054,7 +23056,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1123',
                                             version='any',
                                             town=MultilingualString(
@@ -23110,7 +23112,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1124',
                                             version='any',
                                             town=MultilingualString(
@@ -23166,7 +23168,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1125',
                                             version='any',
                                             building_name=MultilingualString(
@@ -23225,7 +23227,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1126',
                                             version='any',
                                             building_name=MultilingualString(
@@ -23274,7 +23276,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1129',
                                             version='any',
                                             house_number='23',
@@ -23336,7 +23338,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1130',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -23385,7 +23387,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1131',
                                             version='any',
                                             building_name=MultilingualString(
@@ -23446,7 +23448,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1133',
                                             version='any',
                                             street=MultilingualString(
@@ -23493,7 +23495,7 @@ obj = PublicationDelivery(
                                                 ]
                                             )
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1134',
                                             version='any',
                                             town=MultilingualString(
@@ -23544,7 +23546,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1135',
                                             version='any',
                                             house_number='112',
@@ -23601,7 +23603,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1142',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -23650,7 +23652,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1150',
                                             version='any',
                                             building_name=MultilingualString(
@@ -23706,7 +23708,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1168',
                                             version='any',
                                             town=MultilingualString(
@@ -23750,7 +23752,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='1178',
                                             version='any',
                                             house_number='7/8',
@@ -23806,7 +23808,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='3376',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -24663,7 +24665,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='Beeline',
                                             version='any',
                                             house_number='3',
@@ -24720,7 +24722,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='Callery',
                                             version='any',
                                             house_number='17',
@@ -24770,7 +24772,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='Callina',
                                             version='any',
                                             town=MultilingualString(
@@ -24824,7 +24826,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='Carolan',
                                             version='any',
                                             building_name=MultilingualString(
@@ -24915,7 +24917,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='Chhill',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -25061,7 +25063,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='CMMurr',
                                             version='any',
                                             town=MultilingualString(
@@ -25228,7 +25230,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='GCarrol',
                                             version='any',
                                             house_number='4',
@@ -25285,7 +25287,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='GerWal',
                                             version='any',
                                             town=MultilingualString(
@@ -25369,7 +25371,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='Henness',
                                             version='any',
                                             town=MultilingualString(
@@ -25446,7 +25448,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='J&KDoh',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -25532,7 +25534,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='KCJ',
                                             version='any',
                                             town=MultilingualString(
@@ -25581,7 +25583,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='KeenanC',
                                             version='any',
                                             town=MultilingualString(
@@ -25658,7 +25660,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='KiaKab',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -25712,7 +25714,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='Kirunam',
                                             version='any',
                                             town=MultilingualString(
@@ -25761,7 +25763,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='LiamsBH',
                                             version='any',
                                             house_number='23A',
@@ -25897,7 +25899,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='LLGY',
                                             version='any',
                                             street=MultilingualString(
@@ -26001,7 +26003,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='LLKY',
                                             version='any',
                                             building_name=MultilingualString(
@@ -26045,7 +26047,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='LLLC',
                                             version='any',
                                             house_number='1',
@@ -26130,7 +26132,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='LLLO',
                                             version='any',
                                             building_name=MultilingualString(
@@ -26174,7 +26176,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='LLLW',
                                             version='any',
                                             building_name=MultilingualString(
@@ -26254,7 +26256,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='LLTY',
                                             version='any',
                                             building_name=MultilingualString(
@@ -26419,7 +26421,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='MallowC',
                                             version='any',
                                             town=MultilingualString(
@@ -26517,7 +26519,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='MKerr',
                                             version='any',
                                             house_number='19',
@@ -26641,7 +26643,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='PatJCoy',
                                             version='any',
                                             town=MultilingualString(
@@ -26774,7 +26776,7 @@ obj = PublicationDelivery(
                                                 'Seirbhís Iompair Tuaithe Teoranta',
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='SITT',
                                             version='any',
                                             house_number='Unit1',
@@ -26850,7 +26852,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='Treacy',
                                             version='any',
                                             address_line1=MultilingualString(
@@ -26932,7 +26934,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='TWalsh',
                                             version='any',
                                             town=MultilingualString(
@@ -27002,7 +27004,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='Wallace',
                                             version='any',
                                             town=MultilingualString(

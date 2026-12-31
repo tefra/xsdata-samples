@@ -10,11 +10,12 @@ from mathml.models.org.w3.pkg_1998.math.math_ml import Mfrac
 from mathml.models.org.w3.pkg_1998.math.math_ml import Mi
 from mathml.models.org.w3.pkg_1998.math.math_ml import Mn
 from mathml.models.org.w3.pkg_1998.math.math_ml import Mo
+from mathml.models.org.w3.pkg_1998.math.math_ml import SemanticsSemantics
 
 
 obj = Math(
     choice=[
-        Math.Semantics(
+        SemanticsSemantics(
             choice=Mfrac(
                 choice=[
                     Mn(

@@ -4,6 +4,7 @@ from ipxact.models.library_ref_type import LibraryRefType
 from ipxact.models.presence import Presence
 from ipxact.models.presence_type import PresenceType
 from ipxact.models.wire import Wire
+from ipxact.models.wire_port_width import WirePortWidth
 
 
 obj = AbstractionDefinition(
@@ -23,7 +24,7 @@ obj = AbstractionDefinition(
                 logical_name='TxD',
                 wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.OUT
@@ -39,7 +40,7 @@ obj = AbstractionDefinition(
                 logical_name='RxD',
                 wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
@@ -55,7 +56,7 @@ obj = AbstractionDefinition(
                 logical_name='RTSn',
                 wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.OUT
@@ -71,7 +72,7 @@ obj = AbstractionDefinition(
                 logical_name='CTSn',
                 wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
@@ -87,7 +88,7 @@ obj = AbstractionDefinition(
                 logical_name='DSRn',
                 wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
@@ -103,7 +104,7 @@ obj = AbstractionDefinition(
                 logical_name='DTRn',
                 wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.OUT
@@ -119,7 +120,7 @@ obj = AbstractionDefinition(
                 logical_name='RIn',
                 wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
@@ -135,7 +136,7 @@ obj = AbstractionDefinition(
                 logical_name='DCDn',
                 wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN

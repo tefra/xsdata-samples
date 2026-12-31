@@ -1,12 +1,17 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import ForwardRef
 
 from ipxact.models.address_block_ref import AddressBlockRef
 from ipxact.models.alternate_register_ref import AlternateRegisterRef
 from ipxact.models.bank_ref import BankRef
 from ipxact.models.field_ref import FieldRef
+from ipxact.models.field_reference_group_address_space_ref import (
+    FieldReferenceGroupAddressSpaceRef,
+)
+from ipxact.models.field_reference_group_memory_map_ref import (
+    FieldReferenceGroupMemoryMapRef,
+)
 from ipxact.models.memory_remap_ref import MemoryRemapRef
 from ipxact.models.register_file_ref import RegisterFileRef
 from ipxact.models.register_ref import RegisterRef
@@ -26,8 +31,8 @@ class IndirectDataRef:
         namespace = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
 
     address_space_ref_or_memory_map_ref_or_memory_remap_ref: list[
-        IndirectDataRef.AddressSpaceRef
-        | IndirectDataRef.MemoryMapRef
+        FieldReferenceGroupAddressSpaceRef
+        | FieldReferenceGroupMemoryMapRef
         | MemoryRemapRef
     ] = field(
         default_factory=list,
@@ -36,11 +41,11 @@ class IndirectDataRef:
             "choices": (
                 {
                     "name": "addressSpaceRef",
-                    "type": ForwardRef("IndirectDataRef.AddressSpaceRef"),
+                    "type": FieldReferenceGroupAddressSpaceRef,
                 },
                 {
                     "name": "memoryMapRef",
-                    "type": ForwardRef("IndirectDataRef.MemoryMapRef"),
+                    "type": FieldReferenceGroupMemoryMapRef,
                 },
                 {
                     "name": "memoryRemapRef",
@@ -91,21 +96,3 @@ class IndirectDataRef:
             "type": "Element",
         }
     )
-
-    @dataclass(kw_only=True)
-    class AddressSpaceRef:
-        address_space_ref: str = field(
-            metadata={
-                "name": "addressSpaceRef",
-                "type": "Attribute",
-            }
-        )
-
-    @dataclass(kw_only=True)
-    class MemoryMapRef:
-        memory_map_ref: str = field(
-            metadata={
-                "name": "memoryMapRef",
-                "type": "Attribute",
-            }
-        )

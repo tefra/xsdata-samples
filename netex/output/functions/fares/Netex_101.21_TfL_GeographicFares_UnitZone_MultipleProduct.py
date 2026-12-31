@@ -65,10 +65,10 @@ from netex.models.distribution_assignment import DistributionAssignment
 from netex.models.distribution_assignments_in_frame_rel_structure import DistributionAssignmentsInFrameRelStructure
 from netex.models.distribution_assignments_rel_structure import DistributionAssignmentsRelStructure
 from netex.models.distribution_channel import DistributionChannel
+from netex.models.distribution_channel_group_distribution_group_ref import DistributionChannelGroupDistributionGroupRef
 from netex.models.distribution_channel_ref import DistributionChannelRef
 from netex.models.distribution_channel_refs_rel_structure import DistributionChannelRefsRelStructure
 from netex.models.distribution_channel_type_enumeration import DistributionChannelTypeEnumeration
-from netex.models.distribution_channel_version_structure import DistributionChannelVersionStructure
 from netex.models.distribution_channels_in_frame_rel_structure import DistributionChannelsInFrameRelStructure
 from netex.models.entitlement_given import EntitlementGiven
 from netex.models.entitlement_given_ref import EntitlementGivenRef
@@ -292,6 +292,7 @@ from netex.models.time_interval_ref import TimeIntervalRef
 from netex.models.time_intervals_rel_structure import TimeIntervalsRelStructure
 from netex.models.time_unit import TimeUnit
 from netex.models.time_units_rel_structure import TimeUnitsRelStructure
+from netex.models.topic_temporal_scope_group_selection_validity_conditions import TopicTemporalScopeGroupSelectionValidityConditions
 from netex.models.transferability import Transferability
 from netex.models.transferability_ref import TransferabilityRef
 from netex.models.transport_organisation_refs_rel_structure import TransportOrganisationRefsRelStructure
@@ -363,7 +364,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice=NetworkFrameTopicStructure.SelectionValidityConditions(
+                    choice=TopicTemporalScopeGroupSelectionValidityConditions(
                         validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='hde:CAL_02',
@@ -13612,7 +13613,7 @@ obj = PublicationDelivery(
                                             PaymentMethodEnumeration.COMPANY_CHEQUE,
                                             PaymentMethodEnumeration.CASH,
                                         ],
-                                        distribution_points_or_distribution_group_ref=DistributionChannelVersionStructure.DistributionGroupRef(
+                                        distribution_points_or_distribution_group_ref=DistributionChannelGroupDistributionGroupRef(
                                             value='',
                                             version='any',
                                             ref='tfl:Visitor_Centres'
@@ -13660,7 +13661,7 @@ obj = PublicationDelivery(
                                             PaymentMethodEnumeration.CREDIT_CARD,
                                             PaymentMethodEnumeration.CASH,
                                         ],
-                                        distribution_points_or_distribution_group_ref=DistributionChannelVersionStructure.DistributionGroupRef(
+                                        distribution_points_or_distribution_group_ref=DistributionChannelGroupDistributionGroupRef(
                                             value='',
                                             version='any',
                                             ref='nr:OysterTicketShops'

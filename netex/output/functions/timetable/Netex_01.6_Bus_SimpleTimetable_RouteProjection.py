@@ -133,6 +133,7 @@ from netex.models.timing_point_ref_structure import TimingPointRefStructure
 from netex.models.timing_point_status_enumeration import TimingPointStatusEnumeration
 from netex.models.timing_points_in_frame_rel_structure import TimingPointsInFrameRelStructure
 from netex.models.timing_points_in_journey_pattern_rel_structure import TimingPointsInJourneyPatternRelStructure
+from netex.models.topic_temporal_scope_group_selection_validity_conditions import TopicTemporalScopeGroupSelectionValidityConditions
 from netex.models.traffic_control_point import TrafficControlPoint
 from netex.models.traffic_control_point_ref import TrafficControlPointRef
 from netex.models.traffic_control_points_in_frame_rel_structure import TrafficControlPointsInFrameRelStructure
@@ -160,7 +161,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice=NetworkFrameTopicStructure.SelectionValidityConditions(
+                    choice=TopicTemporalScopeGroupSelectionValidityConditions(
                         validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='hde:CAL_02',

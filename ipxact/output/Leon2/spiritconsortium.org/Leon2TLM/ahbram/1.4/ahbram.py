@@ -6,7 +6,6 @@ from ipxact.models.bank_alignment_type import BankAlignmentType
 from ipxact.models.banked_block_type import BankedBlockType
 from ipxact.models.base_address import BaseAddress
 from ipxact.models.bus_interface import BusInterface
-from ipxact.models.bus_interface_type import BusInterfaceType
 from ipxact.models.bus_interfaces import BusInterfaces
 from ipxact.models.choices import Choices
 from ipxact.models.component import Component
@@ -21,6 +20,7 @@ from ipxact.models.file_type import FileType
 from ipxact.models.format_type import FormatType
 from ipxact.models.initiative import Initiative
 from ipxact.models.initiative_type import InitiativeType
+from ipxact.models.interface_mode_target import InterfaceModeTarget
 from ipxact.models.ipxact_uri import IpxactUri
 from ipxact.models.language_type import LanguageType
 from ipxact.models.memory_map_ref import MemoryMapRef
@@ -86,7 +86,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
                     memory_map_ref_or_transparent_bridge=[
                         MemoryMapRef(
                             memory_map_ref='AHB_MM'

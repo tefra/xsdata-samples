@@ -3,7 +3,6 @@ from ipxact.models.address_spaces import AddressSpaces
 from ipxact.models.address_unit_bits import AddressUnitBits
 from ipxact.models.bits_in_lau import BitsInLau
 from ipxact.models.bus_interface import BusInterface
-from ipxact.models.bus_interface_type import BusInterfaceType
 from ipxact.models.bus_interfaces import BusInterfaces
 from ipxact.models.choices import Choices
 from ipxact.models.component import Component
@@ -13,6 +12,8 @@ from ipxact.models.description import Description
 from ipxact.models.endianess_type import EndianessType
 from ipxact.models.extended_vectors_type import ExtendedVectorsType
 from ipxact.models.format_type import FormatType
+from ipxact.models.interface_mode_initiator import InterfaceModeInitiator
+from ipxact.models.interface_mode_target import InterfaceModeTarget
 from ipxact.models.left import Left
 from ipxact.models.memory_map_ref import MemoryMapRef
 from ipxact.models.memory_map_type import MemoryMapType
@@ -188,8 +189,8 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Initiator(
-                    address_space_ref=BusInterfaceType.Initiator.AddressSpaceRef(
+                choice=InterfaceModeInitiator(
+                    address_space_ref=InterfaceModeInitiator.AddressSpaceRef(
                         address_space_ref='main',
                         base_address=SignedLongintExpression(
                             value='asBase'
@@ -388,7 +389,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
                     memory_map_ref_or_transparent_bridge=[
                         MemoryMapRef(
                             memory_map_ref='ambaAHB'

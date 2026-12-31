@@ -7,10 +7,10 @@ from siri.models.natural_language_string_structure import (
     NaturalLanguageStringStructure,
 )
 from siri.models.origin_ref import OriginRef
-from siri.models.passage_between_trains_structure import (
-    PassageBetweenTrainsStructure,
-)
 from siri.models.train import Train
+from siri.models.train_in_compound_train_group_passages import (
+    TrainInCompoundTrainGroupPassages,
+)
 from siri.models.train_ref import TrainRef
 from siri.models.via_name_structure import ViaNameStructure
 
@@ -195,7 +195,7 @@ class TrainInCompoundTrainStructure:
             "empty_value": "false",
         },
     )
-    passages: TrainInCompoundTrainStructure.Passages | None = field(
+    passages: TrainInCompoundTrainGroupPassages | None = field(
         default=None,
         metadata={
             "name": "Passages",
@@ -203,16 +203,3 @@ class TrainInCompoundTrainStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Passages:
-        passage_between_trains: list[PassageBetweenTrainsStructure] = field(
-            default_factory=list,
-            metadata={
-                "name": "PassageBetweenTrains",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-                "min_occurs": 1,
-                "max_occurs": 2,
-            },
-        )

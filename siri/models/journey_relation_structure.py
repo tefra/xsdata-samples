@@ -1,16 +1,15 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import ForwardRef
 
+from siri.models.journey_relation_info_group_journey_parts import (
+    JourneyRelationInfoGroupJourneyParts,
+)
 from siri.models.journey_relation_type_enumeration import (
     JourneyRelationTypeEnumeration,
 )
 from siri.models.related_call_structure import RelatedCallStructure
 from siri.models.related_journey import RelatedJourney
-from siri.models.related_journey_part_structure import (
-    RelatedJourneyPartStructure,
-)
 
 __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
@@ -32,7 +31,7 @@ class JourneyRelationStructure:
         }
     )
     call_info_or_journey_parts: (
-        RelatedCallStructure | JourneyRelationStructure.JourneyParts
+        RelatedCallStructure | JourneyRelationInfoGroupJourneyParts
     ) = field(
         metadata={
             "type": "Elements",
@@ -44,9 +43,7 @@ class JourneyRelationStructure:
                 },
                 {
                     "name": "JourneyParts",
-                    "type": ForwardRef(
-                        "JourneyRelationStructure.JourneyParts"
-                    ),
+                    "type": JourneyRelationInfoGroupJourneyParts,
                     "namespace": "http://www.siri.org.uk/siri",
                 },
             ),
@@ -61,20 +58,3 @@ class JourneyRelationStructure:
             "min_occurs": 1,
         },
     )
-
-    @dataclass(kw_only=True)
-    class JourneyParts:
-        """
-        :ivar journey_part_info: Information about related parts of
-            JOURNEY. (since SIRI 2.1)
-        """
-
-        journey_part_info: list[RelatedJourneyPartStructure] = field(
-            default_factory=list,
-            metadata={
-                "name": "JourneyPartInfo",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-                "min_occurs": 1,
-            },
-        )

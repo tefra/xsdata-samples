@@ -6,7 +6,7 @@ from typing import ForwardRef
 from ipxact.models.access_policies import AccessPolicies
 from ipxact.models.bank_alignment_type import BankAlignmentType
 from ipxact.models.banked_block_type import BankedBlockType
-from ipxact.models.banked_definition_bank_type import BankedDefinitionBankType
+from ipxact.models.banked_definition_bank_type import BankDefinitionBaseBank
 from ipxact.models.base_address import BaseAddress
 from ipxact.models.description import Description
 from ipxact.models.display_name import DisplayName
@@ -88,7 +88,7 @@ class AddressBankDefinitionType:
     choice: list[
         AddressBankDefinitionType.BankDefinitionRef
         | BankedBlockType
-        | AddressBankDefinitionType.Bank
+        | BankDefinitionBaseBank
         | UsageType
         | Volatile
         | AccessPolicies
@@ -112,7 +112,7 @@ class AddressBankDefinitionType:
                 },
                 {
                     "name": "bank",
-                    "type": ForwardRef("AddressBankDefinitionType.Bank"),
+                    "type": BankDefinitionBaseBank,
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
                 {
@@ -182,15 +182,4 @@ class AddressBankDefinitionType:
                 "name": "typeDefinitions",
                 "type": "Attribute",
             }
-        )
-
-    @dataclass(kw_only=True)
-    class Bank(BankedDefinitionBankType):
-        vendor_extensions: VendorExtensions | None = field(
-            default=None,
-            metadata={
-                "name": "vendorExtensions",
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-            },
         )

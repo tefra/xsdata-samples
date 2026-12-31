@@ -37,12 +37,12 @@ from netex.models.entity_in_version_structure import DayType
 from netex.models.entity_in_version_structure import DayTypesRelStructure
 from netex.models.entity_in_version_structure import OrganisationDayType
 from netex.models.entity_in_version_structure import ValidityConditionsRelStructure
+from netex.models.flexible_areas_group_areas import FlexibleAreasGroupAreas
 from netex.models.flexible_line import FlexibleLine
 from netex.models.flexible_line_type_enumeration import FlexibleLineTypeEnumeration
 from netex.models.flexible_stop_assignment import FlexibleStopAssignment
 from netex.models.flexible_stop_place import FlexibleStopPlace
 from netex.models.flexible_stop_place_ref import FlexibleStopPlaceRef
-from netex.models.flexible_stop_place_version_structure import FlexibleStopPlaceVersionStructure
 from netex.models.flexible_stop_places_in_frame_rel_structure import FlexibleStopPlacesInFrameRelStructure
 from netex.models.general_version_frame_structure import CompositeFrame
 from netex.models.general_version_frame_structure import FramesRelStructure
@@ -153,6 +153,7 @@ from netex.models.timing_point_ref_structure import TimingPointRefStructure
 from netex.models.timing_point_status_enumeration import TimingPointStatusEnumeration
 from netex.models.timing_points_in_frame_rel_structure import TimingPointsInFrameRelStructure
 from netex.models.timing_points_in_journey_pattern_rel_structure import TimingPointsInJourneyPatternRelStructure
+from netex.models.topic_temporal_scope_group_selection_validity_conditions import TopicTemporalScopeGroupSelectionValidityConditions
 from netex.models.transfers_in_frame_rel_structure import TransfersInFrameRelStructure
 from netex.models.vehicle_journey_run_time import VehicleJourneyRunTime
 from netex.models.vehicle_journey_run_times_rel_structure import VehicleJourneyRunTimesRelStructure
@@ -179,7 +180,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice=NetworkFrameTopicStructure.SelectionValidityConditions(
+                    choice=TopicTemporalScopeGroupSelectionValidityConditions(
                         validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='hde:CAL_02',
@@ -289,7 +290,7 @@ obj = PublicationDelivery(
                                                 )
                                             )
                                         ),
-                                        areas=FlexibleStopPlaceVersionStructure.Areas(
+                                        areas=FlexibleAreasGroupAreas(
                                             choice=[
                                                 HailAndRideArea(
                                                     id='mybus:HailAndRideArea:hara_Quebec_EW',

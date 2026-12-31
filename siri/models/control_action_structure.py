@@ -16,11 +16,11 @@ from siri.models.change_of_journey_timing import ChangeOfJourneyTiming
 from siri.models.change_of_stop_point_status import ChangeOfStopPointStatus
 from siri.models.control_action_reason import ControlActionReason
 from siri.models.defaulted_text_structure import DefaultedTextStructure
+from siri.models.description_group_images import DescriptionGroupImages
+from siri.models.description_group_info_links import DescriptionGroupInfoLinks
 from siri.models.extensions_1 import Extensions1
 from siri.models.extra_connection import ExtraConnection
 from siri.models.flexible_journey_activation import FlexibleJourneyActivation
-from siri.models.image_structure import ImageStructure
-from siri.models.info_link_structure_2 import InfoLinkStructure2
 from siri.models.journey_cancellation import JourneyCancellation
 from siri.models.journey_creation import JourneyCreation
 from siri.models.journey_pattern_modification import JourneyPatternModification
@@ -283,19 +283,15 @@ class ControlActionStructure(AbstractControlActionHeaderStructure):
                 "namespace": "http://www.siri.org.uk/siri",
             },
         )
-        images: ControlActionStructure.SituationDescription.Images | None = (
-            field(
-                default=None,
-                metadata={
-                    "name": "Images",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                },
-            )
+        images: DescriptionGroupImages | None = field(
+            default=None,
+            metadata={
+                "name": "Images",
+                "type": "Element",
+                "namespace": "http://www.siri.org.uk/siri",
+            },
         )
-        info_links: (
-            ControlActionStructure.SituationDescription.InfoLinks | None
-        ) = field(
+        info_links: DescriptionGroupInfoLinks | None = field(
             default=None,
             metadata={
                 "name": "InfoLinks",
@@ -303,35 +299,3 @@ class ControlActionStructure(AbstractControlActionHeaderStructure):
                 "namespace": "http://www.siri.org.uk/siri",
             },
         )
-
-        @dataclass(kw_only=True)
-        class Images:
-            """
-            :ivar image: Image description.
-            """
-
-            image: list[ImageStructure] = field(
-                default_factory=list,
-                metadata={
-                    "name": "Image",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                    "min_occurs": 1,
-                },
-            )
-
-        @dataclass(kw_only=True)
-        class InfoLinks:
-            """
-            :ivar info_link: Hyperlink description.
-            """
-
-            info_link: list[InfoLinkStructure2] = field(
-                default_factory=list,
-                metadata={
-                    "name": "InfoLink",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                    "min_occurs": 1,
-                },
-            )

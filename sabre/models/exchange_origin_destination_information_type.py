@@ -6,11 +6,37 @@ from sabre.models.cabin_pref_type import CabinPrefType
 from sabre.models.exchange_origin_destination_flight_type import (
     ExchangeOriginDestinationFlightType,
 )
+from sabre.models.origin_destination_information_tpa_extensions_group_alternate_time import (
+    OriginDestinationInformationTpaExtensionsGroupAlternateTime,
+)
+from sabre.models.origin_destination_information_tpa_extensions_group_connection_time import (
+    OriginDestinationInformationTpaExtensionsGroupConnectionTime,
+)
+from sabre.models.origin_destination_information_tpa_extensions_group_date_flexibility import (
+    OriginDestinationInformationTpaExtensionsGroupDateFlexibility,
+)
+from sabre.models.origin_destination_information_tpa_extensions_group_max_one_way_options import (
+    OriginDestinationInformationTpaExtensionsGroupMaxOneWayOptions,
+)
+from sabre.models.origin_destination_information_tpa_extensions_group_num_one_way_options import (
+    OriginDestinationInformationTpaExtensionsGroupNumOneWayOptions,
+)
+from sabre.models.origin_destination_information_tpa_extensions_group_segment_type import (
+    OriginDestinationInformationTpaExtensionsGroupSegmentType,
+)
+from sabre.models.origin_destination_information_tpa_extensions_group_sister_destination_mileage import (
+    OriginDestinationInformationTpaExtensionsGroupSisterDestinationMileage,
+)
+from sabre.models.origin_destination_information_tpa_extensions_group_sister_origin_mileage import (
+    OriginDestinationInformationTpaExtensionsGroupSisterOriginMileage,
+)
+from sabre.models.origin_destination_information_tpa_extensions_group_total_travel_time import (
+    OriginDestinationInformationTpaExtensionsGroupTotalTravelTime,
+)
 from sabre.models.origin_destination_information_type import (
     OriginDestinationInformationType,
 )
 from sabre.models.request_location_type import RequestLocationType
-from sabre.models.segment_type_code import SegmentTypeCode
 
 __NAMESPACE__ = "http://www.opentravel.org/OTA/2003/05"
 
@@ -57,7 +83,7 @@ class ExchangeOriginDestinationInformationType(
         },
     )
     date_flexibility: list[
-        ExchangeOriginDestinationInformationType.DateFlexibility
+        OriginDestinationInformationTpaExtensionsGroupDateFlexibility
     ] = field(
         default_factory=list,
         metadata={
@@ -76,7 +102,7 @@ class ExchangeOriginDestinationInformationType(
         },
     )
     sister_destination_mileage: (
-        ExchangeOriginDestinationInformationType.SisterDestinationMileage
+        OriginDestinationInformationTpaExtensionsGroupSisterDestinationMileage
         | None
     ) = field(
         default=None,
@@ -95,7 +121,8 @@ class ExchangeOriginDestinationInformationType(
         },
     )
     sister_origin_mileage: (
-        ExchangeOriginDestinationInformationType.SisterOriginMileage | None
+        OriginDestinationInformationTpaExtensionsGroupSisterOriginMileage
+        | None
     ) = field(
         default=None,
         metadata={
@@ -105,7 +132,7 @@ class ExchangeOriginDestinationInformationType(
         },
     )
     segment_type: (
-        ExchangeOriginDestinationInformationType.SegmentType | None
+        OriginDestinationInformationTpaExtensionsGroupSegmentType | None
     ) = field(
         default=None,
         metadata={
@@ -115,7 +142,7 @@ class ExchangeOriginDestinationInformationType(
         },
     )
     alternate_time: (
-        ExchangeOriginDestinationInformationType.AlternateTime | None
+        OriginDestinationInformationTpaExtensionsGroupAlternateTime | None
     ) = field(
         default=None,
         metadata={
@@ -125,7 +152,7 @@ class ExchangeOriginDestinationInformationType(
         },
     )
     max_one_way_options: (
-        ExchangeOriginDestinationInformationType.MaxOneWayOptions | None
+        OriginDestinationInformationTpaExtensionsGroupMaxOneWayOptions | None
     ) = field(
         default=None,
         metadata={
@@ -135,7 +162,7 @@ class ExchangeOriginDestinationInformationType(
         },
     )
     num_one_way_options: (
-        ExchangeOriginDestinationInformationType.NumOneWayOptions | None
+        OriginDestinationInformationTpaExtensionsGroupNumOneWayOptions | None
     ) = field(
         default=None,
         metadata={
@@ -153,7 +180,7 @@ class ExchangeOriginDestinationInformationType(
         },
     )
     connection_time: (
-        ExchangeOriginDestinationInformationType.ConnectionTime | None
+        OriginDestinationInformationTpaExtensionsGroupConnectionTime | None
     ) = field(
         default=None,
         metadata={
@@ -163,7 +190,7 @@ class ExchangeOriginDestinationInformationType(
         },
     )
     total_travel_time: (
-        ExchangeOriginDestinationInformationType.TotalTravelTime | None
+        OriginDestinationInformationTpaExtensionsGroupTotalTravelTime | None
     ) = field(
         default=None,
         metadata={
@@ -172,205 +199,3 @@ class ExchangeOriginDestinationInformationType(
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-
-    @dataclass(kw_only=True)
-    class DateFlexibility:
-        """
-        Attributes:
-            nbr_of_days: Number of alternate dates before and after
-                requested travel date.
-            plus: Number of alternate dates before requested travel
-                date.
-            minus: Number of alternate dates after requested travel
-                date.
-            validate_value: Flag telling if dates within the specified
-                range should be processed in the validate path.
-        """
-
-        nbr_of_days: int | None = field(
-            default=None,
-            metadata={
-                "name": "NbrOfDays",
-                "type": "Attribute",
-            },
-        )
-        plus: int | None = field(
-            default=None,
-            metadata={
-                "name": "Plus",
-                "type": "Attribute",
-            },
-        )
-        minus: int | None = field(
-            default=None,
-            metadata={
-                "name": "Minus",
-                "type": "Attribute",
-            },
-        )
-        validate_value: bool | None = field(
-            default=None,
-            metadata={
-                "name": "Validate",
-                "type": "Attribute",
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class SisterDestinationMileage:
-        number: int = field(
-            metadata={
-                "name": "Number",
-                "type": "Attribute",
-            }
-        )
-
-    @dataclass(kw_only=True)
-    class SisterOriginMileage:
-        number: int = field(
-            metadata={
-                "name": "Number",
-                "type": "Attribute",
-            }
-        )
-
-    @dataclass(kw_only=True)
-    class SegmentType:
-        """
-        Attributes:
-            code: "Code" can be "ARUNK", "O" for normal, or "X" for
-                connection.
-        """
-
-        code: SegmentTypeCode | None = field(
-            default=None,
-            metadata={
-                "name": "Code",
-                "type": "Attribute",
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class AlternateTime:
-        """
-        Attributes:
-            plus_minus: Maximum time difference between actual and
-                desired time.
-            plus: Maximum number of hours after desired time.
-            minus: Maximum number of hours before desired time.
-        """
-
-        plus_minus: int | None = field(
-            default=None,
-            metadata={
-                "name": "PlusMinus",
-                "type": "Attribute",
-                "min_inclusive": 0,
-                "max_inclusive": 9,
-            },
-        )
-        plus: int | None = field(
-            default=None,
-            metadata={
-                "name": "Plus",
-                "type": "Attribute",
-                "min_inclusive": 0,
-                "max_inclusive": 9,
-            },
-        )
-        minus: int | None = field(
-            default=None,
-            metadata={
-                "name": "Minus",
-                "type": "Attribute",
-                "min_inclusive": 0,
-                "max_inclusive": 72,
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class MaxOneWayOptions:
-        value: int = field(
-            metadata={
-                "name": "Value",
-                "type": "Attribute",
-            }
-        )
-
-    @dataclass(kw_only=True)
-    class NumOneWayOptions:
-        number: int = field(
-            metadata={
-                "name": "Number",
-                "type": "Attribute",
-            }
-        )
-
-    @dataclass(kw_only=True)
-    class ConnectionTime:
-        """
-        Attributes:
-            min:
-            max:
-            excluded_connection_begin: Excluded connection time begin in
-                format HHMM
-            excluded_connection_end: Excluded connection time end in
-                format HHMM
-            enable_excluded_connection: Enable excluded connection time
-                (default: true)
-        """
-
-        min: int | None = field(
-            default=None,
-            metadata={
-                "name": "Min",
-                "type": "Attribute",
-            },
-        )
-        max: int | None = field(
-            default=None,
-            metadata={
-                "name": "Max",
-                "type": "Attribute",
-            },
-        )
-        excluded_connection_begin: str | None = field(
-            default=None,
-            metadata={
-                "name": "ExcludedConnectionBegin",
-                "type": "Attribute",
-                "pattern": r"^(?:([0-1][0-9]|2[0-3])[0-5][0-9])$",
-            },
-        )
-        excluded_connection_end: str | None = field(
-            default=None,
-            metadata={
-                "name": "ExcludedConnectionEnd",
-                "type": "Attribute",
-                "pattern": r"^(?:([0-1][0-9]|2[0-3])[0-5][0-9])$",
-            },
-        )
-        enable_excluded_connection: bool | None = field(
-            default=None,
-            metadata={
-                "name": "EnableExcludedConnection",
-                "type": "Attribute",
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class TotalTravelTime:
-        min: int | None = field(
-            default=None,
-            metadata={
-                "name": "Min",
-                "type": "Attribute",
-            },
-        )
-        max: int | None = field(
-            default=None,
-            metadata={
-                "name": "Max",
-                "type": "Attribute",
-            },
-        )

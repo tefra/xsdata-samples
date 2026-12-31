@@ -1,21 +1,19 @@
 from tpdb.models.arity import Arity
 from tpdb.models.funcsym import Funcsym
 from tpdb.models.lhs import Lhs
-from tpdb.models.lhs_funapp import LhsFunapp
-from tpdb.models.lhs_funapp import LhsFunappArg
 from tpdb.models.metainformation import Metainformation
 from tpdb.models.name import Name
 from tpdb.models.originalfilename import Originalfilename
 from tpdb.models.problem import Problem
 from tpdb.models.problem_type import ProblemType
 from tpdb.models.rhs import Rhs
-from tpdb.models.rhs_funapp import RhsFunapp
-from tpdb.models.rhs_funapp import RhsFunappArg
 from tpdb.models.rule import Rule
 from tpdb.models.rules import Rules
 from tpdb.models.signature import Signature
 from tpdb.models.strategy import Strategy
 from tpdb.models.strategy_value import StrategyValue
+from tpdb.models.term_funapp import TermFunapp
+from tpdb.models.term_funapp import TermFunappArg
 from tpdb.models.trs import Trs
 from tpdb.models.var import Var
 
@@ -26,18 +24,18 @@ obj = Problem(
             rule=[
                 Rule(
                     lhs=Lhs(
-                        funapp=LhsFunapp(
+                        funapp=TermFunapp(
                             name=Name(
                                 value='0'
                             ),
                             arg=[
-                                LhsFunappArg(
-                                    funapp=LhsFunapp(
+                                TermFunappArg(
+                                    funapp=TermFunapp(
                                         name=Name(
                                             value='L'
                                         ),
                                         arg=[
-                                            LhsFunappArg(
+                                            TermFunappArg(
                                                 var=Var(
                                                     value='x1'
                                                 )
@@ -49,18 +47,18 @@ obj = Problem(
                         )
                     ),
                     rhs=Rhs(
-                        funapp=RhsFunapp(
+                        funapp=TermFunapp(
                             name=Name(
                                 value='L'
                             ),
                             arg=[
-                                RhsFunappArg(
-                                    funapp=RhsFunapp(
+                                TermFunappArg(
+                                    funapp=TermFunapp(
                                         name=Name(
                                             value='1'
                                         ),
                                         arg=[
-                                            RhsFunappArg(
+                                            TermFunappArg(
                                                 var=Var(
                                                     value='x1'
                                                 )
@@ -74,18 +72,18 @@ obj = Problem(
                 ),
                 Rule(
                     lhs=Lhs(
-                        funapp=LhsFunapp(
+                        funapp=TermFunapp(
                             name=Name(
                                 value='R'
                             ),
                             arg=[
-                                LhsFunappArg(
-                                    funapp=LhsFunapp(
+                                TermFunappArg(
+                                    funapp=TermFunapp(
                                         name=Name(
                                             value='1'
                                         ),
                                         arg=[
-                                            LhsFunappArg(
+                                            TermFunappArg(
                                                 var=Var(
                                                     value='x1'
                                                 )
@@ -97,18 +95,18 @@ obj = Problem(
                         )
                     ),
                     rhs=Rhs(
-                        funapp=RhsFunapp(
+                        funapp=TermFunapp(
                             name=Name(
                                 value='0'
                             ),
                             arg=[
-                                RhsFunappArg(
-                                    funapp=RhsFunapp(
+                                TermFunappArg(
+                                    funapp=TermFunapp(
                                         name=Name(
                                             value='R'
                                         ),
                                         arg=[
-                                            RhsFunappArg(
+                                            TermFunappArg(
                                                 var=Var(
                                                     value='x1'
                                                 )
@@ -122,24 +120,24 @@ obj = Problem(
                 ),
                 Rule(
                     lhs=Lhs(
-                        funapp=LhsFunapp(
+                        funapp=TermFunapp(
                             name=Name(
                                 value='1'
                             ),
                             arg=[
-                                LhsFunappArg(
-                                    funapp=LhsFunapp(
+                                TermFunappArg(
+                                    funapp=TermFunapp(
                                         name=Name(
                                             value='B'
                                         ),
                                         arg=[
-                                            LhsFunappArg(
-                                                funapp=LhsFunapp(
+                                            TermFunappArg(
+                                                funapp=TermFunapp(
                                                     name=Name(
                                                         value='L'
                                                     ),
                                                     arg=[
-                                                        LhsFunappArg(
+                                                        TermFunappArg(
                                                             var=Var(
                                                                 value='x1'
                                                             )
@@ -154,30 +152,30 @@ obj = Problem(
                         )
                     ),
                     rhs=Rhs(
-                        funapp=RhsFunapp(
+                        funapp=TermFunapp(
                             name=Name(
                                 value='B'
                             ),
                             arg=[
-                                RhsFunappArg(
-                                    funapp=RhsFunapp(
+                                TermFunappArg(
+                                    funapp=TermFunapp(
                                         name=Name(
                                             value='0'
                                         ),
                                         arg=[
-                                            RhsFunappArg(
-                                                funapp=RhsFunapp(
+                                            TermFunappArg(
+                                                funapp=TermFunapp(
                                                     name=Name(
                                                         value='0'
                                                     ),
                                                     arg=[
-                                                        RhsFunappArg(
-                                                            funapp=RhsFunapp(
+                                                        TermFunappArg(
+                                                            funapp=TermFunapp(
                                                                 name=Name(
                                                                     value='R'
                                                                 ),
                                                                 arg=[
-                                                                    RhsFunappArg(
+                                                                    TermFunappArg(
                                                                         var=Var(
                                                                             value='x1'
                                                                         )
@@ -197,24 +195,24 @@ obj = Problem(
                 ),
                 Rule(
                     lhs=Lhs(
-                        funapp=LhsFunapp(
+                        funapp=TermFunapp(
                             name=Name(
                                 value='R'
                             ),
                             arg=[
-                                LhsFunappArg(
-                                    funapp=LhsFunapp(
+                                TermFunappArg(
+                                    funapp=TermFunapp(
                                         name=Name(
                                             value='B'
                                         ),
                                         arg=[
-                                            LhsFunappArg(
-                                                funapp=LhsFunapp(
+                                            TermFunappArg(
+                                                funapp=TermFunapp(
                                                     name=Name(
                                                         value='0'
                                                     ),
                                                     arg=[
-                                                        LhsFunappArg(
+                                                        TermFunappArg(
                                                             var=Var(
                                                                 value='x1'
                                                             )
@@ -229,30 +227,30 @@ obj = Problem(
                         )
                     ),
                     rhs=Rhs(
-                        funapp=RhsFunapp(
+                        funapp=TermFunapp(
                             name=Name(
                                 value='L'
                             ),
                             arg=[
-                                RhsFunappArg(
-                                    funapp=RhsFunapp(
+                                TermFunappArg(
+                                    funapp=TermFunapp(
                                         name=Name(
                                             value='1'
                                         ),
                                         arg=[
-                                            RhsFunappArg(
-                                                funapp=RhsFunapp(
+                                            TermFunappArg(
+                                                funapp=TermFunapp(
                                                     name=Name(
                                                         value='1'
                                                     ),
                                                     arg=[
-                                                        RhsFunappArg(
-                                                            funapp=RhsFunapp(
+                                                        TermFunappArg(
+                                                            funapp=TermFunapp(
                                                                 name=Name(
                                                                     value='B'
                                                                 ),
                                                                 arg=[
-                                                                    RhsFunappArg(
+                                                                    TermFunappArg(
                                                                         var=Var(
                                                                             value='x1'
                                                                         )

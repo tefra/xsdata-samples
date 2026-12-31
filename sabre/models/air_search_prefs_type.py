@@ -30,9 +30,23 @@ from sabre.models.spanish_family_discount_level import (
     SpanishFamilyDiscountLevel,
 )
 from sabre.models.stay_restrictions_type import StayRestrictionsType
-from sabre.models.tax_code_amount_type import TaxCodeAmountType
 from sabre.models.tax_code_type import TaxCodeType
 from sabre.models.ticket_distrib_pref_type import TicketDistribPrefType
+from sabre.models.travel_preferences_tpa_extensions_online_interline_indicator_group_interline_indicator import (
+    TravelPreferencesTpaExtensionsOnlineInterlineIndicatorGroupInterlineIndicator,
+)
+from sabre.models.travel_preferences_tpa_extensions_online_interline_indicator_group_online_indicator import (
+    TravelPreferencesTpaExtensionsOnlineInterlineIndicatorGroupOnlineIndicator,
+)
+from sabre.models.travel_preferences_tpa_extensions_taxes_group_exempt_all_taxes import (
+    TravelPreferencesTpaExtensionsTaxesGroupExemptAllTaxes,
+)
+from sabre.models.travel_preferences_tpa_extensions_taxes_group_exempt_all_taxes_and_fees import (
+    TravelPreferencesTpaExtensionsTaxesGroupExemptAllTaxesAndFees,
+)
+from sabre.models.travel_preferences_tpa_extensions_taxes_group_taxes import (
+    TravelPreferencesTpaExtensionsTaxesGroupTaxes,
+)
 from sabre.models.validating_carrier_type import ValidatingCarrierType
 from sabre.models.voluntary_changes_type import VoluntaryChangesType
 from sabre.models.xofares_type import XofaresType
@@ -489,7 +503,8 @@ class AirSearchPrefsType:
             },
         )
         online_indicator: (
-            AirSearchPrefsType.TpaExtensions.OnlineIndicator | None
+            TravelPreferencesTpaExtensionsOnlineInterlineIndicatorGroupOnlineIndicator
+            | None
         ) = field(
             default=None,
             metadata={
@@ -499,7 +514,8 @@ class AirSearchPrefsType:
             },
         )
         interline_indicator: (
-            AirSearchPrefsType.TpaExtensions.InterlineIndicator | None
+            TravelPreferencesTpaExtensionsOnlineInterlineIndicatorGroupInterlineIndicator
+            | None
         ) = field(
             default=None,
             metadata={
@@ -983,7 +999,7 @@ class AirSearchPrefsType:
             },
         )
         exempt_all_taxes: (
-            AirSearchPrefsType.TpaExtensions.ExemptAllTaxes | None
+            TravelPreferencesTpaExtensionsTaxesGroupExemptAllTaxes | None
         ) = field(
             default=None,
             metadata={
@@ -993,7 +1009,8 @@ class AirSearchPrefsType:
             },
         )
         exempt_all_taxes_and_fees: (
-            AirSearchPrefsType.TpaExtensions.ExemptAllTaxesAndFees | None
+            TravelPreferencesTpaExtensionsTaxesGroupExemptAllTaxesAndFees
+            | None
         ) = field(
             default=None,
             metadata={
@@ -1002,7 +1019,7 @@ class AirSearchPrefsType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        taxes: AirSearchPrefsType.TpaExtensions.Taxes | None = field(
+        taxes: TravelPreferencesTpaExtensionsTaxesGroupTaxes | None = field(
             default=None,
             metadata={
                 "name": "Taxes",
@@ -2121,74 +2138,6 @@ class AirSearchPrefsType:
                     "type": "Attribute",
                     "pattern": r"^(?:Unacceptable)$",
                 }
-            )
-
-        @dataclass(kw_only=True)
-        class OnlineIndicator:
-            """
-            Attributes:
-                ind: Specifies if the associated data is formatted or
-                    not. If true, then it is formatted, if false, then
-                    not formatted.
-            """
-
-            ind: bool | None = field(
-                default=None,
-                metadata={
-                    "name": "Ind",
-                    "type": "Attribute",
-                },
-            )
-
-        @dataclass(kw_only=True)
-        class InterlineIndicator:
-            """
-            Attributes:
-                ind: Specifies if the associated data is formatted or
-                    not. If true, then it is formatted, if false, then
-                    not formatted.
-            """
-
-            ind: bool | None = field(
-                default=None,
-                metadata={
-                    "name": "Ind",
-                    "type": "Attribute",
-                },
-            )
-
-        @dataclass(kw_only=True)
-        class ExemptAllTaxes:
-            value: bool = field(
-                metadata={
-                    "name": "Value",
-                    "type": "Attribute",
-                }
-            )
-
-        @dataclass(kw_only=True)
-        class ExemptAllTaxesAndFees:
-            value: bool = field(
-                metadata={
-                    "name": "Value",
-                    "type": "Attribute",
-                }
-            )
-
-        @dataclass(kw_only=True)
-        class Taxes:
-            """
-            Attributes:
-                tax: Specify tax amount and code.
-            """
-
-            tax: list[TaxCodeAmountType] = field(
-                default_factory=list,
-                metadata={
-                    "name": "Tax",
-                    "type": "Element",
-                    "namespace": "http://www.opentravel.org/OTA/2003/05",
-                },
             )
 
     @dataclass(kw_only=True)

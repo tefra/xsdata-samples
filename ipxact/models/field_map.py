@@ -1,12 +1,17 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import ForwardRef
 
 from ipxact.models.address_block_ref import AddressBlockRef
 from ipxact.models.alternate_register_ref import AlternateRegisterRef
 from ipxact.models.bank_ref import BankRef
 from ipxact.models.field_ref import FieldRef
+from ipxact.models.field_slice_reference_group_address_space_ref import (
+    FieldSliceReferenceGroupAddressSpaceRef,
+)
+from ipxact.models.field_slice_reference_group_memory_map_ref import (
+    FieldSliceReferenceGroupMemoryMapRef,
+)
 from ipxact.models.memory_remap_ref import MemoryRemapRef
 from ipxact.models.part_select import PartSelect
 from ipxact.models.range import Range
@@ -72,8 +77,8 @@ class FieldMap:
     @dataclass(kw_only=True)
     class FieldSlice:
         address_space_ref_or_memory_map_ref_or_memory_remap_ref: list[
-            FieldMap.FieldSlice.AddressSpaceRef
-            | FieldMap.FieldSlice.MemoryMapRef
+            FieldSliceReferenceGroupAddressSpaceRef
+            | FieldSliceReferenceGroupMemoryMapRef
             | MemoryRemapRef
         ] = field(
             default_factory=list,
@@ -82,13 +87,11 @@ class FieldMap:
                 "choices": (
                     {
                         "name": "addressSpaceRef",
-                        "type": ForwardRef(
-                            "FieldMap.FieldSlice.AddressSpaceRef"
-                        ),
+                        "type": FieldSliceReferenceGroupAddressSpaceRef,
                     },
                     {
                         "name": "memoryMapRef",
-                        "type": ForwardRef("FieldMap.FieldSlice.MemoryMapRef"),
+                        "type": FieldSliceReferenceGroupMemoryMapRef,
                     },
                     {
                         "name": "memoryRemapRef",
@@ -144,24 +147,6 @@ class FieldMap:
                 "type": "Element",
             },
         )
-
-        @dataclass(kw_only=True)
-        class AddressSpaceRef:
-            address_space_ref: str = field(
-                metadata={
-                    "name": "addressSpaceRef",
-                    "type": "Attribute",
-                }
-            )
-
-        @dataclass(kw_only=True)
-        class MemoryMapRef:
-            memory_map_ref: str = field(
-                metadata={
-                    "name": "memoryMapRef",
-                    "type": "Attribute",
-                }
-            )
 
     @dataclass(kw_only=True)
     class ModeRef:

@@ -1,11 +1,12 @@
 from ipxact.models.abstraction_types import AbstractionTypes
 from ipxact.models.address_spaces import AddressSpaces
 from ipxact.models.bus_interface import BusInterface
-from ipxact.models.bus_interface_type import BusInterfaceType
 from ipxact.models.bus_interfaces import BusInterfaces
 from ipxact.models.component import Component
 from ipxact.models.configurable_library_ref_type import ConfigurableLibraryRefType
 from ipxact.models.format_type import FormatType
+from ipxact.models.interface_mode_initiator import InterfaceModeInitiator
+from ipxact.models.interface_mode_target import InterfaceModeTarget
 from ipxact.models.parameter import Parameter
 from ipxact.models.parameter_resolve_att_resolve import ParameterResolveAttResolve
 from ipxact.models.parameters import Parameters
@@ -43,7 +44,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
                     memory_map_ref_or_transparent_bridge=[
                         TransparentBridge(
                             initiator_ref='ambaAHBmaster0'
@@ -71,7 +72,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
                     memory_map_ref_or_transparent_bridge=[
                         TransparentBridge(
                             initiator_ref='ambaAHBmaster1'
@@ -99,7 +100,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
                     memory_map_ref_or_transparent_bridge=[
                         TransparentBridge(
                             initiator_ref='ambaAHBmaster2'
@@ -127,7 +128,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
                     memory_map_ref_or_transparent_bridge=[
                         TransparentBridge(
                             initiator_ref='ambaAHBmaster0'
@@ -155,7 +156,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
                     memory_map_ref_or_transparent_bridge=[
                         TransparentBridge(
                             initiator_ref='ambaAHBmaster1'
@@ -183,7 +184,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
                     memory_map_ref_or_transparent_bridge=[
                         TransparentBridge(
                             initiator_ref='ambaAHBmaster2'
@@ -211,7 +212,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
                     memory_map_ref_or_transparent_bridge=[
                         TransparentBridge(
                             initiator_ref='ambaAHBmaster0'
@@ -239,7 +240,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
                     memory_map_ref_or_transparent_bridge=[
                         TransparentBridge(
                             initiator_ref='ambaAHBmaster1'
@@ -267,7 +268,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
                     memory_map_ref_or_transparent_bridge=[
                         TransparentBridge(
                             initiator_ref='ambaAHBmaster2'
@@ -295,8 +296,8 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Initiator(
-                    address_space_ref=BusInterfaceType.Initiator.AddressSpaceRef(
+                choice=InterfaceModeInitiator(
+                    address_space_ref=InterfaceModeInitiator.AddressSpaceRef(
                         address_space_ref='ahb0',
                         base_address=SignedLongintExpression(
                             value='masterBase0'
@@ -337,8 +338,8 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Initiator(
-                    address_space_ref=BusInterfaceType.Initiator.AddressSpaceRef(
+                choice=InterfaceModeInitiator(
+                    address_space_ref=InterfaceModeInitiator.AddressSpaceRef(
                         address_space_ref='ahb1',
                         base_address=SignedLongintExpression(
                             value='masterBase1'
@@ -379,8 +380,8 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Initiator(
-                    address_space_ref=BusInterfaceType.Initiator.AddressSpaceRef(
+                choice=InterfaceModeInitiator(
+                    address_space_ref=InterfaceModeInitiator.AddressSpaceRef(
                         address_space_ref='ahb2',
                         base_address=SignedLongintExpression(
                             value='masterBase2'

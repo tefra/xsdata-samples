@@ -22,12 +22,6 @@ from tpdb.models.higher_order_signature_variable_type_info import (
     HigherOrderSignatureVariableTypeInfo,
 )
 from tpdb.models.lhs import Lhs
-from tpdb.models.lhs_funapp import (
-    LhsApplication,
-    LhsFunapp,
-    LhsFunappArg,
-    LhsLambda,
-)
 from tpdb.models.maybe import Maybe
 from tpdb.models.metainformation import Metainformation
 from tpdb.models.name import Name
@@ -38,12 +32,6 @@ from tpdb.models.problem_type import ProblemType
 from tpdb.models.relrules import Relrules
 from tpdb.models.replacementmap import Replacementmap
 from tpdb.models.rhs import Rhs
-from tpdb.models.rhs_funapp import (
-    RhsApplication,
-    RhsFunapp,
-    RhsFunappArg,
-    RhsLambda,
-)
 from tpdb.models.rule import Rule
 from tpdb.models.rules import Rules
 from tpdb.models.signature import Signature
@@ -51,6 +39,12 @@ from tpdb.models.startterm import Startterm
 from tpdb.models.status import Status
 from tpdb.models.strategy import Strategy
 from tpdb.models.strategy_value import StrategyValue
+from tpdb.models.term_funapp import (
+    TermApplication,
+    TermFunapp,
+    TermFunappArg,
+    TermLambda,
+)
 from tpdb.models.theory import Theory
 from tpdb.models.theory_value import TheoryValue
 from tpdb.models.trs import Trs
@@ -84,10 +78,6 @@ __all__ = [
     "HigherOrderSignatureFunctionSymbolTypeInfo",
     "HigherOrderSignatureVariableTypeInfo",
     "Lhs",
-    "LhsApplication",
-    "LhsFunapp",
-    "LhsFunappArg",
-    "LhsLambda",
     "Maybe",
     "Metainformation",
     "Name",
@@ -98,10 +88,6 @@ __all__ = [
     "Relrules",
     "Replacementmap",
     "Rhs",
-    "RhsApplication",
-    "RhsFunapp",
-    "RhsFunappArg",
-    "RhsLambda",
     "Rule",
     "Rules",
     "Signature",
@@ -109,6 +95,10 @@ __all__ = [
     "Status",
     "Strategy",
     "StrategyValue",
+    "TermApplication",
+    "TermFunapp",
+    "TermFunappArg",
+    "TermLambda",
     "Theory",
     "TheoryValue",
     "Trs",

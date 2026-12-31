@@ -5,7 +5,7 @@ from enum import StrEnum
 __NAMESPACE__ = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
 
 
-class MonitorInterfaceMode(StrEnum):
+class InterfaceModeMonitorInterfaceMode(StrEnum):
     INITIATOR = "initiator"
     TARGET = "target"
     SYSTEM = "system"

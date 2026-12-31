@@ -7,10 +7,9 @@ from siri.models.abstract_service_delivery_structure import (
 )
 from siri.models.context_structure import ContextStructure
 from siri.models.extensions_1 import Extensions1
-from siri.models.pt_situation_element_structure import (
-    PtSituationElementStructure,
+from siri.models.situation_exchange_payload_group_situations import (
+    SituationExchangePayloadGroupSituations,
 )
-from siri.models.road_situation_element import RoadSituationElement
 
 __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
@@ -39,7 +38,7 @@ class SituationExchangeDeliveryStructure(AbstractServiceDeliveryStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    situations: SituationExchangeDeliveryStructure.Situations | None = field(
+    situations: SituationExchangePayloadGroupSituations | None = field(
         default=None,
         metadata={
             "name": "Situations",
@@ -61,27 +60,3 @@ class SituationExchangeDeliveryStructure(AbstractServiceDeliveryStructure):
             "type": "Attribute",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Situations:
-        """
-        :ivar pt_situation_element: Description of a SITUATION.
-        :ivar road_situation_element:
-        """
-
-        pt_situation_element: list[PtSituationElementStructure] = field(
-            default_factory=list,
-            metadata={
-                "name": "PtSituationElement",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
-        road_situation_element: list[RoadSituationElement] = field(
-            default_factory=list,
-            metadata={
-                "name": "RoadSituationElement",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )

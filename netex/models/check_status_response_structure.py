@@ -4,11 +4,11 @@ from dataclasses import dataclass, field
 
 from xsdata.models.datatype import XmlDateTime, XmlDuration
 
-from .error_description_structure import ErrorDescriptionStructure
+from .check_status_payload_group_error_condition import (
+    CheckStatusPayloadGroupErrorCondition,
+)
 from .extensions_1 import Extensions1
-from .other_error import OtherError
 from .producer_response_structure import ProducerResponseStructure
-from .service_not_available_error import ServiceNotAvailableError
 from .status import Status
 
 __NAMESPACE__ = "http://www.siri.org.uk/siri"
@@ -49,15 +49,13 @@ class CheckStatusResponseStructure(ProducerResponseStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    error_condition: CheckStatusResponseStructure.ErrorCondition | None = (
-        field(
-            default=None,
-            metadata={
-                "name": "ErrorCondition",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
+    error_condition: CheckStatusPayloadGroupErrorCondition | None = field(
+        default=None,
+        metadata={
+            "name": "ErrorCondition",
+            "type": "Element",
+            "namespace": "http://www.siri.org.uk/siri",
+        },
     )
     valid_until: XmlDateTime | None = field(
         default=None,
@@ -91,39 +89,3 @@ class CheckStatusResponseStructure(ProducerResponseStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-
-    @dataclass(kw_only=True)
-    class ErrorCondition:
-        """
-        Attributes:
-            service_not_available_error_or_other_error:
-            description: Text description of error.
-        """
-
-        service_not_available_error_or_other_error: (
-            ServiceNotAvailableError | OtherError
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "ServiceNotAvailableError",
-                        "type": ServiceNotAvailableError,
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                    {
-                        "name": "OtherError",
-                        "type": OtherError,
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                ),
-            }
-        )
-        description: ErrorDescriptionStructure | None = field(
-            default=None,
-            metadata={
-                "name": "Description",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )

@@ -6,6 +6,7 @@ from ipxact.models.requires_driver import RequiresDriver
 from ipxact.models.requires_driver_driver_type import RequiresDriverDriverType
 from ipxact.models.unsigned_bit_vector_expression import UnsignedBitVectorExpression
 from ipxact.models.wire import Wire
+from ipxact.models.wire_port_width import WirePortWidth
 
 
 obj = AbstractionDefinition(
@@ -36,20 +37,20 @@ obj = AbstractionDefinition(
                     on_system=[
                         Wire.OnSystem(
                             group='apb_clk',
-                            width=Wire.OnSystem.Width(
+                            width=WirePortWidth(
                                 value='1'
                             ),
                             direction=Direction.OUT
                         ),
                     ],
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
@@ -71,20 +72,20 @@ obj = AbstractionDefinition(
                     on_system=[
                         Wire.OnSystem(
                             group='apb_reset',
-                            width=Wire.OnSystem.Width(
+                            width=WirePortWidth(
                                 value='1'
                             ),
                             direction=Direction.OUT
                         ),
                     ],
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
@@ -101,20 +102,20 @@ obj = AbstractionDefinition(
                     on_system=[
                         Wire.OnSystem(
                             group='apb_clk',
-                            width=Wire.OnSystem.Width(
+                            width=WirePortWidth(
                                 value='1'
                             ),
                             direction=Direction.OUT
                         ),
                     ],
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
@@ -145,7 +146,7 @@ obj = AbstractionDefinition(
                         direction=Direction.OUT
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
@@ -156,13 +157,13 @@ obj = AbstractionDefinition(
                 logical_name='PENABLE',
                 wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.OUT
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
@@ -173,13 +174,13 @@ obj = AbstractionDefinition(
                 logical_name='PWRITE',
                 wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.OUT
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
@@ -218,13 +219,13 @@ obj = AbstractionDefinition(
                 logical_name='PREADY',
                 wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.OUT
@@ -235,13 +236,13 @@ obj = AbstractionDefinition(
                 logical_name='PSLVERR',
                 wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.OUT

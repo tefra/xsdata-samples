@@ -2,8 +2,16 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from sabre.models.tax_code_amount_type import TaxCodeAmountType
 from sabre.models.tax_code_type import TaxCodeType
+from sabre.models.travel_preferences_tpa_extensions_taxes_group_exempt_all_taxes import (
+    TravelPreferencesTpaExtensionsTaxesGroupExemptAllTaxes,
+)
+from sabre.models.travel_preferences_tpa_extensions_taxes_group_exempt_all_taxes_and_fees import (
+    TravelPreferencesTpaExtensionsTaxesGroupExemptAllTaxesAndFees,
+)
+from sabre.models.travel_preferences_tpa_extensions_taxes_group_taxes import (
+    TravelPreferencesTpaExtensionsTaxesGroupTaxes,
+)
 
 __NAMESPACE__ = "http://www.opentravel.org/OTA/2003/05"
 
@@ -23,7 +31,7 @@ class ExchangeTravelPreferencesTpaExtensionsType:
         name = "ExchangeTravelPreferencesTPA_ExtensionsType"
 
     exempt_all_taxes: (
-        ExchangeTravelPreferencesTpaExtensionsType.ExemptAllTaxes | None
+        TravelPreferencesTpaExtensionsTaxesGroupExemptAllTaxes | None
     ) = field(
         default=None,
         metadata={
@@ -33,7 +41,7 @@ class ExchangeTravelPreferencesTpaExtensionsType:
         },
     )
     exempt_all_taxes_and_fees: (
-        ExchangeTravelPreferencesTpaExtensionsType.ExemptAllTaxesAndFees | None
+        TravelPreferencesTpaExtensionsTaxesGroupExemptAllTaxesAndFees | None
     ) = field(
         default=None,
         metadata={
@@ -42,7 +50,7 @@ class ExchangeTravelPreferencesTpaExtensionsType:
             "namespace": "http://www.opentravel.org/OTA/2003/05",
         },
     )
-    taxes: ExchangeTravelPreferencesTpaExtensionsType.Taxes | None = field(
+    taxes: TravelPreferencesTpaExtensionsTaxesGroupTaxes | None = field(
         default=None,
         metadata={
             "name": "Taxes",
@@ -67,37 +75,3 @@ class ExchangeTravelPreferencesTpaExtensionsType:
             "pattern": r"^(?:[a-zA-Z0-9]{3})$",
         },
     )
-
-    @dataclass(kw_only=True)
-    class ExemptAllTaxes:
-        value: bool = field(
-            metadata={
-                "name": "Value",
-                "type": "Attribute",
-            }
-        )
-
-    @dataclass(kw_only=True)
-    class ExemptAllTaxesAndFees:
-        value: bool = field(
-            metadata={
-                "name": "Value",
-                "type": "Attribute",
-            }
-        )
-
-    @dataclass(kw_only=True)
-    class Taxes:
-        """
-        Attributes:
-            tax: Specify tax amount and code.
-        """
-
-        tax: list[TaxCodeAmountType] = field(
-            default_factory=list,
-            metadata={
-                "name": "Tax",
-                "type": "Element",
-                "namespace": "http://www.opentravel.org/OTA/2003/05",
-            },
-        )

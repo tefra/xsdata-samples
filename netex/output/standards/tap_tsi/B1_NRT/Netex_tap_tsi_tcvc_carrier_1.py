@@ -18,8 +18,8 @@ from netex.models.multilingual_string import MultilingualString
 from netex.models.name_of_class import NameOfClass
 from netex.models.operator import Operator
 from netex.models.operator_activities_enumeration import OperatorActivitiesEnumeration
+from netex.models.organisation_group_validity_period import OrganisationGroupValidityPeriod
 from netex.models.organisation_ref_structure import OrganisationRefStructure
-from netex.models.organisation_version_structure import OrganisationVersionStructure
 from netex.models.organisations_in_frame_rel_structure import OrganisationsInFrameRelStructure
 from netex.models.participant_ref import ParticipantRef
 from netex.models.public_code_structure import PublicCodeStructure
@@ -34,7 +34,7 @@ from netex.models.simple_object_ref_structure import SimpleObjectRefStructure
 from netex.models.stakeholder_role_type_enumeration import StakeholderRoleTypeEnumeration
 from netex.models.trace import Trace
 from netex.models.traces_rel_structure import TracesRelStructure
-from netex.models.transport_organisation_version_structure import TransportOrganisationVersionStructure
+from netex.models.transport_organisation_group_address import TransportOrganisationGroupAddress
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
 from netex.models.version_of_object_ref_structure import VersionOfObjectRefStructure
 from xsdata.models.datatype import XmlDateTime
@@ -260,7 +260,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             country_name=MultilingualString(
                                                 content=[
                                                     'Deutschland',
@@ -312,7 +312,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             country_name=MultilingualString(
                                                 content=[
                                                     'Deutschland',
@@ -423,14 +423,14 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         status=True,
-                                        validity_period=OrganisationVersionStructure.ValidityPeriod(
+                                        validity_period=OrganisationGroupValidityPeriod(
                                             from_date=XmlDateTime(1999, 6, 1, 0, 0, 0)
                                         ),
                                         country_ref=CountryRef(
                                             value='',
                                             ref=IanaCountryTldEnumeration.AM
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             address_line1=MultilingualString(
                                                 content=[
                                                     '50, rue Tigran Metge',

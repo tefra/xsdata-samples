@@ -2,16 +2,15 @@ from ipxact.models.abstraction_types import AbstractionTypes
 from ipxact.models.access_policies import AccessPolicies
 from ipxact.models.access_type import AccessType
 from ipxact.models.address_block import AddressBlock
-from ipxact.models.address_block_type import AddressBlockType
 from ipxact.models.base_address import BaseAddress
 from ipxact.models.bus_interface import BusInterface
-from ipxact.models.bus_interface_type import BusInterfaceType
 from ipxact.models.bus_interfaces import BusInterfaces
 from ipxact.models.component import Component
 from ipxact.models.component_instantiation_type import ComponentInstantiationType
 from ipxact.models.component_port_direction_type import ComponentPortDirectionType
 from ipxact.models.configurable_library_ref_type import ConfigurableLibraryRefType
 from ipxact.models.description import Description
+from ipxact.models.field_definition_group_resets import FieldDefinitionGroupResets
 from ipxact.models.field_type import FieldType
 from ipxact.models.file import File
 from ipxact.models.file_set import FileSet
@@ -21,6 +20,8 @@ from ipxact.models.file_type import FileType
 from ipxact.models.format_type import FormatType
 from ipxact.models.initiative import Initiative
 from ipxact.models.initiative_type import InitiativeType
+from ipxact.models.interface_mode_initiator import InterfaceModeInitiator
+from ipxact.models.interface_mode_target import InterfaceModeTarget
 from ipxact.models.ipxact_uri import IpxactUri
 from ipxact.models.language_type import LanguageType
 from ipxact.models.memory_map_ref import MemoryMapRef
@@ -39,6 +40,7 @@ from ipxact.models.port_path_segment_type import PortPathSegmentType
 from ipxact.models.port_slice_type import PortSliceType
 from ipxact.models.port_transactional_type import PortTransactionalType
 from ipxact.models.port_wire_type import PortWireType
+from ipxact.models.register_data_register import RegisterDataRegister
 from ipxact.models.reset import Reset
 from ipxact.models.simple_file_type import SimpleFileType
 from ipxact.models.simple_port_access_type import SimplePortAccessType
@@ -98,7 +100,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
                     memory_map_ref_or_transparent_bridge=[
                         MemoryMapRef(
                             memory_map_ref='uartScmlMemoryMap'
@@ -138,7 +140,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Initiator(
+                choice=InterfaceModeInitiator(
 
                 )
             ),
@@ -174,7 +176,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Initiator(
+                choice=InterfaceModeInitiator(
 
                 )
             ),
@@ -210,7 +212,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
 
                 )
             ),
@@ -250,7 +252,7 @@ obj = Component(
                                     ),
                                 ]
                             ),
-                            AddressBlockType.Register(
+                            RegisterDataRegister(
                                 name='UART_REG_RBR',
                                 address_offset=UnsignedLongintExpression(
                                     value="'h0"
@@ -275,7 +277,7 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='32'
                                             ),
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -288,7 +290,7 @@ obj = Component(
                                     ),
                                 ]
                             ),
-                            AddressBlockType.Register(
+                            RegisterDataRegister(
                                 name='UART_REG_THR',
                                 description=Description(
                                     value='Transmitter Holding Register'
@@ -316,7 +318,7 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='32'
                                             ),
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -329,7 +331,7 @@ obj = Component(
                                     ),
                                 ]
                             ),
-                            AddressBlockType.Register(
+                            RegisterDataRegister(
                                 name='UART_REG_IER',
                                 description=Description(
                                     value='Interrupt Enable (Mask) Register'
@@ -357,7 +359,7 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='32'
                                             ),
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -370,7 +372,7 @@ obj = Component(
                                     ),
                                 ]
                             ),
-                            AddressBlockType.Register(
+                            RegisterDataRegister(
                                 name='UART_REG_IIR',
                                 description=Description(
                                     value='Interrupt Identification Register'
@@ -398,7 +400,7 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='32'
                                             ),
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -411,7 +413,7 @@ obj = Component(
                                     ),
                                 ]
                             ),
-                            AddressBlockType.Register(
+                            RegisterDataRegister(
                                 name='UART_REG_FCR',
                                 description=Description(
                                     value='FIFO Control Register'
@@ -439,7 +441,7 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='32'
                                             ),
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -452,7 +454,7 @@ obj = Component(
                                     ),
                                 ]
                             ),
-                            AddressBlockType.Register(
+                            RegisterDataRegister(
                                 name='UART_REG_LCR',
                                 description=Description(
                                     value='Line Control Register'
@@ -480,7 +482,7 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='32'
                                             ),
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -493,7 +495,7 @@ obj = Component(
                                     ),
                                 ]
                             ),
-                            AddressBlockType.Register(
+                            RegisterDataRegister(
                                 name='UART_REG_LSR',
                                 description=Description(
                                     value='Line Status Register'
@@ -521,7 +523,7 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='32'
                                             ),
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(

@@ -42,7 +42,7 @@ from netex.models.topographic_place_ref import TopographicPlaceRef
 from netex.models.topographic_place_ref_structure import TopographicPlaceRefStructure
 from netex.models.topographic_place_refs_rel_structure import TopographicPlaceRefsRelStructure
 from netex.models.topographic_place_type_enumeration import TopographicPlaceTypeEnumeration
-from netex.models.transport_organisation_version_structure import TransportOrganisationVersionStructure
+from netex.models.transport_organisation_group_address import TransportOrganisationGroupAddress
 from netex.models.type_of_frame_ref import TypeOfFrameRef
 from netex.models.type_of_place_ref import TypeOfPlaceRef
 from netex.models.type_of_place_refs_rel_structure import TypeOfPlaceRefsRelStructure
@@ -276,7 +276,7 @@ obj = PublicationDelivery(
                                         organisation_type=[
                                             OrganisationTypeEnumeration.OPERATOR,
                                         ],
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             address_line1=MultilingualString(
                                                 content=[
                                                     '9 avenue Jean Pierre Timbaud',

@@ -35,11 +35,11 @@ from netex.models.general_organisation import GeneralOrganisation
 from netex.models.general_version_frame_structure import CompositeFrame
 from netex.models.general_version_frame_structure import FramesRelStructure
 from netex.models.group_of_services import GroupOfServices
+from netex.models.group_of_services_common_group_day_types import GroupOfServicesCommonGroupDayTypes
 from netex.models.group_of_services_member_structure import GroupOfServicesMemberStructure
 from netex.models.group_of_services_members_rel_structure import GroupOfServicesMembersRelStructure
 from netex.models.group_of_services_ref import GroupOfServicesRef
 from netex.models.group_of_services_refs_rel_structure import GroupOfServicesRefsRelStructure
-from netex.models.group_of_services_version_structure import GroupOfServicesVersionStructure
 from netex.models.groups_of_services_in_frame_rel_structure import GroupsOfServicesInFrameRelStructure
 from netex.models.holiday_type_enumeration import HolidayTypeEnumeration
 from netex.models.journey_pattern_run_time import JourneyPatternRunTime
@@ -118,7 +118,7 @@ from netex.models.timing_points_in_journey_pattern_rel_structure import TimingPo
 from netex.models.timing_points_rel_structure import TimingPointsRelStructure
 from netex.models.topographic_place_view import TopographicPlaceView
 from netex.models.transport_administrative_zone_ref_structure import TransportAdministrativeZoneRefStructure
-from netex.models.transport_organisation_version_structure import TransportOrganisationVersionStructure
+from netex.models.transport_organisation_group_address import TransportOrganisationGroupAddress
 from netex.models.type_of_codespace_assignment import TypeOfCodespaceAssignment
 from netex.models.type_of_frame_ref import TypeOfFrameRef
 from netex.models.type_of_journey_pattern import TypeOfJourneyPattern
@@ -11643,7 +11643,7 @@ obj = PublicationDelivery(
                                             version='txc:v2.1',
                                             ref='txc:PurposeOfGrouping@outbound_services'
                                         ),
-                                        day_types=GroupOfServicesVersionStructure.DayTypes(
+                                        day_types=GroupOfServicesCommonGroupDayTypes(
                                             day_type_ref=[
                                                 DayTypeRefStructure(
                                                     value='BUILTIN',
@@ -11704,7 +11704,7 @@ obj = PublicationDelivery(
                                             version='txc:v2.1',
                                             ref='txc:PurposeOfGrouping@outbound_services'
                                         ),
-                                        day_types=GroupOfServicesVersionStructure.DayTypes(
+                                        day_types=GroupOfServicesCommonGroupDayTypes(
                                             day_type_ref=[
                                                 DayTypeRefStructure(
                                                     value='BUILTIN',
@@ -11973,7 +11973,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='txcOperator:STA',
                                             version='2',
                                             address_line1=MultilingualString(

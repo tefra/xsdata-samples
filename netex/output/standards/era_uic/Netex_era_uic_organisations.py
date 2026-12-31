@@ -9,7 +9,7 @@ from netex.models.organisations_in_frame_rel_structure import OrganisationsInFra
 from netex.models.participant_ref import ParticipantRef
 from netex.models.publication_delivery import PublicationDelivery
 from netex.models.resource_frame import ResourceFrame
-from netex.models.transport_organisation_version_structure import TransportOrganisationVersionStructure
+from netex.models.transport_organisation_group_address import TransportOrganisationGroupAddress
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
 from xsdata.models.datatype import XmlDateTime
 
@@ -62,7 +62,7 @@ obj = PublicationDelivery(
                             organisation_type=[
                                 OrganisationTypeEnumeration.RAIL_OPERATOR,
                             ],
-                            address=TransportOrganisationVersionStructure.Address(
+                            address=TransportOrganisationGroupAddress(
                                 street=MultilingualString(
                                     content=[
                                         'Potsdamer Platz 2',
@@ -92,7 +92,7 @@ obj = PublicationDelivery(
                             organisation_type=[
                                 OrganisationTypeEnumeration.RAIL_OPERATOR,
                             ],
-                            address=TransportOrganisationVersionStructure.Address(
+                            address=TransportOrganisationGroupAddress(
                                 street=MultilingualString(
                                     content=[
                                         'Hafenstrasse 6',
@@ -122,7 +122,7 @@ obj = PublicationDelivery(
                             organisation_type=[
                                 OrganisationTypeEnumeration.RAIL_OPERATOR,
                             ],
-                            address=TransportOrganisationVersionStructure.Address(
+                            address=TransportOrganisationGroupAddress(
                                 street=MultilingualString(
                                     content=[
                                         'Georgenstrasse 22',

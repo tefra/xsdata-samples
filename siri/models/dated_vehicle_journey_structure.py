@@ -6,13 +6,15 @@ from typing import ForwardRef
 from siri.models.block_ref_structure import BlockRefStructure
 from siri.models.branding_ref_structure import BrandingRefStructure
 from siri.models.branding_structure import BrandingStructure
-from siri.models.compound_train import CompoundTrain
 from siri.models.course_of_journey_ref_structure import (
     CourseOfJourneyRefStructure,
 )
 from siri.models.dated_call import DatedCall
-from siri.models.dated_journey_part_info_structure import (
-    DatedJourneyPartInfoStructure,
+from siri.models.dated_train_operational_info_group_journey_parts import (
+    DatedTrainOperationalInfoGroupJourneyParts,
+)
+from siri.models.dated_train_operational_info_group_train_numbers import (
+    DatedTrainOperationalInfoGroupTrainNumbers,
 )
 from siri.models.destination_ref import DestinationRef
 from siri.models.extensions_1 import Extensions1
@@ -23,6 +25,15 @@ from siri.models.framed_vehicle_journey_ref_structure import (
     FramedVehicleJourneyRefStructure,
 )
 from siri.models.group_of_lines_ref_structure import GroupOfLinesRefStructure
+from siri.models.journey_formation_group_compound_trains import (
+    JourneyFormationGroupCompoundTrains,
+)
+from siri.models.journey_formation_group_train_elements import (
+    JourneyFormationGroupTrainElements,
+)
+from siri.models.journey_formation_group_trains import (
+    JourneyFormationGroupTrains,
+)
 from siri.models.journey_note import JourneyNote
 from siri.models.journey_pattern_ref_structure import (
     JourneyPatternRefStructure,
@@ -41,11 +52,7 @@ from siri.models.published_line_name import PublishedLineName
 from siri.models.route_ref_structure import RouteRefStructure
 from siri.models.service_feature_ref import ServiceFeatureRef
 from siri.models.simple_contact_structure import SimpleContactStructure
-from siri.models.train import Train
 from siri.models.train_block_part_structure import TrainBlockPartStructure
-from siri.models.train_element import TrainElement
-from siri.models.train_element_ref import TrainElementRef
-from siri.models.train_number_ref_structure import TrainNumberRefStructure
 from siri.models.vehicle_feature_ref_structure import (
     VehicleFeatureRefStructure,
 )
@@ -537,7 +544,7 @@ class DatedVehicleJourneyStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    train_numbers: DatedVehicleJourneyStructure.TrainNumbers | None = field(
+    train_numbers: DatedTrainOperationalInfoGroupTrainNumbers | None = field(
         default=None,
         metadata={
             "name": "TrainNumbers",
@@ -545,7 +552,7 @@ class DatedVehicleJourneyStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    journey_parts: DatedVehicleJourneyStructure.JourneyParts | None = field(
+    journey_parts: DatedTrainOperationalInfoGroupJourneyParts | None = field(
         default=None,
         metadata={
             "name": "JourneyParts",
@@ -553,7 +560,7 @@ class DatedVehicleJourneyStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    train_elements: DatedVehicleJourneyStructure.TrainElements | None = field(
+    train_elements: JourneyFormationGroupTrainElements | None = field(
         default=None,
         metadata={
             "name": "TrainElements",
@@ -561,7 +568,7 @@ class DatedVehicleJourneyStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    trains: DatedVehicleJourneyStructure.Trains | None = field(
+    trains: JourneyFormationGroupTrains | None = field(
         default=None,
         metadata={
             "name": "Trains",
@@ -569,15 +576,13 @@ class DatedVehicleJourneyStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    compound_trains: DatedVehicleJourneyStructure.CompoundTrains | None = (
-        field(
-            default=None,
-            metadata={
-                "name": "CompoundTrains",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
+    compound_trains: JourneyFormationGroupCompoundTrains | None = field(
+        default=None,
+        metadata={
+            "name": "CompoundTrains",
+            "type": "Element",
+            "namespace": "http://www.siri.org.uk/siri",
+        },
     )
     dated_calls: DatedVehicleJourneyStructure.DatedCalls = field(
         metadata={
@@ -613,110 +618,6 @@ class DatedVehicleJourneyStructure:
                 "namespace": "http://www.siri.org.uk/siri",
                 "min_occurs": 2,
             },
-        )
-
-    @dataclass(kw_only=True)
-    class TrainNumbers:
-        """
-        :ivar train_number_ref: TRAIN NUMBER assigned to VEHICLE
-            JOURNEY. +SIRI 2.0
-        """
-
-        train_number_ref: list[TrainNumberRefStructure] = field(
-            default_factory=list,
-            metadata={
-                "name": "TrainNumberRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-                "min_occurs": 1,
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class JourneyParts:
-        """
-        :ivar journey_part_info: Information about Parts of JOURNEY
-            (since SIRI 2.0)
-        """
-
-        journey_part_info: list[DatedJourneyPartInfoStructure] = field(
-            default_factory=list,
-            metadata={
-                "name": "JourneyPartInfo",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-                "min_occurs": 1,
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class TrainElements:
-        train_element_ref_or_train_element: list[
-            TrainElementRef | TrainElement
-        ] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "TrainElementRef",
-                        "type": TrainElementRef,
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                    {
-                        "name": "TrainElement",
-                        "type": TrainElement,
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                ),
-                "min_occurs": 1,
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class Trains:
-        train_ref_or_train: list[object | Train] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "TrainRef",
-                        "type": object,
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                    {
-                        "name": "Train",
-                        "type": Train,
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                ),
-                "min_occurs": 1,
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class CompoundTrains:
-        compound_train_ref_or_compound_train: list[object | CompoundTrain] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "type": "Elements",
-                    "choices": (
-                        {
-                            "name": "CompoundTrainRef",
-                            "type": object,
-                            "namespace": "http://www.siri.org.uk/siri",
-                        },
-                        {
-                            "name": "CompoundTrain",
-                            "type": CompoundTrain,
-                            "namespace": "http://www.siri.org.uk/siri",
-                        },
-                    ),
-                    "min_occurs": 1,
-                },
-            )
         )
 
     @dataclass(kw_only=True)

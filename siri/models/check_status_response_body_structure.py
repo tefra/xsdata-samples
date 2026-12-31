@@ -4,9 +4,9 @@ from dataclasses import dataclass, field
 
 from xsdata.models.datatype import XmlDateTime, XmlDuration
 
-from siri.models.error_description_structure import ErrorDescriptionStructure
-from siri.models.other_error import OtherError
-from siri.models.service_not_available_error import ServiceNotAvailableError
+from siri.models.check_status_payload_group_error_condition import (
+    CheckStatusPayloadGroupErrorCondition,
+)
 from siri.models.status import Status
 
 __NAMESPACE__ = "http://www.siri.org.uk/siri"
@@ -50,15 +50,13 @@ class CheckStatusResponseBodyStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    error_condition: CheckStatusResponseBodyStructure.ErrorCondition | None = (
-        field(
-            default=None,
-            metadata={
-                "name": "ErrorCondition",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )
+    error_condition: CheckStatusPayloadGroupErrorCondition | None = field(
+        default=None,
+        metadata={
+            "name": "ErrorCondition",
+            "type": "Element",
+            "namespace": "http://www.siri.org.uk/siri",
+        },
     )
     valid_until: XmlDateTime | None = field(
         default=None,
@@ -85,38 +83,3 @@ class CheckStatusResponseBodyStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-
-    @dataclass(kw_only=True)
-    class ErrorCondition:
-        """
-        :ivar service_not_available_error_or_other_error:
-        :ivar description: Text description of error.
-        """
-
-        service_not_available_error_or_other_error: (
-            ServiceNotAvailableError | OtherError
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "ServiceNotAvailableError",
-                        "type": ServiceNotAvailableError,
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                    {
-                        "name": "OtherError",
-                        "type": OtherError,
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                ),
-            }
-        )
-        description: ErrorDescriptionStructure | None = field(
-            default=None,
-            metadata={
-                "name": "Description",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )

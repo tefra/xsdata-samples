@@ -2,23 +2,19 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 from dataclasses import dataclass, field
-from typing import ForwardRef
 
 from .alternative_names_rel_structure import AlternativeNamesRelStructure
 from .authority_ref import AuthorityRef
 from .contact_structure import ContactStructure
+from .distribution_channel_group_distribution_group_ref import (
+    DistributionChannelGroupDistributionGroupRef,
+)
 from .distribution_channel_type_enumeration import (
     DistributionChannelTypeEnumeration,
 )
 from .distribution_rights_enumeration import DistributionRightsEnumeration
-from .general_group_of_entities_ref_structure import (
-    GeneralGroupOfEntitiesRefStructure,
-)
 from .general_organisation_ref import GeneralOrganisationRef
 from .management_agent_ref import ManagementAgentRef
-from .name_of_class_general_group_of_entities_ref_structure_type import (
-    NameOfClassGeneralGroupOfEntitiesRefStructureType,
-)
 from .online_service_operator_ref import OnlineServiceOperatorRef
 from .operator_ref import OperatorRef
 from .organisation_ref import OrganisationRef
@@ -202,7 +198,7 @@ class DistributionChannelVersionStructure(TypeOfValueVersionStructure):
     )
     distribution_points_or_distribution_group_ref: (
         PointRefsRelStructure
-        | DistributionChannelVersionStructure.DistributionGroupRef
+        | DistributionChannelGroupDistributionGroupRef
         | None
     ) = field(
         default=None,
@@ -216,29 +212,9 @@ class DistributionChannelVersionStructure(TypeOfValueVersionStructure):
                 },
                 {
                     "name": "DistributionGroupRef",
-                    "type": ForwardRef(
-                        "DistributionChannelVersionStructure.DistributionGroupRef"
-                    ),
+                    "type": DistributionChannelGroupDistributionGroupRef,
                     "namespace": "http://www.netex.org.uk/netex",
                 },
             ),
         },
     )
-
-    @dataclass(kw_only=True)
-    class DistributionGroupRef(GeneralGroupOfEntitiesRefStructure):
-        """
-        Attributes:
-            name_of_ref_class: Name of Class of the referenced entity.
-                Allows reflection. Fixed for each entity type.
-        """
-
-        name_of_ref_class: (
-            NameOfClassGeneralGroupOfEntitiesRefStructureType | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "nameOfRefClass",
-                "type": "Attribute",
-            },
-        )
