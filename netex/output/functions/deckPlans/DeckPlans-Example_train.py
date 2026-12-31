@@ -227,7 +227,7 @@ from netex.models.path_heading_enumeration import PathHeadingEnumeration
 from netex.models.path_instruction import PathInstruction
 from netex.models.path_instructions_rel_structure import PathInstructionsRelStructure
 from netex.models.path_link_in_sequence import PathLinkInSequence
-from netex.models.path_link_in_sequence_versioned_child_structure import PathLinkInSequenceVersionedChildStructure
+from netex.models.path_link_in_sequence_group_views import PathLinkInSequenceGroupViews
 from netex.models.path_link_view import PathLinkView
 from netex.models.path_links_in_sequence_rel_structure import PathLinksInSequenceRelStructure
 from netex.models.payment_method_enumeration import PaymentMethodEnumeration
@@ -354,7 +354,7 @@ from netex.models.train_ref import TrainRef
 from netex.models.transfer_duration_structure import TransferDurationStructure
 from netex.models.transfers_in_frame_rel_structure import TransfersInFrameRelStructure
 from netex.models.transition_enumeration import TransitionEnumeration
-from netex.models.transport_organisation_version_structure import TransportOrganisationVersionStructure
+from netex.models.transport_organisation_group_address import TransportOrganisationGroupAddress
 from netex.models.type_of_locatable_spot_enumeration import TypeOfLocatableSpotEnumeration
 from netex.models.type_of_wheelchair import TypeOfWheelchair
 from netex.models.type_of_wheelchair_ref import TypeOfWheelchairRef
@@ -514,7 +514,7 @@ obj = PublicationDelivery(
                                         organisation_type=[
                                             OrganisationTypeEnumeration.OPERATOR,
                                         ],
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             street=MultilingualString(
                                                 content=[
                                                     'Prince Rupert Street',
@@ -5939,7 +5939,7 @@ obj = PublicationDelivery(
                                                                                     'Turn  right  into corridor',
                                                                                 ]
                                                                             ),
-                                                                            views=PathLinkInSequenceVersionedChildStructure.Views(
+                                                                            views=PathLinkInSequenceGroupViews(
                                                                                 path_link_view=PathLinkView(
                                                                                     hide_destination=True,
                                                                                     show_entrance_separately=True,
@@ -5962,7 +5962,7 @@ obj = PublicationDelivery(
                                                                                     'Go down corridor third compartment from end on leftt',
                                                                                 ]
                                                                             ),
-                                                                            views=PathLinkInSequenceVersionedChildStructure.Views(
+                                                                            views=PathLinkInSequenceGroupViews(
                                                                                 path_link_view=PathLinkView(
                                                                                     hide_destination=True,
                                                                                     show_entrance_separately=True,
@@ -5985,7 +5985,7 @@ obj = PublicationDelivery(
                                                                                     'Seat  9is on far side by window on left',
                                                                                 ]
                                                                             ),
-                                                                            views=PathLinkInSequenceVersionedChildStructure.Views(
+                                                                            views=PathLinkInSequenceGroupViews(
                                                                                 path_link_view=PathLinkView(
                                                                                     hide_destination=False,
                                                                                     show_entrance_separately=False,

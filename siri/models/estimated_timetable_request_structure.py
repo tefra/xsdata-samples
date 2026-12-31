@@ -10,12 +10,14 @@ from siri.models.abstract_functional_service_request_structure import (
 from siri.models.estimated_timetable_detail_enumeration import (
     EstimatedTimetableDetailEnumeration,
 )
+from siri.models.estimated_timetable_topic_group_lines import (
+    EstimatedTimetableTopicGroupLines,
+)
 from siri.models.extensions_1 import Extensions1
 from siri.models.include_interchanges import IncludeInterchanges
 from siri.models.include_journey_relations import IncludeJourneyRelations
 from siri.models.include_train_formations import IncludeTrainFormations
 from siri.models.include_translations import IncludeTranslations
-from siri.models.line_direction_structure import LineDirectionStructure
 from siri.models.operator_ref_structure import OperatorRefStructure
 from siri.models.product_category_ref_structure import (
     ProductCategoryRefStructure,
@@ -89,7 +91,7 @@ class EstimatedTimetableRequestStructure(
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    lines: EstimatedTimetableRequestStructure.Lines | None = field(
+    lines: EstimatedTimetableTopicGroupLines | None = field(
         default=None,
         metadata={
             "name": "Lines",
@@ -187,20 +189,3 @@ class EstimatedTimetableRequestStructure(
             "type": "Attribute",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Lines:
-        """
-        :ivar line_direction: Include only vehicles along the given
-            LINE.
-        """
-
-        line_direction: list[LineDirectionStructure] = field(
-            default_factory=list,
-            metadata={
-                "name": "LineDirection",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-                "min_occurs": 1,
-            },
-        )

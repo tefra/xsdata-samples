@@ -1,13 +1,14 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import ForwardRef
 
 from xsdata.models.datatype import XmlDateTime, XmlDuration
 
+from siri.models.control_action_topic_group_lines import (
+    ControlActionTopicGroupLines,
+)
 from siri.models.extensions_1 import Extensions1
 from siri.models.include_translations import IncludeTranslations
-from siri.models.line_direction_structure import LineDirectionStructure
 from siri.models.line_ref import LineRef
 from siri.models.operational_unit_ref_structure import (
     OperationalUnitRefStructure,
@@ -89,27 +90,23 @@ class ControlActionFilterStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    line_ref_or_lines: list[LineRef | ControlActionFilterStructure.Lines] = (
-        field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "LineRef",
-                        "type": LineRef,
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                    {
-                        "name": "Lines",
-                        "type": ForwardRef(
-                            "ControlActionFilterStructure.Lines"
-                        ),
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                ),
-            },
-        )
+    line_ref_or_lines: list[LineRef | ControlActionTopicGroupLines] = field(
+        default_factory=list,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "LineRef",
+                    "type": LineRef,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+                {
+                    "name": "Lines",
+                    "type": ControlActionTopicGroupLines,
+                    "namespace": "http://www.siri.org.uk/siri",
+                },
+            ),
+        },
     )
     include_driver_messages: bool | None = field(
         default=None,
@@ -171,20 +168,3 @@ class ControlActionFilterStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Lines:
-        """
-        :ivar line_direction: Filter the results to include only the
-            given line. and direction
-        """
-
-        line_direction: list[LineDirectionStructure] = field(
-            default_factory=list,
-            metadata={
-                "name": "LineDirection",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-                "min_occurs": 1,
-            },
-        )

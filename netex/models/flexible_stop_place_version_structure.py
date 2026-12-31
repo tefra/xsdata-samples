@@ -1,16 +1,12 @@
 from __future__ import annotations
 
-from collections.abc import Sequence
 from dataclasses import dataclass, field
 
 from .all_public_transport_modes_enumeration import (
     AllPublicTransportModesEnumeration,
 )
 from .alternative_names_rel_structure import AlternativeNamesRelStructure
-from .flexible_area import FlexibleArea
-from .flexible_area_ref import FlexibleAreaRef
-from .hail_and_ride_area import HailAndRideArea
-from .hail_and_ride_area_ref import HailAndRideAreaRef
+from .flexible_areas_group_areas import FlexibleAreasGroupAreas
 from .line_refs_rel_structure import LineRefsRelStructure
 from .multilingual_string import MultilingualString
 from .place_version_structure import PlaceVersionStructure
@@ -71,7 +67,7 @@ class FlexibleStopPlaceVersionStructure(PlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    areas: FlexibleStopPlaceVersionStructure.Areas | None = field(
+    areas: FlexibleAreasGroupAreas | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -85,40 +81,3 @@ class FlexibleStopPlaceVersionStructure(PlaceVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Areas:
-        choice: Sequence[
-            FlexibleArea
-            | FlexibleAreaRef
-            | HailAndRideArea
-            | HailAndRideAreaRef
-        ] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "FlexibleArea",
-                        "type": FlexibleArea,
-                        "namespace": "http://www.netex.org.uk/netex",
-                    },
-                    {
-                        "name": "FlexibleAreaRef",
-                        "type": FlexibleAreaRef,
-                        "namespace": "http://www.netex.org.uk/netex",
-                    },
-                    {
-                        "name": "HailAndRideArea",
-                        "type": HailAndRideArea,
-                        "namespace": "http://www.netex.org.uk/netex",
-                    },
-                    {
-                        "name": "HailAndRideAreaRef",
-                        "type": HailAndRideAreaRef,
-                        "namespace": "http://www.netex.org.uk/netex",
-                    },
-                ),
-                "min_occurs": 1,
-            },
-        )

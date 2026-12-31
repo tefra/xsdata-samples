@@ -5,8 +5,8 @@ from netex.models.call import Call
 from netex.models.calls_rel_structure import CallsRelStructure
 from netex.models.class_attribute_in_frame import ClassAttributeInFrame
 from netex.models.class_in_frame import ClassInFrame
+from netex.models.class_in_frame_group_attributes import ClassInFrameGroupAttributes
 from netex.models.class_in_frame_ref import ClassInFrameRef
-from netex.models.class_in_frame_structure import ClassInFrameStructure
 from netex.models.class_ref_structure import ClassRefStructure
 from netex.models.class_ref_type_enumeration import ClassRefTypeEnumeration
 from netex.models.classes_in_repository_rel_structure import ClassesInRepositoryRelStructure
@@ -327,7 +327,7 @@ obj = PublicationDelivery(
                                                                 class_ref_type=ClassRefTypeEnumeration.MEMBER_REFERENCES
                                                             ),
                                                             ClassInFrame(
-                                                                attributes=ClassInFrameStructure.Attributes(
+                                                                attributes=ClassInFrameGroupAttributes(
                                                                     class_attribute_in_frame=[
                                                                         ClassAttributeInFrame(
                                                                             mandatory=MandatoryEnumeration.REQUIRED,

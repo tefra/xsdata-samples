@@ -4441,6 +4441,7 @@ from aixm.models.point_1 import Point1
 from aixm.models.point_2 import Point2
 from aixm.models.point_array_property import PointArrayProperty
 from aixm.models.point_array_property_type import PointArrayPropertyType
+from aixm.models.point_grid_rows import PointGridRows
 from aixm.models.point_member import PointMember
 from aixm.models.point_members import PointMembers
 from aixm.models.point_property import PointProperty
@@ -8255,6 +8256,7 @@ __all__ = [
     "Point2",
     "PointArrayProperty",
     "PointArrayPropertyType",
+    "PointGridRows",
     "PointMember",
     "PointMembers",
     "PointProperty",

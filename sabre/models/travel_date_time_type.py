@@ -2,6 +2,11 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from sabre.models.multiple_dates_group_day import MultipleDatesGroupDay
+from sabre.models.multiple_dates_group_days_range import (
+    MultipleDatesGroupDaysRange,
+)
+
 __NAMESPACE__ = "http://www.opentravel.org/OTA/2003/05"
 
 
@@ -92,7 +97,7 @@ class TravelDateTimeType:
             length_of_stay_range: See comment on "LengthOfStay" element.
         """
 
-        day: list[TravelDateTimeType.DepartureDates.Day] = field(
+        day: list[MultipleDatesGroupDay] = field(
             default_factory=list,
             metadata={
                 "name": "Day",
@@ -101,7 +106,7 @@ class TravelDateTimeType:
                 "sequence": 1,
             },
         )
-        days_range: list[TravelDateTimeType.DepartureDates.DaysRange] = field(
+        days_range: list[MultipleDatesGroupDaysRange] = field(
             default_factory=list,
             metadata={
                 "name": "DaysRange",
@@ -161,44 +166,9 @@ class TravelDateTimeType:
                 }
             )
 
-        @dataclass(kw_only=True)
-        class Day:
-            date: str = field(
-                metadata={
-                    "name": "Date",
-                    "type": "Attribute",
-                    "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2})$",
-                }
-            )
-
-        @dataclass(kw_only=True)
-        class DaysRange:
-            from_date: str = field(
-                metadata={
-                    "name": "FromDate",
-                    "type": "Attribute",
-                    "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2})$",
-                }
-            )
-            to_date: str = field(
-                metadata={
-                    "name": "ToDate",
-                    "type": "Attribute",
-                    "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2})$",
-                }
-            )
-            week_days: str | None = field(
-                default=None,
-                metadata={
-                    "name": "WeekDays",
-                    "type": "Attribute",
-                    "pattern": r"^(?:[S_][M_][T_][W_][T_][F_][S_])$",
-                },
-            )
-
     @dataclass(kw_only=True)
     class ArrivalDates:
-        day: list[TravelDateTimeType.ArrivalDates.Day] = field(
+        day: list[MultipleDatesGroupDay] = field(
             default_factory=list,
             metadata={
                 "name": "Day",
@@ -206,7 +176,7 @@ class TravelDateTimeType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-        days_range: list[TravelDateTimeType.ArrivalDates.DaysRange] = field(
+        days_range: list[MultipleDatesGroupDaysRange] = field(
             default_factory=list,
             metadata={
                 "name": "DaysRange",
@@ -214,38 +184,3 @@ class TravelDateTimeType:
                 "namespace": "http://www.opentravel.org/OTA/2003/05",
             },
         )
-
-        @dataclass(kw_only=True)
-        class Day:
-            date: str = field(
-                metadata={
-                    "name": "Date",
-                    "type": "Attribute",
-                    "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2})$",
-                }
-            )
-
-        @dataclass(kw_only=True)
-        class DaysRange:
-            from_date: str = field(
-                metadata={
-                    "name": "FromDate",
-                    "type": "Attribute",
-                    "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2})$",
-                }
-            )
-            to_date: str = field(
-                metadata={
-                    "name": "ToDate",
-                    "type": "Attribute",
-                    "pattern": r"^(?:[0-9]{4}-[0-9]{2}-[0-9]{2})$",
-                }
-            )
-            week_days: str | None = field(
-                default=None,
-                metadata={
-                    "name": "WeekDays",
-                    "type": "Attribute",
-                    "pattern": r"^(?:[S_][M_][T_][W_][T_][F_][S_])$",
-                },
-            )

@@ -68,8 +68,8 @@ from netex.models.multilingual_string import MultilingualString
 from netex.models.name_of_class import NameOfClass
 from netex.models.operator import Operator
 from netex.models.operator_ref import OperatorRef
+from netex.models.organisation_group_validity_period import OrganisationGroupValidityPeriod
 from netex.models.organisation_ref_structure import OrganisationRefStructure
-from netex.models.organisation_version_structure import OrganisationVersionStructure
 from netex.models.organisations_in_frame_rel_structure import OrganisationsInFrameRelStructure
 from netex.models.participant_ref import ParticipantRef
 from netex.models.per_basis_enumeration import PerBasisEnumeration
@@ -2011,7 +2011,7 @@ obj = PublicationDelivery(
                                                 'UIC',
                                             ]
                                         ),
-                                        validity_period=OrganisationVersionStructure.ValidityPeriod(
+                                        validity_period=OrganisationGroupValidityPeriod(
                                             from_date=XmlDateTime(2001, 1, 1, 0, 0, 0, 0, 0),
                                             to_date=XmlDateTime(2020, 1, 1, 0, 0, 0, 0, 0)
                                         )

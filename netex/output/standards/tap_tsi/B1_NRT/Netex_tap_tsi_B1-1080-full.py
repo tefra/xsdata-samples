@@ -100,7 +100,7 @@ from netex.models.supplement_product import SupplementProduct
 from netex.models.supplement_product_ref import SupplementProductRef
 from netex.models.tariff_basis_enumeration import TariffBasisEnumeration
 from netex.models.transfers_in_frame_rel_structure import TransfersInFrameRelStructure
-from netex.models.transport_organisation_version_structure import TransportOrganisationVersionStructure
+from netex.models.transport_organisation_group_address import TransportOrganisationGroupAddress
 from netex.models.type_of_concession import TypeOfConcession
 from netex.models.type_of_frame_ref import TypeOfFrameRef
 from netex.models.type_of_notice import TypeOfNotice
@@ -259,7 +259,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             country_name=MultilingualString(
                                                 content=[
                                                     'Deutschland',
@@ -306,7 +306,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             country_name=MultilingualString(
                                                 content=[
                                                     'Deutschland',
@@ -353,7 +353,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             country_name=MultilingualString(
                                                 content=[
                                                     'Deutschland',
@@ -400,7 +400,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             country_name=MultilingualString(
                                                 content=[
                                                     'Deutschland',
@@ -447,7 +447,7 @@ obj = PublicationDelivery(
                                                 ),
                                             ]
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             country_name=MultilingualString(
                                                 content=[
                                                     'Deutschland',

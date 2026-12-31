@@ -40,7 +40,7 @@ from netex.models.multilingual_string import MultilingualString
 from netex.models.network_filter_by_value_structure import NetworkFilterByValueStructure
 from netex.models.network_frame_request_policy_structure import NetworkFrameRequestPolicyStructure
 from netex.models.network_frame_topic_structure import NetworkFrameTopicStructure
-from netex.models.object_filter_by_value_structure import ObjectFilterByValueStructure
+from netex.models.object_by_value_group_object_references import ObjectByValueGroupObjectReferences
 from netex.models.operating_period import OperatingPeriod
 from netex.models.operating_period_ref import OperatingPeriodRef
 from netex.models.operating_periods_rel_structure import OperatingPeriodsRelStructure
@@ -101,6 +101,7 @@ from netex.models.stop_type_enumeration import StopTypeEnumeration
 from netex.models.timetable_frame import TimetableFrame
 from netex.models.timetabled_passing_time import TimetabledPassingTime
 from netex.models.timetabled_passing_times_rel_structure import TimetabledPassingTimesRelStructure
+from netex.models.topic_temporal_scope_group_selection_validity_conditions import TopicTemporalScopeGroupSelectionValidityConditions
 from netex.models.type_of_frame_ref import TypeOfFrameRef
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
 from netex.models.version_frame_refs_rel_structure import VersionFrameRefsRelStructure
@@ -127,7 +128,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice=NetworkFrameTopicStructure.SelectionValidityConditions(
+                    choice=TopicTemporalScopeGroupSelectionValidityConditions(
                         validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='r1',
@@ -142,7 +143,7 @@ obj = PublicationDelivery(
                     ),
                     choice_1=[
                         NetworkFilterByValueStructure(
-                            object_references=ObjectFilterByValueStructure.ObjectReferences(
+                            object_references=ObjectByValueGroupObjectReferences(
                                 choice=[
                                     LineRef(
                                         value='',

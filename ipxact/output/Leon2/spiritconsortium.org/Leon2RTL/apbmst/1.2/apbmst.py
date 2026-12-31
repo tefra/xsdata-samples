@@ -1,7 +1,6 @@
 from ipxact.models.abstraction_types import AbstractionTypes
 from ipxact.models.address_spaces import AddressSpaces
 from ipxact.models.bus_interface import BusInterface
-from ipxact.models.bus_interface_type import BusInterfaceType
 from ipxact.models.bus_interfaces import BusInterfaces
 from ipxact.models.choices import Choices
 from ipxact.models.component import Component
@@ -15,6 +14,8 @@ from ipxact.models.file_set_ref import FileSetRef
 from ipxact.models.file_sets import FileSets
 from ipxact.models.file_type import FileType
 from ipxact.models.format_type import FormatType
+from ipxact.models.interface_mode_initiator import InterfaceModeInitiator
+from ipxact.models.interface_mode_target import InterfaceModeTarget
 from ipxact.models.ipxact_uri import IpxactUri
 from ipxact.models.language_type import LanguageType
 from ipxact.models.left import Left
@@ -76,7 +77,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
 
                 )
             ),
@@ -112,7 +113,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
 
                 )
             ),
@@ -252,7 +253,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
                     memory_map_ref_or_transparent_bridge=[
                         MemoryMapRef(
                             memory_map_ref='ambaAHB'
@@ -349,8 +350,8 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Initiator(
-                    address_space_ref=BusInterfaceType.Initiator.AddressSpaceRef(
+                choice=InterfaceModeInitiator(
+                    address_space_ref=InterfaceModeInitiator.AddressSpaceRef(
                         address_space_ref='apb'
                     )
                 )

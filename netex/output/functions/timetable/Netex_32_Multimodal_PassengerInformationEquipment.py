@@ -71,6 +71,7 @@ from netex.models.stop_point_in_journey_pattern import StopPointInJourneyPattern
 from netex.models.stop_type_enumeration import StopTypeEnumeration
 from netex.models.timetable_frame_ref import TimetableFrameRef
 from netex.models.timing_point_status_enumeration import TimingPointStatusEnumeration
+from netex.models.topic_temporal_scope_group_selection_validity_conditions import TopicTemporalScopeGroupSelectionValidityConditions
 from netex.models.transfers_in_frame_rel_structure import TransfersInFrameRelStructure
 from netex.models.type_of_passenger_information_equipment import TypeOfPassengerInformationEquipment
 from netex.models.type_of_passenger_information_equipment_ref import TypeOfPassengerInformationEquipmentRef
@@ -96,7 +97,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice=NetworkFrameTopicStructure.SelectionValidityConditions(
+                    choice=TopicTemporalScopeGroupSelectionValidityConditions(
                         validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='hde:CAL_02',

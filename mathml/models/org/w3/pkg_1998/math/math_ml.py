@@ -8393,7 +8393,7 @@ class ApplyContent:
         | Notanumber
         | Imaginaryi
         | Exponentiale
-        | ApplyContent.Semantics
+        | SemanticsContexpSemantics
         | Bvar
         | Domainofapplication
         | Condition
@@ -9099,7 +9099,7 @@ class ApplyContent:
                 },
                 {
                     "name": "semantics",
-                    "type": ForwardRef("ApplyContent.Semantics"),
+                    "type": ForwardRef("SemanticsContexpSemantics"),
                     "namespace": "http://www.w3.org/1998/Math/MathML",
                 },
                 {
@@ -9147,957 +9147,43 @@ class ApplyContent:
         },
     )
 
-    @dataclass(kw_only=True)
-    class Semantics:
-        choice: (
-            Apply
-            | Bind
-            | Ci
-            | Cn
-            | Csymbol
-            | Cbytes
-            | Cerror
-            | Cs
-            | Share
-            | Piecewise
-            | Declare
-            | Fn
-            | Reln
-            | Interval
-            | Moment
-            | Log
-            | Ln
-            | Image
-            | Codomain
-            | Domain
-            | Ident
-            | Inverse
-            | Lambda
-            | Compose
-            | Quotient
-            | Divide
-            | Minus
-            | Power
-            | Rem
-            | Root
-            | Factorial
-            | Abs
-            | Conjugate
-            | Arg
-            | Real
-            | Imaginary
-            | Floor
-            | Ceiling
-            | Exp
-            | Min
-            | Max
-            | Lcm
-            | Gcd
-            | Times
-            | Plus
-            | Xor
-            | Or
-            | And
-            | Not
-            | Equivalent
-            | Implies
-            | Exists
-            | Forall
-            | Leq
-            | Geq
-            | Lt
-            | Gt
-            | Eq
-            | Tendsto
-            | Factorof
-            | Approx
-            | Neq
-            | Int
-            | Diff
-            | Partialdiff
-            | Laplacian
-            | Curl
-            | Grad
-            | Divergence
-            | List
-            | Set
-            | Cartesianproduct
-            | Intersect
-            | Union
-            | Setdiff
-            | Notprsubset
-            | Notsubset
-            | Notin
-            | In
-            | Prsubset
-            | Subset
-            | Card
-            | Sum
-            | Product
-            | Limit
-            | Arctanh
-            | Arcsinh
-            | Arcsech
-            | Arcsec
-            | Arccsch
-            | Arccsc
-            | Arccoth
-            | Arccot
-            | Arccosh
-            | Arctan
-            | Arccos
-            | Arcsin
-            | Coth
-            | Csch
-            | Sech
-            | Tanh
-            | Cosh
-            | Sinh
-            | Cot
-            | Csc
-            | Sec
-            | Tan
-            | Cos
-            | Sin
-            | Mode
-            | Median
-            | Variance
-            | Sdev
-            | Mean
-            | Matrixrow
-            | Matrix
-            | Vector
-            | Transpose
-            | Determinant
-            | Selector
-            | Outerproduct
-            | Scalarproduct
-            | Vectorproduct
-            | Emptyset
-            | Primes
-            | Complexes
-            | Naturalnumbers
-            | Rationals
-            | Reals
-            | Integers
-            | Infinity
-            | Eulergamma
-            | Pi
-            | FalseType
-            | TrueType
-            | Notanumber
-            | Imaginaryi
-            | Exponentiale
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "apply",
-                        "type": ForwardRef("Apply"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "bind",
-                        "type": ForwardRef("Bind"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "ci",
-                        "type": Ci,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "cn",
-                        "type": Cn,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "csymbol",
-                        "type": Csymbol,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "cbytes",
-                        "type": Cbytes,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "cerror",
-                        "type": Cerror,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "cs",
-                        "type": Cs,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "share",
-                        "type": Share,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "piecewise",
-                        "type": ForwardRef("Piecewise"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "declare",
-                        "type": ForwardRef("Declare"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "fn",
-                        "type": ForwardRef("Fn"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "reln",
-                        "type": ForwardRef("Reln"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "interval",
-                        "type": ForwardRef("Interval"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "moment",
-                        "type": Moment,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "log",
-                        "type": Log,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "ln",
-                        "type": Ln,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "image",
-                        "type": Image,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "codomain",
-                        "type": Codomain,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "domain",
-                        "type": Domain,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "ident",
-                        "type": Ident,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "inverse",
-                        "type": Inverse,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "lambda",
-                        "type": ForwardRef("Lambda"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "compose",
-                        "type": Compose,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "quotient",
-                        "type": Quotient,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "divide",
-                        "type": Divide,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "minus",
-                        "type": Minus,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "power",
-                        "type": Power,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "rem",
-                        "type": Rem,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "root",
-                        "type": Root,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "factorial",
-                        "type": Factorial,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "abs",
-                        "type": Abs,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "conjugate",
-                        "type": Conjugate,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arg",
-                        "type": Arg,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "real",
-                        "type": Real,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "imaginary",
-                        "type": Imaginary,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "floor",
-                        "type": Floor,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "ceiling",
-                        "type": Ceiling,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "exp",
-                        "type": Exp,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "min",
-                        "type": Min,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "max",
-                        "type": Max,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "lcm",
-                        "type": Lcm,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "gcd",
-                        "type": Gcd,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "times",
-                        "type": Times,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "plus",
-                        "type": Plus,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "xor",
-                        "type": Xor,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "or",
-                        "type": Or,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "and",
-                        "type": And,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "not",
-                        "type": Not,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "equivalent",
-                        "type": Equivalent,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "implies",
-                        "type": Implies,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "exists",
-                        "type": Exists,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "forall",
-                        "type": Forall,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "leq",
-                        "type": Leq,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "geq",
-                        "type": Geq,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "lt",
-                        "type": Lt,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "gt",
-                        "type": Gt,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "eq",
-                        "type": Eq,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "tendsto",
-                        "type": Tendsto,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "factorof",
-                        "type": Factorof,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "approx",
-                        "type": Approx,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "neq",
-                        "type": Neq,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "int",
-                        "type": Int,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "diff",
-                        "type": Diff,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "partialdiff",
-                        "type": Partialdiff,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "laplacian",
-                        "type": Laplacian,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "curl",
-                        "type": Curl,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "grad",
-                        "type": Grad,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "divergence",
-                        "type": Divergence,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "list",
-                        "type": ForwardRef("List"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "set",
-                        "type": ForwardRef("Set"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "cartesianproduct",
-                        "type": Cartesianproduct,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "intersect",
-                        "type": Intersect,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "union",
-                        "type": Union,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "setdiff",
-                        "type": Setdiff,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "notprsubset",
-                        "type": Notprsubset,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "notsubset",
-                        "type": Notsubset,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "notin",
-                        "type": Notin,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "in",
-                        "type": In,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "prsubset",
-                        "type": Prsubset,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "subset",
-                        "type": Subset,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "card",
-                        "type": Card,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "sum",
-                        "type": Sum,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "product",
-                        "type": Product,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "limit",
-                        "type": Limit,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arctanh",
-                        "type": Arctanh,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arcsinh",
-                        "type": Arcsinh,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arcsech",
-                        "type": Arcsech,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arcsec",
-                        "type": Arcsec,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arccsch",
-                        "type": Arccsch,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arccsc",
-                        "type": Arccsc,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arccoth",
-                        "type": Arccoth,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arccot",
-                        "type": Arccot,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arccosh",
-                        "type": Arccosh,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arctan",
-                        "type": Arctan,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arccos",
-                        "type": Arccos,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arcsin",
-                        "type": Arcsin,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "coth",
-                        "type": Coth,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "csch",
-                        "type": Csch,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "sech",
-                        "type": Sech,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "tanh",
-                        "type": Tanh,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "cosh",
-                        "type": Cosh,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "sinh",
-                        "type": Sinh,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "cot",
-                        "type": Cot,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "csc",
-                        "type": Csc,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "sec",
-                        "type": Sec,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "tan",
-                        "type": Tan,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "cos",
-                        "type": Cos,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "sin",
-                        "type": Sin,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "mode",
-                        "type": Mode,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "median",
-                        "type": Median,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "variance",
-                        "type": Variance,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "sdev",
-                        "type": Sdev,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "mean",
-                        "type": Mean,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "matrixrow",
-                        "type": ForwardRef("Matrixrow"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "matrix",
-                        "type": ForwardRef("Matrix"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "vector",
-                        "type": ForwardRef("Vector"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "transpose",
-                        "type": Transpose,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "determinant",
-                        "type": Determinant,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "selector",
-                        "type": Selector,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "outerproduct",
-                        "type": Outerproduct,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "scalarproduct",
-                        "type": Scalarproduct,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "vectorproduct",
-                        "type": Vectorproduct,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "emptyset",
-                        "type": Emptyset,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "primes",
-                        "type": Primes,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "complexes",
-                        "type": Complexes,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "naturalnumbers",
-                        "type": Naturalnumbers,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "rationals",
-                        "type": Rationals,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "reals",
-                        "type": Reals,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "integers",
-                        "type": Integers,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "infinity",
-                        "type": Infinity,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "eulergamma",
-                        "type": Eulergamma,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "pi",
-                        "type": Pi,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "false",
-                        "type": FalseType,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "true",
-                        "type": TrueType,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "notanumber",
-                        "type": Notanumber,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "imaginaryi",
-                        "type": Imaginaryi,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "exponentiale",
-                        "type": Exponentiale,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                ),
-            }
-        )
-        annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "annotation",
-                        "type": Annotation,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "annotation-xml",
-                        "type": AnnotationXml,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                ),
-            },
-        )
-        id: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-                "id": True,
-            },
-        )
-        xref: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        class_value: list[str] = field(
-            default_factory=list,
-            metadata={
-                "name": "class",
-                "type": "Attribute",
-                "tokens": True,
-            },
-        )
-        style: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        href: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other_attributes: dict[str, str] = field(
-            default_factory=dict,
-            metadata={
-                "type": "Attributes",
-                "namespace": "##other",
-            },
-        )
-        encoding: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        definition_url: str | None = field(
-            default=None,
-            metadata={
-                "name": "definitionURL",
-                "type": "Attribute",
-            },
-        )
-        cd: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        name: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-
 
 @dataclass(kw_only=True)
-class Bvar:
+class SemanticsCiSemantics:
     class Meta:
-        name = "bvar"
-        namespace = "http://www.w3.org/1998/Math/MathML"
+        global_type = False
 
-    ci_or_semantics_or_degree: list[Ci | Bvar.Semantics | Degree] = field(
-        default_factory=list,
+    ci_or_semantics: Ci | SemanticsCiSemantics = field(
         metadata={
             "type": "Elements",
             "choices": (
                 {
                     "name": "ci",
                     "type": Ci,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
                 },
                 {
                     "name": "semantics",
-                    "type": ForwardRef("Bvar.Semantics"),
+                    "type": ForwardRef("SemanticsCiSemantics"),
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+            ),
+        }
+    )
+    annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
+        default_factory=list,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "annotation",
+                    "type": Annotation,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
                 },
                 {
-                    "name": "degree",
-                    "type": ForwardRef("Degree"),
+                    "name": "annotation-xml",
+                    "type": AnnotationXml,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
                 },
             ),
         },
@@ -10148,111 +9234,31 @@ class Bvar:
             "namespace": "##other",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Semantics:
-        ci_or_semantics: Ci | Bvar.Semantics = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "ci",
-                        "type": Ci,
-                    },
-                    {
-                        "name": "semantics",
-                        "type": ForwardRef("Bvar.Semantics"),
-                    },
-                ),
-            }
-        )
-        annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "annotation",
-                        "type": Annotation,
-                    },
-                    {
-                        "name": "annotation-xml",
-                        "type": AnnotationXml,
-                    },
-                ),
-            },
-        )
-        id: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-                "id": True,
-            },
-        )
-        xref: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        class_value: list[str] = field(
-            default_factory=list,
-            metadata={
-                "name": "class",
-                "type": "Attribute",
-                "tokens": True,
-            },
-        )
-        style: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        href: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other_attributes: dict[str, str] = field(
-            default_factory=dict,
-            metadata={
-                "type": "Attributes",
-                "namespace": "##other",
-            },
-        )
-        encoding: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        definition_url: str | None = field(
-            default=None,
-            metadata={
-                "name": "definitionURL",
-                "type": "Attribute",
-            },
-        )
-        cd: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        name: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
+    encoding: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    definition_url: str | None = field(
+        default=None,
+        metadata={
+            "name": "definitionURL",
+            "type": "Attribute",
+        },
+    )
+    cd: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    name: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
 
 
 @dataclass(kw_only=True)
@@ -10313,6 +9319,82 @@ class Apply(ApplyContent):
 class BindContent(ApplyContent):
     class Meta:
         name = "bind.content"
+
+
+@dataclass(kw_only=True)
+class Bvar:
+    class Meta:
+        name = "bvar"
+        namespace = "http://www.w3.org/1998/Math/MathML"
+
+    ci_or_semantics_or_degree: list[Ci | SemanticsCiSemantics | Degree] = (
+        field(
+            default_factory=list,
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "ci",
+                        "type": Ci,
+                    },
+                    {
+                        "name": "semantics",
+                        "type": SemanticsCiSemantics,
+                    },
+                    {
+                        "name": "degree",
+                        "type": ForwardRef("Degree"),
+                    },
+                ),
+            },
+        )
+    )
+    id: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "id": True,
+        },
+    )
+    xref: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    class_value: list[str] = field(
+        default_factory=list,
+        metadata={
+            "name": "class",
+            "type": "Attribute",
+            "tokens": True,
+        },
+    )
+    style: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    href: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    other: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    other_attributes: dict[str, str] = field(
+        default_factory=dict,
+        metadata={
+            "type": "Attributes",
+            "namespace": "##other",
+        },
+    )
 
 
 @dataclass(kw_only=True)
@@ -19665,7 +18747,7 @@ class ImpliedMrow:
         | Mo
         | Mn
         | Mi
-        | ImpliedMrow.Semantics
+        | SemanticsSemantics
     ] = field(
         default_factory=list,
         metadata={
@@ -20508,1120 +19590,12 @@ class ImpliedMrow:
                 },
                 {
                     "name": "semantics",
-                    "type": ForwardRef("ImpliedMrow.Semantics"),
+                    "type": ForwardRef("SemanticsSemantics"),
                     "namespace": "http://www.w3.org/1998/Math/MathML",
                 },
             ),
         },
     )
-
-    @dataclass(kw_only=True)
-    class Semantics:
-        choice: (
-            Apply
-            | Bind
-            | Ci
-            | Cn
-            | Csymbol
-            | Cbytes
-            | Cerror
-            | Cs
-            | Share
-            | Piecewise
-            | Declare
-            | Fn
-            | Reln
-            | Interval
-            | Moment
-            | Log
-            | Ln
-            | Image
-            | Codomain
-            | Domain
-            | Ident
-            | Inverse
-            | Lambda
-            | Compose
-            | Quotient
-            | Divide
-            | Minus
-            | Power
-            | Rem
-            | Root
-            | Factorial
-            | Abs
-            | Conjugate
-            | Arg
-            | Real
-            | Imaginary
-            | Floor
-            | Ceiling
-            | Exp
-            | Min
-            | Max
-            | Lcm
-            | Gcd
-            | Times
-            | Plus
-            | Xor
-            | Or
-            | And
-            | Not
-            | Equivalent
-            | Implies
-            | Exists
-            | Forall
-            | Leq
-            | Geq
-            | Lt
-            | Gt
-            | Eq
-            | Tendsto
-            | Factorof
-            | Approx
-            | Neq
-            | Int
-            | Diff
-            | Partialdiff
-            | Laplacian
-            | Curl
-            | Grad
-            | Divergence
-            | List
-            | Set
-            | Cartesianproduct
-            | Intersect
-            | Union
-            | Setdiff
-            | Notprsubset
-            | Notsubset
-            | Notin
-            | In
-            | Prsubset
-            | Subset
-            | Card
-            | Sum
-            | Product
-            | Limit
-            | Arctanh
-            | Arcsinh
-            | Arcsech
-            | Arcsec
-            | Arccsch
-            | Arccsc
-            | Arccoth
-            | Arccot
-            | Arccosh
-            | Arctan
-            | Arccos
-            | Arcsin
-            | Coth
-            | Csch
-            | Sech
-            | Tanh
-            | Cosh
-            | Sinh
-            | Cot
-            | Csc
-            | Sec
-            | Tan
-            | Cos
-            | Sin
-            | Mode
-            | Median
-            | Variance
-            | Sdev
-            | Mean
-            | Matrixrow
-            | Matrix
-            | Vector
-            | Transpose
-            | Determinant
-            | Selector
-            | Outerproduct
-            | Scalarproduct
-            | Vectorproduct
-            | Emptyset
-            | Primes
-            | Complexes
-            | Naturalnumbers
-            | Rationals
-            | Reals
-            | Integers
-            | Infinity
-            | Eulergamma
-            | Pi
-            | FalseType
-            | TrueType
-            | Notanumber
-            | Imaginaryi
-            | Exponentiale
-            | Maction
-            | Mlongdiv
-            | Mstack
-            | Mtable
-            | Mmultiscripts
-            | Munderover
-            | Mover
-            | Munder
-            | Msubsup
-            | Msup
-            | Msub
-            | Menclose
-            | Mfenced
-            | Mphantom
-            | Mpadded
-            | Merror
-            | Mstyle
-            | Mroot
-            | Msqrt
-            | Mfrac
-            | Mrow
-            | Maligngroup
-            | Malignmark
-            | Ms
-            | Mspace
-            | Mtext
-            | Mo
-            | Mn
-            | Mi
-            | ImpliedMrow.Semantics
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "apply",
-                        "type": Apply,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "bind",
-                        "type": Bind,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "ci",
-                        "type": Ci,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "cn",
-                        "type": Cn,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "csymbol",
-                        "type": Csymbol,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "cbytes",
-                        "type": Cbytes,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "cerror",
-                        "type": Cerror,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "cs",
-                        "type": Cs,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "share",
-                        "type": Share,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "piecewise",
-                        "type": Piecewise,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "declare",
-                        "type": Declare,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "fn",
-                        "type": Fn,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "reln",
-                        "type": Reln,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "interval",
-                        "type": Interval,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "moment",
-                        "type": Moment,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "log",
-                        "type": Log,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "ln",
-                        "type": Ln,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "image",
-                        "type": Image,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "codomain",
-                        "type": Codomain,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "domain",
-                        "type": Domain,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "ident",
-                        "type": Ident,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "inverse",
-                        "type": Inverse,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "lambda",
-                        "type": Lambda,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "compose",
-                        "type": Compose,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "quotient",
-                        "type": Quotient,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "divide",
-                        "type": Divide,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "minus",
-                        "type": Minus,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "power",
-                        "type": Power,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "rem",
-                        "type": Rem,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "root",
-                        "type": Root,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "factorial",
-                        "type": Factorial,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "abs",
-                        "type": Abs,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "conjugate",
-                        "type": Conjugate,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arg",
-                        "type": Arg,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "real",
-                        "type": Real,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "imaginary",
-                        "type": Imaginary,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "floor",
-                        "type": Floor,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "ceiling",
-                        "type": Ceiling,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "exp",
-                        "type": Exp,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "min",
-                        "type": Min,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "max",
-                        "type": Max,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "lcm",
-                        "type": Lcm,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "gcd",
-                        "type": Gcd,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "times",
-                        "type": Times,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "plus",
-                        "type": Plus,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "xor",
-                        "type": Xor,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "or",
-                        "type": Or,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "and",
-                        "type": And,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "not",
-                        "type": Not,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "equivalent",
-                        "type": Equivalent,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "implies",
-                        "type": Implies,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "exists",
-                        "type": Exists,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "forall",
-                        "type": Forall,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "leq",
-                        "type": Leq,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "geq",
-                        "type": Geq,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "lt",
-                        "type": Lt,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "gt",
-                        "type": Gt,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "eq",
-                        "type": Eq,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "tendsto",
-                        "type": Tendsto,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "factorof",
-                        "type": Factorof,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "approx",
-                        "type": Approx,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "neq",
-                        "type": Neq,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "int",
-                        "type": Int,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "diff",
-                        "type": Diff,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "partialdiff",
-                        "type": Partialdiff,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "laplacian",
-                        "type": Laplacian,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "curl",
-                        "type": Curl,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "grad",
-                        "type": Grad,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "divergence",
-                        "type": Divergence,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "list",
-                        "type": List,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "set",
-                        "type": Set,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "cartesianproduct",
-                        "type": Cartesianproduct,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "intersect",
-                        "type": Intersect,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "union",
-                        "type": Union,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "setdiff",
-                        "type": Setdiff,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "notprsubset",
-                        "type": Notprsubset,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "notsubset",
-                        "type": Notsubset,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "notin",
-                        "type": Notin,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "in",
-                        "type": In,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "prsubset",
-                        "type": Prsubset,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "subset",
-                        "type": Subset,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "card",
-                        "type": Card,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "sum",
-                        "type": Sum,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "product",
-                        "type": Product,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "limit",
-                        "type": Limit,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arctanh",
-                        "type": Arctanh,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arcsinh",
-                        "type": Arcsinh,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arcsech",
-                        "type": Arcsech,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arcsec",
-                        "type": Arcsec,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arccsch",
-                        "type": Arccsch,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arccsc",
-                        "type": Arccsc,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arccoth",
-                        "type": Arccoth,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arccot",
-                        "type": Arccot,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arccosh",
-                        "type": Arccosh,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arctan",
-                        "type": Arctan,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arccos",
-                        "type": Arccos,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "arcsin",
-                        "type": Arcsin,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "coth",
-                        "type": Coth,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "csch",
-                        "type": Csch,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "sech",
-                        "type": Sech,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "tanh",
-                        "type": Tanh,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "cosh",
-                        "type": Cosh,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "sinh",
-                        "type": Sinh,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "cot",
-                        "type": Cot,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "csc",
-                        "type": Csc,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "sec",
-                        "type": Sec,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "tan",
-                        "type": Tan,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "cos",
-                        "type": Cos,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "sin",
-                        "type": Sin,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "mode",
-                        "type": Mode,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "median",
-                        "type": Median,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "variance",
-                        "type": Variance,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "sdev",
-                        "type": Sdev,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "mean",
-                        "type": Mean,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "matrixrow",
-                        "type": Matrixrow,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "matrix",
-                        "type": Matrix,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "vector",
-                        "type": Vector,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "transpose",
-                        "type": Transpose,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "determinant",
-                        "type": Determinant,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "selector",
-                        "type": Selector,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "outerproduct",
-                        "type": Outerproduct,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "scalarproduct",
-                        "type": Scalarproduct,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "vectorproduct",
-                        "type": Vectorproduct,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "emptyset",
-                        "type": Emptyset,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "primes",
-                        "type": Primes,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "complexes",
-                        "type": Complexes,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "naturalnumbers",
-                        "type": Naturalnumbers,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "rationals",
-                        "type": Rationals,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "reals",
-                        "type": Reals,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "integers",
-                        "type": Integers,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "infinity",
-                        "type": Infinity,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "eulergamma",
-                        "type": Eulergamma,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "pi",
-                        "type": Pi,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "false",
-                        "type": FalseType,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "true",
-                        "type": TrueType,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "notanumber",
-                        "type": Notanumber,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "imaginaryi",
-                        "type": Imaginaryi,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "exponentiale",
-                        "type": Exponentiale,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "maction",
-                        "type": ForwardRef("Maction"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "mlongdiv",
-                        "type": ForwardRef("Mlongdiv"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "mstack",
-                        "type": ForwardRef("Mstack"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "mtable",
-                        "type": ForwardRef("Mtable"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "mmultiscripts",
-                        "type": ForwardRef("Mmultiscripts"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "munderover",
-                        "type": ForwardRef("Munderover"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "mover",
-                        "type": ForwardRef("Mover"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "munder",
-                        "type": ForwardRef("Munder"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "msubsup",
-                        "type": ForwardRef("Msubsup"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "msup",
-                        "type": ForwardRef("Msup"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "msub",
-                        "type": ForwardRef("Msub"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "menclose",
-                        "type": ForwardRef("Menclose"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "mfenced",
-                        "type": ForwardRef("Mfenced"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "mphantom",
-                        "type": ForwardRef("Mphantom"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "mpadded",
-                        "type": ForwardRef("Mpadded"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "merror",
-                        "type": ForwardRef("Merror"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "mstyle",
-                        "type": ForwardRef("Mstyle"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "mroot",
-                        "type": ForwardRef("Mroot"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "msqrt",
-                        "type": ForwardRef("Msqrt"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "mfrac",
-                        "type": ForwardRef("Mfrac"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "mrow",
-                        "type": ForwardRef("Mrow"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "maligngroup",
-                        "type": Maligngroup,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "malignmark",
-                        "type": Malignmark,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "ms",
-                        "type": Ms,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "mspace",
-                        "type": Mspace,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "mtext",
-                        "type": Mtext,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "mo",
-                        "type": Mo,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "mn",
-                        "type": Mn,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "mi",
-                        "type": Mi,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "semantics",
-                        "type": ForwardRef("ImpliedMrow.Semantics"),
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                ),
-            }
-        )
-        annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "annotation",
-                        "type": Annotation,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                    {
-                        "name": "annotation-xml",
-                        "type": AnnotationXml,
-                        "namespace": "http://www.w3.org/1998/Math/MathML",
-                    },
-                ),
-            },
-        )
-        id: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-                "id": True,
-            },
-        )
-        xref: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        class_value: list[str] = field(
-            default_factory=list,
-            metadata={
-                "name": "class",
-                "type": "Attribute",
-                "tokens": True,
-            },
-        )
-        style: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        href: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other_attributes: dict[str, str] = field(
-            default_factory=dict,
-            metadata={
-                "type": "Attributes",
-                "namespace": "##other",
-            },
-        )
-        encoding: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        definition_url: str | None = field(
-            default=None,
-            metadata={
-                "name": "definitionURL",
-                "type": "Attribute",
-            },
-        )
-        cd: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        name: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
 
 
 @dataclass(kw_only=True)
@@ -25414,6 +23388,938 @@ class Piece:
 
 
 @dataclass(kw_only=True)
+class SemanticsContexpSemantics:
+    class Meta:
+        global_type = False
+
+    choice: (
+        Apply
+        | Bind
+        | Ci
+        | Cn
+        | Csymbol
+        | Cbytes
+        | Cerror
+        | Cs
+        | Share
+        | Piecewise
+        | Declare
+        | Fn
+        | Reln
+        | Interval
+        | Moment
+        | Log
+        | Ln
+        | Image
+        | Codomain
+        | Domain
+        | Ident
+        | Inverse
+        | Lambda
+        | Compose
+        | Quotient
+        | Divide
+        | Minus
+        | Power
+        | Rem
+        | Root
+        | Factorial
+        | Abs
+        | Conjugate
+        | Arg
+        | Real
+        | Imaginary
+        | Floor
+        | Ceiling
+        | Exp
+        | Min
+        | Max
+        | Lcm
+        | Gcd
+        | Times
+        | Plus
+        | Xor
+        | Or
+        | And
+        | Not
+        | Equivalent
+        | Implies
+        | Exists
+        | Forall
+        | Leq
+        | Geq
+        | Lt
+        | Gt
+        | Eq
+        | Tendsto
+        | Factorof
+        | Approx
+        | Neq
+        | Int
+        | Diff
+        | Partialdiff
+        | Laplacian
+        | Curl
+        | Grad
+        | Divergence
+        | List
+        | Set
+        | Cartesianproduct
+        | Intersect
+        | Union
+        | Setdiff
+        | Notprsubset
+        | Notsubset
+        | Notin
+        | In
+        | Prsubset
+        | Subset
+        | Card
+        | Sum
+        | Product
+        | Limit
+        | Arctanh
+        | Arcsinh
+        | Arcsech
+        | Arcsec
+        | Arccsch
+        | Arccsc
+        | Arccoth
+        | Arccot
+        | Arccosh
+        | Arctan
+        | Arccos
+        | Arcsin
+        | Coth
+        | Csch
+        | Sech
+        | Tanh
+        | Cosh
+        | Sinh
+        | Cot
+        | Csc
+        | Sec
+        | Tan
+        | Cos
+        | Sin
+        | Mode
+        | Median
+        | Variance
+        | Sdev
+        | Mean
+        | Matrixrow
+        | Matrix
+        | Vector
+        | Transpose
+        | Determinant
+        | Selector
+        | Outerproduct
+        | Scalarproduct
+        | Vectorproduct
+        | Emptyset
+        | Primes
+        | Complexes
+        | Naturalnumbers
+        | Rationals
+        | Reals
+        | Integers
+        | Infinity
+        | Eulergamma
+        | Pi
+        | FalseType
+        | TrueType
+        | Notanumber
+        | Imaginaryi
+        | Exponentiale
+    ) = field(
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "apply",
+                    "type": Apply,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "bind",
+                    "type": Bind,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "ci",
+                    "type": Ci,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "cn",
+                    "type": Cn,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "csymbol",
+                    "type": Csymbol,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "cbytes",
+                    "type": Cbytes,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "cerror",
+                    "type": Cerror,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "cs",
+                    "type": Cs,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "share",
+                    "type": Share,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "piecewise",
+                    "type": Piecewise,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "declare",
+                    "type": Declare,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "fn",
+                    "type": Fn,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "reln",
+                    "type": Reln,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "interval",
+                    "type": Interval,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "moment",
+                    "type": Moment,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "log",
+                    "type": Log,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "ln",
+                    "type": Ln,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "image",
+                    "type": Image,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "codomain",
+                    "type": Codomain,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "domain",
+                    "type": Domain,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "ident",
+                    "type": Ident,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "inverse",
+                    "type": Inverse,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "lambda",
+                    "type": Lambda,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "compose",
+                    "type": Compose,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "quotient",
+                    "type": Quotient,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "divide",
+                    "type": Divide,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "minus",
+                    "type": Minus,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "power",
+                    "type": Power,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "rem",
+                    "type": Rem,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "root",
+                    "type": Root,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "factorial",
+                    "type": Factorial,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "abs",
+                    "type": Abs,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "conjugate",
+                    "type": Conjugate,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arg",
+                    "type": Arg,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "real",
+                    "type": Real,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "imaginary",
+                    "type": Imaginary,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "floor",
+                    "type": Floor,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "ceiling",
+                    "type": Ceiling,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "exp",
+                    "type": Exp,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "min",
+                    "type": Min,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "max",
+                    "type": Max,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "lcm",
+                    "type": Lcm,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "gcd",
+                    "type": Gcd,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "times",
+                    "type": Times,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "plus",
+                    "type": Plus,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "xor",
+                    "type": Xor,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "or",
+                    "type": Or,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "and",
+                    "type": And,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "not",
+                    "type": Not,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "equivalent",
+                    "type": Equivalent,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "implies",
+                    "type": Implies,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "exists",
+                    "type": Exists,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "forall",
+                    "type": Forall,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "leq",
+                    "type": Leq,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "geq",
+                    "type": Geq,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "lt",
+                    "type": Lt,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "gt",
+                    "type": Gt,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "eq",
+                    "type": Eq,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "tendsto",
+                    "type": Tendsto,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "factorof",
+                    "type": Factorof,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "approx",
+                    "type": Approx,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "neq",
+                    "type": Neq,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "int",
+                    "type": Int,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "diff",
+                    "type": Diff,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "partialdiff",
+                    "type": Partialdiff,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "laplacian",
+                    "type": Laplacian,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "curl",
+                    "type": Curl,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "grad",
+                    "type": Grad,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "divergence",
+                    "type": Divergence,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "list",
+                    "type": List,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "set",
+                    "type": Set,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "cartesianproduct",
+                    "type": Cartesianproduct,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "intersect",
+                    "type": Intersect,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "union",
+                    "type": Union,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "setdiff",
+                    "type": Setdiff,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "notprsubset",
+                    "type": Notprsubset,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "notsubset",
+                    "type": Notsubset,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "notin",
+                    "type": Notin,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "in",
+                    "type": In,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "prsubset",
+                    "type": Prsubset,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "subset",
+                    "type": Subset,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "card",
+                    "type": Card,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "sum",
+                    "type": Sum,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "product",
+                    "type": Product,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "limit",
+                    "type": Limit,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arctanh",
+                    "type": Arctanh,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arcsinh",
+                    "type": Arcsinh,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arcsech",
+                    "type": Arcsech,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arcsec",
+                    "type": Arcsec,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arccsch",
+                    "type": Arccsch,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arccsc",
+                    "type": Arccsc,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arccoth",
+                    "type": Arccoth,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arccot",
+                    "type": Arccot,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arccosh",
+                    "type": Arccosh,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arctan",
+                    "type": Arctan,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arccos",
+                    "type": Arccos,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arcsin",
+                    "type": Arcsin,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "coth",
+                    "type": Coth,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "csch",
+                    "type": Csch,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "sech",
+                    "type": Sech,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "tanh",
+                    "type": Tanh,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "cosh",
+                    "type": Cosh,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "sinh",
+                    "type": Sinh,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "cot",
+                    "type": Cot,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "csc",
+                    "type": Csc,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "sec",
+                    "type": Sec,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "tan",
+                    "type": Tan,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "cos",
+                    "type": Cos,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "sin",
+                    "type": Sin,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "mode",
+                    "type": Mode,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "median",
+                    "type": Median,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "variance",
+                    "type": Variance,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "sdev",
+                    "type": Sdev,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "mean",
+                    "type": Mean,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "matrixrow",
+                    "type": Matrixrow,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "matrix",
+                    "type": Matrix,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "vector",
+                    "type": Vector,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "transpose",
+                    "type": Transpose,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "determinant",
+                    "type": Determinant,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "selector",
+                    "type": Selector,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "outerproduct",
+                    "type": Outerproduct,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "scalarproduct",
+                    "type": Scalarproduct,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "vectorproduct",
+                    "type": Vectorproduct,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "emptyset",
+                    "type": Emptyset,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "primes",
+                    "type": Primes,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "complexes",
+                    "type": Complexes,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "naturalnumbers",
+                    "type": Naturalnumbers,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "rationals",
+                    "type": Rationals,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "reals",
+                    "type": Reals,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "integers",
+                    "type": Integers,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "infinity",
+                    "type": Infinity,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "eulergamma",
+                    "type": Eulergamma,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "pi",
+                    "type": Pi,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "false",
+                    "type": FalseType,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "true",
+                    "type": TrueType,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "notanumber",
+                    "type": Notanumber,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "imaginaryi",
+                    "type": Imaginaryi,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "exponentiale",
+                    "type": Exponentiale,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+            ),
+        }
+    )
+    annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
+        default_factory=list,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "annotation",
+                    "type": Annotation,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "annotation-xml",
+                    "type": AnnotationXml,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+            ),
+        },
+    )
+    id: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "id": True,
+        },
+    )
+    xref: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    class_value: list[str] = field(
+        default_factory=list,
+        metadata={
+            "name": "class",
+            "type": "Attribute",
+            "tokens": True,
+        },
+    )
+    style: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    href: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    other: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    other_attributes: dict[str, str] = field(
+        default_factory=dict,
+        metadata={
+            "type": "Attributes",
+            "namespace": "##other",
+        },
+    )
+    encoding: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    definition_url: str | None = field(
+        default=None,
+        metadata={
+            "name": "definitionURL",
+            "type": "Attribute",
+        },
+    )
+    cd: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    name: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+
+
+@dataclass(kw_only=True)
 class TableCellExpression(ImpliedMrow):
     class Meta:
         namespace = "http://www.w3.org/1998/Math/MathML"
@@ -27167,7 +26073,7 @@ class Mrow:
         | Mo
         | Mn
         | Mi
-        | Mrow.Semantics
+        | SemanticsSemantics
     ] = field(
         default_factory=list,
         metadata={
@@ -27843,7 +26749,7 @@ class Mrow:
                 },
                 {
                     "name": "semantics",
-                    "type": ForwardRef("Mrow.Semantics"),
+                    "type": ForwardRef("SemanticsSemantics"),
                 },
             ),
         },
@@ -27914,944 +26820,6 @@ class Mrow:
             "type": "Attribute",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Semantics:
-        choice: (
-            Apply
-            | Bind
-            | Ci
-            | Cn
-            | Csymbol
-            | Cbytes
-            | Cerror
-            | Cs
-            | Share
-            | Piecewise
-            | Declare
-            | Fn
-            | Reln
-            | Interval
-            | Moment
-            | Log
-            | Ln
-            | Image
-            | Codomain
-            | Domain
-            | Ident
-            | Inverse
-            | Lambda
-            | Compose
-            | Quotient
-            | Divide
-            | Minus
-            | Power
-            | Rem
-            | Root
-            | Factorial
-            | Abs
-            | Conjugate
-            | Arg
-            | Real
-            | Imaginary
-            | Floor
-            | Ceiling
-            | Exp
-            | Min
-            | Max
-            | Lcm
-            | Gcd
-            | Times
-            | Plus
-            | Xor
-            | Or
-            | And
-            | Not
-            | Equivalent
-            | Implies
-            | Exists
-            | Forall
-            | Leq
-            | Geq
-            | Lt
-            | Gt
-            | Eq
-            | Tendsto
-            | Factorof
-            | Approx
-            | Neq
-            | Int
-            | Diff
-            | Partialdiff
-            | Laplacian
-            | Curl
-            | Grad
-            | Divergence
-            | List
-            | Set
-            | Cartesianproduct
-            | Intersect
-            | Union
-            | Setdiff
-            | Notprsubset
-            | Notsubset
-            | Notin
-            | In
-            | Prsubset
-            | Subset
-            | Card
-            | Sum
-            | Product
-            | Limit
-            | Arctanh
-            | Arcsinh
-            | Arcsech
-            | Arcsec
-            | Arccsch
-            | Arccsc
-            | Arccoth
-            | Arccot
-            | Arccosh
-            | Arctan
-            | Arccos
-            | Arcsin
-            | Coth
-            | Csch
-            | Sech
-            | Tanh
-            | Cosh
-            | Sinh
-            | Cot
-            | Csc
-            | Sec
-            | Tan
-            | Cos
-            | Sin
-            | Mode
-            | Median
-            | Variance
-            | Sdev
-            | Mean
-            | Matrixrow
-            | Matrix
-            | Vector
-            | Transpose
-            | Determinant
-            | Selector
-            | Outerproduct
-            | Scalarproduct
-            | Vectorproduct
-            | Emptyset
-            | Primes
-            | Complexes
-            | Naturalnumbers
-            | Rationals
-            | Reals
-            | Integers
-            | Infinity
-            | Eulergamma
-            | Pi
-            | FalseType
-            | TrueType
-            | Notanumber
-            | Imaginaryi
-            | Exponentiale
-            | Maction
-            | Mlongdiv
-            | Mstack
-            | Mtable
-            | Mmultiscripts
-            | Munderover
-            | Mover
-            | Munder
-            | Msubsup
-            | Msup
-            | Msub
-            | Menclose
-            | Mfenced
-            | Mphantom
-            | Mpadded
-            | Merror
-            | Mstyle
-            | Mroot
-            | Msqrt
-            | Mfrac
-            | Mrow
-            | Maligngroup
-            | Malignmark
-            | Ms
-            | Mspace
-            | Mtext
-            | Mo
-            | Mn
-            | Mi
-            | Mrow.Semantics
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "apply",
-                        "type": Apply,
-                    },
-                    {
-                        "name": "bind",
-                        "type": Bind,
-                    },
-                    {
-                        "name": "ci",
-                        "type": Ci,
-                    },
-                    {
-                        "name": "cn",
-                        "type": Cn,
-                    },
-                    {
-                        "name": "csymbol",
-                        "type": Csymbol,
-                    },
-                    {
-                        "name": "cbytes",
-                        "type": Cbytes,
-                    },
-                    {
-                        "name": "cerror",
-                        "type": Cerror,
-                    },
-                    {
-                        "name": "cs",
-                        "type": Cs,
-                    },
-                    {
-                        "name": "share",
-                        "type": Share,
-                    },
-                    {
-                        "name": "piecewise",
-                        "type": Piecewise,
-                    },
-                    {
-                        "name": "declare",
-                        "type": Declare,
-                    },
-                    {
-                        "name": "fn",
-                        "type": Fn,
-                    },
-                    {
-                        "name": "reln",
-                        "type": Reln,
-                    },
-                    {
-                        "name": "interval",
-                        "type": Interval,
-                    },
-                    {
-                        "name": "moment",
-                        "type": Moment,
-                    },
-                    {
-                        "name": "log",
-                        "type": Log,
-                    },
-                    {
-                        "name": "ln",
-                        "type": Ln,
-                    },
-                    {
-                        "name": "image",
-                        "type": Image,
-                    },
-                    {
-                        "name": "codomain",
-                        "type": Codomain,
-                    },
-                    {
-                        "name": "domain",
-                        "type": Domain,
-                    },
-                    {
-                        "name": "ident",
-                        "type": Ident,
-                    },
-                    {
-                        "name": "inverse",
-                        "type": Inverse,
-                    },
-                    {
-                        "name": "lambda",
-                        "type": Lambda,
-                    },
-                    {
-                        "name": "compose",
-                        "type": Compose,
-                    },
-                    {
-                        "name": "quotient",
-                        "type": Quotient,
-                    },
-                    {
-                        "name": "divide",
-                        "type": Divide,
-                    },
-                    {
-                        "name": "minus",
-                        "type": Minus,
-                    },
-                    {
-                        "name": "power",
-                        "type": Power,
-                    },
-                    {
-                        "name": "rem",
-                        "type": Rem,
-                    },
-                    {
-                        "name": "root",
-                        "type": Root,
-                    },
-                    {
-                        "name": "factorial",
-                        "type": Factorial,
-                    },
-                    {
-                        "name": "abs",
-                        "type": Abs,
-                    },
-                    {
-                        "name": "conjugate",
-                        "type": Conjugate,
-                    },
-                    {
-                        "name": "arg",
-                        "type": Arg,
-                    },
-                    {
-                        "name": "real",
-                        "type": Real,
-                    },
-                    {
-                        "name": "imaginary",
-                        "type": Imaginary,
-                    },
-                    {
-                        "name": "floor",
-                        "type": Floor,
-                    },
-                    {
-                        "name": "ceiling",
-                        "type": Ceiling,
-                    },
-                    {
-                        "name": "exp",
-                        "type": Exp,
-                    },
-                    {
-                        "name": "min",
-                        "type": Min,
-                    },
-                    {
-                        "name": "max",
-                        "type": Max,
-                    },
-                    {
-                        "name": "lcm",
-                        "type": Lcm,
-                    },
-                    {
-                        "name": "gcd",
-                        "type": Gcd,
-                    },
-                    {
-                        "name": "times",
-                        "type": Times,
-                    },
-                    {
-                        "name": "plus",
-                        "type": Plus,
-                    },
-                    {
-                        "name": "xor",
-                        "type": Xor,
-                    },
-                    {
-                        "name": "or",
-                        "type": Or,
-                    },
-                    {
-                        "name": "and",
-                        "type": And,
-                    },
-                    {
-                        "name": "not",
-                        "type": Not,
-                    },
-                    {
-                        "name": "equivalent",
-                        "type": Equivalent,
-                    },
-                    {
-                        "name": "implies",
-                        "type": Implies,
-                    },
-                    {
-                        "name": "exists",
-                        "type": Exists,
-                    },
-                    {
-                        "name": "forall",
-                        "type": Forall,
-                    },
-                    {
-                        "name": "leq",
-                        "type": Leq,
-                    },
-                    {
-                        "name": "geq",
-                        "type": Geq,
-                    },
-                    {
-                        "name": "lt",
-                        "type": Lt,
-                    },
-                    {
-                        "name": "gt",
-                        "type": Gt,
-                    },
-                    {
-                        "name": "eq",
-                        "type": Eq,
-                    },
-                    {
-                        "name": "tendsto",
-                        "type": Tendsto,
-                    },
-                    {
-                        "name": "factorof",
-                        "type": Factorof,
-                    },
-                    {
-                        "name": "approx",
-                        "type": Approx,
-                    },
-                    {
-                        "name": "neq",
-                        "type": Neq,
-                    },
-                    {
-                        "name": "int",
-                        "type": Int,
-                    },
-                    {
-                        "name": "diff",
-                        "type": Diff,
-                    },
-                    {
-                        "name": "partialdiff",
-                        "type": Partialdiff,
-                    },
-                    {
-                        "name": "laplacian",
-                        "type": Laplacian,
-                    },
-                    {
-                        "name": "curl",
-                        "type": Curl,
-                    },
-                    {
-                        "name": "grad",
-                        "type": Grad,
-                    },
-                    {
-                        "name": "divergence",
-                        "type": Divergence,
-                    },
-                    {
-                        "name": "list",
-                        "type": List,
-                    },
-                    {
-                        "name": "set",
-                        "type": Set,
-                    },
-                    {
-                        "name": "cartesianproduct",
-                        "type": Cartesianproduct,
-                    },
-                    {
-                        "name": "intersect",
-                        "type": Intersect,
-                    },
-                    {
-                        "name": "union",
-                        "type": Union,
-                    },
-                    {
-                        "name": "setdiff",
-                        "type": Setdiff,
-                    },
-                    {
-                        "name": "notprsubset",
-                        "type": Notprsubset,
-                    },
-                    {
-                        "name": "notsubset",
-                        "type": Notsubset,
-                    },
-                    {
-                        "name": "notin",
-                        "type": Notin,
-                    },
-                    {
-                        "name": "in",
-                        "type": In,
-                    },
-                    {
-                        "name": "prsubset",
-                        "type": Prsubset,
-                    },
-                    {
-                        "name": "subset",
-                        "type": Subset,
-                    },
-                    {
-                        "name": "card",
-                        "type": Card,
-                    },
-                    {
-                        "name": "sum",
-                        "type": Sum,
-                    },
-                    {
-                        "name": "product",
-                        "type": Product,
-                    },
-                    {
-                        "name": "limit",
-                        "type": Limit,
-                    },
-                    {
-                        "name": "arctanh",
-                        "type": Arctanh,
-                    },
-                    {
-                        "name": "arcsinh",
-                        "type": Arcsinh,
-                    },
-                    {
-                        "name": "arcsech",
-                        "type": Arcsech,
-                    },
-                    {
-                        "name": "arcsec",
-                        "type": Arcsec,
-                    },
-                    {
-                        "name": "arccsch",
-                        "type": Arccsch,
-                    },
-                    {
-                        "name": "arccsc",
-                        "type": Arccsc,
-                    },
-                    {
-                        "name": "arccoth",
-                        "type": Arccoth,
-                    },
-                    {
-                        "name": "arccot",
-                        "type": Arccot,
-                    },
-                    {
-                        "name": "arccosh",
-                        "type": Arccosh,
-                    },
-                    {
-                        "name": "arctan",
-                        "type": Arctan,
-                    },
-                    {
-                        "name": "arccos",
-                        "type": Arccos,
-                    },
-                    {
-                        "name": "arcsin",
-                        "type": Arcsin,
-                    },
-                    {
-                        "name": "coth",
-                        "type": Coth,
-                    },
-                    {
-                        "name": "csch",
-                        "type": Csch,
-                    },
-                    {
-                        "name": "sech",
-                        "type": Sech,
-                    },
-                    {
-                        "name": "tanh",
-                        "type": Tanh,
-                    },
-                    {
-                        "name": "cosh",
-                        "type": Cosh,
-                    },
-                    {
-                        "name": "sinh",
-                        "type": Sinh,
-                    },
-                    {
-                        "name": "cot",
-                        "type": Cot,
-                    },
-                    {
-                        "name": "csc",
-                        "type": Csc,
-                    },
-                    {
-                        "name": "sec",
-                        "type": Sec,
-                    },
-                    {
-                        "name": "tan",
-                        "type": Tan,
-                    },
-                    {
-                        "name": "cos",
-                        "type": Cos,
-                    },
-                    {
-                        "name": "sin",
-                        "type": Sin,
-                    },
-                    {
-                        "name": "mode",
-                        "type": Mode,
-                    },
-                    {
-                        "name": "median",
-                        "type": Median,
-                    },
-                    {
-                        "name": "variance",
-                        "type": Variance,
-                    },
-                    {
-                        "name": "sdev",
-                        "type": Sdev,
-                    },
-                    {
-                        "name": "mean",
-                        "type": Mean,
-                    },
-                    {
-                        "name": "matrixrow",
-                        "type": Matrixrow,
-                    },
-                    {
-                        "name": "matrix",
-                        "type": Matrix,
-                    },
-                    {
-                        "name": "vector",
-                        "type": Vector,
-                    },
-                    {
-                        "name": "transpose",
-                        "type": Transpose,
-                    },
-                    {
-                        "name": "determinant",
-                        "type": Determinant,
-                    },
-                    {
-                        "name": "selector",
-                        "type": Selector,
-                    },
-                    {
-                        "name": "outerproduct",
-                        "type": Outerproduct,
-                    },
-                    {
-                        "name": "scalarproduct",
-                        "type": Scalarproduct,
-                    },
-                    {
-                        "name": "vectorproduct",
-                        "type": Vectorproduct,
-                    },
-                    {
-                        "name": "emptyset",
-                        "type": Emptyset,
-                    },
-                    {
-                        "name": "primes",
-                        "type": Primes,
-                    },
-                    {
-                        "name": "complexes",
-                        "type": Complexes,
-                    },
-                    {
-                        "name": "naturalnumbers",
-                        "type": Naturalnumbers,
-                    },
-                    {
-                        "name": "rationals",
-                        "type": Rationals,
-                    },
-                    {
-                        "name": "reals",
-                        "type": Reals,
-                    },
-                    {
-                        "name": "integers",
-                        "type": Integers,
-                    },
-                    {
-                        "name": "infinity",
-                        "type": Infinity,
-                    },
-                    {
-                        "name": "eulergamma",
-                        "type": Eulergamma,
-                    },
-                    {
-                        "name": "pi",
-                        "type": Pi,
-                    },
-                    {
-                        "name": "false",
-                        "type": FalseType,
-                    },
-                    {
-                        "name": "true",
-                        "type": TrueType,
-                    },
-                    {
-                        "name": "notanumber",
-                        "type": Notanumber,
-                    },
-                    {
-                        "name": "imaginaryi",
-                        "type": Imaginaryi,
-                    },
-                    {
-                        "name": "exponentiale",
-                        "type": Exponentiale,
-                    },
-                    {
-                        "name": "maction",
-                        "type": ForwardRef("Maction"),
-                    },
-                    {
-                        "name": "mlongdiv",
-                        "type": ForwardRef("Mlongdiv"),
-                    },
-                    {
-                        "name": "mstack",
-                        "type": ForwardRef("Mstack"),
-                    },
-                    {
-                        "name": "mtable",
-                        "type": Mtable,
-                    },
-                    {
-                        "name": "mmultiscripts",
-                        "type": ForwardRef("Mmultiscripts"),
-                    },
-                    {
-                        "name": "munderover",
-                        "type": ForwardRef("Munderover"),
-                    },
-                    {
-                        "name": "mover",
-                        "type": ForwardRef("Mover"),
-                    },
-                    {
-                        "name": "munder",
-                        "type": ForwardRef("Munder"),
-                    },
-                    {
-                        "name": "msubsup",
-                        "type": ForwardRef("Msubsup"),
-                    },
-                    {
-                        "name": "msup",
-                        "type": ForwardRef("Msup"),
-                    },
-                    {
-                        "name": "msub",
-                        "type": ForwardRef("Msub"),
-                    },
-                    {
-                        "name": "menclose",
-                        "type": Menclose,
-                    },
-                    {
-                        "name": "mfenced",
-                        "type": ForwardRef("Mfenced"),
-                    },
-                    {
-                        "name": "mphantom",
-                        "type": Mphantom,
-                    },
-                    {
-                        "name": "mpadded",
-                        "type": Mpadded,
-                    },
-                    {
-                        "name": "merror",
-                        "type": Merror,
-                    },
-                    {
-                        "name": "mstyle",
-                        "type": Mstyle,
-                    },
-                    {
-                        "name": "mroot",
-                        "type": ForwardRef("Mroot"),
-                    },
-                    {
-                        "name": "msqrt",
-                        "type": Msqrt,
-                    },
-                    {
-                        "name": "mfrac",
-                        "type": ForwardRef("Mfrac"),
-                    },
-                    {
-                        "name": "mrow",
-                        "type": ForwardRef("Mrow"),
-                    },
-                    {
-                        "name": "maligngroup",
-                        "type": Maligngroup,
-                    },
-                    {
-                        "name": "malignmark",
-                        "type": Malignmark,
-                    },
-                    {
-                        "name": "ms",
-                        "type": Ms,
-                    },
-                    {
-                        "name": "mspace",
-                        "type": Mspace,
-                    },
-                    {
-                        "name": "mtext",
-                        "type": Mtext,
-                    },
-                    {
-                        "name": "mo",
-                        "type": Mo,
-                    },
-                    {
-                        "name": "mn",
-                        "type": Mn,
-                    },
-                    {
-                        "name": "mi",
-                        "type": Mi,
-                    },
-                    {
-                        "name": "semantics",
-                        "type": ForwardRef("Mrow.Semantics"),
-                    },
-                ),
-            }
-        )
-        annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "annotation",
-                        "type": Annotation,
-                    },
-                    {
-                        "name": "annotation-xml",
-                        "type": AnnotationXml,
-                    },
-                ),
-            },
-        )
-        id: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-                "id": True,
-            },
-        )
-        xref: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        class_value: list[str] = field(
-            default_factory=list,
-            metadata={
-                "name": "class",
-                "type": "Attribute",
-                "tokens": True,
-            },
-        )
-        style: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        href: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other_attributes: dict[str, str] = field(
-            default_factory=dict,
-            metadata={
-                "type": "Attributes",
-                "namespace": "##other",
-            },
-        )
-        encoding: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        definition_url: str | None = field(
-            default=None,
-            metadata={
-                "name": "definitionURL",
-                "type": "Attribute",
-            },
-        )
-        cd: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        name: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
 
 
 @dataclass(kw_only=True)
@@ -29028,7 +26996,7 @@ class Mfrac:
         | Mo
         | Mn
         | Mi
-        | Mfrac.Semantics
+        | SemanticsSemantics
     ] = field(
         default_factory=list,
         metadata={
@@ -29871,7 +27839,7 @@ class Mfrac:
                 },
                 {
                     "name": "semantics",
-                    "type": ForwardRef("Mfrac.Semantics"),
+                    "type": ForwardRef("SemanticsSemantics"),
                     "max_occurs": 2,
                 },
             ),
@@ -29964,944 +27932,6 @@ class Mfrac:
             "type": "Attribute",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Semantics:
-        choice: (
-            Apply
-            | Bind
-            | Ci
-            | Cn
-            | Csymbol
-            | Cbytes
-            | Cerror
-            | Cs
-            | Share
-            | Piecewise
-            | Declare
-            | Fn
-            | Reln
-            | Interval
-            | Moment
-            | Log
-            | Ln
-            | Image
-            | Codomain
-            | Domain
-            | Ident
-            | Inverse
-            | Lambda
-            | Compose
-            | Quotient
-            | Divide
-            | Minus
-            | Power
-            | Rem
-            | Root
-            | Factorial
-            | Abs
-            | Conjugate
-            | Arg
-            | Real
-            | Imaginary
-            | Floor
-            | Ceiling
-            | Exp
-            | Min
-            | Max
-            | Lcm
-            | Gcd
-            | Times
-            | Plus
-            | Xor
-            | Or
-            | And
-            | Not
-            | Equivalent
-            | Implies
-            | Exists
-            | Forall
-            | Leq
-            | Geq
-            | Lt
-            | Gt
-            | Eq
-            | Tendsto
-            | Factorof
-            | Approx
-            | Neq
-            | Int
-            | Diff
-            | Partialdiff
-            | Laplacian
-            | Curl
-            | Grad
-            | Divergence
-            | List
-            | Set
-            | Cartesianproduct
-            | Intersect
-            | Union
-            | Setdiff
-            | Notprsubset
-            | Notsubset
-            | Notin
-            | In
-            | Prsubset
-            | Subset
-            | Card
-            | Sum
-            | Product
-            | Limit
-            | Arctanh
-            | Arcsinh
-            | Arcsech
-            | Arcsec
-            | Arccsch
-            | Arccsc
-            | Arccoth
-            | Arccot
-            | Arccosh
-            | Arctan
-            | Arccos
-            | Arcsin
-            | Coth
-            | Csch
-            | Sech
-            | Tanh
-            | Cosh
-            | Sinh
-            | Cot
-            | Csc
-            | Sec
-            | Tan
-            | Cos
-            | Sin
-            | Mode
-            | Median
-            | Variance
-            | Sdev
-            | Mean
-            | Matrixrow
-            | Matrix
-            | Vector
-            | Transpose
-            | Determinant
-            | Selector
-            | Outerproduct
-            | Scalarproduct
-            | Vectorproduct
-            | Emptyset
-            | Primes
-            | Complexes
-            | Naturalnumbers
-            | Rationals
-            | Reals
-            | Integers
-            | Infinity
-            | Eulergamma
-            | Pi
-            | FalseType
-            | TrueType
-            | Notanumber
-            | Imaginaryi
-            | Exponentiale
-            | Maction
-            | Mlongdiv
-            | Mstack
-            | Mtable
-            | Mmultiscripts
-            | Munderover
-            | Mover
-            | Munder
-            | Msubsup
-            | Msup
-            | Msub
-            | Menclose
-            | Mfenced
-            | Mphantom
-            | Mpadded
-            | Merror
-            | Mstyle
-            | Mroot
-            | Msqrt
-            | Mfrac
-            | Mrow
-            | Maligngroup
-            | Malignmark
-            | Ms
-            | Mspace
-            | Mtext
-            | Mo
-            | Mn
-            | Mi
-            | Mfrac.Semantics
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "apply",
-                        "type": Apply,
-                    },
-                    {
-                        "name": "bind",
-                        "type": Bind,
-                    },
-                    {
-                        "name": "ci",
-                        "type": Ci,
-                    },
-                    {
-                        "name": "cn",
-                        "type": Cn,
-                    },
-                    {
-                        "name": "csymbol",
-                        "type": Csymbol,
-                    },
-                    {
-                        "name": "cbytes",
-                        "type": Cbytes,
-                    },
-                    {
-                        "name": "cerror",
-                        "type": Cerror,
-                    },
-                    {
-                        "name": "cs",
-                        "type": Cs,
-                    },
-                    {
-                        "name": "share",
-                        "type": Share,
-                    },
-                    {
-                        "name": "piecewise",
-                        "type": Piecewise,
-                    },
-                    {
-                        "name": "declare",
-                        "type": Declare,
-                    },
-                    {
-                        "name": "fn",
-                        "type": Fn,
-                    },
-                    {
-                        "name": "reln",
-                        "type": Reln,
-                    },
-                    {
-                        "name": "interval",
-                        "type": Interval,
-                    },
-                    {
-                        "name": "moment",
-                        "type": Moment,
-                    },
-                    {
-                        "name": "log",
-                        "type": Log,
-                    },
-                    {
-                        "name": "ln",
-                        "type": Ln,
-                    },
-                    {
-                        "name": "image",
-                        "type": Image,
-                    },
-                    {
-                        "name": "codomain",
-                        "type": Codomain,
-                    },
-                    {
-                        "name": "domain",
-                        "type": Domain,
-                    },
-                    {
-                        "name": "ident",
-                        "type": Ident,
-                    },
-                    {
-                        "name": "inverse",
-                        "type": Inverse,
-                    },
-                    {
-                        "name": "lambda",
-                        "type": Lambda,
-                    },
-                    {
-                        "name": "compose",
-                        "type": Compose,
-                    },
-                    {
-                        "name": "quotient",
-                        "type": Quotient,
-                    },
-                    {
-                        "name": "divide",
-                        "type": Divide,
-                    },
-                    {
-                        "name": "minus",
-                        "type": Minus,
-                    },
-                    {
-                        "name": "power",
-                        "type": Power,
-                    },
-                    {
-                        "name": "rem",
-                        "type": Rem,
-                    },
-                    {
-                        "name": "root",
-                        "type": Root,
-                    },
-                    {
-                        "name": "factorial",
-                        "type": Factorial,
-                    },
-                    {
-                        "name": "abs",
-                        "type": Abs,
-                    },
-                    {
-                        "name": "conjugate",
-                        "type": Conjugate,
-                    },
-                    {
-                        "name": "arg",
-                        "type": Arg,
-                    },
-                    {
-                        "name": "real",
-                        "type": Real,
-                    },
-                    {
-                        "name": "imaginary",
-                        "type": Imaginary,
-                    },
-                    {
-                        "name": "floor",
-                        "type": Floor,
-                    },
-                    {
-                        "name": "ceiling",
-                        "type": Ceiling,
-                    },
-                    {
-                        "name": "exp",
-                        "type": Exp,
-                    },
-                    {
-                        "name": "min",
-                        "type": Min,
-                    },
-                    {
-                        "name": "max",
-                        "type": Max,
-                    },
-                    {
-                        "name": "lcm",
-                        "type": Lcm,
-                    },
-                    {
-                        "name": "gcd",
-                        "type": Gcd,
-                    },
-                    {
-                        "name": "times",
-                        "type": Times,
-                    },
-                    {
-                        "name": "plus",
-                        "type": Plus,
-                    },
-                    {
-                        "name": "xor",
-                        "type": Xor,
-                    },
-                    {
-                        "name": "or",
-                        "type": Or,
-                    },
-                    {
-                        "name": "and",
-                        "type": And,
-                    },
-                    {
-                        "name": "not",
-                        "type": Not,
-                    },
-                    {
-                        "name": "equivalent",
-                        "type": Equivalent,
-                    },
-                    {
-                        "name": "implies",
-                        "type": Implies,
-                    },
-                    {
-                        "name": "exists",
-                        "type": Exists,
-                    },
-                    {
-                        "name": "forall",
-                        "type": Forall,
-                    },
-                    {
-                        "name": "leq",
-                        "type": Leq,
-                    },
-                    {
-                        "name": "geq",
-                        "type": Geq,
-                    },
-                    {
-                        "name": "lt",
-                        "type": Lt,
-                    },
-                    {
-                        "name": "gt",
-                        "type": Gt,
-                    },
-                    {
-                        "name": "eq",
-                        "type": Eq,
-                    },
-                    {
-                        "name": "tendsto",
-                        "type": Tendsto,
-                    },
-                    {
-                        "name": "factorof",
-                        "type": Factorof,
-                    },
-                    {
-                        "name": "approx",
-                        "type": Approx,
-                    },
-                    {
-                        "name": "neq",
-                        "type": Neq,
-                    },
-                    {
-                        "name": "int",
-                        "type": Int,
-                    },
-                    {
-                        "name": "diff",
-                        "type": Diff,
-                    },
-                    {
-                        "name": "partialdiff",
-                        "type": Partialdiff,
-                    },
-                    {
-                        "name": "laplacian",
-                        "type": Laplacian,
-                    },
-                    {
-                        "name": "curl",
-                        "type": Curl,
-                    },
-                    {
-                        "name": "grad",
-                        "type": Grad,
-                    },
-                    {
-                        "name": "divergence",
-                        "type": Divergence,
-                    },
-                    {
-                        "name": "list",
-                        "type": List,
-                    },
-                    {
-                        "name": "set",
-                        "type": Set,
-                    },
-                    {
-                        "name": "cartesianproduct",
-                        "type": Cartesianproduct,
-                    },
-                    {
-                        "name": "intersect",
-                        "type": Intersect,
-                    },
-                    {
-                        "name": "union",
-                        "type": Union,
-                    },
-                    {
-                        "name": "setdiff",
-                        "type": Setdiff,
-                    },
-                    {
-                        "name": "notprsubset",
-                        "type": Notprsubset,
-                    },
-                    {
-                        "name": "notsubset",
-                        "type": Notsubset,
-                    },
-                    {
-                        "name": "notin",
-                        "type": Notin,
-                    },
-                    {
-                        "name": "in",
-                        "type": In,
-                    },
-                    {
-                        "name": "prsubset",
-                        "type": Prsubset,
-                    },
-                    {
-                        "name": "subset",
-                        "type": Subset,
-                    },
-                    {
-                        "name": "card",
-                        "type": Card,
-                    },
-                    {
-                        "name": "sum",
-                        "type": Sum,
-                    },
-                    {
-                        "name": "product",
-                        "type": Product,
-                    },
-                    {
-                        "name": "limit",
-                        "type": Limit,
-                    },
-                    {
-                        "name": "arctanh",
-                        "type": Arctanh,
-                    },
-                    {
-                        "name": "arcsinh",
-                        "type": Arcsinh,
-                    },
-                    {
-                        "name": "arcsech",
-                        "type": Arcsech,
-                    },
-                    {
-                        "name": "arcsec",
-                        "type": Arcsec,
-                    },
-                    {
-                        "name": "arccsch",
-                        "type": Arccsch,
-                    },
-                    {
-                        "name": "arccsc",
-                        "type": Arccsc,
-                    },
-                    {
-                        "name": "arccoth",
-                        "type": Arccoth,
-                    },
-                    {
-                        "name": "arccot",
-                        "type": Arccot,
-                    },
-                    {
-                        "name": "arccosh",
-                        "type": Arccosh,
-                    },
-                    {
-                        "name": "arctan",
-                        "type": Arctan,
-                    },
-                    {
-                        "name": "arccos",
-                        "type": Arccos,
-                    },
-                    {
-                        "name": "arcsin",
-                        "type": Arcsin,
-                    },
-                    {
-                        "name": "coth",
-                        "type": Coth,
-                    },
-                    {
-                        "name": "csch",
-                        "type": Csch,
-                    },
-                    {
-                        "name": "sech",
-                        "type": Sech,
-                    },
-                    {
-                        "name": "tanh",
-                        "type": Tanh,
-                    },
-                    {
-                        "name": "cosh",
-                        "type": Cosh,
-                    },
-                    {
-                        "name": "sinh",
-                        "type": Sinh,
-                    },
-                    {
-                        "name": "cot",
-                        "type": Cot,
-                    },
-                    {
-                        "name": "csc",
-                        "type": Csc,
-                    },
-                    {
-                        "name": "sec",
-                        "type": Sec,
-                    },
-                    {
-                        "name": "tan",
-                        "type": Tan,
-                    },
-                    {
-                        "name": "cos",
-                        "type": Cos,
-                    },
-                    {
-                        "name": "sin",
-                        "type": Sin,
-                    },
-                    {
-                        "name": "mode",
-                        "type": Mode,
-                    },
-                    {
-                        "name": "median",
-                        "type": Median,
-                    },
-                    {
-                        "name": "variance",
-                        "type": Variance,
-                    },
-                    {
-                        "name": "sdev",
-                        "type": Sdev,
-                    },
-                    {
-                        "name": "mean",
-                        "type": Mean,
-                    },
-                    {
-                        "name": "matrixrow",
-                        "type": Matrixrow,
-                    },
-                    {
-                        "name": "matrix",
-                        "type": Matrix,
-                    },
-                    {
-                        "name": "vector",
-                        "type": Vector,
-                    },
-                    {
-                        "name": "transpose",
-                        "type": Transpose,
-                    },
-                    {
-                        "name": "determinant",
-                        "type": Determinant,
-                    },
-                    {
-                        "name": "selector",
-                        "type": Selector,
-                    },
-                    {
-                        "name": "outerproduct",
-                        "type": Outerproduct,
-                    },
-                    {
-                        "name": "scalarproduct",
-                        "type": Scalarproduct,
-                    },
-                    {
-                        "name": "vectorproduct",
-                        "type": Vectorproduct,
-                    },
-                    {
-                        "name": "emptyset",
-                        "type": Emptyset,
-                    },
-                    {
-                        "name": "primes",
-                        "type": Primes,
-                    },
-                    {
-                        "name": "complexes",
-                        "type": Complexes,
-                    },
-                    {
-                        "name": "naturalnumbers",
-                        "type": Naturalnumbers,
-                    },
-                    {
-                        "name": "rationals",
-                        "type": Rationals,
-                    },
-                    {
-                        "name": "reals",
-                        "type": Reals,
-                    },
-                    {
-                        "name": "integers",
-                        "type": Integers,
-                    },
-                    {
-                        "name": "infinity",
-                        "type": Infinity,
-                    },
-                    {
-                        "name": "eulergamma",
-                        "type": Eulergamma,
-                    },
-                    {
-                        "name": "pi",
-                        "type": Pi,
-                    },
-                    {
-                        "name": "false",
-                        "type": FalseType,
-                    },
-                    {
-                        "name": "true",
-                        "type": TrueType,
-                    },
-                    {
-                        "name": "notanumber",
-                        "type": Notanumber,
-                    },
-                    {
-                        "name": "imaginaryi",
-                        "type": Imaginaryi,
-                    },
-                    {
-                        "name": "exponentiale",
-                        "type": Exponentiale,
-                    },
-                    {
-                        "name": "maction",
-                        "type": ForwardRef("Maction"),
-                    },
-                    {
-                        "name": "mlongdiv",
-                        "type": ForwardRef("Mlongdiv"),
-                    },
-                    {
-                        "name": "mstack",
-                        "type": ForwardRef("Mstack"),
-                    },
-                    {
-                        "name": "mtable",
-                        "type": Mtable,
-                    },
-                    {
-                        "name": "mmultiscripts",
-                        "type": ForwardRef("Mmultiscripts"),
-                    },
-                    {
-                        "name": "munderover",
-                        "type": ForwardRef("Munderover"),
-                    },
-                    {
-                        "name": "mover",
-                        "type": ForwardRef("Mover"),
-                    },
-                    {
-                        "name": "munder",
-                        "type": ForwardRef("Munder"),
-                    },
-                    {
-                        "name": "msubsup",
-                        "type": ForwardRef("Msubsup"),
-                    },
-                    {
-                        "name": "msup",
-                        "type": ForwardRef("Msup"),
-                    },
-                    {
-                        "name": "msub",
-                        "type": ForwardRef("Msub"),
-                    },
-                    {
-                        "name": "menclose",
-                        "type": Menclose,
-                    },
-                    {
-                        "name": "mfenced",
-                        "type": ForwardRef("Mfenced"),
-                    },
-                    {
-                        "name": "mphantom",
-                        "type": Mphantom,
-                    },
-                    {
-                        "name": "mpadded",
-                        "type": Mpadded,
-                    },
-                    {
-                        "name": "merror",
-                        "type": Merror,
-                    },
-                    {
-                        "name": "mstyle",
-                        "type": Mstyle,
-                    },
-                    {
-                        "name": "mroot",
-                        "type": ForwardRef("Mroot"),
-                    },
-                    {
-                        "name": "msqrt",
-                        "type": Msqrt,
-                    },
-                    {
-                        "name": "mfrac",
-                        "type": ForwardRef("Mfrac"),
-                    },
-                    {
-                        "name": "mrow",
-                        "type": Mrow,
-                    },
-                    {
-                        "name": "maligngroup",
-                        "type": Maligngroup,
-                    },
-                    {
-                        "name": "malignmark",
-                        "type": Malignmark,
-                    },
-                    {
-                        "name": "ms",
-                        "type": Ms,
-                    },
-                    {
-                        "name": "mspace",
-                        "type": Mspace,
-                    },
-                    {
-                        "name": "mtext",
-                        "type": Mtext,
-                    },
-                    {
-                        "name": "mo",
-                        "type": Mo,
-                    },
-                    {
-                        "name": "mn",
-                        "type": Mn,
-                    },
-                    {
-                        "name": "mi",
-                        "type": Mi,
-                    },
-                    {
-                        "name": "semantics",
-                        "type": ForwardRef("Mfrac.Semantics"),
-                    },
-                ),
-            }
-        )
-        annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "annotation",
-                        "type": Annotation,
-                    },
-                    {
-                        "name": "annotation-xml",
-                        "type": AnnotationXml,
-                    },
-                ),
-            },
-        )
-        id: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-                "id": True,
-            },
-        )
-        xref: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        class_value: list[str] = field(
-            default_factory=list,
-            metadata={
-                "name": "class",
-                "type": "Attribute",
-                "tokens": True,
-            },
-        )
-        style: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        href: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other_attributes: dict[str, str] = field(
-            default_factory=dict,
-            metadata={
-                "type": "Attributes",
-                "namespace": "##other",
-            },
-        )
-        encoding: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        definition_url: str | None = field(
-            default=None,
-            metadata={
-                "name": "definitionURL",
-                "type": "Attribute",
-            },
-        )
-        cd: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        name: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
 
 
 @dataclass(kw_only=True)
@@ -31078,7 +28108,7 @@ class Mroot:
         | Mo
         | Mn
         | Mi
-        | Mroot.Semantics
+        | SemanticsSemantics
     ] = field(
         default_factory=list,
         metadata={
@@ -31921,7 +28951,7 @@ class Mroot:
                 },
                 {
                     "name": "semantics",
-                    "type": ForwardRef("Mroot.Semantics"),
+                    "type": ForwardRef("SemanticsSemantics"),
                     "max_occurs": 2,
                 },
             ),
@@ -31989,944 +29019,6 @@ class Mroot:
             "pattern": r"^(?:[\t\n\r ]*((#[0-9a-fA-F]{3}([0-9a-fA-F]{3})?)|[aA][qQ][uU][aA]|[bB][lL][aA][cC][kK]|[bB][lL][uU][eE]|[fF][uU][cC][hH][sS][iI][aA]|[gG][rR][aA][yY]|[gG][rR][eE][eE][nN]|[lL][iI][mM][eE]|[mM][aA][rR][oO][oO][nN]|[nN][aA][vV][yY]|[oO][lL][iI][vV][eE]|[pP][uU][rR][pP][lL][eE]|[rR][eE][dD]|[sS][iI][lL][vV][eE][rR]|[tT][eE][aA][lL]|[wW][hH][iI][tT][eE]|[yY][eE][lL][lL][oO][wW])[\t\n\r ]*)$",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Semantics:
-        choice: (
-            Apply
-            | Bind
-            | Ci
-            | Cn
-            | Csymbol
-            | Cbytes
-            | Cerror
-            | Cs
-            | Share
-            | Piecewise
-            | Declare
-            | Fn
-            | Reln
-            | Interval
-            | Moment
-            | Log
-            | Ln
-            | Image
-            | Codomain
-            | Domain
-            | Ident
-            | Inverse
-            | Lambda
-            | Compose
-            | Quotient
-            | Divide
-            | Minus
-            | Power
-            | Rem
-            | Root
-            | Factorial
-            | Abs
-            | Conjugate
-            | Arg
-            | Real
-            | Imaginary
-            | Floor
-            | Ceiling
-            | Exp
-            | Min
-            | Max
-            | Lcm
-            | Gcd
-            | Times
-            | Plus
-            | Xor
-            | Or
-            | And
-            | Not
-            | Equivalent
-            | Implies
-            | Exists
-            | Forall
-            | Leq
-            | Geq
-            | Lt
-            | Gt
-            | Eq
-            | Tendsto
-            | Factorof
-            | Approx
-            | Neq
-            | Int
-            | Diff
-            | Partialdiff
-            | Laplacian
-            | Curl
-            | Grad
-            | Divergence
-            | List
-            | Set
-            | Cartesianproduct
-            | Intersect
-            | Union
-            | Setdiff
-            | Notprsubset
-            | Notsubset
-            | Notin
-            | In
-            | Prsubset
-            | Subset
-            | Card
-            | Sum
-            | Product
-            | Limit
-            | Arctanh
-            | Arcsinh
-            | Arcsech
-            | Arcsec
-            | Arccsch
-            | Arccsc
-            | Arccoth
-            | Arccot
-            | Arccosh
-            | Arctan
-            | Arccos
-            | Arcsin
-            | Coth
-            | Csch
-            | Sech
-            | Tanh
-            | Cosh
-            | Sinh
-            | Cot
-            | Csc
-            | Sec
-            | Tan
-            | Cos
-            | Sin
-            | Mode
-            | Median
-            | Variance
-            | Sdev
-            | Mean
-            | Matrixrow
-            | Matrix
-            | Vector
-            | Transpose
-            | Determinant
-            | Selector
-            | Outerproduct
-            | Scalarproduct
-            | Vectorproduct
-            | Emptyset
-            | Primes
-            | Complexes
-            | Naturalnumbers
-            | Rationals
-            | Reals
-            | Integers
-            | Infinity
-            | Eulergamma
-            | Pi
-            | FalseType
-            | TrueType
-            | Notanumber
-            | Imaginaryi
-            | Exponentiale
-            | Maction
-            | Mlongdiv
-            | Mstack
-            | Mtable
-            | Mmultiscripts
-            | Munderover
-            | Mover
-            | Munder
-            | Msubsup
-            | Msup
-            | Msub
-            | Menclose
-            | Mfenced
-            | Mphantom
-            | Mpadded
-            | Merror
-            | Mstyle
-            | Mroot
-            | Msqrt
-            | Mfrac
-            | Mrow
-            | Maligngroup
-            | Malignmark
-            | Ms
-            | Mspace
-            | Mtext
-            | Mo
-            | Mn
-            | Mi
-            | Mroot.Semantics
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "apply",
-                        "type": Apply,
-                    },
-                    {
-                        "name": "bind",
-                        "type": Bind,
-                    },
-                    {
-                        "name": "ci",
-                        "type": Ci,
-                    },
-                    {
-                        "name": "cn",
-                        "type": Cn,
-                    },
-                    {
-                        "name": "csymbol",
-                        "type": Csymbol,
-                    },
-                    {
-                        "name": "cbytes",
-                        "type": Cbytes,
-                    },
-                    {
-                        "name": "cerror",
-                        "type": Cerror,
-                    },
-                    {
-                        "name": "cs",
-                        "type": Cs,
-                    },
-                    {
-                        "name": "share",
-                        "type": Share,
-                    },
-                    {
-                        "name": "piecewise",
-                        "type": Piecewise,
-                    },
-                    {
-                        "name": "declare",
-                        "type": Declare,
-                    },
-                    {
-                        "name": "fn",
-                        "type": Fn,
-                    },
-                    {
-                        "name": "reln",
-                        "type": Reln,
-                    },
-                    {
-                        "name": "interval",
-                        "type": Interval,
-                    },
-                    {
-                        "name": "moment",
-                        "type": Moment,
-                    },
-                    {
-                        "name": "log",
-                        "type": Log,
-                    },
-                    {
-                        "name": "ln",
-                        "type": Ln,
-                    },
-                    {
-                        "name": "image",
-                        "type": Image,
-                    },
-                    {
-                        "name": "codomain",
-                        "type": Codomain,
-                    },
-                    {
-                        "name": "domain",
-                        "type": Domain,
-                    },
-                    {
-                        "name": "ident",
-                        "type": Ident,
-                    },
-                    {
-                        "name": "inverse",
-                        "type": Inverse,
-                    },
-                    {
-                        "name": "lambda",
-                        "type": Lambda,
-                    },
-                    {
-                        "name": "compose",
-                        "type": Compose,
-                    },
-                    {
-                        "name": "quotient",
-                        "type": Quotient,
-                    },
-                    {
-                        "name": "divide",
-                        "type": Divide,
-                    },
-                    {
-                        "name": "minus",
-                        "type": Minus,
-                    },
-                    {
-                        "name": "power",
-                        "type": Power,
-                    },
-                    {
-                        "name": "rem",
-                        "type": Rem,
-                    },
-                    {
-                        "name": "root",
-                        "type": Root,
-                    },
-                    {
-                        "name": "factorial",
-                        "type": Factorial,
-                    },
-                    {
-                        "name": "abs",
-                        "type": Abs,
-                    },
-                    {
-                        "name": "conjugate",
-                        "type": Conjugate,
-                    },
-                    {
-                        "name": "arg",
-                        "type": Arg,
-                    },
-                    {
-                        "name": "real",
-                        "type": Real,
-                    },
-                    {
-                        "name": "imaginary",
-                        "type": Imaginary,
-                    },
-                    {
-                        "name": "floor",
-                        "type": Floor,
-                    },
-                    {
-                        "name": "ceiling",
-                        "type": Ceiling,
-                    },
-                    {
-                        "name": "exp",
-                        "type": Exp,
-                    },
-                    {
-                        "name": "min",
-                        "type": Min,
-                    },
-                    {
-                        "name": "max",
-                        "type": Max,
-                    },
-                    {
-                        "name": "lcm",
-                        "type": Lcm,
-                    },
-                    {
-                        "name": "gcd",
-                        "type": Gcd,
-                    },
-                    {
-                        "name": "times",
-                        "type": Times,
-                    },
-                    {
-                        "name": "plus",
-                        "type": Plus,
-                    },
-                    {
-                        "name": "xor",
-                        "type": Xor,
-                    },
-                    {
-                        "name": "or",
-                        "type": Or,
-                    },
-                    {
-                        "name": "and",
-                        "type": And,
-                    },
-                    {
-                        "name": "not",
-                        "type": Not,
-                    },
-                    {
-                        "name": "equivalent",
-                        "type": Equivalent,
-                    },
-                    {
-                        "name": "implies",
-                        "type": Implies,
-                    },
-                    {
-                        "name": "exists",
-                        "type": Exists,
-                    },
-                    {
-                        "name": "forall",
-                        "type": Forall,
-                    },
-                    {
-                        "name": "leq",
-                        "type": Leq,
-                    },
-                    {
-                        "name": "geq",
-                        "type": Geq,
-                    },
-                    {
-                        "name": "lt",
-                        "type": Lt,
-                    },
-                    {
-                        "name": "gt",
-                        "type": Gt,
-                    },
-                    {
-                        "name": "eq",
-                        "type": Eq,
-                    },
-                    {
-                        "name": "tendsto",
-                        "type": Tendsto,
-                    },
-                    {
-                        "name": "factorof",
-                        "type": Factorof,
-                    },
-                    {
-                        "name": "approx",
-                        "type": Approx,
-                    },
-                    {
-                        "name": "neq",
-                        "type": Neq,
-                    },
-                    {
-                        "name": "int",
-                        "type": Int,
-                    },
-                    {
-                        "name": "diff",
-                        "type": Diff,
-                    },
-                    {
-                        "name": "partialdiff",
-                        "type": Partialdiff,
-                    },
-                    {
-                        "name": "laplacian",
-                        "type": Laplacian,
-                    },
-                    {
-                        "name": "curl",
-                        "type": Curl,
-                    },
-                    {
-                        "name": "grad",
-                        "type": Grad,
-                    },
-                    {
-                        "name": "divergence",
-                        "type": Divergence,
-                    },
-                    {
-                        "name": "list",
-                        "type": List,
-                    },
-                    {
-                        "name": "set",
-                        "type": Set,
-                    },
-                    {
-                        "name": "cartesianproduct",
-                        "type": Cartesianproduct,
-                    },
-                    {
-                        "name": "intersect",
-                        "type": Intersect,
-                    },
-                    {
-                        "name": "union",
-                        "type": Union,
-                    },
-                    {
-                        "name": "setdiff",
-                        "type": Setdiff,
-                    },
-                    {
-                        "name": "notprsubset",
-                        "type": Notprsubset,
-                    },
-                    {
-                        "name": "notsubset",
-                        "type": Notsubset,
-                    },
-                    {
-                        "name": "notin",
-                        "type": Notin,
-                    },
-                    {
-                        "name": "in",
-                        "type": In,
-                    },
-                    {
-                        "name": "prsubset",
-                        "type": Prsubset,
-                    },
-                    {
-                        "name": "subset",
-                        "type": Subset,
-                    },
-                    {
-                        "name": "card",
-                        "type": Card,
-                    },
-                    {
-                        "name": "sum",
-                        "type": Sum,
-                    },
-                    {
-                        "name": "product",
-                        "type": Product,
-                    },
-                    {
-                        "name": "limit",
-                        "type": Limit,
-                    },
-                    {
-                        "name": "arctanh",
-                        "type": Arctanh,
-                    },
-                    {
-                        "name": "arcsinh",
-                        "type": Arcsinh,
-                    },
-                    {
-                        "name": "arcsech",
-                        "type": Arcsech,
-                    },
-                    {
-                        "name": "arcsec",
-                        "type": Arcsec,
-                    },
-                    {
-                        "name": "arccsch",
-                        "type": Arccsch,
-                    },
-                    {
-                        "name": "arccsc",
-                        "type": Arccsc,
-                    },
-                    {
-                        "name": "arccoth",
-                        "type": Arccoth,
-                    },
-                    {
-                        "name": "arccot",
-                        "type": Arccot,
-                    },
-                    {
-                        "name": "arccosh",
-                        "type": Arccosh,
-                    },
-                    {
-                        "name": "arctan",
-                        "type": Arctan,
-                    },
-                    {
-                        "name": "arccos",
-                        "type": Arccos,
-                    },
-                    {
-                        "name": "arcsin",
-                        "type": Arcsin,
-                    },
-                    {
-                        "name": "coth",
-                        "type": Coth,
-                    },
-                    {
-                        "name": "csch",
-                        "type": Csch,
-                    },
-                    {
-                        "name": "sech",
-                        "type": Sech,
-                    },
-                    {
-                        "name": "tanh",
-                        "type": Tanh,
-                    },
-                    {
-                        "name": "cosh",
-                        "type": Cosh,
-                    },
-                    {
-                        "name": "sinh",
-                        "type": Sinh,
-                    },
-                    {
-                        "name": "cot",
-                        "type": Cot,
-                    },
-                    {
-                        "name": "csc",
-                        "type": Csc,
-                    },
-                    {
-                        "name": "sec",
-                        "type": Sec,
-                    },
-                    {
-                        "name": "tan",
-                        "type": Tan,
-                    },
-                    {
-                        "name": "cos",
-                        "type": Cos,
-                    },
-                    {
-                        "name": "sin",
-                        "type": Sin,
-                    },
-                    {
-                        "name": "mode",
-                        "type": Mode,
-                    },
-                    {
-                        "name": "median",
-                        "type": Median,
-                    },
-                    {
-                        "name": "variance",
-                        "type": Variance,
-                    },
-                    {
-                        "name": "sdev",
-                        "type": Sdev,
-                    },
-                    {
-                        "name": "mean",
-                        "type": Mean,
-                    },
-                    {
-                        "name": "matrixrow",
-                        "type": Matrixrow,
-                    },
-                    {
-                        "name": "matrix",
-                        "type": Matrix,
-                    },
-                    {
-                        "name": "vector",
-                        "type": Vector,
-                    },
-                    {
-                        "name": "transpose",
-                        "type": Transpose,
-                    },
-                    {
-                        "name": "determinant",
-                        "type": Determinant,
-                    },
-                    {
-                        "name": "selector",
-                        "type": Selector,
-                    },
-                    {
-                        "name": "outerproduct",
-                        "type": Outerproduct,
-                    },
-                    {
-                        "name": "scalarproduct",
-                        "type": Scalarproduct,
-                    },
-                    {
-                        "name": "vectorproduct",
-                        "type": Vectorproduct,
-                    },
-                    {
-                        "name": "emptyset",
-                        "type": Emptyset,
-                    },
-                    {
-                        "name": "primes",
-                        "type": Primes,
-                    },
-                    {
-                        "name": "complexes",
-                        "type": Complexes,
-                    },
-                    {
-                        "name": "naturalnumbers",
-                        "type": Naturalnumbers,
-                    },
-                    {
-                        "name": "rationals",
-                        "type": Rationals,
-                    },
-                    {
-                        "name": "reals",
-                        "type": Reals,
-                    },
-                    {
-                        "name": "integers",
-                        "type": Integers,
-                    },
-                    {
-                        "name": "infinity",
-                        "type": Infinity,
-                    },
-                    {
-                        "name": "eulergamma",
-                        "type": Eulergamma,
-                    },
-                    {
-                        "name": "pi",
-                        "type": Pi,
-                    },
-                    {
-                        "name": "false",
-                        "type": FalseType,
-                    },
-                    {
-                        "name": "true",
-                        "type": TrueType,
-                    },
-                    {
-                        "name": "notanumber",
-                        "type": Notanumber,
-                    },
-                    {
-                        "name": "imaginaryi",
-                        "type": Imaginaryi,
-                    },
-                    {
-                        "name": "exponentiale",
-                        "type": Exponentiale,
-                    },
-                    {
-                        "name": "maction",
-                        "type": ForwardRef("Maction"),
-                    },
-                    {
-                        "name": "mlongdiv",
-                        "type": ForwardRef("Mlongdiv"),
-                    },
-                    {
-                        "name": "mstack",
-                        "type": ForwardRef("Mstack"),
-                    },
-                    {
-                        "name": "mtable",
-                        "type": Mtable,
-                    },
-                    {
-                        "name": "mmultiscripts",
-                        "type": ForwardRef("Mmultiscripts"),
-                    },
-                    {
-                        "name": "munderover",
-                        "type": ForwardRef("Munderover"),
-                    },
-                    {
-                        "name": "mover",
-                        "type": ForwardRef("Mover"),
-                    },
-                    {
-                        "name": "munder",
-                        "type": ForwardRef("Munder"),
-                    },
-                    {
-                        "name": "msubsup",
-                        "type": ForwardRef("Msubsup"),
-                    },
-                    {
-                        "name": "msup",
-                        "type": ForwardRef("Msup"),
-                    },
-                    {
-                        "name": "msub",
-                        "type": ForwardRef("Msub"),
-                    },
-                    {
-                        "name": "menclose",
-                        "type": Menclose,
-                    },
-                    {
-                        "name": "mfenced",
-                        "type": ForwardRef("Mfenced"),
-                    },
-                    {
-                        "name": "mphantom",
-                        "type": Mphantom,
-                    },
-                    {
-                        "name": "mpadded",
-                        "type": Mpadded,
-                    },
-                    {
-                        "name": "merror",
-                        "type": Merror,
-                    },
-                    {
-                        "name": "mstyle",
-                        "type": Mstyle,
-                    },
-                    {
-                        "name": "mroot",
-                        "type": ForwardRef("Mroot"),
-                    },
-                    {
-                        "name": "msqrt",
-                        "type": Msqrt,
-                    },
-                    {
-                        "name": "mfrac",
-                        "type": Mfrac,
-                    },
-                    {
-                        "name": "mrow",
-                        "type": Mrow,
-                    },
-                    {
-                        "name": "maligngroup",
-                        "type": Maligngroup,
-                    },
-                    {
-                        "name": "malignmark",
-                        "type": Malignmark,
-                    },
-                    {
-                        "name": "ms",
-                        "type": Ms,
-                    },
-                    {
-                        "name": "mspace",
-                        "type": Mspace,
-                    },
-                    {
-                        "name": "mtext",
-                        "type": Mtext,
-                    },
-                    {
-                        "name": "mo",
-                        "type": Mo,
-                    },
-                    {
-                        "name": "mn",
-                        "type": Mn,
-                    },
-                    {
-                        "name": "mi",
-                        "type": Mi,
-                    },
-                    {
-                        "name": "semantics",
-                        "type": ForwardRef("Mroot.Semantics"),
-                    },
-                ),
-            }
-        )
-        annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "annotation",
-                        "type": Annotation,
-                    },
-                    {
-                        "name": "annotation-xml",
-                        "type": AnnotationXml,
-                    },
-                ),
-            },
-        )
-        id: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-                "id": True,
-            },
-        )
-        xref: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        class_value: list[str] = field(
-            default_factory=list,
-            metadata={
-                "name": "class",
-                "type": "Attribute",
-                "tokens": True,
-            },
-        )
-        style: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        href: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other_attributes: dict[str, str] = field(
-            default_factory=dict,
-            metadata={
-                "type": "Attributes",
-                "namespace": "##other",
-            },
-        )
-        encoding: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        definition_url: str | None = field(
-            default=None,
-            metadata={
-                "name": "definitionURL",
-                "type": "Attribute",
-            },
-        )
-        cd: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        name: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
 
 
 @dataclass(kw_only=True)
@@ -33103,7 +29195,7 @@ class Mfenced:
         | Mo
         | Mn
         | Mi
-        | Mfenced.Semantics
+        | SemanticsSemantics
     ] = field(
         default_factory=list,
         metadata={
@@ -33779,7 +29871,7 @@ class Mfenced:
                 },
                 {
                     "name": "semantics",
-                    "type": ForwardRef("Mfenced.Semantics"),
+                    "type": ForwardRef("SemanticsSemantics"),
                 },
             ),
         },
@@ -33862,944 +29954,6 @@ class Mfenced:
             "type": "Attribute",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Semantics:
-        choice: (
-            Apply
-            | Bind
-            | Ci
-            | Cn
-            | Csymbol
-            | Cbytes
-            | Cerror
-            | Cs
-            | Share
-            | Piecewise
-            | Declare
-            | Fn
-            | Reln
-            | Interval
-            | Moment
-            | Log
-            | Ln
-            | Image
-            | Codomain
-            | Domain
-            | Ident
-            | Inverse
-            | Lambda
-            | Compose
-            | Quotient
-            | Divide
-            | Minus
-            | Power
-            | Rem
-            | Root
-            | Factorial
-            | Abs
-            | Conjugate
-            | Arg
-            | Real
-            | Imaginary
-            | Floor
-            | Ceiling
-            | Exp
-            | Min
-            | Max
-            | Lcm
-            | Gcd
-            | Times
-            | Plus
-            | Xor
-            | Or
-            | And
-            | Not
-            | Equivalent
-            | Implies
-            | Exists
-            | Forall
-            | Leq
-            | Geq
-            | Lt
-            | Gt
-            | Eq
-            | Tendsto
-            | Factorof
-            | Approx
-            | Neq
-            | Int
-            | Diff
-            | Partialdiff
-            | Laplacian
-            | Curl
-            | Grad
-            | Divergence
-            | List
-            | Set
-            | Cartesianproduct
-            | Intersect
-            | Union
-            | Setdiff
-            | Notprsubset
-            | Notsubset
-            | Notin
-            | In
-            | Prsubset
-            | Subset
-            | Card
-            | Sum
-            | Product
-            | Limit
-            | Arctanh
-            | Arcsinh
-            | Arcsech
-            | Arcsec
-            | Arccsch
-            | Arccsc
-            | Arccoth
-            | Arccot
-            | Arccosh
-            | Arctan
-            | Arccos
-            | Arcsin
-            | Coth
-            | Csch
-            | Sech
-            | Tanh
-            | Cosh
-            | Sinh
-            | Cot
-            | Csc
-            | Sec
-            | Tan
-            | Cos
-            | Sin
-            | Mode
-            | Median
-            | Variance
-            | Sdev
-            | Mean
-            | Matrixrow
-            | Matrix
-            | Vector
-            | Transpose
-            | Determinant
-            | Selector
-            | Outerproduct
-            | Scalarproduct
-            | Vectorproduct
-            | Emptyset
-            | Primes
-            | Complexes
-            | Naturalnumbers
-            | Rationals
-            | Reals
-            | Integers
-            | Infinity
-            | Eulergamma
-            | Pi
-            | FalseType
-            | TrueType
-            | Notanumber
-            | Imaginaryi
-            | Exponentiale
-            | Maction
-            | Mlongdiv
-            | Mstack
-            | Mtable
-            | Mmultiscripts
-            | Munderover
-            | Mover
-            | Munder
-            | Msubsup
-            | Msup
-            | Msub
-            | Menclose
-            | Mfenced
-            | Mphantom
-            | Mpadded
-            | Merror
-            | Mstyle
-            | Mroot
-            | Msqrt
-            | Mfrac
-            | Mrow
-            | Maligngroup
-            | Malignmark
-            | Ms
-            | Mspace
-            | Mtext
-            | Mo
-            | Mn
-            | Mi
-            | Mfenced.Semantics
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "apply",
-                        "type": Apply,
-                    },
-                    {
-                        "name": "bind",
-                        "type": Bind,
-                    },
-                    {
-                        "name": "ci",
-                        "type": Ci,
-                    },
-                    {
-                        "name": "cn",
-                        "type": Cn,
-                    },
-                    {
-                        "name": "csymbol",
-                        "type": Csymbol,
-                    },
-                    {
-                        "name": "cbytes",
-                        "type": Cbytes,
-                    },
-                    {
-                        "name": "cerror",
-                        "type": Cerror,
-                    },
-                    {
-                        "name": "cs",
-                        "type": Cs,
-                    },
-                    {
-                        "name": "share",
-                        "type": Share,
-                    },
-                    {
-                        "name": "piecewise",
-                        "type": Piecewise,
-                    },
-                    {
-                        "name": "declare",
-                        "type": Declare,
-                    },
-                    {
-                        "name": "fn",
-                        "type": Fn,
-                    },
-                    {
-                        "name": "reln",
-                        "type": Reln,
-                    },
-                    {
-                        "name": "interval",
-                        "type": Interval,
-                    },
-                    {
-                        "name": "moment",
-                        "type": Moment,
-                    },
-                    {
-                        "name": "log",
-                        "type": Log,
-                    },
-                    {
-                        "name": "ln",
-                        "type": Ln,
-                    },
-                    {
-                        "name": "image",
-                        "type": Image,
-                    },
-                    {
-                        "name": "codomain",
-                        "type": Codomain,
-                    },
-                    {
-                        "name": "domain",
-                        "type": Domain,
-                    },
-                    {
-                        "name": "ident",
-                        "type": Ident,
-                    },
-                    {
-                        "name": "inverse",
-                        "type": Inverse,
-                    },
-                    {
-                        "name": "lambda",
-                        "type": Lambda,
-                    },
-                    {
-                        "name": "compose",
-                        "type": Compose,
-                    },
-                    {
-                        "name": "quotient",
-                        "type": Quotient,
-                    },
-                    {
-                        "name": "divide",
-                        "type": Divide,
-                    },
-                    {
-                        "name": "minus",
-                        "type": Minus,
-                    },
-                    {
-                        "name": "power",
-                        "type": Power,
-                    },
-                    {
-                        "name": "rem",
-                        "type": Rem,
-                    },
-                    {
-                        "name": "root",
-                        "type": Root,
-                    },
-                    {
-                        "name": "factorial",
-                        "type": Factorial,
-                    },
-                    {
-                        "name": "abs",
-                        "type": Abs,
-                    },
-                    {
-                        "name": "conjugate",
-                        "type": Conjugate,
-                    },
-                    {
-                        "name": "arg",
-                        "type": Arg,
-                    },
-                    {
-                        "name": "real",
-                        "type": Real,
-                    },
-                    {
-                        "name": "imaginary",
-                        "type": Imaginary,
-                    },
-                    {
-                        "name": "floor",
-                        "type": Floor,
-                    },
-                    {
-                        "name": "ceiling",
-                        "type": Ceiling,
-                    },
-                    {
-                        "name": "exp",
-                        "type": Exp,
-                    },
-                    {
-                        "name": "min",
-                        "type": Min,
-                    },
-                    {
-                        "name": "max",
-                        "type": Max,
-                    },
-                    {
-                        "name": "lcm",
-                        "type": Lcm,
-                    },
-                    {
-                        "name": "gcd",
-                        "type": Gcd,
-                    },
-                    {
-                        "name": "times",
-                        "type": Times,
-                    },
-                    {
-                        "name": "plus",
-                        "type": Plus,
-                    },
-                    {
-                        "name": "xor",
-                        "type": Xor,
-                    },
-                    {
-                        "name": "or",
-                        "type": Or,
-                    },
-                    {
-                        "name": "and",
-                        "type": And,
-                    },
-                    {
-                        "name": "not",
-                        "type": Not,
-                    },
-                    {
-                        "name": "equivalent",
-                        "type": Equivalent,
-                    },
-                    {
-                        "name": "implies",
-                        "type": Implies,
-                    },
-                    {
-                        "name": "exists",
-                        "type": Exists,
-                    },
-                    {
-                        "name": "forall",
-                        "type": Forall,
-                    },
-                    {
-                        "name": "leq",
-                        "type": Leq,
-                    },
-                    {
-                        "name": "geq",
-                        "type": Geq,
-                    },
-                    {
-                        "name": "lt",
-                        "type": Lt,
-                    },
-                    {
-                        "name": "gt",
-                        "type": Gt,
-                    },
-                    {
-                        "name": "eq",
-                        "type": Eq,
-                    },
-                    {
-                        "name": "tendsto",
-                        "type": Tendsto,
-                    },
-                    {
-                        "name": "factorof",
-                        "type": Factorof,
-                    },
-                    {
-                        "name": "approx",
-                        "type": Approx,
-                    },
-                    {
-                        "name": "neq",
-                        "type": Neq,
-                    },
-                    {
-                        "name": "int",
-                        "type": Int,
-                    },
-                    {
-                        "name": "diff",
-                        "type": Diff,
-                    },
-                    {
-                        "name": "partialdiff",
-                        "type": Partialdiff,
-                    },
-                    {
-                        "name": "laplacian",
-                        "type": Laplacian,
-                    },
-                    {
-                        "name": "curl",
-                        "type": Curl,
-                    },
-                    {
-                        "name": "grad",
-                        "type": Grad,
-                    },
-                    {
-                        "name": "divergence",
-                        "type": Divergence,
-                    },
-                    {
-                        "name": "list",
-                        "type": List,
-                    },
-                    {
-                        "name": "set",
-                        "type": Set,
-                    },
-                    {
-                        "name": "cartesianproduct",
-                        "type": Cartesianproduct,
-                    },
-                    {
-                        "name": "intersect",
-                        "type": Intersect,
-                    },
-                    {
-                        "name": "union",
-                        "type": Union,
-                    },
-                    {
-                        "name": "setdiff",
-                        "type": Setdiff,
-                    },
-                    {
-                        "name": "notprsubset",
-                        "type": Notprsubset,
-                    },
-                    {
-                        "name": "notsubset",
-                        "type": Notsubset,
-                    },
-                    {
-                        "name": "notin",
-                        "type": Notin,
-                    },
-                    {
-                        "name": "in",
-                        "type": In,
-                    },
-                    {
-                        "name": "prsubset",
-                        "type": Prsubset,
-                    },
-                    {
-                        "name": "subset",
-                        "type": Subset,
-                    },
-                    {
-                        "name": "card",
-                        "type": Card,
-                    },
-                    {
-                        "name": "sum",
-                        "type": Sum,
-                    },
-                    {
-                        "name": "product",
-                        "type": Product,
-                    },
-                    {
-                        "name": "limit",
-                        "type": Limit,
-                    },
-                    {
-                        "name": "arctanh",
-                        "type": Arctanh,
-                    },
-                    {
-                        "name": "arcsinh",
-                        "type": Arcsinh,
-                    },
-                    {
-                        "name": "arcsech",
-                        "type": Arcsech,
-                    },
-                    {
-                        "name": "arcsec",
-                        "type": Arcsec,
-                    },
-                    {
-                        "name": "arccsch",
-                        "type": Arccsch,
-                    },
-                    {
-                        "name": "arccsc",
-                        "type": Arccsc,
-                    },
-                    {
-                        "name": "arccoth",
-                        "type": Arccoth,
-                    },
-                    {
-                        "name": "arccot",
-                        "type": Arccot,
-                    },
-                    {
-                        "name": "arccosh",
-                        "type": Arccosh,
-                    },
-                    {
-                        "name": "arctan",
-                        "type": Arctan,
-                    },
-                    {
-                        "name": "arccos",
-                        "type": Arccos,
-                    },
-                    {
-                        "name": "arcsin",
-                        "type": Arcsin,
-                    },
-                    {
-                        "name": "coth",
-                        "type": Coth,
-                    },
-                    {
-                        "name": "csch",
-                        "type": Csch,
-                    },
-                    {
-                        "name": "sech",
-                        "type": Sech,
-                    },
-                    {
-                        "name": "tanh",
-                        "type": Tanh,
-                    },
-                    {
-                        "name": "cosh",
-                        "type": Cosh,
-                    },
-                    {
-                        "name": "sinh",
-                        "type": Sinh,
-                    },
-                    {
-                        "name": "cot",
-                        "type": Cot,
-                    },
-                    {
-                        "name": "csc",
-                        "type": Csc,
-                    },
-                    {
-                        "name": "sec",
-                        "type": Sec,
-                    },
-                    {
-                        "name": "tan",
-                        "type": Tan,
-                    },
-                    {
-                        "name": "cos",
-                        "type": Cos,
-                    },
-                    {
-                        "name": "sin",
-                        "type": Sin,
-                    },
-                    {
-                        "name": "mode",
-                        "type": Mode,
-                    },
-                    {
-                        "name": "median",
-                        "type": Median,
-                    },
-                    {
-                        "name": "variance",
-                        "type": Variance,
-                    },
-                    {
-                        "name": "sdev",
-                        "type": Sdev,
-                    },
-                    {
-                        "name": "mean",
-                        "type": Mean,
-                    },
-                    {
-                        "name": "matrixrow",
-                        "type": Matrixrow,
-                    },
-                    {
-                        "name": "matrix",
-                        "type": Matrix,
-                    },
-                    {
-                        "name": "vector",
-                        "type": Vector,
-                    },
-                    {
-                        "name": "transpose",
-                        "type": Transpose,
-                    },
-                    {
-                        "name": "determinant",
-                        "type": Determinant,
-                    },
-                    {
-                        "name": "selector",
-                        "type": Selector,
-                    },
-                    {
-                        "name": "outerproduct",
-                        "type": Outerproduct,
-                    },
-                    {
-                        "name": "scalarproduct",
-                        "type": Scalarproduct,
-                    },
-                    {
-                        "name": "vectorproduct",
-                        "type": Vectorproduct,
-                    },
-                    {
-                        "name": "emptyset",
-                        "type": Emptyset,
-                    },
-                    {
-                        "name": "primes",
-                        "type": Primes,
-                    },
-                    {
-                        "name": "complexes",
-                        "type": Complexes,
-                    },
-                    {
-                        "name": "naturalnumbers",
-                        "type": Naturalnumbers,
-                    },
-                    {
-                        "name": "rationals",
-                        "type": Rationals,
-                    },
-                    {
-                        "name": "reals",
-                        "type": Reals,
-                    },
-                    {
-                        "name": "integers",
-                        "type": Integers,
-                    },
-                    {
-                        "name": "infinity",
-                        "type": Infinity,
-                    },
-                    {
-                        "name": "eulergamma",
-                        "type": Eulergamma,
-                    },
-                    {
-                        "name": "pi",
-                        "type": Pi,
-                    },
-                    {
-                        "name": "false",
-                        "type": FalseType,
-                    },
-                    {
-                        "name": "true",
-                        "type": TrueType,
-                    },
-                    {
-                        "name": "notanumber",
-                        "type": Notanumber,
-                    },
-                    {
-                        "name": "imaginaryi",
-                        "type": Imaginaryi,
-                    },
-                    {
-                        "name": "exponentiale",
-                        "type": Exponentiale,
-                    },
-                    {
-                        "name": "maction",
-                        "type": ForwardRef("Maction"),
-                    },
-                    {
-                        "name": "mlongdiv",
-                        "type": ForwardRef("Mlongdiv"),
-                    },
-                    {
-                        "name": "mstack",
-                        "type": ForwardRef("Mstack"),
-                    },
-                    {
-                        "name": "mtable",
-                        "type": Mtable,
-                    },
-                    {
-                        "name": "mmultiscripts",
-                        "type": ForwardRef("Mmultiscripts"),
-                    },
-                    {
-                        "name": "munderover",
-                        "type": ForwardRef("Munderover"),
-                    },
-                    {
-                        "name": "mover",
-                        "type": ForwardRef("Mover"),
-                    },
-                    {
-                        "name": "munder",
-                        "type": ForwardRef("Munder"),
-                    },
-                    {
-                        "name": "msubsup",
-                        "type": ForwardRef("Msubsup"),
-                    },
-                    {
-                        "name": "msup",
-                        "type": ForwardRef("Msup"),
-                    },
-                    {
-                        "name": "msub",
-                        "type": ForwardRef("Msub"),
-                    },
-                    {
-                        "name": "menclose",
-                        "type": Menclose,
-                    },
-                    {
-                        "name": "mfenced",
-                        "type": ForwardRef("Mfenced"),
-                    },
-                    {
-                        "name": "mphantom",
-                        "type": Mphantom,
-                    },
-                    {
-                        "name": "mpadded",
-                        "type": Mpadded,
-                    },
-                    {
-                        "name": "merror",
-                        "type": Merror,
-                    },
-                    {
-                        "name": "mstyle",
-                        "type": Mstyle,
-                    },
-                    {
-                        "name": "mroot",
-                        "type": Mroot,
-                    },
-                    {
-                        "name": "msqrt",
-                        "type": Msqrt,
-                    },
-                    {
-                        "name": "mfrac",
-                        "type": Mfrac,
-                    },
-                    {
-                        "name": "mrow",
-                        "type": Mrow,
-                    },
-                    {
-                        "name": "maligngroup",
-                        "type": Maligngroup,
-                    },
-                    {
-                        "name": "malignmark",
-                        "type": Malignmark,
-                    },
-                    {
-                        "name": "ms",
-                        "type": Ms,
-                    },
-                    {
-                        "name": "mspace",
-                        "type": Mspace,
-                    },
-                    {
-                        "name": "mtext",
-                        "type": Mtext,
-                    },
-                    {
-                        "name": "mo",
-                        "type": Mo,
-                    },
-                    {
-                        "name": "mn",
-                        "type": Mn,
-                    },
-                    {
-                        "name": "mi",
-                        "type": Mi,
-                    },
-                    {
-                        "name": "semantics",
-                        "type": ForwardRef("Mfenced.Semantics"),
-                    },
-                ),
-            }
-        )
-        annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "annotation",
-                        "type": Annotation,
-                    },
-                    {
-                        "name": "annotation-xml",
-                        "type": AnnotationXml,
-                    },
-                ),
-            },
-        )
-        id: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-                "id": True,
-            },
-        )
-        xref: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        class_value: list[str] = field(
-            default_factory=list,
-            metadata={
-                "name": "class",
-                "type": "Attribute",
-                "tokens": True,
-            },
-        )
-        style: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        href: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other_attributes: dict[str, str] = field(
-            default_factory=dict,
-            metadata={
-                "type": "Attributes",
-                "namespace": "##other",
-            },
-        )
-        encoding: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        definition_url: str | None = field(
-            default=None,
-            metadata={
-                "name": "definitionURL",
-                "type": "Attribute",
-            },
-        )
-        cd: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        name: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
 
 
 @dataclass(kw_only=True)
@@ -34976,7 +30130,7 @@ class Msub:
         | Mo
         | Mn
         | Mi
-        | Msub.Semantics
+        | SemanticsSemantics
     ] = field(
         default_factory=list,
         metadata={
@@ -35819,7 +30973,7 @@ class Msub:
                 },
                 {
                     "name": "semantics",
-                    "type": ForwardRef("Msub.Semantics"),
+                    "type": ForwardRef("SemanticsSemantics"),
                     "max_occurs": 2,
                 },
             ),
@@ -35894,944 +31048,6 @@ class Msub:
             "pattern": r"^(?:[\t\n\r ]*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)[\t\n\r ]*)$",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Semantics:
-        choice: (
-            Apply
-            | Bind
-            | Ci
-            | Cn
-            | Csymbol
-            | Cbytes
-            | Cerror
-            | Cs
-            | Share
-            | Piecewise
-            | Declare
-            | Fn
-            | Reln
-            | Interval
-            | Moment
-            | Log
-            | Ln
-            | Image
-            | Codomain
-            | Domain
-            | Ident
-            | Inverse
-            | Lambda
-            | Compose
-            | Quotient
-            | Divide
-            | Minus
-            | Power
-            | Rem
-            | Root
-            | Factorial
-            | Abs
-            | Conjugate
-            | Arg
-            | Real
-            | Imaginary
-            | Floor
-            | Ceiling
-            | Exp
-            | Min
-            | Max
-            | Lcm
-            | Gcd
-            | Times
-            | Plus
-            | Xor
-            | Or
-            | And
-            | Not
-            | Equivalent
-            | Implies
-            | Exists
-            | Forall
-            | Leq
-            | Geq
-            | Lt
-            | Gt
-            | Eq
-            | Tendsto
-            | Factorof
-            | Approx
-            | Neq
-            | Int
-            | Diff
-            | Partialdiff
-            | Laplacian
-            | Curl
-            | Grad
-            | Divergence
-            | List
-            | Set
-            | Cartesianproduct
-            | Intersect
-            | Union
-            | Setdiff
-            | Notprsubset
-            | Notsubset
-            | Notin
-            | In
-            | Prsubset
-            | Subset
-            | Card
-            | Sum
-            | Product
-            | Limit
-            | Arctanh
-            | Arcsinh
-            | Arcsech
-            | Arcsec
-            | Arccsch
-            | Arccsc
-            | Arccoth
-            | Arccot
-            | Arccosh
-            | Arctan
-            | Arccos
-            | Arcsin
-            | Coth
-            | Csch
-            | Sech
-            | Tanh
-            | Cosh
-            | Sinh
-            | Cot
-            | Csc
-            | Sec
-            | Tan
-            | Cos
-            | Sin
-            | Mode
-            | Median
-            | Variance
-            | Sdev
-            | Mean
-            | Matrixrow
-            | Matrix
-            | Vector
-            | Transpose
-            | Determinant
-            | Selector
-            | Outerproduct
-            | Scalarproduct
-            | Vectorproduct
-            | Emptyset
-            | Primes
-            | Complexes
-            | Naturalnumbers
-            | Rationals
-            | Reals
-            | Integers
-            | Infinity
-            | Eulergamma
-            | Pi
-            | FalseType
-            | TrueType
-            | Notanumber
-            | Imaginaryi
-            | Exponentiale
-            | Maction
-            | Mlongdiv
-            | Mstack
-            | Mtable
-            | Mmultiscripts
-            | Munderover
-            | Mover
-            | Munder
-            | Msubsup
-            | Msup
-            | Msub
-            | Menclose
-            | Mfenced
-            | Mphantom
-            | Mpadded
-            | Merror
-            | Mstyle
-            | Mroot
-            | Msqrt
-            | Mfrac
-            | Mrow
-            | Maligngroup
-            | Malignmark
-            | Ms
-            | Mspace
-            | Mtext
-            | Mo
-            | Mn
-            | Mi
-            | Msub.Semantics
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "apply",
-                        "type": Apply,
-                    },
-                    {
-                        "name": "bind",
-                        "type": Bind,
-                    },
-                    {
-                        "name": "ci",
-                        "type": Ci,
-                    },
-                    {
-                        "name": "cn",
-                        "type": Cn,
-                    },
-                    {
-                        "name": "csymbol",
-                        "type": Csymbol,
-                    },
-                    {
-                        "name": "cbytes",
-                        "type": Cbytes,
-                    },
-                    {
-                        "name": "cerror",
-                        "type": Cerror,
-                    },
-                    {
-                        "name": "cs",
-                        "type": Cs,
-                    },
-                    {
-                        "name": "share",
-                        "type": Share,
-                    },
-                    {
-                        "name": "piecewise",
-                        "type": Piecewise,
-                    },
-                    {
-                        "name": "declare",
-                        "type": Declare,
-                    },
-                    {
-                        "name": "fn",
-                        "type": Fn,
-                    },
-                    {
-                        "name": "reln",
-                        "type": Reln,
-                    },
-                    {
-                        "name": "interval",
-                        "type": Interval,
-                    },
-                    {
-                        "name": "moment",
-                        "type": Moment,
-                    },
-                    {
-                        "name": "log",
-                        "type": Log,
-                    },
-                    {
-                        "name": "ln",
-                        "type": Ln,
-                    },
-                    {
-                        "name": "image",
-                        "type": Image,
-                    },
-                    {
-                        "name": "codomain",
-                        "type": Codomain,
-                    },
-                    {
-                        "name": "domain",
-                        "type": Domain,
-                    },
-                    {
-                        "name": "ident",
-                        "type": Ident,
-                    },
-                    {
-                        "name": "inverse",
-                        "type": Inverse,
-                    },
-                    {
-                        "name": "lambda",
-                        "type": Lambda,
-                    },
-                    {
-                        "name": "compose",
-                        "type": Compose,
-                    },
-                    {
-                        "name": "quotient",
-                        "type": Quotient,
-                    },
-                    {
-                        "name": "divide",
-                        "type": Divide,
-                    },
-                    {
-                        "name": "minus",
-                        "type": Minus,
-                    },
-                    {
-                        "name": "power",
-                        "type": Power,
-                    },
-                    {
-                        "name": "rem",
-                        "type": Rem,
-                    },
-                    {
-                        "name": "root",
-                        "type": Root,
-                    },
-                    {
-                        "name": "factorial",
-                        "type": Factorial,
-                    },
-                    {
-                        "name": "abs",
-                        "type": Abs,
-                    },
-                    {
-                        "name": "conjugate",
-                        "type": Conjugate,
-                    },
-                    {
-                        "name": "arg",
-                        "type": Arg,
-                    },
-                    {
-                        "name": "real",
-                        "type": Real,
-                    },
-                    {
-                        "name": "imaginary",
-                        "type": Imaginary,
-                    },
-                    {
-                        "name": "floor",
-                        "type": Floor,
-                    },
-                    {
-                        "name": "ceiling",
-                        "type": Ceiling,
-                    },
-                    {
-                        "name": "exp",
-                        "type": Exp,
-                    },
-                    {
-                        "name": "min",
-                        "type": Min,
-                    },
-                    {
-                        "name": "max",
-                        "type": Max,
-                    },
-                    {
-                        "name": "lcm",
-                        "type": Lcm,
-                    },
-                    {
-                        "name": "gcd",
-                        "type": Gcd,
-                    },
-                    {
-                        "name": "times",
-                        "type": Times,
-                    },
-                    {
-                        "name": "plus",
-                        "type": Plus,
-                    },
-                    {
-                        "name": "xor",
-                        "type": Xor,
-                    },
-                    {
-                        "name": "or",
-                        "type": Or,
-                    },
-                    {
-                        "name": "and",
-                        "type": And,
-                    },
-                    {
-                        "name": "not",
-                        "type": Not,
-                    },
-                    {
-                        "name": "equivalent",
-                        "type": Equivalent,
-                    },
-                    {
-                        "name": "implies",
-                        "type": Implies,
-                    },
-                    {
-                        "name": "exists",
-                        "type": Exists,
-                    },
-                    {
-                        "name": "forall",
-                        "type": Forall,
-                    },
-                    {
-                        "name": "leq",
-                        "type": Leq,
-                    },
-                    {
-                        "name": "geq",
-                        "type": Geq,
-                    },
-                    {
-                        "name": "lt",
-                        "type": Lt,
-                    },
-                    {
-                        "name": "gt",
-                        "type": Gt,
-                    },
-                    {
-                        "name": "eq",
-                        "type": Eq,
-                    },
-                    {
-                        "name": "tendsto",
-                        "type": Tendsto,
-                    },
-                    {
-                        "name": "factorof",
-                        "type": Factorof,
-                    },
-                    {
-                        "name": "approx",
-                        "type": Approx,
-                    },
-                    {
-                        "name": "neq",
-                        "type": Neq,
-                    },
-                    {
-                        "name": "int",
-                        "type": Int,
-                    },
-                    {
-                        "name": "diff",
-                        "type": Diff,
-                    },
-                    {
-                        "name": "partialdiff",
-                        "type": Partialdiff,
-                    },
-                    {
-                        "name": "laplacian",
-                        "type": Laplacian,
-                    },
-                    {
-                        "name": "curl",
-                        "type": Curl,
-                    },
-                    {
-                        "name": "grad",
-                        "type": Grad,
-                    },
-                    {
-                        "name": "divergence",
-                        "type": Divergence,
-                    },
-                    {
-                        "name": "list",
-                        "type": List,
-                    },
-                    {
-                        "name": "set",
-                        "type": Set,
-                    },
-                    {
-                        "name": "cartesianproduct",
-                        "type": Cartesianproduct,
-                    },
-                    {
-                        "name": "intersect",
-                        "type": Intersect,
-                    },
-                    {
-                        "name": "union",
-                        "type": Union,
-                    },
-                    {
-                        "name": "setdiff",
-                        "type": Setdiff,
-                    },
-                    {
-                        "name": "notprsubset",
-                        "type": Notprsubset,
-                    },
-                    {
-                        "name": "notsubset",
-                        "type": Notsubset,
-                    },
-                    {
-                        "name": "notin",
-                        "type": Notin,
-                    },
-                    {
-                        "name": "in",
-                        "type": In,
-                    },
-                    {
-                        "name": "prsubset",
-                        "type": Prsubset,
-                    },
-                    {
-                        "name": "subset",
-                        "type": Subset,
-                    },
-                    {
-                        "name": "card",
-                        "type": Card,
-                    },
-                    {
-                        "name": "sum",
-                        "type": Sum,
-                    },
-                    {
-                        "name": "product",
-                        "type": Product,
-                    },
-                    {
-                        "name": "limit",
-                        "type": Limit,
-                    },
-                    {
-                        "name": "arctanh",
-                        "type": Arctanh,
-                    },
-                    {
-                        "name": "arcsinh",
-                        "type": Arcsinh,
-                    },
-                    {
-                        "name": "arcsech",
-                        "type": Arcsech,
-                    },
-                    {
-                        "name": "arcsec",
-                        "type": Arcsec,
-                    },
-                    {
-                        "name": "arccsch",
-                        "type": Arccsch,
-                    },
-                    {
-                        "name": "arccsc",
-                        "type": Arccsc,
-                    },
-                    {
-                        "name": "arccoth",
-                        "type": Arccoth,
-                    },
-                    {
-                        "name": "arccot",
-                        "type": Arccot,
-                    },
-                    {
-                        "name": "arccosh",
-                        "type": Arccosh,
-                    },
-                    {
-                        "name": "arctan",
-                        "type": Arctan,
-                    },
-                    {
-                        "name": "arccos",
-                        "type": Arccos,
-                    },
-                    {
-                        "name": "arcsin",
-                        "type": Arcsin,
-                    },
-                    {
-                        "name": "coth",
-                        "type": Coth,
-                    },
-                    {
-                        "name": "csch",
-                        "type": Csch,
-                    },
-                    {
-                        "name": "sech",
-                        "type": Sech,
-                    },
-                    {
-                        "name": "tanh",
-                        "type": Tanh,
-                    },
-                    {
-                        "name": "cosh",
-                        "type": Cosh,
-                    },
-                    {
-                        "name": "sinh",
-                        "type": Sinh,
-                    },
-                    {
-                        "name": "cot",
-                        "type": Cot,
-                    },
-                    {
-                        "name": "csc",
-                        "type": Csc,
-                    },
-                    {
-                        "name": "sec",
-                        "type": Sec,
-                    },
-                    {
-                        "name": "tan",
-                        "type": Tan,
-                    },
-                    {
-                        "name": "cos",
-                        "type": Cos,
-                    },
-                    {
-                        "name": "sin",
-                        "type": Sin,
-                    },
-                    {
-                        "name": "mode",
-                        "type": Mode,
-                    },
-                    {
-                        "name": "median",
-                        "type": Median,
-                    },
-                    {
-                        "name": "variance",
-                        "type": Variance,
-                    },
-                    {
-                        "name": "sdev",
-                        "type": Sdev,
-                    },
-                    {
-                        "name": "mean",
-                        "type": Mean,
-                    },
-                    {
-                        "name": "matrixrow",
-                        "type": Matrixrow,
-                    },
-                    {
-                        "name": "matrix",
-                        "type": Matrix,
-                    },
-                    {
-                        "name": "vector",
-                        "type": Vector,
-                    },
-                    {
-                        "name": "transpose",
-                        "type": Transpose,
-                    },
-                    {
-                        "name": "determinant",
-                        "type": Determinant,
-                    },
-                    {
-                        "name": "selector",
-                        "type": Selector,
-                    },
-                    {
-                        "name": "outerproduct",
-                        "type": Outerproduct,
-                    },
-                    {
-                        "name": "scalarproduct",
-                        "type": Scalarproduct,
-                    },
-                    {
-                        "name": "vectorproduct",
-                        "type": Vectorproduct,
-                    },
-                    {
-                        "name": "emptyset",
-                        "type": Emptyset,
-                    },
-                    {
-                        "name": "primes",
-                        "type": Primes,
-                    },
-                    {
-                        "name": "complexes",
-                        "type": Complexes,
-                    },
-                    {
-                        "name": "naturalnumbers",
-                        "type": Naturalnumbers,
-                    },
-                    {
-                        "name": "rationals",
-                        "type": Rationals,
-                    },
-                    {
-                        "name": "reals",
-                        "type": Reals,
-                    },
-                    {
-                        "name": "integers",
-                        "type": Integers,
-                    },
-                    {
-                        "name": "infinity",
-                        "type": Infinity,
-                    },
-                    {
-                        "name": "eulergamma",
-                        "type": Eulergamma,
-                    },
-                    {
-                        "name": "pi",
-                        "type": Pi,
-                    },
-                    {
-                        "name": "false",
-                        "type": FalseType,
-                    },
-                    {
-                        "name": "true",
-                        "type": TrueType,
-                    },
-                    {
-                        "name": "notanumber",
-                        "type": Notanumber,
-                    },
-                    {
-                        "name": "imaginaryi",
-                        "type": Imaginaryi,
-                    },
-                    {
-                        "name": "exponentiale",
-                        "type": Exponentiale,
-                    },
-                    {
-                        "name": "maction",
-                        "type": ForwardRef("Maction"),
-                    },
-                    {
-                        "name": "mlongdiv",
-                        "type": ForwardRef("Mlongdiv"),
-                    },
-                    {
-                        "name": "mstack",
-                        "type": ForwardRef("Mstack"),
-                    },
-                    {
-                        "name": "mtable",
-                        "type": Mtable,
-                    },
-                    {
-                        "name": "mmultiscripts",
-                        "type": ForwardRef("Mmultiscripts"),
-                    },
-                    {
-                        "name": "munderover",
-                        "type": ForwardRef("Munderover"),
-                    },
-                    {
-                        "name": "mover",
-                        "type": ForwardRef("Mover"),
-                    },
-                    {
-                        "name": "munder",
-                        "type": ForwardRef("Munder"),
-                    },
-                    {
-                        "name": "msubsup",
-                        "type": ForwardRef("Msubsup"),
-                    },
-                    {
-                        "name": "msup",
-                        "type": ForwardRef("Msup"),
-                    },
-                    {
-                        "name": "msub",
-                        "type": ForwardRef("Msub"),
-                    },
-                    {
-                        "name": "menclose",
-                        "type": Menclose,
-                    },
-                    {
-                        "name": "mfenced",
-                        "type": Mfenced,
-                    },
-                    {
-                        "name": "mphantom",
-                        "type": Mphantom,
-                    },
-                    {
-                        "name": "mpadded",
-                        "type": Mpadded,
-                    },
-                    {
-                        "name": "merror",
-                        "type": Merror,
-                    },
-                    {
-                        "name": "mstyle",
-                        "type": Mstyle,
-                    },
-                    {
-                        "name": "mroot",
-                        "type": Mroot,
-                    },
-                    {
-                        "name": "msqrt",
-                        "type": Msqrt,
-                    },
-                    {
-                        "name": "mfrac",
-                        "type": Mfrac,
-                    },
-                    {
-                        "name": "mrow",
-                        "type": Mrow,
-                    },
-                    {
-                        "name": "maligngroup",
-                        "type": Maligngroup,
-                    },
-                    {
-                        "name": "malignmark",
-                        "type": Malignmark,
-                    },
-                    {
-                        "name": "ms",
-                        "type": Ms,
-                    },
-                    {
-                        "name": "mspace",
-                        "type": Mspace,
-                    },
-                    {
-                        "name": "mtext",
-                        "type": Mtext,
-                    },
-                    {
-                        "name": "mo",
-                        "type": Mo,
-                    },
-                    {
-                        "name": "mn",
-                        "type": Mn,
-                    },
-                    {
-                        "name": "mi",
-                        "type": Mi,
-                    },
-                    {
-                        "name": "semantics",
-                        "type": ForwardRef("Msub.Semantics"),
-                    },
-                ),
-            }
-        )
-        annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "annotation",
-                        "type": Annotation,
-                    },
-                    {
-                        "name": "annotation-xml",
-                        "type": AnnotationXml,
-                    },
-                ),
-            },
-        )
-        id: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-                "id": True,
-            },
-        )
-        xref: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        class_value: list[str] = field(
-            default_factory=list,
-            metadata={
-                "name": "class",
-                "type": "Attribute",
-                "tokens": True,
-            },
-        )
-        style: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        href: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other_attributes: dict[str, str] = field(
-            default_factory=dict,
-            metadata={
-                "type": "Attributes",
-                "namespace": "##other",
-            },
-        )
-        encoding: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        definition_url: str | None = field(
-            default=None,
-            metadata={
-                "name": "definitionURL",
-                "type": "Attribute",
-            },
-        )
-        cd: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        name: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
 
 
 @dataclass(kw_only=True)
@@ -37008,7 +31224,7 @@ class Msup:
         | Mo
         | Mn
         | Mi
-        | Msup.Semantics
+        | SemanticsSemantics
     ] = field(
         default_factory=list,
         metadata={
@@ -37851,7 +32067,7 @@ class Msup:
                 },
                 {
                     "name": "semantics",
-                    "type": ForwardRef("Msup.Semantics"),
+                    "type": ForwardRef("SemanticsSemantics"),
                     "max_occurs": 2,
                 },
             ),
@@ -37926,944 +32142,6 @@ class Msup:
             "pattern": r"^(?:[\t\n\r ]*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)[\t\n\r ]*)$",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Semantics:
-        choice: (
-            Apply
-            | Bind
-            | Ci
-            | Cn
-            | Csymbol
-            | Cbytes
-            | Cerror
-            | Cs
-            | Share
-            | Piecewise
-            | Declare
-            | Fn
-            | Reln
-            | Interval
-            | Moment
-            | Log
-            | Ln
-            | Image
-            | Codomain
-            | Domain
-            | Ident
-            | Inverse
-            | Lambda
-            | Compose
-            | Quotient
-            | Divide
-            | Minus
-            | Power
-            | Rem
-            | Root
-            | Factorial
-            | Abs
-            | Conjugate
-            | Arg
-            | Real
-            | Imaginary
-            | Floor
-            | Ceiling
-            | Exp
-            | Min
-            | Max
-            | Lcm
-            | Gcd
-            | Times
-            | Plus
-            | Xor
-            | Or
-            | And
-            | Not
-            | Equivalent
-            | Implies
-            | Exists
-            | Forall
-            | Leq
-            | Geq
-            | Lt
-            | Gt
-            | Eq
-            | Tendsto
-            | Factorof
-            | Approx
-            | Neq
-            | Int
-            | Diff
-            | Partialdiff
-            | Laplacian
-            | Curl
-            | Grad
-            | Divergence
-            | List
-            | Set
-            | Cartesianproduct
-            | Intersect
-            | Union
-            | Setdiff
-            | Notprsubset
-            | Notsubset
-            | Notin
-            | In
-            | Prsubset
-            | Subset
-            | Card
-            | Sum
-            | Product
-            | Limit
-            | Arctanh
-            | Arcsinh
-            | Arcsech
-            | Arcsec
-            | Arccsch
-            | Arccsc
-            | Arccoth
-            | Arccot
-            | Arccosh
-            | Arctan
-            | Arccos
-            | Arcsin
-            | Coth
-            | Csch
-            | Sech
-            | Tanh
-            | Cosh
-            | Sinh
-            | Cot
-            | Csc
-            | Sec
-            | Tan
-            | Cos
-            | Sin
-            | Mode
-            | Median
-            | Variance
-            | Sdev
-            | Mean
-            | Matrixrow
-            | Matrix
-            | Vector
-            | Transpose
-            | Determinant
-            | Selector
-            | Outerproduct
-            | Scalarproduct
-            | Vectorproduct
-            | Emptyset
-            | Primes
-            | Complexes
-            | Naturalnumbers
-            | Rationals
-            | Reals
-            | Integers
-            | Infinity
-            | Eulergamma
-            | Pi
-            | FalseType
-            | TrueType
-            | Notanumber
-            | Imaginaryi
-            | Exponentiale
-            | Maction
-            | Mlongdiv
-            | Mstack
-            | Mtable
-            | Mmultiscripts
-            | Munderover
-            | Mover
-            | Munder
-            | Msubsup
-            | Msup
-            | Msub
-            | Menclose
-            | Mfenced
-            | Mphantom
-            | Mpadded
-            | Merror
-            | Mstyle
-            | Mroot
-            | Msqrt
-            | Mfrac
-            | Mrow
-            | Maligngroup
-            | Malignmark
-            | Ms
-            | Mspace
-            | Mtext
-            | Mo
-            | Mn
-            | Mi
-            | Msup.Semantics
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "apply",
-                        "type": Apply,
-                    },
-                    {
-                        "name": "bind",
-                        "type": Bind,
-                    },
-                    {
-                        "name": "ci",
-                        "type": Ci,
-                    },
-                    {
-                        "name": "cn",
-                        "type": Cn,
-                    },
-                    {
-                        "name": "csymbol",
-                        "type": Csymbol,
-                    },
-                    {
-                        "name": "cbytes",
-                        "type": Cbytes,
-                    },
-                    {
-                        "name": "cerror",
-                        "type": Cerror,
-                    },
-                    {
-                        "name": "cs",
-                        "type": Cs,
-                    },
-                    {
-                        "name": "share",
-                        "type": Share,
-                    },
-                    {
-                        "name": "piecewise",
-                        "type": Piecewise,
-                    },
-                    {
-                        "name": "declare",
-                        "type": Declare,
-                    },
-                    {
-                        "name": "fn",
-                        "type": Fn,
-                    },
-                    {
-                        "name": "reln",
-                        "type": Reln,
-                    },
-                    {
-                        "name": "interval",
-                        "type": Interval,
-                    },
-                    {
-                        "name": "moment",
-                        "type": Moment,
-                    },
-                    {
-                        "name": "log",
-                        "type": Log,
-                    },
-                    {
-                        "name": "ln",
-                        "type": Ln,
-                    },
-                    {
-                        "name": "image",
-                        "type": Image,
-                    },
-                    {
-                        "name": "codomain",
-                        "type": Codomain,
-                    },
-                    {
-                        "name": "domain",
-                        "type": Domain,
-                    },
-                    {
-                        "name": "ident",
-                        "type": Ident,
-                    },
-                    {
-                        "name": "inverse",
-                        "type": Inverse,
-                    },
-                    {
-                        "name": "lambda",
-                        "type": Lambda,
-                    },
-                    {
-                        "name": "compose",
-                        "type": Compose,
-                    },
-                    {
-                        "name": "quotient",
-                        "type": Quotient,
-                    },
-                    {
-                        "name": "divide",
-                        "type": Divide,
-                    },
-                    {
-                        "name": "minus",
-                        "type": Minus,
-                    },
-                    {
-                        "name": "power",
-                        "type": Power,
-                    },
-                    {
-                        "name": "rem",
-                        "type": Rem,
-                    },
-                    {
-                        "name": "root",
-                        "type": Root,
-                    },
-                    {
-                        "name": "factorial",
-                        "type": Factorial,
-                    },
-                    {
-                        "name": "abs",
-                        "type": Abs,
-                    },
-                    {
-                        "name": "conjugate",
-                        "type": Conjugate,
-                    },
-                    {
-                        "name": "arg",
-                        "type": Arg,
-                    },
-                    {
-                        "name": "real",
-                        "type": Real,
-                    },
-                    {
-                        "name": "imaginary",
-                        "type": Imaginary,
-                    },
-                    {
-                        "name": "floor",
-                        "type": Floor,
-                    },
-                    {
-                        "name": "ceiling",
-                        "type": Ceiling,
-                    },
-                    {
-                        "name": "exp",
-                        "type": Exp,
-                    },
-                    {
-                        "name": "min",
-                        "type": Min,
-                    },
-                    {
-                        "name": "max",
-                        "type": Max,
-                    },
-                    {
-                        "name": "lcm",
-                        "type": Lcm,
-                    },
-                    {
-                        "name": "gcd",
-                        "type": Gcd,
-                    },
-                    {
-                        "name": "times",
-                        "type": Times,
-                    },
-                    {
-                        "name": "plus",
-                        "type": Plus,
-                    },
-                    {
-                        "name": "xor",
-                        "type": Xor,
-                    },
-                    {
-                        "name": "or",
-                        "type": Or,
-                    },
-                    {
-                        "name": "and",
-                        "type": And,
-                    },
-                    {
-                        "name": "not",
-                        "type": Not,
-                    },
-                    {
-                        "name": "equivalent",
-                        "type": Equivalent,
-                    },
-                    {
-                        "name": "implies",
-                        "type": Implies,
-                    },
-                    {
-                        "name": "exists",
-                        "type": Exists,
-                    },
-                    {
-                        "name": "forall",
-                        "type": Forall,
-                    },
-                    {
-                        "name": "leq",
-                        "type": Leq,
-                    },
-                    {
-                        "name": "geq",
-                        "type": Geq,
-                    },
-                    {
-                        "name": "lt",
-                        "type": Lt,
-                    },
-                    {
-                        "name": "gt",
-                        "type": Gt,
-                    },
-                    {
-                        "name": "eq",
-                        "type": Eq,
-                    },
-                    {
-                        "name": "tendsto",
-                        "type": Tendsto,
-                    },
-                    {
-                        "name": "factorof",
-                        "type": Factorof,
-                    },
-                    {
-                        "name": "approx",
-                        "type": Approx,
-                    },
-                    {
-                        "name": "neq",
-                        "type": Neq,
-                    },
-                    {
-                        "name": "int",
-                        "type": Int,
-                    },
-                    {
-                        "name": "diff",
-                        "type": Diff,
-                    },
-                    {
-                        "name": "partialdiff",
-                        "type": Partialdiff,
-                    },
-                    {
-                        "name": "laplacian",
-                        "type": Laplacian,
-                    },
-                    {
-                        "name": "curl",
-                        "type": Curl,
-                    },
-                    {
-                        "name": "grad",
-                        "type": Grad,
-                    },
-                    {
-                        "name": "divergence",
-                        "type": Divergence,
-                    },
-                    {
-                        "name": "list",
-                        "type": List,
-                    },
-                    {
-                        "name": "set",
-                        "type": Set,
-                    },
-                    {
-                        "name": "cartesianproduct",
-                        "type": Cartesianproduct,
-                    },
-                    {
-                        "name": "intersect",
-                        "type": Intersect,
-                    },
-                    {
-                        "name": "union",
-                        "type": Union,
-                    },
-                    {
-                        "name": "setdiff",
-                        "type": Setdiff,
-                    },
-                    {
-                        "name": "notprsubset",
-                        "type": Notprsubset,
-                    },
-                    {
-                        "name": "notsubset",
-                        "type": Notsubset,
-                    },
-                    {
-                        "name": "notin",
-                        "type": Notin,
-                    },
-                    {
-                        "name": "in",
-                        "type": In,
-                    },
-                    {
-                        "name": "prsubset",
-                        "type": Prsubset,
-                    },
-                    {
-                        "name": "subset",
-                        "type": Subset,
-                    },
-                    {
-                        "name": "card",
-                        "type": Card,
-                    },
-                    {
-                        "name": "sum",
-                        "type": Sum,
-                    },
-                    {
-                        "name": "product",
-                        "type": Product,
-                    },
-                    {
-                        "name": "limit",
-                        "type": Limit,
-                    },
-                    {
-                        "name": "arctanh",
-                        "type": Arctanh,
-                    },
-                    {
-                        "name": "arcsinh",
-                        "type": Arcsinh,
-                    },
-                    {
-                        "name": "arcsech",
-                        "type": Arcsech,
-                    },
-                    {
-                        "name": "arcsec",
-                        "type": Arcsec,
-                    },
-                    {
-                        "name": "arccsch",
-                        "type": Arccsch,
-                    },
-                    {
-                        "name": "arccsc",
-                        "type": Arccsc,
-                    },
-                    {
-                        "name": "arccoth",
-                        "type": Arccoth,
-                    },
-                    {
-                        "name": "arccot",
-                        "type": Arccot,
-                    },
-                    {
-                        "name": "arccosh",
-                        "type": Arccosh,
-                    },
-                    {
-                        "name": "arctan",
-                        "type": Arctan,
-                    },
-                    {
-                        "name": "arccos",
-                        "type": Arccos,
-                    },
-                    {
-                        "name": "arcsin",
-                        "type": Arcsin,
-                    },
-                    {
-                        "name": "coth",
-                        "type": Coth,
-                    },
-                    {
-                        "name": "csch",
-                        "type": Csch,
-                    },
-                    {
-                        "name": "sech",
-                        "type": Sech,
-                    },
-                    {
-                        "name": "tanh",
-                        "type": Tanh,
-                    },
-                    {
-                        "name": "cosh",
-                        "type": Cosh,
-                    },
-                    {
-                        "name": "sinh",
-                        "type": Sinh,
-                    },
-                    {
-                        "name": "cot",
-                        "type": Cot,
-                    },
-                    {
-                        "name": "csc",
-                        "type": Csc,
-                    },
-                    {
-                        "name": "sec",
-                        "type": Sec,
-                    },
-                    {
-                        "name": "tan",
-                        "type": Tan,
-                    },
-                    {
-                        "name": "cos",
-                        "type": Cos,
-                    },
-                    {
-                        "name": "sin",
-                        "type": Sin,
-                    },
-                    {
-                        "name": "mode",
-                        "type": Mode,
-                    },
-                    {
-                        "name": "median",
-                        "type": Median,
-                    },
-                    {
-                        "name": "variance",
-                        "type": Variance,
-                    },
-                    {
-                        "name": "sdev",
-                        "type": Sdev,
-                    },
-                    {
-                        "name": "mean",
-                        "type": Mean,
-                    },
-                    {
-                        "name": "matrixrow",
-                        "type": Matrixrow,
-                    },
-                    {
-                        "name": "matrix",
-                        "type": Matrix,
-                    },
-                    {
-                        "name": "vector",
-                        "type": Vector,
-                    },
-                    {
-                        "name": "transpose",
-                        "type": Transpose,
-                    },
-                    {
-                        "name": "determinant",
-                        "type": Determinant,
-                    },
-                    {
-                        "name": "selector",
-                        "type": Selector,
-                    },
-                    {
-                        "name": "outerproduct",
-                        "type": Outerproduct,
-                    },
-                    {
-                        "name": "scalarproduct",
-                        "type": Scalarproduct,
-                    },
-                    {
-                        "name": "vectorproduct",
-                        "type": Vectorproduct,
-                    },
-                    {
-                        "name": "emptyset",
-                        "type": Emptyset,
-                    },
-                    {
-                        "name": "primes",
-                        "type": Primes,
-                    },
-                    {
-                        "name": "complexes",
-                        "type": Complexes,
-                    },
-                    {
-                        "name": "naturalnumbers",
-                        "type": Naturalnumbers,
-                    },
-                    {
-                        "name": "rationals",
-                        "type": Rationals,
-                    },
-                    {
-                        "name": "reals",
-                        "type": Reals,
-                    },
-                    {
-                        "name": "integers",
-                        "type": Integers,
-                    },
-                    {
-                        "name": "infinity",
-                        "type": Infinity,
-                    },
-                    {
-                        "name": "eulergamma",
-                        "type": Eulergamma,
-                    },
-                    {
-                        "name": "pi",
-                        "type": Pi,
-                    },
-                    {
-                        "name": "false",
-                        "type": FalseType,
-                    },
-                    {
-                        "name": "true",
-                        "type": TrueType,
-                    },
-                    {
-                        "name": "notanumber",
-                        "type": Notanumber,
-                    },
-                    {
-                        "name": "imaginaryi",
-                        "type": Imaginaryi,
-                    },
-                    {
-                        "name": "exponentiale",
-                        "type": Exponentiale,
-                    },
-                    {
-                        "name": "maction",
-                        "type": ForwardRef("Maction"),
-                    },
-                    {
-                        "name": "mlongdiv",
-                        "type": ForwardRef("Mlongdiv"),
-                    },
-                    {
-                        "name": "mstack",
-                        "type": ForwardRef("Mstack"),
-                    },
-                    {
-                        "name": "mtable",
-                        "type": Mtable,
-                    },
-                    {
-                        "name": "mmultiscripts",
-                        "type": ForwardRef("Mmultiscripts"),
-                    },
-                    {
-                        "name": "munderover",
-                        "type": ForwardRef("Munderover"),
-                    },
-                    {
-                        "name": "mover",
-                        "type": ForwardRef("Mover"),
-                    },
-                    {
-                        "name": "munder",
-                        "type": ForwardRef("Munder"),
-                    },
-                    {
-                        "name": "msubsup",
-                        "type": ForwardRef("Msubsup"),
-                    },
-                    {
-                        "name": "msup",
-                        "type": ForwardRef("Msup"),
-                    },
-                    {
-                        "name": "msub",
-                        "type": Msub,
-                    },
-                    {
-                        "name": "menclose",
-                        "type": Menclose,
-                    },
-                    {
-                        "name": "mfenced",
-                        "type": Mfenced,
-                    },
-                    {
-                        "name": "mphantom",
-                        "type": Mphantom,
-                    },
-                    {
-                        "name": "mpadded",
-                        "type": Mpadded,
-                    },
-                    {
-                        "name": "merror",
-                        "type": Merror,
-                    },
-                    {
-                        "name": "mstyle",
-                        "type": Mstyle,
-                    },
-                    {
-                        "name": "mroot",
-                        "type": Mroot,
-                    },
-                    {
-                        "name": "msqrt",
-                        "type": Msqrt,
-                    },
-                    {
-                        "name": "mfrac",
-                        "type": Mfrac,
-                    },
-                    {
-                        "name": "mrow",
-                        "type": Mrow,
-                    },
-                    {
-                        "name": "maligngroup",
-                        "type": Maligngroup,
-                    },
-                    {
-                        "name": "malignmark",
-                        "type": Malignmark,
-                    },
-                    {
-                        "name": "ms",
-                        "type": Ms,
-                    },
-                    {
-                        "name": "mspace",
-                        "type": Mspace,
-                    },
-                    {
-                        "name": "mtext",
-                        "type": Mtext,
-                    },
-                    {
-                        "name": "mo",
-                        "type": Mo,
-                    },
-                    {
-                        "name": "mn",
-                        "type": Mn,
-                    },
-                    {
-                        "name": "mi",
-                        "type": Mi,
-                    },
-                    {
-                        "name": "semantics",
-                        "type": ForwardRef("Msup.Semantics"),
-                    },
-                ),
-            }
-        )
-        annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "annotation",
-                        "type": Annotation,
-                    },
-                    {
-                        "name": "annotation-xml",
-                        "type": AnnotationXml,
-                    },
-                ),
-            },
-        )
-        id: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-                "id": True,
-            },
-        )
-        xref: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        class_value: list[str] = field(
-            default_factory=list,
-            metadata={
-                "name": "class",
-                "type": "Attribute",
-                "tokens": True,
-            },
-        )
-        style: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        href: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other_attributes: dict[str, str] = field(
-            default_factory=dict,
-            metadata={
-                "type": "Attributes",
-                "namespace": "##other",
-            },
-        )
-        encoding: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        definition_url: str | None = field(
-            default=None,
-            metadata={
-                "name": "definitionURL",
-                "type": "Attribute",
-            },
-        )
-        cd: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        name: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
 
 
 @dataclass(kw_only=True)
@@ -39040,7 +32318,7 @@ class Msubsup:
         | Mo
         | Mn
         | Mi
-        | Msubsup.Semantics
+        | SemanticsSemantics
     ] = field(
         default_factory=list,
         metadata={
@@ -39883,7 +33161,7 @@ class Msubsup:
                 },
                 {
                     "name": "semantics",
-                    "type": ForwardRef("Msubsup.Semantics"),
+                    "type": ForwardRef("SemanticsSemantics"),
                     "max_occurs": 3,
                 },
             ),
@@ -39965,944 +33243,6 @@ class Msubsup:
             "pattern": r"^(?:[\t\n\r ]*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)[\t\n\r ]*)$",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Semantics:
-        choice: (
-            Apply
-            | Bind
-            | Ci
-            | Cn
-            | Csymbol
-            | Cbytes
-            | Cerror
-            | Cs
-            | Share
-            | Piecewise
-            | Declare
-            | Fn
-            | Reln
-            | Interval
-            | Moment
-            | Log
-            | Ln
-            | Image
-            | Codomain
-            | Domain
-            | Ident
-            | Inverse
-            | Lambda
-            | Compose
-            | Quotient
-            | Divide
-            | Minus
-            | Power
-            | Rem
-            | Root
-            | Factorial
-            | Abs
-            | Conjugate
-            | Arg
-            | Real
-            | Imaginary
-            | Floor
-            | Ceiling
-            | Exp
-            | Min
-            | Max
-            | Lcm
-            | Gcd
-            | Times
-            | Plus
-            | Xor
-            | Or
-            | And
-            | Not
-            | Equivalent
-            | Implies
-            | Exists
-            | Forall
-            | Leq
-            | Geq
-            | Lt
-            | Gt
-            | Eq
-            | Tendsto
-            | Factorof
-            | Approx
-            | Neq
-            | Int
-            | Diff
-            | Partialdiff
-            | Laplacian
-            | Curl
-            | Grad
-            | Divergence
-            | List
-            | Set
-            | Cartesianproduct
-            | Intersect
-            | Union
-            | Setdiff
-            | Notprsubset
-            | Notsubset
-            | Notin
-            | In
-            | Prsubset
-            | Subset
-            | Card
-            | Sum
-            | Product
-            | Limit
-            | Arctanh
-            | Arcsinh
-            | Arcsech
-            | Arcsec
-            | Arccsch
-            | Arccsc
-            | Arccoth
-            | Arccot
-            | Arccosh
-            | Arctan
-            | Arccos
-            | Arcsin
-            | Coth
-            | Csch
-            | Sech
-            | Tanh
-            | Cosh
-            | Sinh
-            | Cot
-            | Csc
-            | Sec
-            | Tan
-            | Cos
-            | Sin
-            | Mode
-            | Median
-            | Variance
-            | Sdev
-            | Mean
-            | Matrixrow
-            | Matrix
-            | Vector
-            | Transpose
-            | Determinant
-            | Selector
-            | Outerproduct
-            | Scalarproduct
-            | Vectorproduct
-            | Emptyset
-            | Primes
-            | Complexes
-            | Naturalnumbers
-            | Rationals
-            | Reals
-            | Integers
-            | Infinity
-            | Eulergamma
-            | Pi
-            | FalseType
-            | TrueType
-            | Notanumber
-            | Imaginaryi
-            | Exponentiale
-            | Maction
-            | Mlongdiv
-            | Mstack
-            | Mtable
-            | Mmultiscripts
-            | Munderover
-            | Mover
-            | Munder
-            | Msubsup
-            | Msup
-            | Msub
-            | Menclose
-            | Mfenced
-            | Mphantom
-            | Mpadded
-            | Merror
-            | Mstyle
-            | Mroot
-            | Msqrt
-            | Mfrac
-            | Mrow
-            | Maligngroup
-            | Malignmark
-            | Ms
-            | Mspace
-            | Mtext
-            | Mo
-            | Mn
-            | Mi
-            | Msubsup.Semantics
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "apply",
-                        "type": Apply,
-                    },
-                    {
-                        "name": "bind",
-                        "type": Bind,
-                    },
-                    {
-                        "name": "ci",
-                        "type": Ci,
-                    },
-                    {
-                        "name": "cn",
-                        "type": Cn,
-                    },
-                    {
-                        "name": "csymbol",
-                        "type": Csymbol,
-                    },
-                    {
-                        "name": "cbytes",
-                        "type": Cbytes,
-                    },
-                    {
-                        "name": "cerror",
-                        "type": Cerror,
-                    },
-                    {
-                        "name": "cs",
-                        "type": Cs,
-                    },
-                    {
-                        "name": "share",
-                        "type": Share,
-                    },
-                    {
-                        "name": "piecewise",
-                        "type": Piecewise,
-                    },
-                    {
-                        "name": "declare",
-                        "type": Declare,
-                    },
-                    {
-                        "name": "fn",
-                        "type": Fn,
-                    },
-                    {
-                        "name": "reln",
-                        "type": Reln,
-                    },
-                    {
-                        "name": "interval",
-                        "type": Interval,
-                    },
-                    {
-                        "name": "moment",
-                        "type": Moment,
-                    },
-                    {
-                        "name": "log",
-                        "type": Log,
-                    },
-                    {
-                        "name": "ln",
-                        "type": Ln,
-                    },
-                    {
-                        "name": "image",
-                        "type": Image,
-                    },
-                    {
-                        "name": "codomain",
-                        "type": Codomain,
-                    },
-                    {
-                        "name": "domain",
-                        "type": Domain,
-                    },
-                    {
-                        "name": "ident",
-                        "type": Ident,
-                    },
-                    {
-                        "name": "inverse",
-                        "type": Inverse,
-                    },
-                    {
-                        "name": "lambda",
-                        "type": Lambda,
-                    },
-                    {
-                        "name": "compose",
-                        "type": Compose,
-                    },
-                    {
-                        "name": "quotient",
-                        "type": Quotient,
-                    },
-                    {
-                        "name": "divide",
-                        "type": Divide,
-                    },
-                    {
-                        "name": "minus",
-                        "type": Minus,
-                    },
-                    {
-                        "name": "power",
-                        "type": Power,
-                    },
-                    {
-                        "name": "rem",
-                        "type": Rem,
-                    },
-                    {
-                        "name": "root",
-                        "type": Root,
-                    },
-                    {
-                        "name": "factorial",
-                        "type": Factorial,
-                    },
-                    {
-                        "name": "abs",
-                        "type": Abs,
-                    },
-                    {
-                        "name": "conjugate",
-                        "type": Conjugate,
-                    },
-                    {
-                        "name": "arg",
-                        "type": Arg,
-                    },
-                    {
-                        "name": "real",
-                        "type": Real,
-                    },
-                    {
-                        "name": "imaginary",
-                        "type": Imaginary,
-                    },
-                    {
-                        "name": "floor",
-                        "type": Floor,
-                    },
-                    {
-                        "name": "ceiling",
-                        "type": Ceiling,
-                    },
-                    {
-                        "name": "exp",
-                        "type": Exp,
-                    },
-                    {
-                        "name": "min",
-                        "type": Min,
-                    },
-                    {
-                        "name": "max",
-                        "type": Max,
-                    },
-                    {
-                        "name": "lcm",
-                        "type": Lcm,
-                    },
-                    {
-                        "name": "gcd",
-                        "type": Gcd,
-                    },
-                    {
-                        "name": "times",
-                        "type": Times,
-                    },
-                    {
-                        "name": "plus",
-                        "type": Plus,
-                    },
-                    {
-                        "name": "xor",
-                        "type": Xor,
-                    },
-                    {
-                        "name": "or",
-                        "type": Or,
-                    },
-                    {
-                        "name": "and",
-                        "type": And,
-                    },
-                    {
-                        "name": "not",
-                        "type": Not,
-                    },
-                    {
-                        "name": "equivalent",
-                        "type": Equivalent,
-                    },
-                    {
-                        "name": "implies",
-                        "type": Implies,
-                    },
-                    {
-                        "name": "exists",
-                        "type": Exists,
-                    },
-                    {
-                        "name": "forall",
-                        "type": Forall,
-                    },
-                    {
-                        "name": "leq",
-                        "type": Leq,
-                    },
-                    {
-                        "name": "geq",
-                        "type": Geq,
-                    },
-                    {
-                        "name": "lt",
-                        "type": Lt,
-                    },
-                    {
-                        "name": "gt",
-                        "type": Gt,
-                    },
-                    {
-                        "name": "eq",
-                        "type": Eq,
-                    },
-                    {
-                        "name": "tendsto",
-                        "type": Tendsto,
-                    },
-                    {
-                        "name": "factorof",
-                        "type": Factorof,
-                    },
-                    {
-                        "name": "approx",
-                        "type": Approx,
-                    },
-                    {
-                        "name": "neq",
-                        "type": Neq,
-                    },
-                    {
-                        "name": "int",
-                        "type": Int,
-                    },
-                    {
-                        "name": "diff",
-                        "type": Diff,
-                    },
-                    {
-                        "name": "partialdiff",
-                        "type": Partialdiff,
-                    },
-                    {
-                        "name": "laplacian",
-                        "type": Laplacian,
-                    },
-                    {
-                        "name": "curl",
-                        "type": Curl,
-                    },
-                    {
-                        "name": "grad",
-                        "type": Grad,
-                    },
-                    {
-                        "name": "divergence",
-                        "type": Divergence,
-                    },
-                    {
-                        "name": "list",
-                        "type": List,
-                    },
-                    {
-                        "name": "set",
-                        "type": Set,
-                    },
-                    {
-                        "name": "cartesianproduct",
-                        "type": Cartesianproduct,
-                    },
-                    {
-                        "name": "intersect",
-                        "type": Intersect,
-                    },
-                    {
-                        "name": "union",
-                        "type": Union,
-                    },
-                    {
-                        "name": "setdiff",
-                        "type": Setdiff,
-                    },
-                    {
-                        "name": "notprsubset",
-                        "type": Notprsubset,
-                    },
-                    {
-                        "name": "notsubset",
-                        "type": Notsubset,
-                    },
-                    {
-                        "name": "notin",
-                        "type": Notin,
-                    },
-                    {
-                        "name": "in",
-                        "type": In,
-                    },
-                    {
-                        "name": "prsubset",
-                        "type": Prsubset,
-                    },
-                    {
-                        "name": "subset",
-                        "type": Subset,
-                    },
-                    {
-                        "name": "card",
-                        "type": Card,
-                    },
-                    {
-                        "name": "sum",
-                        "type": Sum,
-                    },
-                    {
-                        "name": "product",
-                        "type": Product,
-                    },
-                    {
-                        "name": "limit",
-                        "type": Limit,
-                    },
-                    {
-                        "name": "arctanh",
-                        "type": Arctanh,
-                    },
-                    {
-                        "name": "arcsinh",
-                        "type": Arcsinh,
-                    },
-                    {
-                        "name": "arcsech",
-                        "type": Arcsech,
-                    },
-                    {
-                        "name": "arcsec",
-                        "type": Arcsec,
-                    },
-                    {
-                        "name": "arccsch",
-                        "type": Arccsch,
-                    },
-                    {
-                        "name": "arccsc",
-                        "type": Arccsc,
-                    },
-                    {
-                        "name": "arccoth",
-                        "type": Arccoth,
-                    },
-                    {
-                        "name": "arccot",
-                        "type": Arccot,
-                    },
-                    {
-                        "name": "arccosh",
-                        "type": Arccosh,
-                    },
-                    {
-                        "name": "arctan",
-                        "type": Arctan,
-                    },
-                    {
-                        "name": "arccos",
-                        "type": Arccos,
-                    },
-                    {
-                        "name": "arcsin",
-                        "type": Arcsin,
-                    },
-                    {
-                        "name": "coth",
-                        "type": Coth,
-                    },
-                    {
-                        "name": "csch",
-                        "type": Csch,
-                    },
-                    {
-                        "name": "sech",
-                        "type": Sech,
-                    },
-                    {
-                        "name": "tanh",
-                        "type": Tanh,
-                    },
-                    {
-                        "name": "cosh",
-                        "type": Cosh,
-                    },
-                    {
-                        "name": "sinh",
-                        "type": Sinh,
-                    },
-                    {
-                        "name": "cot",
-                        "type": Cot,
-                    },
-                    {
-                        "name": "csc",
-                        "type": Csc,
-                    },
-                    {
-                        "name": "sec",
-                        "type": Sec,
-                    },
-                    {
-                        "name": "tan",
-                        "type": Tan,
-                    },
-                    {
-                        "name": "cos",
-                        "type": Cos,
-                    },
-                    {
-                        "name": "sin",
-                        "type": Sin,
-                    },
-                    {
-                        "name": "mode",
-                        "type": Mode,
-                    },
-                    {
-                        "name": "median",
-                        "type": Median,
-                    },
-                    {
-                        "name": "variance",
-                        "type": Variance,
-                    },
-                    {
-                        "name": "sdev",
-                        "type": Sdev,
-                    },
-                    {
-                        "name": "mean",
-                        "type": Mean,
-                    },
-                    {
-                        "name": "matrixrow",
-                        "type": Matrixrow,
-                    },
-                    {
-                        "name": "matrix",
-                        "type": Matrix,
-                    },
-                    {
-                        "name": "vector",
-                        "type": Vector,
-                    },
-                    {
-                        "name": "transpose",
-                        "type": Transpose,
-                    },
-                    {
-                        "name": "determinant",
-                        "type": Determinant,
-                    },
-                    {
-                        "name": "selector",
-                        "type": Selector,
-                    },
-                    {
-                        "name": "outerproduct",
-                        "type": Outerproduct,
-                    },
-                    {
-                        "name": "scalarproduct",
-                        "type": Scalarproduct,
-                    },
-                    {
-                        "name": "vectorproduct",
-                        "type": Vectorproduct,
-                    },
-                    {
-                        "name": "emptyset",
-                        "type": Emptyset,
-                    },
-                    {
-                        "name": "primes",
-                        "type": Primes,
-                    },
-                    {
-                        "name": "complexes",
-                        "type": Complexes,
-                    },
-                    {
-                        "name": "naturalnumbers",
-                        "type": Naturalnumbers,
-                    },
-                    {
-                        "name": "rationals",
-                        "type": Rationals,
-                    },
-                    {
-                        "name": "reals",
-                        "type": Reals,
-                    },
-                    {
-                        "name": "integers",
-                        "type": Integers,
-                    },
-                    {
-                        "name": "infinity",
-                        "type": Infinity,
-                    },
-                    {
-                        "name": "eulergamma",
-                        "type": Eulergamma,
-                    },
-                    {
-                        "name": "pi",
-                        "type": Pi,
-                    },
-                    {
-                        "name": "false",
-                        "type": FalseType,
-                    },
-                    {
-                        "name": "true",
-                        "type": TrueType,
-                    },
-                    {
-                        "name": "notanumber",
-                        "type": Notanumber,
-                    },
-                    {
-                        "name": "imaginaryi",
-                        "type": Imaginaryi,
-                    },
-                    {
-                        "name": "exponentiale",
-                        "type": Exponentiale,
-                    },
-                    {
-                        "name": "maction",
-                        "type": ForwardRef("Maction"),
-                    },
-                    {
-                        "name": "mlongdiv",
-                        "type": ForwardRef("Mlongdiv"),
-                    },
-                    {
-                        "name": "mstack",
-                        "type": ForwardRef("Mstack"),
-                    },
-                    {
-                        "name": "mtable",
-                        "type": Mtable,
-                    },
-                    {
-                        "name": "mmultiscripts",
-                        "type": ForwardRef("Mmultiscripts"),
-                    },
-                    {
-                        "name": "munderover",
-                        "type": ForwardRef("Munderover"),
-                    },
-                    {
-                        "name": "mover",
-                        "type": ForwardRef("Mover"),
-                    },
-                    {
-                        "name": "munder",
-                        "type": ForwardRef("Munder"),
-                    },
-                    {
-                        "name": "msubsup",
-                        "type": ForwardRef("Msubsup"),
-                    },
-                    {
-                        "name": "msup",
-                        "type": Msup,
-                    },
-                    {
-                        "name": "msub",
-                        "type": Msub,
-                    },
-                    {
-                        "name": "menclose",
-                        "type": Menclose,
-                    },
-                    {
-                        "name": "mfenced",
-                        "type": Mfenced,
-                    },
-                    {
-                        "name": "mphantom",
-                        "type": Mphantom,
-                    },
-                    {
-                        "name": "mpadded",
-                        "type": Mpadded,
-                    },
-                    {
-                        "name": "merror",
-                        "type": Merror,
-                    },
-                    {
-                        "name": "mstyle",
-                        "type": Mstyle,
-                    },
-                    {
-                        "name": "mroot",
-                        "type": Mroot,
-                    },
-                    {
-                        "name": "msqrt",
-                        "type": Msqrt,
-                    },
-                    {
-                        "name": "mfrac",
-                        "type": Mfrac,
-                    },
-                    {
-                        "name": "mrow",
-                        "type": Mrow,
-                    },
-                    {
-                        "name": "maligngroup",
-                        "type": Maligngroup,
-                    },
-                    {
-                        "name": "malignmark",
-                        "type": Malignmark,
-                    },
-                    {
-                        "name": "ms",
-                        "type": Ms,
-                    },
-                    {
-                        "name": "mspace",
-                        "type": Mspace,
-                    },
-                    {
-                        "name": "mtext",
-                        "type": Mtext,
-                    },
-                    {
-                        "name": "mo",
-                        "type": Mo,
-                    },
-                    {
-                        "name": "mn",
-                        "type": Mn,
-                    },
-                    {
-                        "name": "mi",
-                        "type": Mi,
-                    },
-                    {
-                        "name": "semantics",
-                        "type": ForwardRef("Msubsup.Semantics"),
-                    },
-                ),
-            }
-        )
-        annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "annotation",
-                        "type": Annotation,
-                    },
-                    {
-                        "name": "annotation-xml",
-                        "type": AnnotationXml,
-                    },
-                ),
-            },
-        )
-        id: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-                "id": True,
-            },
-        )
-        xref: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        class_value: list[str] = field(
-            default_factory=list,
-            metadata={
-                "name": "class",
-                "type": "Attribute",
-                "tokens": True,
-            },
-        )
-        style: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        href: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other_attributes: dict[str, str] = field(
-            default_factory=dict,
-            metadata={
-                "type": "Attributes",
-                "namespace": "##other",
-            },
-        )
-        encoding: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        definition_url: str | None = field(
-            default=None,
-            metadata={
-                "name": "definitionURL",
-                "type": "Attribute",
-            },
-        )
-        cd: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        name: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
 
 
 @dataclass(kw_only=True)
@@ -41079,7 +33419,7 @@ class Munder:
         | Mo
         | Mn
         | Mi
-        | Munder.Semantics
+        | SemanticsSemantics
     ] = field(
         default_factory=list,
         metadata={
@@ -41922,7 +34262,7 @@ class Munder:
                 },
                 {
                     "name": "semantics",
-                    "type": ForwardRef("Munder.Semantics"),
+                    "type": ForwardRef("SemanticsSemantics"),
                     "max_occurs": 2,
                 },
             ),
@@ -42002,944 +34342,6 @@ class Munder:
             "type": "Attribute",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Semantics:
-        choice: (
-            Apply
-            | Bind
-            | Ci
-            | Cn
-            | Csymbol
-            | Cbytes
-            | Cerror
-            | Cs
-            | Share
-            | Piecewise
-            | Declare
-            | Fn
-            | Reln
-            | Interval
-            | Moment
-            | Log
-            | Ln
-            | Image
-            | Codomain
-            | Domain
-            | Ident
-            | Inverse
-            | Lambda
-            | Compose
-            | Quotient
-            | Divide
-            | Minus
-            | Power
-            | Rem
-            | Root
-            | Factorial
-            | Abs
-            | Conjugate
-            | Arg
-            | Real
-            | Imaginary
-            | Floor
-            | Ceiling
-            | Exp
-            | Min
-            | Max
-            | Lcm
-            | Gcd
-            | Times
-            | Plus
-            | Xor
-            | Or
-            | And
-            | Not
-            | Equivalent
-            | Implies
-            | Exists
-            | Forall
-            | Leq
-            | Geq
-            | Lt
-            | Gt
-            | Eq
-            | Tendsto
-            | Factorof
-            | Approx
-            | Neq
-            | Int
-            | Diff
-            | Partialdiff
-            | Laplacian
-            | Curl
-            | Grad
-            | Divergence
-            | List
-            | Set
-            | Cartesianproduct
-            | Intersect
-            | Union
-            | Setdiff
-            | Notprsubset
-            | Notsubset
-            | Notin
-            | In
-            | Prsubset
-            | Subset
-            | Card
-            | Sum
-            | Product
-            | Limit
-            | Arctanh
-            | Arcsinh
-            | Arcsech
-            | Arcsec
-            | Arccsch
-            | Arccsc
-            | Arccoth
-            | Arccot
-            | Arccosh
-            | Arctan
-            | Arccos
-            | Arcsin
-            | Coth
-            | Csch
-            | Sech
-            | Tanh
-            | Cosh
-            | Sinh
-            | Cot
-            | Csc
-            | Sec
-            | Tan
-            | Cos
-            | Sin
-            | Mode
-            | Median
-            | Variance
-            | Sdev
-            | Mean
-            | Matrixrow
-            | Matrix
-            | Vector
-            | Transpose
-            | Determinant
-            | Selector
-            | Outerproduct
-            | Scalarproduct
-            | Vectorproduct
-            | Emptyset
-            | Primes
-            | Complexes
-            | Naturalnumbers
-            | Rationals
-            | Reals
-            | Integers
-            | Infinity
-            | Eulergamma
-            | Pi
-            | FalseType
-            | TrueType
-            | Notanumber
-            | Imaginaryi
-            | Exponentiale
-            | Maction
-            | Mlongdiv
-            | Mstack
-            | Mtable
-            | Mmultiscripts
-            | Munderover
-            | Mover
-            | Munder
-            | Msubsup
-            | Msup
-            | Msub
-            | Menclose
-            | Mfenced
-            | Mphantom
-            | Mpadded
-            | Merror
-            | Mstyle
-            | Mroot
-            | Msqrt
-            | Mfrac
-            | Mrow
-            | Maligngroup
-            | Malignmark
-            | Ms
-            | Mspace
-            | Mtext
-            | Mo
-            | Mn
-            | Mi
-            | Munder.Semantics
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "apply",
-                        "type": Apply,
-                    },
-                    {
-                        "name": "bind",
-                        "type": Bind,
-                    },
-                    {
-                        "name": "ci",
-                        "type": Ci,
-                    },
-                    {
-                        "name": "cn",
-                        "type": Cn,
-                    },
-                    {
-                        "name": "csymbol",
-                        "type": Csymbol,
-                    },
-                    {
-                        "name": "cbytes",
-                        "type": Cbytes,
-                    },
-                    {
-                        "name": "cerror",
-                        "type": Cerror,
-                    },
-                    {
-                        "name": "cs",
-                        "type": Cs,
-                    },
-                    {
-                        "name": "share",
-                        "type": Share,
-                    },
-                    {
-                        "name": "piecewise",
-                        "type": Piecewise,
-                    },
-                    {
-                        "name": "declare",
-                        "type": Declare,
-                    },
-                    {
-                        "name": "fn",
-                        "type": Fn,
-                    },
-                    {
-                        "name": "reln",
-                        "type": Reln,
-                    },
-                    {
-                        "name": "interval",
-                        "type": Interval,
-                    },
-                    {
-                        "name": "moment",
-                        "type": Moment,
-                    },
-                    {
-                        "name": "log",
-                        "type": Log,
-                    },
-                    {
-                        "name": "ln",
-                        "type": Ln,
-                    },
-                    {
-                        "name": "image",
-                        "type": Image,
-                    },
-                    {
-                        "name": "codomain",
-                        "type": Codomain,
-                    },
-                    {
-                        "name": "domain",
-                        "type": Domain,
-                    },
-                    {
-                        "name": "ident",
-                        "type": Ident,
-                    },
-                    {
-                        "name": "inverse",
-                        "type": Inverse,
-                    },
-                    {
-                        "name": "lambda",
-                        "type": Lambda,
-                    },
-                    {
-                        "name": "compose",
-                        "type": Compose,
-                    },
-                    {
-                        "name": "quotient",
-                        "type": Quotient,
-                    },
-                    {
-                        "name": "divide",
-                        "type": Divide,
-                    },
-                    {
-                        "name": "minus",
-                        "type": Minus,
-                    },
-                    {
-                        "name": "power",
-                        "type": Power,
-                    },
-                    {
-                        "name": "rem",
-                        "type": Rem,
-                    },
-                    {
-                        "name": "root",
-                        "type": Root,
-                    },
-                    {
-                        "name": "factorial",
-                        "type": Factorial,
-                    },
-                    {
-                        "name": "abs",
-                        "type": Abs,
-                    },
-                    {
-                        "name": "conjugate",
-                        "type": Conjugate,
-                    },
-                    {
-                        "name": "arg",
-                        "type": Arg,
-                    },
-                    {
-                        "name": "real",
-                        "type": Real,
-                    },
-                    {
-                        "name": "imaginary",
-                        "type": Imaginary,
-                    },
-                    {
-                        "name": "floor",
-                        "type": Floor,
-                    },
-                    {
-                        "name": "ceiling",
-                        "type": Ceiling,
-                    },
-                    {
-                        "name": "exp",
-                        "type": Exp,
-                    },
-                    {
-                        "name": "min",
-                        "type": Min,
-                    },
-                    {
-                        "name": "max",
-                        "type": Max,
-                    },
-                    {
-                        "name": "lcm",
-                        "type": Lcm,
-                    },
-                    {
-                        "name": "gcd",
-                        "type": Gcd,
-                    },
-                    {
-                        "name": "times",
-                        "type": Times,
-                    },
-                    {
-                        "name": "plus",
-                        "type": Plus,
-                    },
-                    {
-                        "name": "xor",
-                        "type": Xor,
-                    },
-                    {
-                        "name": "or",
-                        "type": Or,
-                    },
-                    {
-                        "name": "and",
-                        "type": And,
-                    },
-                    {
-                        "name": "not",
-                        "type": Not,
-                    },
-                    {
-                        "name": "equivalent",
-                        "type": Equivalent,
-                    },
-                    {
-                        "name": "implies",
-                        "type": Implies,
-                    },
-                    {
-                        "name": "exists",
-                        "type": Exists,
-                    },
-                    {
-                        "name": "forall",
-                        "type": Forall,
-                    },
-                    {
-                        "name": "leq",
-                        "type": Leq,
-                    },
-                    {
-                        "name": "geq",
-                        "type": Geq,
-                    },
-                    {
-                        "name": "lt",
-                        "type": Lt,
-                    },
-                    {
-                        "name": "gt",
-                        "type": Gt,
-                    },
-                    {
-                        "name": "eq",
-                        "type": Eq,
-                    },
-                    {
-                        "name": "tendsto",
-                        "type": Tendsto,
-                    },
-                    {
-                        "name": "factorof",
-                        "type": Factorof,
-                    },
-                    {
-                        "name": "approx",
-                        "type": Approx,
-                    },
-                    {
-                        "name": "neq",
-                        "type": Neq,
-                    },
-                    {
-                        "name": "int",
-                        "type": Int,
-                    },
-                    {
-                        "name": "diff",
-                        "type": Diff,
-                    },
-                    {
-                        "name": "partialdiff",
-                        "type": Partialdiff,
-                    },
-                    {
-                        "name": "laplacian",
-                        "type": Laplacian,
-                    },
-                    {
-                        "name": "curl",
-                        "type": Curl,
-                    },
-                    {
-                        "name": "grad",
-                        "type": Grad,
-                    },
-                    {
-                        "name": "divergence",
-                        "type": Divergence,
-                    },
-                    {
-                        "name": "list",
-                        "type": List,
-                    },
-                    {
-                        "name": "set",
-                        "type": Set,
-                    },
-                    {
-                        "name": "cartesianproduct",
-                        "type": Cartesianproduct,
-                    },
-                    {
-                        "name": "intersect",
-                        "type": Intersect,
-                    },
-                    {
-                        "name": "union",
-                        "type": Union,
-                    },
-                    {
-                        "name": "setdiff",
-                        "type": Setdiff,
-                    },
-                    {
-                        "name": "notprsubset",
-                        "type": Notprsubset,
-                    },
-                    {
-                        "name": "notsubset",
-                        "type": Notsubset,
-                    },
-                    {
-                        "name": "notin",
-                        "type": Notin,
-                    },
-                    {
-                        "name": "in",
-                        "type": In,
-                    },
-                    {
-                        "name": "prsubset",
-                        "type": Prsubset,
-                    },
-                    {
-                        "name": "subset",
-                        "type": Subset,
-                    },
-                    {
-                        "name": "card",
-                        "type": Card,
-                    },
-                    {
-                        "name": "sum",
-                        "type": Sum,
-                    },
-                    {
-                        "name": "product",
-                        "type": Product,
-                    },
-                    {
-                        "name": "limit",
-                        "type": Limit,
-                    },
-                    {
-                        "name": "arctanh",
-                        "type": Arctanh,
-                    },
-                    {
-                        "name": "arcsinh",
-                        "type": Arcsinh,
-                    },
-                    {
-                        "name": "arcsech",
-                        "type": Arcsech,
-                    },
-                    {
-                        "name": "arcsec",
-                        "type": Arcsec,
-                    },
-                    {
-                        "name": "arccsch",
-                        "type": Arccsch,
-                    },
-                    {
-                        "name": "arccsc",
-                        "type": Arccsc,
-                    },
-                    {
-                        "name": "arccoth",
-                        "type": Arccoth,
-                    },
-                    {
-                        "name": "arccot",
-                        "type": Arccot,
-                    },
-                    {
-                        "name": "arccosh",
-                        "type": Arccosh,
-                    },
-                    {
-                        "name": "arctan",
-                        "type": Arctan,
-                    },
-                    {
-                        "name": "arccos",
-                        "type": Arccos,
-                    },
-                    {
-                        "name": "arcsin",
-                        "type": Arcsin,
-                    },
-                    {
-                        "name": "coth",
-                        "type": Coth,
-                    },
-                    {
-                        "name": "csch",
-                        "type": Csch,
-                    },
-                    {
-                        "name": "sech",
-                        "type": Sech,
-                    },
-                    {
-                        "name": "tanh",
-                        "type": Tanh,
-                    },
-                    {
-                        "name": "cosh",
-                        "type": Cosh,
-                    },
-                    {
-                        "name": "sinh",
-                        "type": Sinh,
-                    },
-                    {
-                        "name": "cot",
-                        "type": Cot,
-                    },
-                    {
-                        "name": "csc",
-                        "type": Csc,
-                    },
-                    {
-                        "name": "sec",
-                        "type": Sec,
-                    },
-                    {
-                        "name": "tan",
-                        "type": Tan,
-                    },
-                    {
-                        "name": "cos",
-                        "type": Cos,
-                    },
-                    {
-                        "name": "sin",
-                        "type": Sin,
-                    },
-                    {
-                        "name": "mode",
-                        "type": Mode,
-                    },
-                    {
-                        "name": "median",
-                        "type": Median,
-                    },
-                    {
-                        "name": "variance",
-                        "type": Variance,
-                    },
-                    {
-                        "name": "sdev",
-                        "type": Sdev,
-                    },
-                    {
-                        "name": "mean",
-                        "type": Mean,
-                    },
-                    {
-                        "name": "matrixrow",
-                        "type": Matrixrow,
-                    },
-                    {
-                        "name": "matrix",
-                        "type": Matrix,
-                    },
-                    {
-                        "name": "vector",
-                        "type": Vector,
-                    },
-                    {
-                        "name": "transpose",
-                        "type": Transpose,
-                    },
-                    {
-                        "name": "determinant",
-                        "type": Determinant,
-                    },
-                    {
-                        "name": "selector",
-                        "type": Selector,
-                    },
-                    {
-                        "name": "outerproduct",
-                        "type": Outerproduct,
-                    },
-                    {
-                        "name": "scalarproduct",
-                        "type": Scalarproduct,
-                    },
-                    {
-                        "name": "vectorproduct",
-                        "type": Vectorproduct,
-                    },
-                    {
-                        "name": "emptyset",
-                        "type": Emptyset,
-                    },
-                    {
-                        "name": "primes",
-                        "type": Primes,
-                    },
-                    {
-                        "name": "complexes",
-                        "type": Complexes,
-                    },
-                    {
-                        "name": "naturalnumbers",
-                        "type": Naturalnumbers,
-                    },
-                    {
-                        "name": "rationals",
-                        "type": Rationals,
-                    },
-                    {
-                        "name": "reals",
-                        "type": Reals,
-                    },
-                    {
-                        "name": "integers",
-                        "type": Integers,
-                    },
-                    {
-                        "name": "infinity",
-                        "type": Infinity,
-                    },
-                    {
-                        "name": "eulergamma",
-                        "type": Eulergamma,
-                    },
-                    {
-                        "name": "pi",
-                        "type": Pi,
-                    },
-                    {
-                        "name": "false",
-                        "type": FalseType,
-                    },
-                    {
-                        "name": "true",
-                        "type": TrueType,
-                    },
-                    {
-                        "name": "notanumber",
-                        "type": Notanumber,
-                    },
-                    {
-                        "name": "imaginaryi",
-                        "type": Imaginaryi,
-                    },
-                    {
-                        "name": "exponentiale",
-                        "type": Exponentiale,
-                    },
-                    {
-                        "name": "maction",
-                        "type": ForwardRef("Maction"),
-                    },
-                    {
-                        "name": "mlongdiv",
-                        "type": ForwardRef("Mlongdiv"),
-                    },
-                    {
-                        "name": "mstack",
-                        "type": ForwardRef("Mstack"),
-                    },
-                    {
-                        "name": "mtable",
-                        "type": Mtable,
-                    },
-                    {
-                        "name": "mmultiscripts",
-                        "type": ForwardRef("Mmultiscripts"),
-                    },
-                    {
-                        "name": "munderover",
-                        "type": ForwardRef("Munderover"),
-                    },
-                    {
-                        "name": "mover",
-                        "type": ForwardRef("Mover"),
-                    },
-                    {
-                        "name": "munder",
-                        "type": ForwardRef("Munder"),
-                    },
-                    {
-                        "name": "msubsup",
-                        "type": Msubsup,
-                    },
-                    {
-                        "name": "msup",
-                        "type": Msup,
-                    },
-                    {
-                        "name": "msub",
-                        "type": Msub,
-                    },
-                    {
-                        "name": "menclose",
-                        "type": Menclose,
-                    },
-                    {
-                        "name": "mfenced",
-                        "type": Mfenced,
-                    },
-                    {
-                        "name": "mphantom",
-                        "type": Mphantom,
-                    },
-                    {
-                        "name": "mpadded",
-                        "type": Mpadded,
-                    },
-                    {
-                        "name": "merror",
-                        "type": Merror,
-                    },
-                    {
-                        "name": "mstyle",
-                        "type": Mstyle,
-                    },
-                    {
-                        "name": "mroot",
-                        "type": Mroot,
-                    },
-                    {
-                        "name": "msqrt",
-                        "type": Msqrt,
-                    },
-                    {
-                        "name": "mfrac",
-                        "type": Mfrac,
-                    },
-                    {
-                        "name": "mrow",
-                        "type": Mrow,
-                    },
-                    {
-                        "name": "maligngroup",
-                        "type": Maligngroup,
-                    },
-                    {
-                        "name": "malignmark",
-                        "type": Malignmark,
-                    },
-                    {
-                        "name": "ms",
-                        "type": Ms,
-                    },
-                    {
-                        "name": "mspace",
-                        "type": Mspace,
-                    },
-                    {
-                        "name": "mtext",
-                        "type": Mtext,
-                    },
-                    {
-                        "name": "mo",
-                        "type": Mo,
-                    },
-                    {
-                        "name": "mn",
-                        "type": Mn,
-                    },
-                    {
-                        "name": "mi",
-                        "type": Mi,
-                    },
-                    {
-                        "name": "semantics",
-                        "type": ForwardRef("Munder.Semantics"),
-                    },
-                ),
-            }
-        )
-        annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "annotation",
-                        "type": Annotation,
-                    },
-                    {
-                        "name": "annotation-xml",
-                        "type": AnnotationXml,
-                    },
-                ),
-            },
-        )
-        id: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-                "id": True,
-            },
-        )
-        xref: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        class_value: list[str] = field(
-            default_factory=list,
-            metadata={
-                "name": "class",
-                "type": "Attribute",
-                "tokens": True,
-            },
-        )
-        style: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        href: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other_attributes: dict[str, str] = field(
-            default_factory=dict,
-            metadata={
-                "type": "Attributes",
-                "namespace": "##other",
-            },
-        )
-        encoding: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        definition_url: str | None = field(
-            default=None,
-            metadata={
-                "name": "definitionURL",
-                "type": "Attribute",
-            },
-        )
-        cd: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        name: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
 
 
 @dataclass(kw_only=True)
@@ -43116,7 +34518,7 @@ class Mover:
         | Mo
         | Mn
         | Mi
-        | Mover.Semantics
+        | SemanticsSemantics
     ] = field(
         default_factory=list,
         metadata={
@@ -43959,7 +35361,7 @@ class Mover:
                 },
                 {
                     "name": "semantics",
-                    "type": ForwardRef("Mover.Semantics"),
+                    "type": ForwardRef("SemanticsSemantics"),
                     "max_occurs": 2,
                 },
             ),
@@ -44039,944 +35441,6 @@ class Mover:
             "type": "Attribute",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Semantics:
-        choice: (
-            Apply
-            | Bind
-            | Ci
-            | Cn
-            | Csymbol
-            | Cbytes
-            | Cerror
-            | Cs
-            | Share
-            | Piecewise
-            | Declare
-            | Fn
-            | Reln
-            | Interval
-            | Moment
-            | Log
-            | Ln
-            | Image
-            | Codomain
-            | Domain
-            | Ident
-            | Inverse
-            | Lambda
-            | Compose
-            | Quotient
-            | Divide
-            | Minus
-            | Power
-            | Rem
-            | Root
-            | Factorial
-            | Abs
-            | Conjugate
-            | Arg
-            | Real
-            | Imaginary
-            | Floor
-            | Ceiling
-            | Exp
-            | Min
-            | Max
-            | Lcm
-            | Gcd
-            | Times
-            | Plus
-            | Xor
-            | Or
-            | And
-            | Not
-            | Equivalent
-            | Implies
-            | Exists
-            | Forall
-            | Leq
-            | Geq
-            | Lt
-            | Gt
-            | Eq
-            | Tendsto
-            | Factorof
-            | Approx
-            | Neq
-            | Int
-            | Diff
-            | Partialdiff
-            | Laplacian
-            | Curl
-            | Grad
-            | Divergence
-            | List
-            | Set
-            | Cartesianproduct
-            | Intersect
-            | Union
-            | Setdiff
-            | Notprsubset
-            | Notsubset
-            | Notin
-            | In
-            | Prsubset
-            | Subset
-            | Card
-            | Sum
-            | Product
-            | Limit
-            | Arctanh
-            | Arcsinh
-            | Arcsech
-            | Arcsec
-            | Arccsch
-            | Arccsc
-            | Arccoth
-            | Arccot
-            | Arccosh
-            | Arctan
-            | Arccos
-            | Arcsin
-            | Coth
-            | Csch
-            | Sech
-            | Tanh
-            | Cosh
-            | Sinh
-            | Cot
-            | Csc
-            | Sec
-            | Tan
-            | Cos
-            | Sin
-            | Mode
-            | Median
-            | Variance
-            | Sdev
-            | Mean
-            | Matrixrow
-            | Matrix
-            | Vector
-            | Transpose
-            | Determinant
-            | Selector
-            | Outerproduct
-            | Scalarproduct
-            | Vectorproduct
-            | Emptyset
-            | Primes
-            | Complexes
-            | Naturalnumbers
-            | Rationals
-            | Reals
-            | Integers
-            | Infinity
-            | Eulergamma
-            | Pi
-            | FalseType
-            | TrueType
-            | Notanumber
-            | Imaginaryi
-            | Exponentiale
-            | Maction
-            | Mlongdiv
-            | Mstack
-            | Mtable
-            | Mmultiscripts
-            | Munderover
-            | Mover
-            | Munder
-            | Msubsup
-            | Msup
-            | Msub
-            | Menclose
-            | Mfenced
-            | Mphantom
-            | Mpadded
-            | Merror
-            | Mstyle
-            | Mroot
-            | Msqrt
-            | Mfrac
-            | Mrow
-            | Maligngroup
-            | Malignmark
-            | Ms
-            | Mspace
-            | Mtext
-            | Mo
-            | Mn
-            | Mi
-            | Mover.Semantics
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "apply",
-                        "type": Apply,
-                    },
-                    {
-                        "name": "bind",
-                        "type": Bind,
-                    },
-                    {
-                        "name": "ci",
-                        "type": Ci,
-                    },
-                    {
-                        "name": "cn",
-                        "type": Cn,
-                    },
-                    {
-                        "name": "csymbol",
-                        "type": Csymbol,
-                    },
-                    {
-                        "name": "cbytes",
-                        "type": Cbytes,
-                    },
-                    {
-                        "name": "cerror",
-                        "type": Cerror,
-                    },
-                    {
-                        "name": "cs",
-                        "type": Cs,
-                    },
-                    {
-                        "name": "share",
-                        "type": Share,
-                    },
-                    {
-                        "name": "piecewise",
-                        "type": Piecewise,
-                    },
-                    {
-                        "name": "declare",
-                        "type": Declare,
-                    },
-                    {
-                        "name": "fn",
-                        "type": Fn,
-                    },
-                    {
-                        "name": "reln",
-                        "type": Reln,
-                    },
-                    {
-                        "name": "interval",
-                        "type": Interval,
-                    },
-                    {
-                        "name": "moment",
-                        "type": Moment,
-                    },
-                    {
-                        "name": "log",
-                        "type": Log,
-                    },
-                    {
-                        "name": "ln",
-                        "type": Ln,
-                    },
-                    {
-                        "name": "image",
-                        "type": Image,
-                    },
-                    {
-                        "name": "codomain",
-                        "type": Codomain,
-                    },
-                    {
-                        "name": "domain",
-                        "type": Domain,
-                    },
-                    {
-                        "name": "ident",
-                        "type": Ident,
-                    },
-                    {
-                        "name": "inverse",
-                        "type": Inverse,
-                    },
-                    {
-                        "name": "lambda",
-                        "type": Lambda,
-                    },
-                    {
-                        "name": "compose",
-                        "type": Compose,
-                    },
-                    {
-                        "name": "quotient",
-                        "type": Quotient,
-                    },
-                    {
-                        "name": "divide",
-                        "type": Divide,
-                    },
-                    {
-                        "name": "minus",
-                        "type": Minus,
-                    },
-                    {
-                        "name": "power",
-                        "type": Power,
-                    },
-                    {
-                        "name": "rem",
-                        "type": Rem,
-                    },
-                    {
-                        "name": "root",
-                        "type": Root,
-                    },
-                    {
-                        "name": "factorial",
-                        "type": Factorial,
-                    },
-                    {
-                        "name": "abs",
-                        "type": Abs,
-                    },
-                    {
-                        "name": "conjugate",
-                        "type": Conjugate,
-                    },
-                    {
-                        "name": "arg",
-                        "type": Arg,
-                    },
-                    {
-                        "name": "real",
-                        "type": Real,
-                    },
-                    {
-                        "name": "imaginary",
-                        "type": Imaginary,
-                    },
-                    {
-                        "name": "floor",
-                        "type": Floor,
-                    },
-                    {
-                        "name": "ceiling",
-                        "type": Ceiling,
-                    },
-                    {
-                        "name": "exp",
-                        "type": Exp,
-                    },
-                    {
-                        "name": "min",
-                        "type": Min,
-                    },
-                    {
-                        "name": "max",
-                        "type": Max,
-                    },
-                    {
-                        "name": "lcm",
-                        "type": Lcm,
-                    },
-                    {
-                        "name": "gcd",
-                        "type": Gcd,
-                    },
-                    {
-                        "name": "times",
-                        "type": Times,
-                    },
-                    {
-                        "name": "plus",
-                        "type": Plus,
-                    },
-                    {
-                        "name": "xor",
-                        "type": Xor,
-                    },
-                    {
-                        "name": "or",
-                        "type": Or,
-                    },
-                    {
-                        "name": "and",
-                        "type": And,
-                    },
-                    {
-                        "name": "not",
-                        "type": Not,
-                    },
-                    {
-                        "name": "equivalent",
-                        "type": Equivalent,
-                    },
-                    {
-                        "name": "implies",
-                        "type": Implies,
-                    },
-                    {
-                        "name": "exists",
-                        "type": Exists,
-                    },
-                    {
-                        "name": "forall",
-                        "type": Forall,
-                    },
-                    {
-                        "name": "leq",
-                        "type": Leq,
-                    },
-                    {
-                        "name": "geq",
-                        "type": Geq,
-                    },
-                    {
-                        "name": "lt",
-                        "type": Lt,
-                    },
-                    {
-                        "name": "gt",
-                        "type": Gt,
-                    },
-                    {
-                        "name": "eq",
-                        "type": Eq,
-                    },
-                    {
-                        "name": "tendsto",
-                        "type": Tendsto,
-                    },
-                    {
-                        "name": "factorof",
-                        "type": Factorof,
-                    },
-                    {
-                        "name": "approx",
-                        "type": Approx,
-                    },
-                    {
-                        "name": "neq",
-                        "type": Neq,
-                    },
-                    {
-                        "name": "int",
-                        "type": Int,
-                    },
-                    {
-                        "name": "diff",
-                        "type": Diff,
-                    },
-                    {
-                        "name": "partialdiff",
-                        "type": Partialdiff,
-                    },
-                    {
-                        "name": "laplacian",
-                        "type": Laplacian,
-                    },
-                    {
-                        "name": "curl",
-                        "type": Curl,
-                    },
-                    {
-                        "name": "grad",
-                        "type": Grad,
-                    },
-                    {
-                        "name": "divergence",
-                        "type": Divergence,
-                    },
-                    {
-                        "name": "list",
-                        "type": List,
-                    },
-                    {
-                        "name": "set",
-                        "type": Set,
-                    },
-                    {
-                        "name": "cartesianproduct",
-                        "type": Cartesianproduct,
-                    },
-                    {
-                        "name": "intersect",
-                        "type": Intersect,
-                    },
-                    {
-                        "name": "union",
-                        "type": Union,
-                    },
-                    {
-                        "name": "setdiff",
-                        "type": Setdiff,
-                    },
-                    {
-                        "name": "notprsubset",
-                        "type": Notprsubset,
-                    },
-                    {
-                        "name": "notsubset",
-                        "type": Notsubset,
-                    },
-                    {
-                        "name": "notin",
-                        "type": Notin,
-                    },
-                    {
-                        "name": "in",
-                        "type": In,
-                    },
-                    {
-                        "name": "prsubset",
-                        "type": Prsubset,
-                    },
-                    {
-                        "name": "subset",
-                        "type": Subset,
-                    },
-                    {
-                        "name": "card",
-                        "type": Card,
-                    },
-                    {
-                        "name": "sum",
-                        "type": Sum,
-                    },
-                    {
-                        "name": "product",
-                        "type": Product,
-                    },
-                    {
-                        "name": "limit",
-                        "type": Limit,
-                    },
-                    {
-                        "name": "arctanh",
-                        "type": Arctanh,
-                    },
-                    {
-                        "name": "arcsinh",
-                        "type": Arcsinh,
-                    },
-                    {
-                        "name": "arcsech",
-                        "type": Arcsech,
-                    },
-                    {
-                        "name": "arcsec",
-                        "type": Arcsec,
-                    },
-                    {
-                        "name": "arccsch",
-                        "type": Arccsch,
-                    },
-                    {
-                        "name": "arccsc",
-                        "type": Arccsc,
-                    },
-                    {
-                        "name": "arccoth",
-                        "type": Arccoth,
-                    },
-                    {
-                        "name": "arccot",
-                        "type": Arccot,
-                    },
-                    {
-                        "name": "arccosh",
-                        "type": Arccosh,
-                    },
-                    {
-                        "name": "arctan",
-                        "type": Arctan,
-                    },
-                    {
-                        "name": "arccos",
-                        "type": Arccos,
-                    },
-                    {
-                        "name": "arcsin",
-                        "type": Arcsin,
-                    },
-                    {
-                        "name": "coth",
-                        "type": Coth,
-                    },
-                    {
-                        "name": "csch",
-                        "type": Csch,
-                    },
-                    {
-                        "name": "sech",
-                        "type": Sech,
-                    },
-                    {
-                        "name": "tanh",
-                        "type": Tanh,
-                    },
-                    {
-                        "name": "cosh",
-                        "type": Cosh,
-                    },
-                    {
-                        "name": "sinh",
-                        "type": Sinh,
-                    },
-                    {
-                        "name": "cot",
-                        "type": Cot,
-                    },
-                    {
-                        "name": "csc",
-                        "type": Csc,
-                    },
-                    {
-                        "name": "sec",
-                        "type": Sec,
-                    },
-                    {
-                        "name": "tan",
-                        "type": Tan,
-                    },
-                    {
-                        "name": "cos",
-                        "type": Cos,
-                    },
-                    {
-                        "name": "sin",
-                        "type": Sin,
-                    },
-                    {
-                        "name": "mode",
-                        "type": Mode,
-                    },
-                    {
-                        "name": "median",
-                        "type": Median,
-                    },
-                    {
-                        "name": "variance",
-                        "type": Variance,
-                    },
-                    {
-                        "name": "sdev",
-                        "type": Sdev,
-                    },
-                    {
-                        "name": "mean",
-                        "type": Mean,
-                    },
-                    {
-                        "name": "matrixrow",
-                        "type": Matrixrow,
-                    },
-                    {
-                        "name": "matrix",
-                        "type": Matrix,
-                    },
-                    {
-                        "name": "vector",
-                        "type": Vector,
-                    },
-                    {
-                        "name": "transpose",
-                        "type": Transpose,
-                    },
-                    {
-                        "name": "determinant",
-                        "type": Determinant,
-                    },
-                    {
-                        "name": "selector",
-                        "type": Selector,
-                    },
-                    {
-                        "name": "outerproduct",
-                        "type": Outerproduct,
-                    },
-                    {
-                        "name": "scalarproduct",
-                        "type": Scalarproduct,
-                    },
-                    {
-                        "name": "vectorproduct",
-                        "type": Vectorproduct,
-                    },
-                    {
-                        "name": "emptyset",
-                        "type": Emptyset,
-                    },
-                    {
-                        "name": "primes",
-                        "type": Primes,
-                    },
-                    {
-                        "name": "complexes",
-                        "type": Complexes,
-                    },
-                    {
-                        "name": "naturalnumbers",
-                        "type": Naturalnumbers,
-                    },
-                    {
-                        "name": "rationals",
-                        "type": Rationals,
-                    },
-                    {
-                        "name": "reals",
-                        "type": Reals,
-                    },
-                    {
-                        "name": "integers",
-                        "type": Integers,
-                    },
-                    {
-                        "name": "infinity",
-                        "type": Infinity,
-                    },
-                    {
-                        "name": "eulergamma",
-                        "type": Eulergamma,
-                    },
-                    {
-                        "name": "pi",
-                        "type": Pi,
-                    },
-                    {
-                        "name": "false",
-                        "type": FalseType,
-                    },
-                    {
-                        "name": "true",
-                        "type": TrueType,
-                    },
-                    {
-                        "name": "notanumber",
-                        "type": Notanumber,
-                    },
-                    {
-                        "name": "imaginaryi",
-                        "type": Imaginaryi,
-                    },
-                    {
-                        "name": "exponentiale",
-                        "type": Exponentiale,
-                    },
-                    {
-                        "name": "maction",
-                        "type": ForwardRef("Maction"),
-                    },
-                    {
-                        "name": "mlongdiv",
-                        "type": ForwardRef("Mlongdiv"),
-                    },
-                    {
-                        "name": "mstack",
-                        "type": ForwardRef("Mstack"),
-                    },
-                    {
-                        "name": "mtable",
-                        "type": Mtable,
-                    },
-                    {
-                        "name": "mmultiscripts",
-                        "type": ForwardRef("Mmultiscripts"),
-                    },
-                    {
-                        "name": "munderover",
-                        "type": ForwardRef("Munderover"),
-                    },
-                    {
-                        "name": "mover",
-                        "type": ForwardRef("Mover"),
-                    },
-                    {
-                        "name": "munder",
-                        "type": Munder,
-                    },
-                    {
-                        "name": "msubsup",
-                        "type": Msubsup,
-                    },
-                    {
-                        "name": "msup",
-                        "type": Msup,
-                    },
-                    {
-                        "name": "msub",
-                        "type": Msub,
-                    },
-                    {
-                        "name": "menclose",
-                        "type": Menclose,
-                    },
-                    {
-                        "name": "mfenced",
-                        "type": Mfenced,
-                    },
-                    {
-                        "name": "mphantom",
-                        "type": Mphantom,
-                    },
-                    {
-                        "name": "mpadded",
-                        "type": Mpadded,
-                    },
-                    {
-                        "name": "merror",
-                        "type": Merror,
-                    },
-                    {
-                        "name": "mstyle",
-                        "type": Mstyle,
-                    },
-                    {
-                        "name": "mroot",
-                        "type": Mroot,
-                    },
-                    {
-                        "name": "msqrt",
-                        "type": Msqrt,
-                    },
-                    {
-                        "name": "mfrac",
-                        "type": Mfrac,
-                    },
-                    {
-                        "name": "mrow",
-                        "type": Mrow,
-                    },
-                    {
-                        "name": "maligngroup",
-                        "type": Maligngroup,
-                    },
-                    {
-                        "name": "malignmark",
-                        "type": Malignmark,
-                    },
-                    {
-                        "name": "ms",
-                        "type": Ms,
-                    },
-                    {
-                        "name": "mspace",
-                        "type": Mspace,
-                    },
-                    {
-                        "name": "mtext",
-                        "type": Mtext,
-                    },
-                    {
-                        "name": "mo",
-                        "type": Mo,
-                    },
-                    {
-                        "name": "mn",
-                        "type": Mn,
-                    },
-                    {
-                        "name": "mi",
-                        "type": Mi,
-                    },
-                    {
-                        "name": "semantics",
-                        "type": ForwardRef("Mover.Semantics"),
-                    },
-                ),
-            }
-        )
-        annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "annotation",
-                        "type": Annotation,
-                    },
-                    {
-                        "name": "annotation-xml",
-                        "type": AnnotationXml,
-                    },
-                ),
-            },
-        )
-        id: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-                "id": True,
-            },
-        )
-        xref: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        class_value: list[str] = field(
-            default_factory=list,
-            metadata={
-                "name": "class",
-                "type": "Attribute",
-                "tokens": True,
-            },
-        )
-        style: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        href: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other_attributes: dict[str, str] = field(
-            default_factory=dict,
-            metadata={
-                "type": "Attributes",
-                "namespace": "##other",
-            },
-        )
-        encoding: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        definition_url: str | None = field(
-            default=None,
-            metadata={
-                "name": "definitionURL",
-                "type": "Attribute",
-            },
-        )
-        cd: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        name: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
 
 
 @dataclass(kw_only=True)
@@ -45153,7 +35617,7 @@ class Munderover:
         | Mo
         | Mn
         | Mi
-        | Munderover.Semantics
+        | SemanticsSemantics
     ] = field(
         default_factory=list,
         metadata={
@@ -45996,7 +36460,7 @@ class Munderover:
                 },
                 {
                     "name": "semantics",
-                    "type": ForwardRef("Munderover.Semantics"),
+                    "type": ForwardRef("SemanticsSemantics"),
                     "max_occurs": 3,
                 },
             ),
@@ -46082,944 +36546,6 @@ class Munderover:
             "type": "Attribute",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Semantics:
-        choice: (
-            Apply
-            | Bind
-            | Ci
-            | Cn
-            | Csymbol
-            | Cbytes
-            | Cerror
-            | Cs
-            | Share
-            | Piecewise
-            | Declare
-            | Fn
-            | Reln
-            | Interval
-            | Moment
-            | Log
-            | Ln
-            | Image
-            | Codomain
-            | Domain
-            | Ident
-            | Inverse
-            | Lambda
-            | Compose
-            | Quotient
-            | Divide
-            | Minus
-            | Power
-            | Rem
-            | Root
-            | Factorial
-            | Abs
-            | Conjugate
-            | Arg
-            | Real
-            | Imaginary
-            | Floor
-            | Ceiling
-            | Exp
-            | Min
-            | Max
-            | Lcm
-            | Gcd
-            | Times
-            | Plus
-            | Xor
-            | Or
-            | And
-            | Not
-            | Equivalent
-            | Implies
-            | Exists
-            | Forall
-            | Leq
-            | Geq
-            | Lt
-            | Gt
-            | Eq
-            | Tendsto
-            | Factorof
-            | Approx
-            | Neq
-            | Int
-            | Diff
-            | Partialdiff
-            | Laplacian
-            | Curl
-            | Grad
-            | Divergence
-            | List
-            | Set
-            | Cartesianproduct
-            | Intersect
-            | Union
-            | Setdiff
-            | Notprsubset
-            | Notsubset
-            | Notin
-            | In
-            | Prsubset
-            | Subset
-            | Card
-            | Sum
-            | Product
-            | Limit
-            | Arctanh
-            | Arcsinh
-            | Arcsech
-            | Arcsec
-            | Arccsch
-            | Arccsc
-            | Arccoth
-            | Arccot
-            | Arccosh
-            | Arctan
-            | Arccos
-            | Arcsin
-            | Coth
-            | Csch
-            | Sech
-            | Tanh
-            | Cosh
-            | Sinh
-            | Cot
-            | Csc
-            | Sec
-            | Tan
-            | Cos
-            | Sin
-            | Mode
-            | Median
-            | Variance
-            | Sdev
-            | Mean
-            | Matrixrow
-            | Matrix
-            | Vector
-            | Transpose
-            | Determinant
-            | Selector
-            | Outerproduct
-            | Scalarproduct
-            | Vectorproduct
-            | Emptyset
-            | Primes
-            | Complexes
-            | Naturalnumbers
-            | Rationals
-            | Reals
-            | Integers
-            | Infinity
-            | Eulergamma
-            | Pi
-            | FalseType
-            | TrueType
-            | Notanumber
-            | Imaginaryi
-            | Exponentiale
-            | Maction
-            | Mlongdiv
-            | Mstack
-            | Mtable
-            | Mmultiscripts
-            | Munderover
-            | Mover
-            | Munder
-            | Msubsup
-            | Msup
-            | Msub
-            | Menclose
-            | Mfenced
-            | Mphantom
-            | Mpadded
-            | Merror
-            | Mstyle
-            | Mroot
-            | Msqrt
-            | Mfrac
-            | Mrow
-            | Maligngroup
-            | Malignmark
-            | Ms
-            | Mspace
-            | Mtext
-            | Mo
-            | Mn
-            | Mi
-            | Munderover.Semantics
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "apply",
-                        "type": Apply,
-                    },
-                    {
-                        "name": "bind",
-                        "type": Bind,
-                    },
-                    {
-                        "name": "ci",
-                        "type": Ci,
-                    },
-                    {
-                        "name": "cn",
-                        "type": Cn,
-                    },
-                    {
-                        "name": "csymbol",
-                        "type": Csymbol,
-                    },
-                    {
-                        "name": "cbytes",
-                        "type": Cbytes,
-                    },
-                    {
-                        "name": "cerror",
-                        "type": Cerror,
-                    },
-                    {
-                        "name": "cs",
-                        "type": Cs,
-                    },
-                    {
-                        "name": "share",
-                        "type": Share,
-                    },
-                    {
-                        "name": "piecewise",
-                        "type": Piecewise,
-                    },
-                    {
-                        "name": "declare",
-                        "type": Declare,
-                    },
-                    {
-                        "name": "fn",
-                        "type": Fn,
-                    },
-                    {
-                        "name": "reln",
-                        "type": Reln,
-                    },
-                    {
-                        "name": "interval",
-                        "type": Interval,
-                    },
-                    {
-                        "name": "moment",
-                        "type": Moment,
-                    },
-                    {
-                        "name": "log",
-                        "type": Log,
-                    },
-                    {
-                        "name": "ln",
-                        "type": Ln,
-                    },
-                    {
-                        "name": "image",
-                        "type": Image,
-                    },
-                    {
-                        "name": "codomain",
-                        "type": Codomain,
-                    },
-                    {
-                        "name": "domain",
-                        "type": Domain,
-                    },
-                    {
-                        "name": "ident",
-                        "type": Ident,
-                    },
-                    {
-                        "name": "inverse",
-                        "type": Inverse,
-                    },
-                    {
-                        "name": "lambda",
-                        "type": Lambda,
-                    },
-                    {
-                        "name": "compose",
-                        "type": Compose,
-                    },
-                    {
-                        "name": "quotient",
-                        "type": Quotient,
-                    },
-                    {
-                        "name": "divide",
-                        "type": Divide,
-                    },
-                    {
-                        "name": "minus",
-                        "type": Minus,
-                    },
-                    {
-                        "name": "power",
-                        "type": Power,
-                    },
-                    {
-                        "name": "rem",
-                        "type": Rem,
-                    },
-                    {
-                        "name": "root",
-                        "type": Root,
-                    },
-                    {
-                        "name": "factorial",
-                        "type": Factorial,
-                    },
-                    {
-                        "name": "abs",
-                        "type": Abs,
-                    },
-                    {
-                        "name": "conjugate",
-                        "type": Conjugate,
-                    },
-                    {
-                        "name": "arg",
-                        "type": Arg,
-                    },
-                    {
-                        "name": "real",
-                        "type": Real,
-                    },
-                    {
-                        "name": "imaginary",
-                        "type": Imaginary,
-                    },
-                    {
-                        "name": "floor",
-                        "type": Floor,
-                    },
-                    {
-                        "name": "ceiling",
-                        "type": Ceiling,
-                    },
-                    {
-                        "name": "exp",
-                        "type": Exp,
-                    },
-                    {
-                        "name": "min",
-                        "type": Min,
-                    },
-                    {
-                        "name": "max",
-                        "type": Max,
-                    },
-                    {
-                        "name": "lcm",
-                        "type": Lcm,
-                    },
-                    {
-                        "name": "gcd",
-                        "type": Gcd,
-                    },
-                    {
-                        "name": "times",
-                        "type": Times,
-                    },
-                    {
-                        "name": "plus",
-                        "type": Plus,
-                    },
-                    {
-                        "name": "xor",
-                        "type": Xor,
-                    },
-                    {
-                        "name": "or",
-                        "type": Or,
-                    },
-                    {
-                        "name": "and",
-                        "type": And,
-                    },
-                    {
-                        "name": "not",
-                        "type": Not,
-                    },
-                    {
-                        "name": "equivalent",
-                        "type": Equivalent,
-                    },
-                    {
-                        "name": "implies",
-                        "type": Implies,
-                    },
-                    {
-                        "name": "exists",
-                        "type": Exists,
-                    },
-                    {
-                        "name": "forall",
-                        "type": Forall,
-                    },
-                    {
-                        "name": "leq",
-                        "type": Leq,
-                    },
-                    {
-                        "name": "geq",
-                        "type": Geq,
-                    },
-                    {
-                        "name": "lt",
-                        "type": Lt,
-                    },
-                    {
-                        "name": "gt",
-                        "type": Gt,
-                    },
-                    {
-                        "name": "eq",
-                        "type": Eq,
-                    },
-                    {
-                        "name": "tendsto",
-                        "type": Tendsto,
-                    },
-                    {
-                        "name": "factorof",
-                        "type": Factorof,
-                    },
-                    {
-                        "name": "approx",
-                        "type": Approx,
-                    },
-                    {
-                        "name": "neq",
-                        "type": Neq,
-                    },
-                    {
-                        "name": "int",
-                        "type": Int,
-                    },
-                    {
-                        "name": "diff",
-                        "type": Diff,
-                    },
-                    {
-                        "name": "partialdiff",
-                        "type": Partialdiff,
-                    },
-                    {
-                        "name": "laplacian",
-                        "type": Laplacian,
-                    },
-                    {
-                        "name": "curl",
-                        "type": Curl,
-                    },
-                    {
-                        "name": "grad",
-                        "type": Grad,
-                    },
-                    {
-                        "name": "divergence",
-                        "type": Divergence,
-                    },
-                    {
-                        "name": "list",
-                        "type": List,
-                    },
-                    {
-                        "name": "set",
-                        "type": Set,
-                    },
-                    {
-                        "name": "cartesianproduct",
-                        "type": Cartesianproduct,
-                    },
-                    {
-                        "name": "intersect",
-                        "type": Intersect,
-                    },
-                    {
-                        "name": "union",
-                        "type": Union,
-                    },
-                    {
-                        "name": "setdiff",
-                        "type": Setdiff,
-                    },
-                    {
-                        "name": "notprsubset",
-                        "type": Notprsubset,
-                    },
-                    {
-                        "name": "notsubset",
-                        "type": Notsubset,
-                    },
-                    {
-                        "name": "notin",
-                        "type": Notin,
-                    },
-                    {
-                        "name": "in",
-                        "type": In,
-                    },
-                    {
-                        "name": "prsubset",
-                        "type": Prsubset,
-                    },
-                    {
-                        "name": "subset",
-                        "type": Subset,
-                    },
-                    {
-                        "name": "card",
-                        "type": Card,
-                    },
-                    {
-                        "name": "sum",
-                        "type": Sum,
-                    },
-                    {
-                        "name": "product",
-                        "type": Product,
-                    },
-                    {
-                        "name": "limit",
-                        "type": Limit,
-                    },
-                    {
-                        "name": "arctanh",
-                        "type": Arctanh,
-                    },
-                    {
-                        "name": "arcsinh",
-                        "type": Arcsinh,
-                    },
-                    {
-                        "name": "arcsech",
-                        "type": Arcsech,
-                    },
-                    {
-                        "name": "arcsec",
-                        "type": Arcsec,
-                    },
-                    {
-                        "name": "arccsch",
-                        "type": Arccsch,
-                    },
-                    {
-                        "name": "arccsc",
-                        "type": Arccsc,
-                    },
-                    {
-                        "name": "arccoth",
-                        "type": Arccoth,
-                    },
-                    {
-                        "name": "arccot",
-                        "type": Arccot,
-                    },
-                    {
-                        "name": "arccosh",
-                        "type": Arccosh,
-                    },
-                    {
-                        "name": "arctan",
-                        "type": Arctan,
-                    },
-                    {
-                        "name": "arccos",
-                        "type": Arccos,
-                    },
-                    {
-                        "name": "arcsin",
-                        "type": Arcsin,
-                    },
-                    {
-                        "name": "coth",
-                        "type": Coth,
-                    },
-                    {
-                        "name": "csch",
-                        "type": Csch,
-                    },
-                    {
-                        "name": "sech",
-                        "type": Sech,
-                    },
-                    {
-                        "name": "tanh",
-                        "type": Tanh,
-                    },
-                    {
-                        "name": "cosh",
-                        "type": Cosh,
-                    },
-                    {
-                        "name": "sinh",
-                        "type": Sinh,
-                    },
-                    {
-                        "name": "cot",
-                        "type": Cot,
-                    },
-                    {
-                        "name": "csc",
-                        "type": Csc,
-                    },
-                    {
-                        "name": "sec",
-                        "type": Sec,
-                    },
-                    {
-                        "name": "tan",
-                        "type": Tan,
-                    },
-                    {
-                        "name": "cos",
-                        "type": Cos,
-                    },
-                    {
-                        "name": "sin",
-                        "type": Sin,
-                    },
-                    {
-                        "name": "mode",
-                        "type": Mode,
-                    },
-                    {
-                        "name": "median",
-                        "type": Median,
-                    },
-                    {
-                        "name": "variance",
-                        "type": Variance,
-                    },
-                    {
-                        "name": "sdev",
-                        "type": Sdev,
-                    },
-                    {
-                        "name": "mean",
-                        "type": Mean,
-                    },
-                    {
-                        "name": "matrixrow",
-                        "type": Matrixrow,
-                    },
-                    {
-                        "name": "matrix",
-                        "type": Matrix,
-                    },
-                    {
-                        "name": "vector",
-                        "type": Vector,
-                    },
-                    {
-                        "name": "transpose",
-                        "type": Transpose,
-                    },
-                    {
-                        "name": "determinant",
-                        "type": Determinant,
-                    },
-                    {
-                        "name": "selector",
-                        "type": Selector,
-                    },
-                    {
-                        "name": "outerproduct",
-                        "type": Outerproduct,
-                    },
-                    {
-                        "name": "scalarproduct",
-                        "type": Scalarproduct,
-                    },
-                    {
-                        "name": "vectorproduct",
-                        "type": Vectorproduct,
-                    },
-                    {
-                        "name": "emptyset",
-                        "type": Emptyset,
-                    },
-                    {
-                        "name": "primes",
-                        "type": Primes,
-                    },
-                    {
-                        "name": "complexes",
-                        "type": Complexes,
-                    },
-                    {
-                        "name": "naturalnumbers",
-                        "type": Naturalnumbers,
-                    },
-                    {
-                        "name": "rationals",
-                        "type": Rationals,
-                    },
-                    {
-                        "name": "reals",
-                        "type": Reals,
-                    },
-                    {
-                        "name": "integers",
-                        "type": Integers,
-                    },
-                    {
-                        "name": "infinity",
-                        "type": Infinity,
-                    },
-                    {
-                        "name": "eulergamma",
-                        "type": Eulergamma,
-                    },
-                    {
-                        "name": "pi",
-                        "type": Pi,
-                    },
-                    {
-                        "name": "false",
-                        "type": FalseType,
-                    },
-                    {
-                        "name": "true",
-                        "type": TrueType,
-                    },
-                    {
-                        "name": "notanumber",
-                        "type": Notanumber,
-                    },
-                    {
-                        "name": "imaginaryi",
-                        "type": Imaginaryi,
-                    },
-                    {
-                        "name": "exponentiale",
-                        "type": Exponentiale,
-                    },
-                    {
-                        "name": "maction",
-                        "type": ForwardRef("Maction"),
-                    },
-                    {
-                        "name": "mlongdiv",
-                        "type": ForwardRef("Mlongdiv"),
-                    },
-                    {
-                        "name": "mstack",
-                        "type": ForwardRef("Mstack"),
-                    },
-                    {
-                        "name": "mtable",
-                        "type": Mtable,
-                    },
-                    {
-                        "name": "mmultiscripts",
-                        "type": ForwardRef("Mmultiscripts"),
-                    },
-                    {
-                        "name": "munderover",
-                        "type": ForwardRef("Munderover"),
-                    },
-                    {
-                        "name": "mover",
-                        "type": Mover,
-                    },
-                    {
-                        "name": "munder",
-                        "type": Munder,
-                    },
-                    {
-                        "name": "msubsup",
-                        "type": Msubsup,
-                    },
-                    {
-                        "name": "msup",
-                        "type": Msup,
-                    },
-                    {
-                        "name": "msub",
-                        "type": Msub,
-                    },
-                    {
-                        "name": "menclose",
-                        "type": Menclose,
-                    },
-                    {
-                        "name": "mfenced",
-                        "type": Mfenced,
-                    },
-                    {
-                        "name": "mphantom",
-                        "type": Mphantom,
-                    },
-                    {
-                        "name": "mpadded",
-                        "type": Mpadded,
-                    },
-                    {
-                        "name": "merror",
-                        "type": Merror,
-                    },
-                    {
-                        "name": "mstyle",
-                        "type": Mstyle,
-                    },
-                    {
-                        "name": "mroot",
-                        "type": Mroot,
-                    },
-                    {
-                        "name": "msqrt",
-                        "type": Msqrt,
-                    },
-                    {
-                        "name": "mfrac",
-                        "type": Mfrac,
-                    },
-                    {
-                        "name": "mrow",
-                        "type": Mrow,
-                    },
-                    {
-                        "name": "maligngroup",
-                        "type": Maligngroup,
-                    },
-                    {
-                        "name": "malignmark",
-                        "type": Malignmark,
-                    },
-                    {
-                        "name": "ms",
-                        "type": Ms,
-                    },
-                    {
-                        "name": "mspace",
-                        "type": Mspace,
-                    },
-                    {
-                        "name": "mtext",
-                        "type": Mtext,
-                    },
-                    {
-                        "name": "mo",
-                        "type": Mo,
-                    },
-                    {
-                        "name": "mn",
-                        "type": Mn,
-                    },
-                    {
-                        "name": "mi",
-                        "type": Mi,
-                    },
-                    {
-                        "name": "semantics",
-                        "type": ForwardRef("Munderover.Semantics"),
-                    },
-                ),
-            }
-        )
-        annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "annotation",
-                        "type": Annotation,
-                    },
-                    {
-                        "name": "annotation-xml",
-                        "type": AnnotationXml,
-                    },
-                ),
-            },
-        )
-        id: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-                "id": True,
-            },
-        )
-        xref: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        class_value: list[str] = field(
-            default_factory=list,
-            metadata={
-                "name": "class",
-                "type": "Attribute",
-                "tokens": True,
-            },
-        )
-        style: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        href: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other_attributes: dict[str, str] = field(
-            default_factory=dict,
-            metadata={
-                "type": "Attributes",
-                "namespace": "##other",
-            },
-        )
-        encoding: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        definition_url: str | None = field(
-            default=None,
-            metadata={
-                "name": "definitionURL",
-                "type": "Attribute",
-            },
-        )
-        cd: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        name: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
 
 
 @dataclass(kw_only=True)
@@ -47196,7 +36722,7 @@ class Mmultiscripts:
         | Mo
         | Mn
         | Mi
-        | Mmultiscripts.Semantics
+        | SemanticsSemantics
         | NoneType
         | Mprescripts
     ] = field(
@@ -47874,7 +37400,7 @@ class Mmultiscripts:
                 },
                 {
                     "name": "semantics",
-                    "type": ForwardRef("Mmultiscripts.Semantics"),
+                    "type": ForwardRef("SemanticsSemantics"),
                 },
                 {
                     "name": "none",
@@ -47962,944 +37488,6 @@ class Mmultiscripts:
             "pattern": r"^(?:[\t\n\r ]*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)[\t\n\r ]*)$",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Semantics:
-        choice: (
-            Apply
-            | Bind
-            | Ci
-            | Cn
-            | Csymbol
-            | Cbytes
-            | Cerror
-            | Cs
-            | Share
-            | Piecewise
-            | Declare
-            | Fn
-            | Reln
-            | Interval
-            | Moment
-            | Log
-            | Ln
-            | Image
-            | Codomain
-            | Domain
-            | Ident
-            | Inverse
-            | Lambda
-            | Compose
-            | Quotient
-            | Divide
-            | Minus
-            | Power
-            | Rem
-            | Root
-            | Factorial
-            | Abs
-            | Conjugate
-            | Arg
-            | Real
-            | Imaginary
-            | Floor
-            | Ceiling
-            | Exp
-            | Min
-            | Max
-            | Lcm
-            | Gcd
-            | Times
-            | Plus
-            | Xor
-            | Or
-            | And
-            | Not
-            | Equivalent
-            | Implies
-            | Exists
-            | Forall
-            | Leq
-            | Geq
-            | Lt
-            | Gt
-            | Eq
-            | Tendsto
-            | Factorof
-            | Approx
-            | Neq
-            | Int
-            | Diff
-            | Partialdiff
-            | Laplacian
-            | Curl
-            | Grad
-            | Divergence
-            | List
-            | Set
-            | Cartesianproduct
-            | Intersect
-            | Union
-            | Setdiff
-            | Notprsubset
-            | Notsubset
-            | Notin
-            | In
-            | Prsubset
-            | Subset
-            | Card
-            | Sum
-            | Product
-            | Limit
-            | Arctanh
-            | Arcsinh
-            | Arcsech
-            | Arcsec
-            | Arccsch
-            | Arccsc
-            | Arccoth
-            | Arccot
-            | Arccosh
-            | Arctan
-            | Arccos
-            | Arcsin
-            | Coth
-            | Csch
-            | Sech
-            | Tanh
-            | Cosh
-            | Sinh
-            | Cot
-            | Csc
-            | Sec
-            | Tan
-            | Cos
-            | Sin
-            | Mode
-            | Median
-            | Variance
-            | Sdev
-            | Mean
-            | Matrixrow
-            | Matrix
-            | Vector
-            | Transpose
-            | Determinant
-            | Selector
-            | Outerproduct
-            | Scalarproduct
-            | Vectorproduct
-            | Emptyset
-            | Primes
-            | Complexes
-            | Naturalnumbers
-            | Rationals
-            | Reals
-            | Integers
-            | Infinity
-            | Eulergamma
-            | Pi
-            | FalseType
-            | TrueType
-            | Notanumber
-            | Imaginaryi
-            | Exponentiale
-            | Maction
-            | Mlongdiv
-            | Mstack
-            | Mtable
-            | Mmultiscripts
-            | Munderover
-            | Mover
-            | Munder
-            | Msubsup
-            | Msup
-            | Msub
-            | Menclose
-            | Mfenced
-            | Mphantom
-            | Mpadded
-            | Merror
-            | Mstyle
-            | Mroot
-            | Msqrt
-            | Mfrac
-            | Mrow
-            | Maligngroup
-            | Malignmark
-            | Ms
-            | Mspace
-            | Mtext
-            | Mo
-            | Mn
-            | Mi
-            | Mmultiscripts.Semantics
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "apply",
-                        "type": Apply,
-                    },
-                    {
-                        "name": "bind",
-                        "type": Bind,
-                    },
-                    {
-                        "name": "ci",
-                        "type": Ci,
-                    },
-                    {
-                        "name": "cn",
-                        "type": Cn,
-                    },
-                    {
-                        "name": "csymbol",
-                        "type": Csymbol,
-                    },
-                    {
-                        "name": "cbytes",
-                        "type": Cbytes,
-                    },
-                    {
-                        "name": "cerror",
-                        "type": Cerror,
-                    },
-                    {
-                        "name": "cs",
-                        "type": Cs,
-                    },
-                    {
-                        "name": "share",
-                        "type": Share,
-                    },
-                    {
-                        "name": "piecewise",
-                        "type": Piecewise,
-                    },
-                    {
-                        "name": "declare",
-                        "type": Declare,
-                    },
-                    {
-                        "name": "fn",
-                        "type": Fn,
-                    },
-                    {
-                        "name": "reln",
-                        "type": Reln,
-                    },
-                    {
-                        "name": "interval",
-                        "type": Interval,
-                    },
-                    {
-                        "name": "moment",
-                        "type": Moment,
-                    },
-                    {
-                        "name": "log",
-                        "type": Log,
-                    },
-                    {
-                        "name": "ln",
-                        "type": Ln,
-                    },
-                    {
-                        "name": "image",
-                        "type": Image,
-                    },
-                    {
-                        "name": "codomain",
-                        "type": Codomain,
-                    },
-                    {
-                        "name": "domain",
-                        "type": Domain,
-                    },
-                    {
-                        "name": "ident",
-                        "type": Ident,
-                    },
-                    {
-                        "name": "inverse",
-                        "type": Inverse,
-                    },
-                    {
-                        "name": "lambda",
-                        "type": Lambda,
-                    },
-                    {
-                        "name": "compose",
-                        "type": Compose,
-                    },
-                    {
-                        "name": "quotient",
-                        "type": Quotient,
-                    },
-                    {
-                        "name": "divide",
-                        "type": Divide,
-                    },
-                    {
-                        "name": "minus",
-                        "type": Minus,
-                    },
-                    {
-                        "name": "power",
-                        "type": Power,
-                    },
-                    {
-                        "name": "rem",
-                        "type": Rem,
-                    },
-                    {
-                        "name": "root",
-                        "type": Root,
-                    },
-                    {
-                        "name": "factorial",
-                        "type": Factorial,
-                    },
-                    {
-                        "name": "abs",
-                        "type": Abs,
-                    },
-                    {
-                        "name": "conjugate",
-                        "type": Conjugate,
-                    },
-                    {
-                        "name": "arg",
-                        "type": Arg,
-                    },
-                    {
-                        "name": "real",
-                        "type": Real,
-                    },
-                    {
-                        "name": "imaginary",
-                        "type": Imaginary,
-                    },
-                    {
-                        "name": "floor",
-                        "type": Floor,
-                    },
-                    {
-                        "name": "ceiling",
-                        "type": Ceiling,
-                    },
-                    {
-                        "name": "exp",
-                        "type": Exp,
-                    },
-                    {
-                        "name": "min",
-                        "type": Min,
-                    },
-                    {
-                        "name": "max",
-                        "type": Max,
-                    },
-                    {
-                        "name": "lcm",
-                        "type": Lcm,
-                    },
-                    {
-                        "name": "gcd",
-                        "type": Gcd,
-                    },
-                    {
-                        "name": "times",
-                        "type": Times,
-                    },
-                    {
-                        "name": "plus",
-                        "type": Plus,
-                    },
-                    {
-                        "name": "xor",
-                        "type": Xor,
-                    },
-                    {
-                        "name": "or",
-                        "type": Or,
-                    },
-                    {
-                        "name": "and",
-                        "type": And,
-                    },
-                    {
-                        "name": "not",
-                        "type": Not,
-                    },
-                    {
-                        "name": "equivalent",
-                        "type": Equivalent,
-                    },
-                    {
-                        "name": "implies",
-                        "type": Implies,
-                    },
-                    {
-                        "name": "exists",
-                        "type": Exists,
-                    },
-                    {
-                        "name": "forall",
-                        "type": Forall,
-                    },
-                    {
-                        "name": "leq",
-                        "type": Leq,
-                    },
-                    {
-                        "name": "geq",
-                        "type": Geq,
-                    },
-                    {
-                        "name": "lt",
-                        "type": Lt,
-                    },
-                    {
-                        "name": "gt",
-                        "type": Gt,
-                    },
-                    {
-                        "name": "eq",
-                        "type": Eq,
-                    },
-                    {
-                        "name": "tendsto",
-                        "type": Tendsto,
-                    },
-                    {
-                        "name": "factorof",
-                        "type": Factorof,
-                    },
-                    {
-                        "name": "approx",
-                        "type": Approx,
-                    },
-                    {
-                        "name": "neq",
-                        "type": Neq,
-                    },
-                    {
-                        "name": "int",
-                        "type": Int,
-                    },
-                    {
-                        "name": "diff",
-                        "type": Diff,
-                    },
-                    {
-                        "name": "partialdiff",
-                        "type": Partialdiff,
-                    },
-                    {
-                        "name": "laplacian",
-                        "type": Laplacian,
-                    },
-                    {
-                        "name": "curl",
-                        "type": Curl,
-                    },
-                    {
-                        "name": "grad",
-                        "type": Grad,
-                    },
-                    {
-                        "name": "divergence",
-                        "type": Divergence,
-                    },
-                    {
-                        "name": "list",
-                        "type": List,
-                    },
-                    {
-                        "name": "set",
-                        "type": Set,
-                    },
-                    {
-                        "name": "cartesianproduct",
-                        "type": Cartesianproduct,
-                    },
-                    {
-                        "name": "intersect",
-                        "type": Intersect,
-                    },
-                    {
-                        "name": "union",
-                        "type": Union,
-                    },
-                    {
-                        "name": "setdiff",
-                        "type": Setdiff,
-                    },
-                    {
-                        "name": "notprsubset",
-                        "type": Notprsubset,
-                    },
-                    {
-                        "name": "notsubset",
-                        "type": Notsubset,
-                    },
-                    {
-                        "name": "notin",
-                        "type": Notin,
-                    },
-                    {
-                        "name": "in",
-                        "type": In,
-                    },
-                    {
-                        "name": "prsubset",
-                        "type": Prsubset,
-                    },
-                    {
-                        "name": "subset",
-                        "type": Subset,
-                    },
-                    {
-                        "name": "card",
-                        "type": Card,
-                    },
-                    {
-                        "name": "sum",
-                        "type": Sum,
-                    },
-                    {
-                        "name": "product",
-                        "type": Product,
-                    },
-                    {
-                        "name": "limit",
-                        "type": Limit,
-                    },
-                    {
-                        "name": "arctanh",
-                        "type": Arctanh,
-                    },
-                    {
-                        "name": "arcsinh",
-                        "type": Arcsinh,
-                    },
-                    {
-                        "name": "arcsech",
-                        "type": Arcsech,
-                    },
-                    {
-                        "name": "arcsec",
-                        "type": Arcsec,
-                    },
-                    {
-                        "name": "arccsch",
-                        "type": Arccsch,
-                    },
-                    {
-                        "name": "arccsc",
-                        "type": Arccsc,
-                    },
-                    {
-                        "name": "arccoth",
-                        "type": Arccoth,
-                    },
-                    {
-                        "name": "arccot",
-                        "type": Arccot,
-                    },
-                    {
-                        "name": "arccosh",
-                        "type": Arccosh,
-                    },
-                    {
-                        "name": "arctan",
-                        "type": Arctan,
-                    },
-                    {
-                        "name": "arccos",
-                        "type": Arccos,
-                    },
-                    {
-                        "name": "arcsin",
-                        "type": Arcsin,
-                    },
-                    {
-                        "name": "coth",
-                        "type": Coth,
-                    },
-                    {
-                        "name": "csch",
-                        "type": Csch,
-                    },
-                    {
-                        "name": "sech",
-                        "type": Sech,
-                    },
-                    {
-                        "name": "tanh",
-                        "type": Tanh,
-                    },
-                    {
-                        "name": "cosh",
-                        "type": Cosh,
-                    },
-                    {
-                        "name": "sinh",
-                        "type": Sinh,
-                    },
-                    {
-                        "name": "cot",
-                        "type": Cot,
-                    },
-                    {
-                        "name": "csc",
-                        "type": Csc,
-                    },
-                    {
-                        "name": "sec",
-                        "type": Sec,
-                    },
-                    {
-                        "name": "tan",
-                        "type": Tan,
-                    },
-                    {
-                        "name": "cos",
-                        "type": Cos,
-                    },
-                    {
-                        "name": "sin",
-                        "type": Sin,
-                    },
-                    {
-                        "name": "mode",
-                        "type": Mode,
-                    },
-                    {
-                        "name": "median",
-                        "type": Median,
-                    },
-                    {
-                        "name": "variance",
-                        "type": Variance,
-                    },
-                    {
-                        "name": "sdev",
-                        "type": Sdev,
-                    },
-                    {
-                        "name": "mean",
-                        "type": Mean,
-                    },
-                    {
-                        "name": "matrixrow",
-                        "type": Matrixrow,
-                    },
-                    {
-                        "name": "matrix",
-                        "type": Matrix,
-                    },
-                    {
-                        "name": "vector",
-                        "type": Vector,
-                    },
-                    {
-                        "name": "transpose",
-                        "type": Transpose,
-                    },
-                    {
-                        "name": "determinant",
-                        "type": Determinant,
-                    },
-                    {
-                        "name": "selector",
-                        "type": Selector,
-                    },
-                    {
-                        "name": "outerproduct",
-                        "type": Outerproduct,
-                    },
-                    {
-                        "name": "scalarproduct",
-                        "type": Scalarproduct,
-                    },
-                    {
-                        "name": "vectorproduct",
-                        "type": Vectorproduct,
-                    },
-                    {
-                        "name": "emptyset",
-                        "type": Emptyset,
-                    },
-                    {
-                        "name": "primes",
-                        "type": Primes,
-                    },
-                    {
-                        "name": "complexes",
-                        "type": Complexes,
-                    },
-                    {
-                        "name": "naturalnumbers",
-                        "type": Naturalnumbers,
-                    },
-                    {
-                        "name": "rationals",
-                        "type": Rationals,
-                    },
-                    {
-                        "name": "reals",
-                        "type": Reals,
-                    },
-                    {
-                        "name": "integers",
-                        "type": Integers,
-                    },
-                    {
-                        "name": "infinity",
-                        "type": Infinity,
-                    },
-                    {
-                        "name": "eulergamma",
-                        "type": Eulergamma,
-                    },
-                    {
-                        "name": "pi",
-                        "type": Pi,
-                    },
-                    {
-                        "name": "false",
-                        "type": FalseType,
-                    },
-                    {
-                        "name": "true",
-                        "type": TrueType,
-                    },
-                    {
-                        "name": "notanumber",
-                        "type": Notanumber,
-                    },
-                    {
-                        "name": "imaginaryi",
-                        "type": Imaginaryi,
-                    },
-                    {
-                        "name": "exponentiale",
-                        "type": Exponentiale,
-                    },
-                    {
-                        "name": "maction",
-                        "type": ForwardRef("Maction"),
-                    },
-                    {
-                        "name": "mlongdiv",
-                        "type": ForwardRef("Mlongdiv"),
-                    },
-                    {
-                        "name": "mstack",
-                        "type": ForwardRef("Mstack"),
-                    },
-                    {
-                        "name": "mtable",
-                        "type": Mtable,
-                    },
-                    {
-                        "name": "mmultiscripts",
-                        "type": ForwardRef("Mmultiscripts"),
-                    },
-                    {
-                        "name": "munderover",
-                        "type": Munderover,
-                    },
-                    {
-                        "name": "mover",
-                        "type": Mover,
-                    },
-                    {
-                        "name": "munder",
-                        "type": Munder,
-                    },
-                    {
-                        "name": "msubsup",
-                        "type": Msubsup,
-                    },
-                    {
-                        "name": "msup",
-                        "type": Msup,
-                    },
-                    {
-                        "name": "msub",
-                        "type": Msub,
-                    },
-                    {
-                        "name": "menclose",
-                        "type": Menclose,
-                    },
-                    {
-                        "name": "mfenced",
-                        "type": Mfenced,
-                    },
-                    {
-                        "name": "mphantom",
-                        "type": Mphantom,
-                    },
-                    {
-                        "name": "mpadded",
-                        "type": Mpadded,
-                    },
-                    {
-                        "name": "merror",
-                        "type": Merror,
-                    },
-                    {
-                        "name": "mstyle",
-                        "type": Mstyle,
-                    },
-                    {
-                        "name": "mroot",
-                        "type": Mroot,
-                    },
-                    {
-                        "name": "msqrt",
-                        "type": Msqrt,
-                    },
-                    {
-                        "name": "mfrac",
-                        "type": Mfrac,
-                    },
-                    {
-                        "name": "mrow",
-                        "type": Mrow,
-                    },
-                    {
-                        "name": "maligngroup",
-                        "type": Maligngroup,
-                    },
-                    {
-                        "name": "malignmark",
-                        "type": Malignmark,
-                    },
-                    {
-                        "name": "ms",
-                        "type": Ms,
-                    },
-                    {
-                        "name": "mspace",
-                        "type": Mspace,
-                    },
-                    {
-                        "name": "mtext",
-                        "type": Mtext,
-                    },
-                    {
-                        "name": "mo",
-                        "type": Mo,
-                    },
-                    {
-                        "name": "mn",
-                        "type": Mn,
-                    },
-                    {
-                        "name": "mi",
-                        "type": Mi,
-                    },
-                    {
-                        "name": "semantics",
-                        "type": ForwardRef("Mmultiscripts.Semantics"),
-                    },
-                ),
-            }
-        )
-        annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "annotation",
-                        "type": Annotation,
-                    },
-                    {
-                        "name": "annotation-xml",
-                        "type": AnnotationXml,
-                    },
-                ),
-            },
-        )
-        id: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-                "id": True,
-            },
-        )
-        xref: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        class_value: list[str] = field(
-            default_factory=list,
-            metadata={
-                "name": "class",
-                "type": "Attribute",
-                "tokens": True,
-            },
-        )
-        style: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        href: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other_attributes: dict[str, str] = field(
-            default_factory=dict,
-            metadata={
-                "type": "Attributes",
-                "namespace": "##other",
-            },
-        )
-        encoding: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        definition_url: str | None = field(
-            default=None,
-            metadata={
-                "name": "definitionURL",
-                "type": "Attribute",
-            },
-        )
-        cd: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        name: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
 
 
 @dataclass(kw_only=True)
@@ -49076,7 +37664,7 @@ class Mstack:
         | Mo
         | Mn
         | Mi
-        | Mstack.Semantics
+        | SemanticsSemantics
         | Mscarries
         | Msline
         | Msrow
@@ -49756,7 +38344,7 @@ class Mstack:
                 },
                 {
                     "name": "semantics",
-                    "type": ForwardRef("Mstack.Semantics"),
+                    "type": ForwardRef("SemanticsSemantics"),
                 },
                 {
                     "name": "mscarries",
@@ -49863,944 +38451,6 @@ class Mstack:
             "pattern": r"^(?:[\t\n\r ]*((-?[0-9]*([0-9]\.?|\.[0-9])[0-9]*(e[mx]|in|cm|mm|p[xtc]|%)?)|(negative)?((very){0,2}thi(n|ck)|medium)mathspace)[\t\n\r ]*)$",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Semantics:
-        choice: (
-            Apply
-            | Bind
-            | Ci
-            | Cn
-            | Csymbol
-            | Cbytes
-            | Cerror
-            | Cs
-            | Share
-            | Piecewise
-            | Declare
-            | Fn
-            | Reln
-            | Interval
-            | Moment
-            | Log
-            | Ln
-            | Image
-            | Codomain
-            | Domain
-            | Ident
-            | Inverse
-            | Lambda
-            | Compose
-            | Quotient
-            | Divide
-            | Minus
-            | Power
-            | Rem
-            | Root
-            | Factorial
-            | Abs
-            | Conjugate
-            | Arg
-            | Real
-            | Imaginary
-            | Floor
-            | Ceiling
-            | Exp
-            | Min
-            | Max
-            | Lcm
-            | Gcd
-            | Times
-            | Plus
-            | Xor
-            | Or
-            | And
-            | Not
-            | Equivalent
-            | Implies
-            | Exists
-            | Forall
-            | Leq
-            | Geq
-            | Lt
-            | Gt
-            | Eq
-            | Tendsto
-            | Factorof
-            | Approx
-            | Neq
-            | Int
-            | Diff
-            | Partialdiff
-            | Laplacian
-            | Curl
-            | Grad
-            | Divergence
-            | List
-            | Set
-            | Cartesianproduct
-            | Intersect
-            | Union
-            | Setdiff
-            | Notprsubset
-            | Notsubset
-            | Notin
-            | In
-            | Prsubset
-            | Subset
-            | Card
-            | Sum
-            | Product
-            | Limit
-            | Arctanh
-            | Arcsinh
-            | Arcsech
-            | Arcsec
-            | Arccsch
-            | Arccsc
-            | Arccoth
-            | Arccot
-            | Arccosh
-            | Arctan
-            | Arccos
-            | Arcsin
-            | Coth
-            | Csch
-            | Sech
-            | Tanh
-            | Cosh
-            | Sinh
-            | Cot
-            | Csc
-            | Sec
-            | Tan
-            | Cos
-            | Sin
-            | Mode
-            | Median
-            | Variance
-            | Sdev
-            | Mean
-            | Matrixrow
-            | Matrix
-            | Vector
-            | Transpose
-            | Determinant
-            | Selector
-            | Outerproduct
-            | Scalarproduct
-            | Vectorproduct
-            | Emptyset
-            | Primes
-            | Complexes
-            | Naturalnumbers
-            | Rationals
-            | Reals
-            | Integers
-            | Infinity
-            | Eulergamma
-            | Pi
-            | FalseType
-            | TrueType
-            | Notanumber
-            | Imaginaryi
-            | Exponentiale
-            | Maction
-            | Mlongdiv
-            | Mstack
-            | Mtable
-            | Mmultiscripts
-            | Munderover
-            | Mover
-            | Munder
-            | Msubsup
-            | Msup
-            | Msub
-            | Menclose
-            | Mfenced
-            | Mphantom
-            | Mpadded
-            | Merror
-            | Mstyle
-            | Mroot
-            | Msqrt
-            | Mfrac
-            | Mrow
-            | Maligngroup
-            | Malignmark
-            | Ms
-            | Mspace
-            | Mtext
-            | Mo
-            | Mn
-            | Mi
-            | Mstack.Semantics
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "apply",
-                        "type": Apply,
-                    },
-                    {
-                        "name": "bind",
-                        "type": Bind,
-                    },
-                    {
-                        "name": "ci",
-                        "type": Ci,
-                    },
-                    {
-                        "name": "cn",
-                        "type": Cn,
-                    },
-                    {
-                        "name": "csymbol",
-                        "type": Csymbol,
-                    },
-                    {
-                        "name": "cbytes",
-                        "type": Cbytes,
-                    },
-                    {
-                        "name": "cerror",
-                        "type": Cerror,
-                    },
-                    {
-                        "name": "cs",
-                        "type": Cs,
-                    },
-                    {
-                        "name": "share",
-                        "type": Share,
-                    },
-                    {
-                        "name": "piecewise",
-                        "type": Piecewise,
-                    },
-                    {
-                        "name": "declare",
-                        "type": Declare,
-                    },
-                    {
-                        "name": "fn",
-                        "type": Fn,
-                    },
-                    {
-                        "name": "reln",
-                        "type": Reln,
-                    },
-                    {
-                        "name": "interval",
-                        "type": Interval,
-                    },
-                    {
-                        "name": "moment",
-                        "type": Moment,
-                    },
-                    {
-                        "name": "log",
-                        "type": Log,
-                    },
-                    {
-                        "name": "ln",
-                        "type": Ln,
-                    },
-                    {
-                        "name": "image",
-                        "type": Image,
-                    },
-                    {
-                        "name": "codomain",
-                        "type": Codomain,
-                    },
-                    {
-                        "name": "domain",
-                        "type": Domain,
-                    },
-                    {
-                        "name": "ident",
-                        "type": Ident,
-                    },
-                    {
-                        "name": "inverse",
-                        "type": Inverse,
-                    },
-                    {
-                        "name": "lambda",
-                        "type": Lambda,
-                    },
-                    {
-                        "name": "compose",
-                        "type": Compose,
-                    },
-                    {
-                        "name": "quotient",
-                        "type": Quotient,
-                    },
-                    {
-                        "name": "divide",
-                        "type": Divide,
-                    },
-                    {
-                        "name": "minus",
-                        "type": Minus,
-                    },
-                    {
-                        "name": "power",
-                        "type": Power,
-                    },
-                    {
-                        "name": "rem",
-                        "type": Rem,
-                    },
-                    {
-                        "name": "root",
-                        "type": Root,
-                    },
-                    {
-                        "name": "factorial",
-                        "type": Factorial,
-                    },
-                    {
-                        "name": "abs",
-                        "type": Abs,
-                    },
-                    {
-                        "name": "conjugate",
-                        "type": Conjugate,
-                    },
-                    {
-                        "name": "arg",
-                        "type": Arg,
-                    },
-                    {
-                        "name": "real",
-                        "type": Real,
-                    },
-                    {
-                        "name": "imaginary",
-                        "type": Imaginary,
-                    },
-                    {
-                        "name": "floor",
-                        "type": Floor,
-                    },
-                    {
-                        "name": "ceiling",
-                        "type": Ceiling,
-                    },
-                    {
-                        "name": "exp",
-                        "type": Exp,
-                    },
-                    {
-                        "name": "min",
-                        "type": Min,
-                    },
-                    {
-                        "name": "max",
-                        "type": Max,
-                    },
-                    {
-                        "name": "lcm",
-                        "type": Lcm,
-                    },
-                    {
-                        "name": "gcd",
-                        "type": Gcd,
-                    },
-                    {
-                        "name": "times",
-                        "type": Times,
-                    },
-                    {
-                        "name": "plus",
-                        "type": Plus,
-                    },
-                    {
-                        "name": "xor",
-                        "type": Xor,
-                    },
-                    {
-                        "name": "or",
-                        "type": Or,
-                    },
-                    {
-                        "name": "and",
-                        "type": And,
-                    },
-                    {
-                        "name": "not",
-                        "type": Not,
-                    },
-                    {
-                        "name": "equivalent",
-                        "type": Equivalent,
-                    },
-                    {
-                        "name": "implies",
-                        "type": Implies,
-                    },
-                    {
-                        "name": "exists",
-                        "type": Exists,
-                    },
-                    {
-                        "name": "forall",
-                        "type": Forall,
-                    },
-                    {
-                        "name": "leq",
-                        "type": Leq,
-                    },
-                    {
-                        "name": "geq",
-                        "type": Geq,
-                    },
-                    {
-                        "name": "lt",
-                        "type": Lt,
-                    },
-                    {
-                        "name": "gt",
-                        "type": Gt,
-                    },
-                    {
-                        "name": "eq",
-                        "type": Eq,
-                    },
-                    {
-                        "name": "tendsto",
-                        "type": Tendsto,
-                    },
-                    {
-                        "name": "factorof",
-                        "type": Factorof,
-                    },
-                    {
-                        "name": "approx",
-                        "type": Approx,
-                    },
-                    {
-                        "name": "neq",
-                        "type": Neq,
-                    },
-                    {
-                        "name": "int",
-                        "type": Int,
-                    },
-                    {
-                        "name": "diff",
-                        "type": Diff,
-                    },
-                    {
-                        "name": "partialdiff",
-                        "type": Partialdiff,
-                    },
-                    {
-                        "name": "laplacian",
-                        "type": Laplacian,
-                    },
-                    {
-                        "name": "curl",
-                        "type": Curl,
-                    },
-                    {
-                        "name": "grad",
-                        "type": Grad,
-                    },
-                    {
-                        "name": "divergence",
-                        "type": Divergence,
-                    },
-                    {
-                        "name": "list",
-                        "type": List,
-                    },
-                    {
-                        "name": "set",
-                        "type": Set,
-                    },
-                    {
-                        "name": "cartesianproduct",
-                        "type": Cartesianproduct,
-                    },
-                    {
-                        "name": "intersect",
-                        "type": Intersect,
-                    },
-                    {
-                        "name": "union",
-                        "type": Union,
-                    },
-                    {
-                        "name": "setdiff",
-                        "type": Setdiff,
-                    },
-                    {
-                        "name": "notprsubset",
-                        "type": Notprsubset,
-                    },
-                    {
-                        "name": "notsubset",
-                        "type": Notsubset,
-                    },
-                    {
-                        "name": "notin",
-                        "type": Notin,
-                    },
-                    {
-                        "name": "in",
-                        "type": In,
-                    },
-                    {
-                        "name": "prsubset",
-                        "type": Prsubset,
-                    },
-                    {
-                        "name": "subset",
-                        "type": Subset,
-                    },
-                    {
-                        "name": "card",
-                        "type": Card,
-                    },
-                    {
-                        "name": "sum",
-                        "type": Sum,
-                    },
-                    {
-                        "name": "product",
-                        "type": Product,
-                    },
-                    {
-                        "name": "limit",
-                        "type": Limit,
-                    },
-                    {
-                        "name": "arctanh",
-                        "type": Arctanh,
-                    },
-                    {
-                        "name": "arcsinh",
-                        "type": Arcsinh,
-                    },
-                    {
-                        "name": "arcsech",
-                        "type": Arcsech,
-                    },
-                    {
-                        "name": "arcsec",
-                        "type": Arcsec,
-                    },
-                    {
-                        "name": "arccsch",
-                        "type": Arccsch,
-                    },
-                    {
-                        "name": "arccsc",
-                        "type": Arccsc,
-                    },
-                    {
-                        "name": "arccoth",
-                        "type": Arccoth,
-                    },
-                    {
-                        "name": "arccot",
-                        "type": Arccot,
-                    },
-                    {
-                        "name": "arccosh",
-                        "type": Arccosh,
-                    },
-                    {
-                        "name": "arctan",
-                        "type": Arctan,
-                    },
-                    {
-                        "name": "arccos",
-                        "type": Arccos,
-                    },
-                    {
-                        "name": "arcsin",
-                        "type": Arcsin,
-                    },
-                    {
-                        "name": "coth",
-                        "type": Coth,
-                    },
-                    {
-                        "name": "csch",
-                        "type": Csch,
-                    },
-                    {
-                        "name": "sech",
-                        "type": Sech,
-                    },
-                    {
-                        "name": "tanh",
-                        "type": Tanh,
-                    },
-                    {
-                        "name": "cosh",
-                        "type": Cosh,
-                    },
-                    {
-                        "name": "sinh",
-                        "type": Sinh,
-                    },
-                    {
-                        "name": "cot",
-                        "type": Cot,
-                    },
-                    {
-                        "name": "csc",
-                        "type": Csc,
-                    },
-                    {
-                        "name": "sec",
-                        "type": Sec,
-                    },
-                    {
-                        "name": "tan",
-                        "type": Tan,
-                    },
-                    {
-                        "name": "cos",
-                        "type": Cos,
-                    },
-                    {
-                        "name": "sin",
-                        "type": Sin,
-                    },
-                    {
-                        "name": "mode",
-                        "type": Mode,
-                    },
-                    {
-                        "name": "median",
-                        "type": Median,
-                    },
-                    {
-                        "name": "variance",
-                        "type": Variance,
-                    },
-                    {
-                        "name": "sdev",
-                        "type": Sdev,
-                    },
-                    {
-                        "name": "mean",
-                        "type": Mean,
-                    },
-                    {
-                        "name": "matrixrow",
-                        "type": Matrixrow,
-                    },
-                    {
-                        "name": "matrix",
-                        "type": Matrix,
-                    },
-                    {
-                        "name": "vector",
-                        "type": Vector,
-                    },
-                    {
-                        "name": "transpose",
-                        "type": Transpose,
-                    },
-                    {
-                        "name": "determinant",
-                        "type": Determinant,
-                    },
-                    {
-                        "name": "selector",
-                        "type": Selector,
-                    },
-                    {
-                        "name": "outerproduct",
-                        "type": Outerproduct,
-                    },
-                    {
-                        "name": "scalarproduct",
-                        "type": Scalarproduct,
-                    },
-                    {
-                        "name": "vectorproduct",
-                        "type": Vectorproduct,
-                    },
-                    {
-                        "name": "emptyset",
-                        "type": Emptyset,
-                    },
-                    {
-                        "name": "primes",
-                        "type": Primes,
-                    },
-                    {
-                        "name": "complexes",
-                        "type": Complexes,
-                    },
-                    {
-                        "name": "naturalnumbers",
-                        "type": Naturalnumbers,
-                    },
-                    {
-                        "name": "rationals",
-                        "type": Rationals,
-                    },
-                    {
-                        "name": "reals",
-                        "type": Reals,
-                    },
-                    {
-                        "name": "integers",
-                        "type": Integers,
-                    },
-                    {
-                        "name": "infinity",
-                        "type": Infinity,
-                    },
-                    {
-                        "name": "eulergamma",
-                        "type": Eulergamma,
-                    },
-                    {
-                        "name": "pi",
-                        "type": Pi,
-                    },
-                    {
-                        "name": "false",
-                        "type": FalseType,
-                    },
-                    {
-                        "name": "true",
-                        "type": TrueType,
-                    },
-                    {
-                        "name": "notanumber",
-                        "type": Notanumber,
-                    },
-                    {
-                        "name": "imaginaryi",
-                        "type": Imaginaryi,
-                    },
-                    {
-                        "name": "exponentiale",
-                        "type": Exponentiale,
-                    },
-                    {
-                        "name": "maction",
-                        "type": ForwardRef("Maction"),
-                    },
-                    {
-                        "name": "mlongdiv",
-                        "type": ForwardRef("Mlongdiv"),
-                    },
-                    {
-                        "name": "mstack",
-                        "type": ForwardRef("Mstack"),
-                    },
-                    {
-                        "name": "mtable",
-                        "type": Mtable,
-                    },
-                    {
-                        "name": "mmultiscripts",
-                        "type": Mmultiscripts,
-                    },
-                    {
-                        "name": "munderover",
-                        "type": Munderover,
-                    },
-                    {
-                        "name": "mover",
-                        "type": Mover,
-                    },
-                    {
-                        "name": "munder",
-                        "type": Munder,
-                    },
-                    {
-                        "name": "msubsup",
-                        "type": Msubsup,
-                    },
-                    {
-                        "name": "msup",
-                        "type": Msup,
-                    },
-                    {
-                        "name": "msub",
-                        "type": Msub,
-                    },
-                    {
-                        "name": "menclose",
-                        "type": Menclose,
-                    },
-                    {
-                        "name": "mfenced",
-                        "type": Mfenced,
-                    },
-                    {
-                        "name": "mphantom",
-                        "type": Mphantom,
-                    },
-                    {
-                        "name": "mpadded",
-                        "type": Mpadded,
-                    },
-                    {
-                        "name": "merror",
-                        "type": Merror,
-                    },
-                    {
-                        "name": "mstyle",
-                        "type": Mstyle,
-                    },
-                    {
-                        "name": "mroot",
-                        "type": Mroot,
-                    },
-                    {
-                        "name": "msqrt",
-                        "type": Msqrt,
-                    },
-                    {
-                        "name": "mfrac",
-                        "type": Mfrac,
-                    },
-                    {
-                        "name": "mrow",
-                        "type": Mrow,
-                    },
-                    {
-                        "name": "maligngroup",
-                        "type": Maligngroup,
-                    },
-                    {
-                        "name": "malignmark",
-                        "type": Malignmark,
-                    },
-                    {
-                        "name": "ms",
-                        "type": Ms,
-                    },
-                    {
-                        "name": "mspace",
-                        "type": Mspace,
-                    },
-                    {
-                        "name": "mtext",
-                        "type": Mtext,
-                    },
-                    {
-                        "name": "mo",
-                        "type": Mo,
-                    },
-                    {
-                        "name": "mn",
-                        "type": Mn,
-                    },
-                    {
-                        "name": "mi",
-                        "type": Mi,
-                    },
-                    {
-                        "name": "semantics",
-                        "type": ForwardRef("Mstack.Semantics"),
-                    },
-                ),
-            }
-        )
-        annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "annotation",
-                        "type": Annotation,
-                    },
-                    {
-                        "name": "annotation-xml",
-                        "type": AnnotationXml,
-                    },
-                ),
-            },
-        )
-        id: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-                "id": True,
-            },
-        )
-        xref: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        class_value: list[str] = field(
-            default_factory=list,
-            metadata={
-                "name": "class",
-                "type": "Attribute",
-                "tokens": True,
-            },
-        )
-        style: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        href: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other_attributes: dict[str, str] = field(
-            default_factory=dict,
-            metadata={
-                "type": "Attributes",
-                "namespace": "##other",
-            },
-        )
-        encoding: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        definition_url: str | None = field(
-            default=None,
-            metadata={
-                "name": "definitionURL",
-                "type": "Attribute",
-            },
-        )
-        cd: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        name: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
 
 
 @dataclass(kw_only=True)
@@ -50977,7 +38627,7 @@ class Mlongdiv:
         | Mo
         | Mn
         | Mi
-        | Mlongdiv.Semantics
+        | SemanticsSemantics
         | Mscarries
         | Msline
         | Msrow
@@ -51657,7 +39307,7 @@ class Mlongdiv:
                 },
                 {
                     "name": "semantics",
-                    "type": ForwardRef("Mlongdiv.Semantics"),
+                    "type": ForwardRef("SemanticsSemantics"),
                 },
                 {
                     "name": "mscarries",
@@ -51757,944 +39407,6 @@ class Mlongdiv:
             "type": "Attribute",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Semantics:
-        choice: (
-            Apply
-            | Bind
-            | Ci
-            | Cn
-            | Csymbol
-            | Cbytes
-            | Cerror
-            | Cs
-            | Share
-            | Piecewise
-            | Declare
-            | Fn
-            | Reln
-            | Interval
-            | Moment
-            | Log
-            | Ln
-            | Image
-            | Codomain
-            | Domain
-            | Ident
-            | Inverse
-            | Lambda
-            | Compose
-            | Quotient
-            | Divide
-            | Minus
-            | Power
-            | Rem
-            | Root
-            | Factorial
-            | Abs
-            | Conjugate
-            | Arg
-            | Real
-            | Imaginary
-            | Floor
-            | Ceiling
-            | Exp
-            | Min
-            | Max
-            | Lcm
-            | Gcd
-            | Times
-            | Plus
-            | Xor
-            | Or
-            | And
-            | Not
-            | Equivalent
-            | Implies
-            | Exists
-            | Forall
-            | Leq
-            | Geq
-            | Lt
-            | Gt
-            | Eq
-            | Tendsto
-            | Factorof
-            | Approx
-            | Neq
-            | Int
-            | Diff
-            | Partialdiff
-            | Laplacian
-            | Curl
-            | Grad
-            | Divergence
-            | List
-            | Set
-            | Cartesianproduct
-            | Intersect
-            | Union
-            | Setdiff
-            | Notprsubset
-            | Notsubset
-            | Notin
-            | In
-            | Prsubset
-            | Subset
-            | Card
-            | Sum
-            | Product
-            | Limit
-            | Arctanh
-            | Arcsinh
-            | Arcsech
-            | Arcsec
-            | Arccsch
-            | Arccsc
-            | Arccoth
-            | Arccot
-            | Arccosh
-            | Arctan
-            | Arccos
-            | Arcsin
-            | Coth
-            | Csch
-            | Sech
-            | Tanh
-            | Cosh
-            | Sinh
-            | Cot
-            | Csc
-            | Sec
-            | Tan
-            | Cos
-            | Sin
-            | Mode
-            | Median
-            | Variance
-            | Sdev
-            | Mean
-            | Matrixrow
-            | Matrix
-            | Vector
-            | Transpose
-            | Determinant
-            | Selector
-            | Outerproduct
-            | Scalarproduct
-            | Vectorproduct
-            | Emptyset
-            | Primes
-            | Complexes
-            | Naturalnumbers
-            | Rationals
-            | Reals
-            | Integers
-            | Infinity
-            | Eulergamma
-            | Pi
-            | FalseType
-            | TrueType
-            | Notanumber
-            | Imaginaryi
-            | Exponentiale
-            | Maction
-            | Mlongdiv
-            | Mstack
-            | Mtable
-            | Mmultiscripts
-            | Munderover
-            | Mover
-            | Munder
-            | Msubsup
-            | Msup
-            | Msub
-            | Menclose
-            | Mfenced
-            | Mphantom
-            | Mpadded
-            | Merror
-            | Mstyle
-            | Mroot
-            | Msqrt
-            | Mfrac
-            | Mrow
-            | Maligngroup
-            | Malignmark
-            | Ms
-            | Mspace
-            | Mtext
-            | Mo
-            | Mn
-            | Mi
-            | Mlongdiv.Semantics
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "apply",
-                        "type": Apply,
-                    },
-                    {
-                        "name": "bind",
-                        "type": Bind,
-                    },
-                    {
-                        "name": "ci",
-                        "type": Ci,
-                    },
-                    {
-                        "name": "cn",
-                        "type": Cn,
-                    },
-                    {
-                        "name": "csymbol",
-                        "type": Csymbol,
-                    },
-                    {
-                        "name": "cbytes",
-                        "type": Cbytes,
-                    },
-                    {
-                        "name": "cerror",
-                        "type": Cerror,
-                    },
-                    {
-                        "name": "cs",
-                        "type": Cs,
-                    },
-                    {
-                        "name": "share",
-                        "type": Share,
-                    },
-                    {
-                        "name": "piecewise",
-                        "type": Piecewise,
-                    },
-                    {
-                        "name": "declare",
-                        "type": Declare,
-                    },
-                    {
-                        "name": "fn",
-                        "type": Fn,
-                    },
-                    {
-                        "name": "reln",
-                        "type": Reln,
-                    },
-                    {
-                        "name": "interval",
-                        "type": Interval,
-                    },
-                    {
-                        "name": "moment",
-                        "type": Moment,
-                    },
-                    {
-                        "name": "log",
-                        "type": Log,
-                    },
-                    {
-                        "name": "ln",
-                        "type": Ln,
-                    },
-                    {
-                        "name": "image",
-                        "type": Image,
-                    },
-                    {
-                        "name": "codomain",
-                        "type": Codomain,
-                    },
-                    {
-                        "name": "domain",
-                        "type": Domain,
-                    },
-                    {
-                        "name": "ident",
-                        "type": Ident,
-                    },
-                    {
-                        "name": "inverse",
-                        "type": Inverse,
-                    },
-                    {
-                        "name": "lambda",
-                        "type": Lambda,
-                    },
-                    {
-                        "name": "compose",
-                        "type": Compose,
-                    },
-                    {
-                        "name": "quotient",
-                        "type": Quotient,
-                    },
-                    {
-                        "name": "divide",
-                        "type": Divide,
-                    },
-                    {
-                        "name": "minus",
-                        "type": Minus,
-                    },
-                    {
-                        "name": "power",
-                        "type": Power,
-                    },
-                    {
-                        "name": "rem",
-                        "type": Rem,
-                    },
-                    {
-                        "name": "root",
-                        "type": Root,
-                    },
-                    {
-                        "name": "factorial",
-                        "type": Factorial,
-                    },
-                    {
-                        "name": "abs",
-                        "type": Abs,
-                    },
-                    {
-                        "name": "conjugate",
-                        "type": Conjugate,
-                    },
-                    {
-                        "name": "arg",
-                        "type": Arg,
-                    },
-                    {
-                        "name": "real",
-                        "type": Real,
-                    },
-                    {
-                        "name": "imaginary",
-                        "type": Imaginary,
-                    },
-                    {
-                        "name": "floor",
-                        "type": Floor,
-                    },
-                    {
-                        "name": "ceiling",
-                        "type": Ceiling,
-                    },
-                    {
-                        "name": "exp",
-                        "type": Exp,
-                    },
-                    {
-                        "name": "min",
-                        "type": Min,
-                    },
-                    {
-                        "name": "max",
-                        "type": Max,
-                    },
-                    {
-                        "name": "lcm",
-                        "type": Lcm,
-                    },
-                    {
-                        "name": "gcd",
-                        "type": Gcd,
-                    },
-                    {
-                        "name": "times",
-                        "type": Times,
-                    },
-                    {
-                        "name": "plus",
-                        "type": Plus,
-                    },
-                    {
-                        "name": "xor",
-                        "type": Xor,
-                    },
-                    {
-                        "name": "or",
-                        "type": Or,
-                    },
-                    {
-                        "name": "and",
-                        "type": And,
-                    },
-                    {
-                        "name": "not",
-                        "type": Not,
-                    },
-                    {
-                        "name": "equivalent",
-                        "type": Equivalent,
-                    },
-                    {
-                        "name": "implies",
-                        "type": Implies,
-                    },
-                    {
-                        "name": "exists",
-                        "type": Exists,
-                    },
-                    {
-                        "name": "forall",
-                        "type": Forall,
-                    },
-                    {
-                        "name": "leq",
-                        "type": Leq,
-                    },
-                    {
-                        "name": "geq",
-                        "type": Geq,
-                    },
-                    {
-                        "name": "lt",
-                        "type": Lt,
-                    },
-                    {
-                        "name": "gt",
-                        "type": Gt,
-                    },
-                    {
-                        "name": "eq",
-                        "type": Eq,
-                    },
-                    {
-                        "name": "tendsto",
-                        "type": Tendsto,
-                    },
-                    {
-                        "name": "factorof",
-                        "type": Factorof,
-                    },
-                    {
-                        "name": "approx",
-                        "type": Approx,
-                    },
-                    {
-                        "name": "neq",
-                        "type": Neq,
-                    },
-                    {
-                        "name": "int",
-                        "type": Int,
-                    },
-                    {
-                        "name": "diff",
-                        "type": Diff,
-                    },
-                    {
-                        "name": "partialdiff",
-                        "type": Partialdiff,
-                    },
-                    {
-                        "name": "laplacian",
-                        "type": Laplacian,
-                    },
-                    {
-                        "name": "curl",
-                        "type": Curl,
-                    },
-                    {
-                        "name": "grad",
-                        "type": Grad,
-                    },
-                    {
-                        "name": "divergence",
-                        "type": Divergence,
-                    },
-                    {
-                        "name": "list",
-                        "type": List,
-                    },
-                    {
-                        "name": "set",
-                        "type": Set,
-                    },
-                    {
-                        "name": "cartesianproduct",
-                        "type": Cartesianproduct,
-                    },
-                    {
-                        "name": "intersect",
-                        "type": Intersect,
-                    },
-                    {
-                        "name": "union",
-                        "type": Union,
-                    },
-                    {
-                        "name": "setdiff",
-                        "type": Setdiff,
-                    },
-                    {
-                        "name": "notprsubset",
-                        "type": Notprsubset,
-                    },
-                    {
-                        "name": "notsubset",
-                        "type": Notsubset,
-                    },
-                    {
-                        "name": "notin",
-                        "type": Notin,
-                    },
-                    {
-                        "name": "in",
-                        "type": In,
-                    },
-                    {
-                        "name": "prsubset",
-                        "type": Prsubset,
-                    },
-                    {
-                        "name": "subset",
-                        "type": Subset,
-                    },
-                    {
-                        "name": "card",
-                        "type": Card,
-                    },
-                    {
-                        "name": "sum",
-                        "type": Sum,
-                    },
-                    {
-                        "name": "product",
-                        "type": Product,
-                    },
-                    {
-                        "name": "limit",
-                        "type": Limit,
-                    },
-                    {
-                        "name": "arctanh",
-                        "type": Arctanh,
-                    },
-                    {
-                        "name": "arcsinh",
-                        "type": Arcsinh,
-                    },
-                    {
-                        "name": "arcsech",
-                        "type": Arcsech,
-                    },
-                    {
-                        "name": "arcsec",
-                        "type": Arcsec,
-                    },
-                    {
-                        "name": "arccsch",
-                        "type": Arccsch,
-                    },
-                    {
-                        "name": "arccsc",
-                        "type": Arccsc,
-                    },
-                    {
-                        "name": "arccoth",
-                        "type": Arccoth,
-                    },
-                    {
-                        "name": "arccot",
-                        "type": Arccot,
-                    },
-                    {
-                        "name": "arccosh",
-                        "type": Arccosh,
-                    },
-                    {
-                        "name": "arctan",
-                        "type": Arctan,
-                    },
-                    {
-                        "name": "arccos",
-                        "type": Arccos,
-                    },
-                    {
-                        "name": "arcsin",
-                        "type": Arcsin,
-                    },
-                    {
-                        "name": "coth",
-                        "type": Coth,
-                    },
-                    {
-                        "name": "csch",
-                        "type": Csch,
-                    },
-                    {
-                        "name": "sech",
-                        "type": Sech,
-                    },
-                    {
-                        "name": "tanh",
-                        "type": Tanh,
-                    },
-                    {
-                        "name": "cosh",
-                        "type": Cosh,
-                    },
-                    {
-                        "name": "sinh",
-                        "type": Sinh,
-                    },
-                    {
-                        "name": "cot",
-                        "type": Cot,
-                    },
-                    {
-                        "name": "csc",
-                        "type": Csc,
-                    },
-                    {
-                        "name": "sec",
-                        "type": Sec,
-                    },
-                    {
-                        "name": "tan",
-                        "type": Tan,
-                    },
-                    {
-                        "name": "cos",
-                        "type": Cos,
-                    },
-                    {
-                        "name": "sin",
-                        "type": Sin,
-                    },
-                    {
-                        "name": "mode",
-                        "type": Mode,
-                    },
-                    {
-                        "name": "median",
-                        "type": Median,
-                    },
-                    {
-                        "name": "variance",
-                        "type": Variance,
-                    },
-                    {
-                        "name": "sdev",
-                        "type": Sdev,
-                    },
-                    {
-                        "name": "mean",
-                        "type": Mean,
-                    },
-                    {
-                        "name": "matrixrow",
-                        "type": Matrixrow,
-                    },
-                    {
-                        "name": "matrix",
-                        "type": Matrix,
-                    },
-                    {
-                        "name": "vector",
-                        "type": Vector,
-                    },
-                    {
-                        "name": "transpose",
-                        "type": Transpose,
-                    },
-                    {
-                        "name": "determinant",
-                        "type": Determinant,
-                    },
-                    {
-                        "name": "selector",
-                        "type": Selector,
-                    },
-                    {
-                        "name": "outerproduct",
-                        "type": Outerproduct,
-                    },
-                    {
-                        "name": "scalarproduct",
-                        "type": Scalarproduct,
-                    },
-                    {
-                        "name": "vectorproduct",
-                        "type": Vectorproduct,
-                    },
-                    {
-                        "name": "emptyset",
-                        "type": Emptyset,
-                    },
-                    {
-                        "name": "primes",
-                        "type": Primes,
-                    },
-                    {
-                        "name": "complexes",
-                        "type": Complexes,
-                    },
-                    {
-                        "name": "naturalnumbers",
-                        "type": Naturalnumbers,
-                    },
-                    {
-                        "name": "rationals",
-                        "type": Rationals,
-                    },
-                    {
-                        "name": "reals",
-                        "type": Reals,
-                    },
-                    {
-                        "name": "integers",
-                        "type": Integers,
-                    },
-                    {
-                        "name": "infinity",
-                        "type": Infinity,
-                    },
-                    {
-                        "name": "eulergamma",
-                        "type": Eulergamma,
-                    },
-                    {
-                        "name": "pi",
-                        "type": Pi,
-                    },
-                    {
-                        "name": "false",
-                        "type": FalseType,
-                    },
-                    {
-                        "name": "true",
-                        "type": TrueType,
-                    },
-                    {
-                        "name": "notanumber",
-                        "type": Notanumber,
-                    },
-                    {
-                        "name": "imaginaryi",
-                        "type": Imaginaryi,
-                    },
-                    {
-                        "name": "exponentiale",
-                        "type": Exponentiale,
-                    },
-                    {
-                        "name": "maction",
-                        "type": ForwardRef("Maction"),
-                    },
-                    {
-                        "name": "mlongdiv",
-                        "type": ForwardRef("Mlongdiv"),
-                    },
-                    {
-                        "name": "mstack",
-                        "type": Mstack,
-                    },
-                    {
-                        "name": "mtable",
-                        "type": Mtable,
-                    },
-                    {
-                        "name": "mmultiscripts",
-                        "type": Mmultiscripts,
-                    },
-                    {
-                        "name": "munderover",
-                        "type": Munderover,
-                    },
-                    {
-                        "name": "mover",
-                        "type": Mover,
-                    },
-                    {
-                        "name": "munder",
-                        "type": Munder,
-                    },
-                    {
-                        "name": "msubsup",
-                        "type": Msubsup,
-                    },
-                    {
-                        "name": "msup",
-                        "type": Msup,
-                    },
-                    {
-                        "name": "msub",
-                        "type": Msub,
-                    },
-                    {
-                        "name": "menclose",
-                        "type": Menclose,
-                    },
-                    {
-                        "name": "mfenced",
-                        "type": Mfenced,
-                    },
-                    {
-                        "name": "mphantom",
-                        "type": Mphantom,
-                    },
-                    {
-                        "name": "mpadded",
-                        "type": Mpadded,
-                    },
-                    {
-                        "name": "merror",
-                        "type": Merror,
-                    },
-                    {
-                        "name": "mstyle",
-                        "type": Mstyle,
-                    },
-                    {
-                        "name": "mroot",
-                        "type": Mroot,
-                    },
-                    {
-                        "name": "msqrt",
-                        "type": Msqrt,
-                    },
-                    {
-                        "name": "mfrac",
-                        "type": Mfrac,
-                    },
-                    {
-                        "name": "mrow",
-                        "type": Mrow,
-                    },
-                    {
-                        "name": "maligngroup",
-                        "type": Maligngroup,
-                    },
-                    {
-                        "name": "malignmark",
-                        "type": Malignmark,
-                    },
-                    {
-                        "name": "ms",
-                        "type": Ms,
-                    },
-                    {
-                        "name": "mspace",
-                        "type": Mspace,
-                    },
-                    {
-                        "name": "mtext",
-                        "type": Mtext,
-                    },
-                    {
-                        "name": "mo",
-                        "type": Mo,
-                    },
-                    {
-                        "name": "mn",
-                        "type": Mn,
-                    },
-                    {
-                        "name": "mi",
-                        "type": Mi,
-                    },
-                    {
-                        "name": "semantics",
-                        "type": ForwardRef("Mlongdiv.Semantics"),
-                    },
-                ),
-            }
-        )
-        annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "annotation",
-                        "type": Annotation,
-                    },
-                    {
-                        "name": "annotation-xml",
-                        "type": AnnotationXml,
-                    },
-                ),
-            },
-        )
-        id: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-                "id": True,
-            },
-        )
-        xref: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        class_value: list[str] = field(
-            default_factory=list,
-            metadata={
-                "name": "class",
-                "type": "Attribute",
-                "tokens": True,
-            },
-        )
-        style: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        href: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other_attributes: dict[str, str] = field(
-            default_factory=dict,
-            metadata={
-                "type": "Attributes",
-                "namespace": "##other",
-            },
-        )
-        encoding: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        definition_url: str | None = field(
-            default=None,
-            metadata={
-                "name": "definitionURL",
-                "type": "Attribute",
-            },
-        )
-        cd: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        name: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
 
 
 @dataclass(kw_only=True)
@@ -52871,7 +39583,7 @@ class Maction:
         | Mo
         | Mn
         | Mi
-        | Maction.Semantics
+        | SemanticsSemantics
     ] = field(
         default_factory=list,
         metadata={
@@ -53547,7 +40259,7 @@ class Maction:
                 },
                 {
                     "name": "semantics",
-                    "type": ForwardRef("Maction.Semantics"),
+                    "type": ForwardRef("SemanticsSemantics"),
                 },
             ),
             "min_occurs": 1,
@@ -53625,943 +40337,1117 @@ class Maction:
         },
     )
 
-    @dataclass(kw_only=True)
-    class Semantics:
-        choice: (
-            Apply
-            | Bind
-            | Ci
-            | Cn
-            | Csymbol
-            | Cbytes
-            | Cerror
-            | Cs
-            | Share
-            | Piecewise
-            | Declare
-            | Fn
-            | Reln
-            | Interval
-            | Moment
-            | Log
-            | Ln
-            | Image
-            | Codomain
-            | Domain
-            | Ident
-            | Inverse
-            | Lambda
-            | Compose
-            | Quotient
-            | Divide
-            | Minus
-            | Power
-            | Rem
-            | Root
-            | Factorial
-            | Abs
-            | Conjugate
-            | Arg
-            | Real
-            | Imaginary
-            | Floor
-            | Ceiling
-            | Exp
-            | Min
-            | Max
-            | Lcm
-            | Gcd
-            | Times
-            | Plus
-            | Xor
-            | Or
-            | And
-            | Not
-            | Equivalent
-            | Implies
-            | Exists
-            | Forall
-            | Leq
-            | Geq
-            | Lt
-            | Gt
-            | Eq
-            | Tendsto
-            | Factorof
-            | Approx
-            | Neq
-            | Int
-            | Diff
-            | Partialdiff
-            | Laplacian
-            | Curl
-            | Grad
-            | Divergence
-            | List
-            | Set
-            | Cartesianproduct
-            | Intersect
-            | Union
-            | Setdiff
-            | Notprsubset
-            | Notsubset
-            | Notin
-            | In
-            | Prsubset
-            | Subset
-            | Card
-            | Sum
-            | Product
-            | Limit
-            | Arctanh
-            | Arcsinh
-            | Arcsech
-            | Arcsec
-            | Arccsch
-            | Arccsc
-            | Arccoth
-            | Arccot
-            | Arccosh
-            | Arctan
-            | Arccos
-            | Arcsin
-            | Coth
-            | Csch
-            | Sech
-            | Tanh
-            | Cosh
-            | Sinh
-            | Cot
-            | Csc
-            | Sec
-            | Tan
-            | Cos
-            | Sin
-            | Mode
-            | Median
-            | Variance
-            | Sdev
-            | Mean
-            | Matrixrow
-            | Matrix
-            | Vector
-            | Transpose
-            | Determinant
-            | Selector
-            | Outerproduct
-            | Scalarproduct
-            | Vectorproduct
-            | Emptyset
-            | Primes
-            | Complexes
-            | Naturalnumbers
-            | Rationals
-            | Reals
-            | Integers
-            | Infinity
-            | Eulergamma
-            | Pi
-            | FalseType
-            | TrueType
-            | Notanumber
-            | Imaginaryi
-            | Exponentiale
-            | Maction
-            | Mlongdiv
-            | Mstack
-            | Mtable
-            | Mmultiscripts
-            | Munderover
-            | Mover
-            | Munder
-            | Msubsup
-            | Msup
-            | Msub
-            | Menclose
-            | Mfenced
-            | Mphantom
-            | Mpadded
-            | Merror
-            | Mstyle
-            | Mroot
-            | Msqrt
-            | Mfrac
-            | Mrow
-            | Maligngroup
-            | Malignmark
-            | Ms
-            | Mspace
-            | Mtext
-            | Mo
-            | Mn
-            | Mi
-            | Maction.Semantics
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "apply",
-                        "type": Apply,
-                    },
-                    {
-                        "name": "bind",
-                        "type": Bind,
-                    },
-                    {
-                        "name": "ci",
-                        "type": Ci,
-                    },
-                    {
-                        "name": "cn",
-                        "type": Cn,
-                    },
-                    {
-                        "name": "csymbol",
-                        "type": Csymbol,
-                    },
-                    {
-                        "name": "cbytes",
-                        "type": Cbytes,
-                    },
-                    {
-                        "name": "cerror",
-                        "type": Cerror,
-                    },
-                    {
-                        "name": "cs",
-                        "type": Cs,
-                    },
-                    {
-                        "name": "share",
-                        "type": Share,
-                    },
-                    {
-                        "name": "piecewise",
-                        "type": Piecewise,
-                    },
-                    {
-                        "name": "declare",
-                        "type": Declare,
-                    },
-                    {
-                        "name": "fn",
-                        "type": Fn,
-                    },
-                    {
-                        "name": "reln",
-                        "type": Reln,
-                    },
-                    {
-                        "name": "interval",
-                        "type": Interval,
-                    },
-                    {
-                        "name": "moment",
-                        "type": Moment,
-                    },
-                    {
-                        "name": "log",
-                        "type": Log,
-                    },
-                    {
-                        "name": "ln",
-                        "type": Ln,
-                    },
-                    {
-                        "name": "image",
-                        "type": Image,
-                    },
-                    {
-                        "name": "codomain",
-                        "type": Codomain,
-                    },
-                    {
-                        "name": "domain",
-                        "type": Domain,
-                    },
-                    {
-                        "name": "ident",
-                        "type": Ident,
-                    },
-                    {
-                        "name": "inverse",
-                        "type": Inverse,
-                    },
-                    {
-                        "name": "lambda",
-                        "type": Lambda,
-                    },
-                    {
-                        "name": "compose",
-                        "type": Compose,
-                    },
-                    {
-                        "name": "quotient",
-                        "type": Quotient,
-                    },
-                    {
-                        "name": "divide",
-                        "type": Divide,
-                    },
-                    {
-                        "name": "minus",
-                        "type": Minus,
-                    },
-                    {
-                        "name": "power",
-                        "type": Power,
-                    },
-                    {
-                        "name": "rem",
-                        "type": Rem,
-                    },
-                    {
-                        "name": "root",
-                        "type": Root,
-                    },
-                    {
-                        "name": "factorial",
-                        "type": Factorial,
-                    },
-                    {
-                        "name": "abs",
-                        "type": Abs,
-                    },
-                    {
-                        "name": "conjugate",
-                        "type": Conjugate,
-                    },
-                    {
-                        "name": "arg",
-                        "type": Arg,
-                    },
-                    {
-                        "name": "real",
-                        "type": Real,
-                    },
-                    {
-                        "name": "imaginary",
-                        "type": Imaginary,
-                    },
-                    {
-                        "name": "floor",
-                        "type": Floor,
-                    },
-                    {
-                        "name": "ceiling",
-                        "type": Ceiling,
-                    },
-                    {
-                        "name": "exp",
-                        "type": Exp,
-                    },
-                    {
-                        "name": "min",
-                        "type": Min,
-                    },
-                    {
-                        "name": "max",
-                        "type": Max,
-                    },
-                    {
-                        "name": "lcm",
-                        "type": Lcm,
-                    },
-                    {
-                        "name": "gcd",
-                        "type": Gcd,
-                    },
-                    {
-                        "name": "times",
-                        "type": Times,
-                    },
-                    {
-                        "name": "plus",
-                        "type": Plus,
-                    },
-                    {
-                        "name": "xor",
-                        "type": Xor,
-                    },
-                    {
-                        "name": "or",
-                        "type": Or,
-                    },
-                    {
-                        "name": "and",
-                        "type": And,
-                    },
-                    {
-                        "name": "not",
-                        "type": Not,
-                    },
-                    {
-                        "name": "equivalent",
-                        "type": Equivalent,
-                    },
-                    {
-                        "name": "implies",
-                        "type": Implies,
-                    },
-                    {
-                        "name": "exists",
-                        "type": Exists,
-                    },
-                    {
-                        "name": "forall",
-                        "type": Forall,
-                    },
-                    {
-                        "name": "leq",
-                        "type": Leq,
-                    },
-                    {
-                        "name": "geq",
-                        "type": Geq,
-                    },
-                    {
-                        "name": "lt",
-                        "type": Lt,
-                    },
-                    {
-                        "name": "gt",
-                        "type": Gt,
-                    },
-                    {
-                        "name": "eq",
-                        "type": Eq,
-                    },
-                    {
-                        "name": "tendsto",
-                        "type": Tendsto,
-                    },
-                    {
-                        "name": "factorof",
-                        "type": Factorof,
-                    },
-                    {
-                        "name": "approx",
-                        "type": Approx,
-                    },
-                    {
-                        "name": "neq",
-                        "type": Neq,
-                    },
-                    {
-                        "name": "int",
-                        "type": Int,
-                    },
-                    {
-                        "name": "diff",
-                        "type": Diff,
-                    },
-                    {
-                        "name": "partialdiff",
-                        "type": Partialdiff,
-                    },
-                    {
-                        "name": "laplacian",
-                        "type": Laplacian,
-                    },
-                    {
-                        "name": "curl",
-                        "type": Curl,
-                    },
-                    {
-                        "name": "grad",
-                        "type": Grad,
-                    },
-                    {
-                        "name": "divergence",
-                        "type": Divergence,
-                    },
-                    {
-                        "name": "list",
-                        "type": List,
-                    },
-                    {
-                        "name": "set",
-                        "type": Set,
-                    },
-                    {
-                        "name": "cartesianproduct",
-                        "type": Cartesianproduct,
-                    },
-                    {
-                        "name": "intersect",
-                        "type": Intersect,
-                    },
-                    {
-                        "name": "union",
-                        "type": Union,
-                    },
-                    {
-                        "name": "setdiff",
-                        "type": Setdiff,
-                    },
-                    {
-                        "name": "notprsubset",
-                        "type": Notprsubset,
-                    },
-                    {
-                        "name": "notsubset",
-                        "type": Notsubset,
-                    },
-                    {
-                        "name": "notin",
-                        "type": Notin,
-                    },
-                    {
-                        "name": "in",
-                        "type": In,
-                    },
-                    {
-                        "name": "prsubset",
-                        "type": Prsubset,
-                    },
-                    {
-                        "name": "subset",
-                        "type": Subset,
-                    },
-                    {
-                        "name": "card",
-                        "type": Card,
-                    },
-                    {
-                        "name": "sum",
-                        "type": Sum,
-                    },
-                    {
-                        "name": "product",
-                        "type": Product,
-                    },
-                    {
-                        "name": "limit",
-                        "type": Limit,
-                    },
-                    {
-                        "name": "arctanh",
-                        "type": Arctanh,
-                    },
-                    {
-                        "name": "arcsinh",
-                        "type": Arcsinh,
-                    },
-                    {
-                        "name": "arcsech",
-                        "type": Arcsech,
-                    },
-                    {
-                        "name": "arcsec",
-                        "type": Arcsec,
-                    },
-                    {
-                        "name": "arccsch",
-                        "type": Arccsch,
-                    },
-                    {
-                        "name": "arccsc",
-                        "type": Arccsc,
-                    },
-                    {
-                        "name": "arccoth",
-                        "type": Arccoth,
-                    },
-                    {
-                        "name": "arccot",
-                        "type": Arccot,
-                    },
-                    {
-                        "name": "arccosh",
-                        "type": Arccosh,
-                    },
-                    {
-                        "name": "arctan",
-                        "type": Arctan,
-                    },
-                    {
-                        "name": "arccos",
-                        "type": Arccos,
-                    },
-                    {
-                        "name": "arcsin",
-                        "type": Arcsin,
-                    },
-                    {
-                        "name": "coth",
-                        "type": Coth,
-                    },
-                    {
-                        "name": "csch",
-                        "type": Csch,
-                    },
-                    {
-                        "name": "sech",
-                        "type": Sech,
-                    },
-                    {
-                        "name": "tanh",
-                        "type": Tanh,
-                    },
-                    {
-                        "name": "cosh",
-                        "type": Cosh,
-                    },
-                    {
-                        "name": "sinh",
-                        "type": Sinh,
-                    },
-                    {
-                        "name": "cot",
-                        "type": Cot,
-                    },
-                    {
-                        "name": "csc",
-                        "type": Csc,
-                    },
-                    {
-                        "name": "sec",
-                        "type": Sec,
-                    },
-                    {
-                        "name": "tan",
-                        "type": Tan,
-                    },
-                    {
-                        "name": "cos",
-                        "type": Cos,
-                    },
-                    {
-                        "name": "sin",
-                        "type": Sin,
-                    },
-                    {
-                        "name": "mode",
-                        "type": Mode,
-                    },
-                    {
-                        "name": "median",
-                        "type": Median,
-                    },
-                    {
-                        "name": "variance",
-                        "type": Variance,
-                    },
-                    {
-                        "name": "sdev",
-                        "type": Sdev,
-                    },
-                    {
-                        "name": "mean",
-                        "type": Mean,
-                    },
-                    {
-                        "name": "matrixrow",
-                        "type": Matrixrow,
-                    },
-                    {
-                        "name": "matrix",
-                        "type": Matrix,
-                    },
-                    {
-                        "name": "vector",
-                        "type": Vector,
-                    },
-                    {
-                        "name": "transpose",
-                        "type": Transpose,
-                    },
-                    {
-                        "name": "determinant",
-                        "type": Determinant,
-                    },
-                    {
-                        "name": "selector",
-                        "type": Selector,
-                    },
-                    {
-                        "name": "outerproduct",
-                        "type": Outerproduct,
-                    },
-                    {
-                        "name": "scalarproduct",
-                        "type": Scalarproduct,
-                    },
-                    {
-                        "name": "vectorproduct",
-                        "type": Vectorproduct,
-                    },
-                    {
-                        "name": "emptyset",
-                        "type": Emptyset,
-                    },
-                    {
-                        "name": "primes",
-                        "type": Primes,
-                    },
-                    {
-                        "name": "complexes",
-                        "type": Complexes,
-                    },
-                    {
-                        "name": "naturalnumbers",
-                        "type": Naturalnumbers,
-                    },
-                    {
-                        "name": "rationals",
-                        "type": Rationals,
-                    },
-                    {
-                        "name": "reals",
-                        "type": Reals,
-                    },
-                    {
-                        "name": "integers",
-                        "type": Integers,
-                    },
-                    {
-                        "name": "infinity",
-                        "type": Infinity,
-                    },
-                    {
-                        "name": "eulergamma",
-                        "type": Eulergamma,
-                    },
-                    {
-                        "name": "pi",
-                        "type": Pi,
-                    },
-                    {
-                        "name": "false",
-                        "type": FalseType,
-                    },
-                    {
-                        "name": "true",
-                        "type": TrueType,
-                    },
-                    {
-                        "name": "notanumber",
-                        "type": Notanumber,
-                    },
-                    {
-                        "name": "imaginaryi",
-                        "type": Imaginaryi,
-                    },
-                    {
-                        "name": "exponentiale",
-                        "type": Exponentiale,
-                    },
-                    {
-                        "name": "maction",
-                        "type": ForwardRef("Maction"),
-                    },
-                    {
-                        "name": "mlongdiv",
-                        "type": Mlongdiv,
-                    },
-                    {
-                        "name": "mstack",
-                        "type": Mstack,
-                    },
-                    {
-                        "name": "mtable",
-                        "type": Mtable,
-                    },
-                    {
-                        "name": "mmultiscripts",
-                        "type": Mmultiscripts,
-                    },
-                    {
-                        "name": "munderover",
-                        "type": Munderover,
-                    },
-                    {
-                        "name": "mover",
-                        "type": Mover,
-                    },
-                    {
-                        "name": "munder",
-                        "type": Munder,
-                    },
-                    {
-                        "name": "msubsup",
-                        "type": Msubsup,
-                    },
-                    {
-                        "name": "msup",
-                        "type": Msup,
-                    },
-                    {
-                        "name": "msub",
-                        "type": Msub,
-                    },
-                    {
-                        "name": "menclose",
-                        "type": Menclose,
-                    },
-                    {
-                        "name": "mfenced",
-                        "type": Mfenced,
-                    },
-                    {
-                        "name": "mphantom",
-                        "type": Mphantom,
-                    },
-                    {
-                        "name": "mpadded",
-                        "type": Mpadded,
-                    },
-                    {
-                        "name": "merror",
-                        "type": Merror,
-                    },
-                    {
-                        "name": "mstyle",
-                        "type": Mstyle,
-                    },
-                    {
-                        "name": "mroot",
-                        "type": Mroot,
-                    },
-                    {
-                        "name": "msqrt",
-                        "type": Msqrt,
-                    },
-                    {
-                        "name": "mfrac",
-                        "type": Mfrac,
-                    },
-                    {
-                        "name": "mrow",
-                        "type": Mrow,
-                    },
-                    {
-                        "name": "maligngroup",
-                        "type": Maligngroup,
-                    },
-                    {
-                        "name": "malignmark",
-                        "type": Malignmark,
-                    },
-                    {
-                        "name": "ms",
-                        "type": Ms,
-                    },
-                    {
-                        "name": "mspace",
-                        "type": Mspace,
-                    },
-                    {
-                        "name": "mtext",
-                        "type": Mtext,
-                    },
-                    {
-                        "name": "mo",
-                        "type": Mo,
-                    },
-                    {
-                        "name": "mn",
-                        "type": Mn,
-                    },
-                    {
-                        "name": "mi",
-                        "type": Mi,
-                    },
-                    {
-                        "name": "semantics",
-                        "type": ForwardRef("Maction.Semantics"),
-                    },
-                ),
-            }
-        )
-        annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "annotation",
-                        "type": Annotation,
-                    },
-                    {
-                        "name": "annotation-xml",
-                        "type": AnnotationXml,
-                    },
-                ),
-            },
-        )
-        id: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-                "id": True,
-            },
-        )
-        xref: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        class_value: list[str] = field(
-            default_factory=list,
-            metadata={
-                "name": "class",
-                "type": "Attribute",
-                "tokens": True,
-            },
-        )
-        style: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        href: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other_attributes: dict[str, str] = field(
-            default_factory=dict,
-            metadata={
-                "type": "Attributes",
-                "namespace": "##other",
-            },
-        )
-        encoding: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        definition_url: str | None = field(
-            default=None,
-            metadata={
-                "name": "definitionURL",
-                "type": "Attribute",
-            },
-        )
-        cd: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        name: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
+
+@dataclass(kw_only=True)
+class SemanticsSemantics:
+    class Meta:
+        global_type = False
+
+    choice: (
+        Apply
+        | Bind
+        | Ci
+        | Cn
+        | Csymbol
+        | Cbytes
+        | Cerror
+        | Cs
+        | Share
+        | Piecewise
+        | Declare
+        | Fn
+        | Reln
+        | Interval
+        | Moment
+        | Log
+        | Ln
+        | Image
+        | Codomain
+        | Domain
+        | Ident
+        | Inverse
+        | Lambda
+        | Compose
+        | Quotient
+        | Divide
+        | Minus
+        | Power
+        | Rem
+        | Root
+        | Factorial
+        | Abs
+        | Conjugate
+        | Arg
+        | Real
+        | Imaginary
+        | Floor
+        | Ceiling
+        | Exp
+        | Min
+        | Max
+        | Lcm
+        | Gcd
+        | Times
+        | Plus
+        | Xor
+        | Or
+        | And
+        | Not
+        | Equivalent
+        | Implies
+        | Exists
+        | Forall
+        | Leq
+        | Geq
+        | Lt
+        | Gt
+        | Eq
+        | Tendsto
+        | Factorof
+        | Approx
+        | Neq
+        | Int
+        | Diff
+        | Partialdiff
+        | Laplacian
+        | Curl
+        | Grad
+        | Divergence
+        | List
+        | Set
+        | Cartesianproduct
+        | Intersect
+        | Union
+        | Setdiff
+        | Notprsubset
+        | Notsubset
+        | Notin
+        | In
+        | Prsubset
+        | Subset
+        | Card
+        | Sum
+        | Product
+        | Limit
+        | Arctanh
+        | Arcsinh
+        | Arcsech
+        | Arcsec
+        | Arccsch
+        | Arccsc
+        | Arccoth
+        | Arccot
+        | Arccosh
+        | Arctan
+        | Arccos
+        | Arcsin
+        | Coth
+        | Csch
+        | Sech
+        | Tanh
+        | Cosh
+        | Sinh
+        | Cot
+        | Csc
+        | Sec
+        | Tan
+        | Cos
+        | Sin
+        | Mode
+        | Median
+        | Variance
+        | Sdev
+        | Mean
+        | Matrixrow
+        | Matrix
+        | Vector
+        | Transpose
+        | Determinant
+        | Selector
+        | Outerproduct
+        | Scalarproduct
+        | Vectorproduct
+        | Emptyset
+        | Primes
+        | Complexes
+        | Naturalnumbers
+        | Rationals
+        | Reals
+        | Integers
+        | Infinity
+        | Eulergamma
+        | Pi
+        | FalseType
+        | TrueType
+        | Notanumber
+        | Imaginaryi
+        | Exponentiale
+        | Maction
+        | Mlongdiv
+        | Mstack
+        | Mtable
+        | Mmultiscripts
+        | Munderover
+        | Mover
+        | Munder
+        | Msubsup
+        | Msup
+        | Msub
+        | Menclose
+        | Mfenced
+        | Mphantom
+        | Mpadded
+        | Merror
+        | Mstyle
+        | Mroot
+        | Msqrt
+        | Mfrac
+        | Mrow
+        | Maligngroup
+        | Malignmark
+        | Ms
+        | Mspace
+        | Mtext
+        | Mo
+        | Mn
+        | Mi
+        | SemanticsSemantics
+    ) = field(
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "apply",
+                    "type": Apply,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "bind",
+                    "type": Bind,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "ci",
+                    "type": Ci,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "cn",
+                    "type": Cn,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "csymbol",
+                    "type": Csymbol,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "cbytes",
+                    "type": Cbytes,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "cerror",
+                    "type": Cerror,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "cs",
+                    "type": Cs,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "share",
+                    "type": Share,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "piecewise",
+                    "type": Piecewise,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "declare",
+                    "type": Declare,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "fn",
+                    "type": Fn,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "reln",
+                    "type": Reln,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "interval",
+                    "type": Interval,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "moment",
+                    "type": Moment,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "log",
+                    "type": Log,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "ln",
+                    "type": Ln,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "image",
+                    "type": Image,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "codomain",
+                    "type": Codomain,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "domain",
+                    "type": Domain,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "ident",
+                    "type": Ident,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "inverse",
+                    "type": Inverse,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "lambda",
+                    "type": Lambda,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "compose",
+                    "type": Compose,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "quotient",
+                    "type": Quotient,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "divide",
+                    "type": Divide,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "minus",
+                    "type": Minus,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "power",
+                    "type": Power,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "rem",
+                    "type": Rem,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "root",
+                    "type": Root,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "factorial",
+                    "type": Factorial,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "abs",
+                    "type": Abs,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "conjugate",
+                    "type": Conjugate,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arg",
+                    "type": Arg,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "real",
+                    "type": Real,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "imaginary",
+                    "type": Imaginary,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "floor",
+                    "type": Floor,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "ceiling",
+                    "type": Ceiling,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "exp",
+                    "type": Exp,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "min",
+                    "type": Min,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "max",
+                    "type": Max,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "lcm",
+                    "type": Lcm,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "gcd",
+                    "type": Gcd,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "times",
+                    "type": Times,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "plus",
+                    "type": Plus,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "xor",
+                    "type": Xor,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "or",
+                    "type": Or,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "and",
+                    "type": And,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "not",
+                    "type": Not,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "equivalent",
+                    "type": Equivalent,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "implies",
+                    "type": Implies,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "exists",
+                    "type": Exists,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "forall",
+                    "type": Forall,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "leq",
+                    "type": Leq,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "geq",
+                    "type": Geq,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "lt",
+                    "type": Lt,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "gt",
+                    "type": Gt,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "eq",
+                    "type": Eq,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "tendsto",
+                    "type": Tendsto,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "factorof",
+                    "type": Factorof,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "approx",
+                    "type": Approx,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "neq",
+                    "type": Neq,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "int",
+                    "type": Int,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "diff",
+                    "type": Diff,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "partialdiff",
+                    "type": Partialdiff,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "laplacian",
+                    "type": Laplacian,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "curl",
+                    "type": Curl,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "grad",
+                    "type": Grad,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "divergence",
+                    "type": Divergence,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "list",
+                    "type": List,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "set",
+                    "type": Set,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "cartesianproduct",
+                    "type": Cartesianproduct,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "intersect",
+                    "type": Intersect,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "union",
+                    "type": Union,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "setdiff",
+                    "type": Setdiff,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "notprsubset",
+                    "type": Notprsubset,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "notsubset",
+                    "type": Notsubset,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "notin",
+                    "type": Notin,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "in",
+                    "type": In,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "prsubset",
+                    "type": Prsubset,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "subset",
+                    "type": Subset,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "card",
+                    "type": Card,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "sum",
+                    "type": Sum,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "product",
+                    "type": Product,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "limit",
+                    "type": Limit,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arctanh",
+                    "type": Arctanh,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arcsinh",
+                    "type": Arcsinh,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arcsech",
+                    "type": Arcsech,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arcsec",
+                    "type": Arcsec,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arccsch",
+                    "type": Arccsch,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arccsc",
+                    "type": Arccsc,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arccoth",
+                    "type": Arccoth,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arccot",
+                    "type": Arccot,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arccosh",
+                    "type": Arccosh,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arctan",
+                    "type": Arctan,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arccos",
+                    "type": Arccos,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "arcsin",
+                    "type": Arcsin,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "coth",
+                    "type": Coth,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "csch",
+                    "type": Csch,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "sech",
+                    "type": Sech,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "tanh",
+                    "type": Tanh,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "cosh",
+                    "type": Cosh,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "sinh",
+                    "type": Sinh,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "cot",
+                    "type": Cot,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "csc",
+                    "type": Csc,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "sec",
+                    "type": Sec,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "tan",
+                    "type": Tan,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "cos",
+                    "type": Cos,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "sin",
+                    "type": Sin,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "mode",
+                    "type": Mode,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "median",
+                    "type": Median,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "variance",
+                    "type": Variance,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "sdev",
+                    "type": Sdev,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "mean",
+                    "type": Mean,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "matrixrow",
+                    "type": Matrixrow,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "matrix",
+                    "type": Matrix,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "vector",
+                    "type": Vector,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "transpose",
+                    "type": Transpose,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "determinant",
+                    "type": Determinant,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "selector",
+                    "type": Selector,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "outerproduct",
+                    "type": Outerproduct,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "scalarproduct",
+                    "type": Scalarproduct,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "vectorproduct",
+                    "type": Vectorproduct,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "emptyset",
+                    "type": Emptyset,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "primes",
+                    "type": Primes,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "complexes",
+                    "type": Complexes,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "naturalnumbers",
+                    "type": Naturalnumbers,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "rationals",
+                    "type": Rationals,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "reals",
+                    "type": Reals,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "integers",
+                    "type": Integers,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "infinity",
+                    "type": Infinity,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "eulergamma",
+                    "type": Eulergamma,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "pi",
+                    "type": Pi,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "false",
+                    "type": FalseType,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "true",
+                    "type": TrueType,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "notanumber",
+                    "type": Notanumber,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "imaginaryi",
+                    "type": Imaginaryi,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "exponentiale",
+                    "type": Exponentiale,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "maction",
+                    "type": Maction,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "mlongdiv",
+                    "type": Mlongdiv,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "mstack",
+                    "type": Mstack,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "mtable",
+                    "type": Mtable,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "mmultiscripts",
+                    "type": Mmultiscripts,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "munderover",
+                    "type": Munderover,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "mover",
+                    "type": Mover,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "munder",
+                    "type": Munder,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "msubsup",
+                    "type": Msubsup,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "msup",
+                    "type": Msup,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "msub",
+                    "type": Msub,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "menclose",
+                    "type": Menclose,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "mfenced",
+                    "type": Mfenced,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "mphantom",
+                    "type": Mphantom,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "mpadded",
+                    "type": Mpadded,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "merror",
+                    "type": Merror,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "mstyle",
+                    "type": Mstyle,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "mroot",
+                    "type": Mroot,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "msqrt",
+                    "type": Msqrt,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "mfrac",
+                    "type": Mfrac,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "mrow",
+                    "type": Mrow,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "maligngroup",
+                    "type": Maligngroup,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "malignmark",
+                    "type": Malignmark,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "ms",
+                    "type": Ms,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "mspace",
+                    "type": Mspace,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "mtext",
+                    "type": Mtext,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "mo",
+                    "type": Mo,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "mn",
+                    "type": Mn,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "mi",
+                    "type": Mi,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "semantics",
+                    "type": ForwardRef("SemanticsSemantics"),
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+            ),
+        }
+    )
+    annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
+        default_factory=list,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "annotation",
+                    "type": Annotation,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+                {
+                    "name": "annotation-xml",
+                    "type": AnnotationXml,
+                    "namespace": "http://www.w3.org/1998/Math/MathML",
+                },
+            ),
+        },
+    )
+    id: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+            "id": True,
+        },
+    )
+    xref: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    class_value: list[str] = field(
+        default_factory=list,
+        metadata={
+            "name": "class",
+            "type": "Attribute",
+            "tokens": True,
+        },
+    )
+    style: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    href: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    other: object | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    other_attributes: dict[str, str] = field(
+        default_factory=dict,
+        metadata={
+            "type": "Attributes",
+            "namespace": "##other",
+        },
+    )
+    encoding: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    definition_url: str | None = field(
+        default=None,
+        metadata={
+            "name": "definitionURL",
+            "type": "Attribute",
+        },
+    )
+    cd: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    name: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
 
 
 @dataclass(kw_only=True)
@@ -54738,7 +41624,7 @@ class Math:
         | Mo
         | Mn
         | Mi
-        | Math.Semantics
+        | SemanticsSemantics
     ] = field(
         default_factory=list,
         metadata={
@@ -55414,7 +42300,7 @@ class Math:
                 },
                 {
                     "name": "semantics",
-                    "type": ForwardRef("Math.Semantics"),
+                    "type": SemanticsSemantics,
                 },
             ),
         },
@@ -56090,944 +42976,6 @@ class Math:
         },
     )
 
-    @dataclass(kw_only=True)
-    class Semantics:
-        choice: (
-            Apply
-            | Bind
-            | Ci
-            | Cn
-            | Csymbol
-            | Cbytes
-            | Cerror
-            | Cs
-            | Share
-            | Piecewise
-            | Declare
-            | Fn
-            | Reln
-            | Interval
-            | Moment
-            | Log
-            | Ln
-            | Image
-            | Codomain
-            | Domain
-            | Ident
-            | Inverse
-            | Lambda
-            | Compose
-            | Quotient
-            | Divide
-            | Minus
-            | Power
-            | Rem
-            | Root
-            | Factorial
-            | Abs
-            | Conjugate
-            | Arg
-            | Real
-            | Imaginary
-            | Floor
-            | Ceiling
-            | Exp
-            | Min
-            | Max
-            | Lcm
-            | Gcd
-            | Times
-            | Plus
-            | Xor
-            | Or
-            | And
-            | Not
-            | Equivalent
-            | Implies
-            | Exists
-            | Forall
-            | Leq
-            | Geq
-            | Lt
-            | Gt
-            | Eq
-            | Tendsto
-            | Factorof
-            | Approx
-            | Neq
-            | Int
-            | Diff
-            | Partialdiff
-            | Laplacian
-            | Curl
-            | Grad
-            | Divergence
-            | List
-            | Set
-            | Cartesianproduct
-            | Intersect
-            | Union
-            | Setdiff
-            | Notprsubset
-            | Notsubset
-            | Notin
-            | In
-            | Prsubset
-            | Subset
-            | Card
-            | Sum
-            | Product
-            | Limit
-            | Arctanh
-            | Arcsinh
-            | Arcsech
-            | Arcsec
-            | Arccsch
-            | Arccsc
-            | Arccoth
-            | Arccot
-            | Arccosh
-            | Arctan
-            | Arccos
-            | Arcsin
-            | Coth
-            | Csch
-            | Sech
-            | Tanh
-            | Cosh
-            | Sinh
-            | Cot
-            | Csc
-            | Sec
-            | Tan
-            | Cos
-            | Sin
-            | Mode
-            | Median
-            | Variance
-            | Sdev
-            | Mean
-            | Matrixrow
-            | Matrix
-            | Vector
-            | Transpose
-            | Determinant
-            | Selector
-            | Outerproduct
-            | Scalarproduct
-            | Vectorproduct
-            | Emptyset
-            | Primes
-            | Complexes
-            | Naturalnumbers
-            | Rationals
-            | Reals
-            | Integers
-            | Infinity
-            | Eulergamma
-            | Pi
-            | FalseType
-            | TrueType
-            | Notanumber
-            | Imaginaryi
-            | Exponentiale
-            | Maction
-            | Mlongdiv
-            | Mstack
-            | Mtable
-            | Mmultiscripts
-            | Munderover
-            | Mover
-            | Munder
-            | Msubsup
-            | Msup
-            | Msub
-            | Menclose
-            | Mfenced
-            | Mphantom
-            | Mpadded
-            | Merror
-            | Mstyle
-            | Mroot
-            | Msqrt
-            | Mfrac
-            | Mrow
-            | Maligngroup
-            | Malignmark
-            | Ms
-            | Mspace
-            | Mtext
-            | Mo
-            | Mn
-            | Mi
-            | Math.Semantics
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "apply",
-                        "type": Apply,
-                    },
-                    {
-                        "name": "bind",
-                        "type": Bind,
-                    },
-                    {
-                        "name": "ci",
-                        "type": Ci,
-                    },
-                    {
-                        "name": "cn",
-                        "type": Cn,
-                    },
-                    {
-                        "name": "csymbol",
-                        "type": Csymbol,
-                    },
-                    {
-                        "name": "cbytes",
-                        "type": Cbytes,
-                    },
-                    {
-                        "name": "cerror",
-                        "type": Cerror,
-                    },
-                    {
-                        "name": "cs",
-                        "type": Cs,
-                    },
-                    {
-                        "name": "share",
-                        "type": Share,
-                    },
-                    {
-                        "name": "piecewise",
-                        "type": Piecewise,
-                    },
-                    {
-                        "name": "declare",
-                        "type": Declare,
-                    },
-                    {
-                        "name": "fn",
-                        "type": Fn,
-                    },
-                    {
-                        "name": "reln",
-                        "type": Reln,
-                    },
-                    {
-                        "name": "interval",
-                        "type": Interval,
-                    },
-                    {
-                        "name": "moment",
-                        "type": Moment,
-                    },
-                    {
-                        "name": "log",
-                        "type": Log,
-                    },
-                    {
-                        "name": "ln",
-                        "type": Ln,
-                    },
-                    {
-                        "name": "image",
-                        "type": Image,
-                    },
-                    {
-                        "name": "codomain",
-                        "type": Codomain,
-                    },
-                    {
-                        "name": "domain",
-                        "type": Domain,
-                    },
-                    {
-                        "name": "ident",
-                        "type": Ident,
-                    },
-                    {
-                        "name": "inverse",
-                        "type": Inverse,
-                    },
-                    {
-                        "name": "lambda",
-                        "type": Lambda,
-                    },
-                    {
-                        "name": "compose",
-                        "type": Compose,
-                    },
-                    {
-                        "name": "quotient",
-                        "type": Quotient,
-                    },
-                    {
-                        "name": "divide",
-                        "type": Divide,
-                    },
-                    {
-                        "name": "minus",
-                        "type": Minus,
-                    },
-                    {
-                        "name": "power",
-                        "type": Power,
-                    },
-                    {
-                        "name": "rem",
-                        "type": Rem,
-                    },
-                    {
-                        "name": "root",
-                        "type": Root,
-                    },
-                    {
-                        "name": "factorial",
-                        "type": Factorial,
-                    },
-                    {
-                        "name": "abs",
-                        "type": Abs,
-                    },
-                    {
-                        "name": "conjugate",
-                        "type": Conjugate,
-                    },
-                    {
-                        "name": "arg",
-                        "type": Arg,
-                    },
-                    {
-                        "name": "real",
-                        "type": Real,
-                    },
-                    {
-                        "name": "imaginary",
-                        "type": Imaginary,
-                    },
-                    {
-                        "name": "floor",
-                        "type": Floor,
-                    },
-                    {
-                        "name": "ceiling",
-                        "type": Ceiling,
-                    },
-                    {
-                        "name": "exp",
-                        "type": Exp,
-                    },
-                    {
-                        "name": "min",
-                        "type": Min,
-                    },
-                    {
-                        "name": "max",
-                        "type": Max,
-                    },
-                    {
-                        "name": "lcm",
-                        "type": Lcm,
-                    },
-                    {
-                        "name": "gcd",
-                        "type": Gcd,
-                    },
-                    {
-                        "name": "times",
-                        "type": Times,
-                    },
-                    {
-                        "name": "plus",
-                        "type": Plus,
-                    },
-                    {
-                        "name": "xor",
-                        "type": Xor,
-                    },
-                    {
-                        "name": "or",
-                        "type": Or,
-                    },
-                    {
-                        "name": "and",
-                        "type": And,
-                    },
-                    {
-                        "name": "not",
-                        "type": Not,
-                    },
-                    {
-                        "name": "equivalent",
-                        "type": Equivalent,
-                    },
-                    {
-                        "name": "implies",
-                        "type": Implies,
-                    },
-                    {
-                        "name": "exists",
-                        "type": Exists,
-                    },
-                    {
-                        "name": "forall",
-                        "type": Forall,
-                    },
-                    {
-                        "name": "leq",
-                        "type": Leq,
-                    },
-                    {
-                        "name": "geq",
-                        "type": Geq,
-                    },
-                    {
-                        "name": "lt",
-                        "type": Lt,
-                    },
-                    {
-                        "name": "gt",
-                        "type": Gt,
-                    },
-                    {
-                        "name": "eq",
-                        "type": Eq,
-                    },
-                    {
-                        "name": "tendsto",
-                        "type": Tendsto,
-                    },
-                    {
-                        "name": "factorof",
-                        "type": Factorof,
-                    },
-                    {
-                        "name": "approx",
-                        "type": Approx,
-                    },
-                    {
-                        "name": "neq",
-                        "type": Neq,
-                    },
-                    {
-                        "name": "int",
-                        "type": Int,
-                    },
-                    {
-                        "name": "diff",
-                        "type": Diff,
-                    },
-                    {
-                        "name": "partialdiff",
-                        "type": Partialdiff,
-                    },
-                    {
-                        "name": "laplacian",
-                        "type": Laplacian,
-                    },
-                    {
-                        "name": "curl",
-                        "type": Curl,
-                    },
-                    {
-                        "name": "grad",
-                        "type": Grad,
-                    },
-                    {
-                        "name": "divergence",
-                        "type": Divergence,
-                    },
-                    {
-                        "name": "list",
-                        "type": List,
-                    },
-                    {
-                        "name": "set",
-                        "type": Set,
-                    },
-                    {
-                        "name": "cartesianproduct",
-                        "type": Cartesianproduct,
-                    },
-                    {
-                        "name": "intersect",
-                        "type": Intersect,
-                    },
-                    {
-                        "name": "union",
-                        "type": Union,
-                    },
-                    {
-                        "name": "setdiff",
-                        "type": Setdiff,
-                    },
-                    {
-                        "name": "notprsubset",
-                        "type": Notprsubset,
-                    },
-                    {
-                        "name": "notsubset",
-                        "type": Notsubset,
-                    },
-                    {
-                        "name": "notin",
-                        "type": Notin,
-                    },
-                    {
-                        "name": "in",
-                        "type": In,
-                    },
-                    {
-                        "name": "prsubset",
-                        "type": Prsubset,
-                    },
-                    {
-                        "name": "subset",
-                        "type": Subset,
-                    },
-                    {
-                        "name": "card",
-                        "type": Card,
-                    },
-                    {
-                        "name": "sum",
-                        "type": Sum,
-                    },
-                    {
-                        "name": "product",
-                        "type": Product,
-                    },
-                    {
-                        "name": "limit",
-                        "type": Limit,
-                    },
-                    {
-                        "name": "arctanh",
-                        "type": Arctanh,
-                    },
-                    {
-                        "name": "arcsinh",
-                        "type": Arcsinh,
-                    },
-                    {
-                        "name": "arcsech",
-                        "type": Arcsech,
-                    },
-                    {
-                        "name": "arcsec",
-                        "type": Arcsec,
-                    },
-                    {
-                        "name": "arccsch",
-                        "type": Arccsch,
-                    },
-                    {
-                        "name": "arccsc",
-                        "type": Arccsc,
-                    },
-                    {
-                        "name": "arccoth",
-                        "type": Arccoth,
-                    },
-                    {
-                        "name": "arccot",
-                        "type": Arccot,
-                    },
-                    {
-                        "name": "arccosh",
-                        "type": Arccosh,
-                    },
-                    {
-                        "name": "arctan",
-                        "type": Arctan,
-                    },
-                    {
-                        "name": "arccos",
-                        "type": Arccos,
-                    },
-                    {
-                        "name": "arcsin",
-                        "type": Arcsin,
-                    },
-                    {
-                        "name": "coth",
-                        "type": Coth,
-                    },
-                    {
-                        "name": "csch",
-                        "type": Csch,
-                    },
-                    {
-                        "name": "sech",
-                        "type": Sech,
-                    },
-                    {
-                        "name": "tanh",
-                        "type": Tanh,
-                    },
-                    {
-                        "name": "cosh",
-                        "type": Cosh,
-                    },
-                    {
-                        "name": "sinh",
-                        "type": Sinh,
-                    },
-                    {
-                        "name": "cot",
-                        "type": Cot,
-                    },
-                    {
-                        "name": "csc",
-                        "type": Csc,
-                    },
-                    {
-                        "name": "sec",
-                        "type": Sec,
-                    },
-                    {
-                        "name": "tan",
-                        "type": Tan,
-                    },
-                    {
-                        "name": "cos",
-                        "type": Cos,
-                    },
-                    {
-                        "name": "sin",
-                        "type": Sin,
-                    },
-                    {
-                        "name": "mode",
-                        "type": Mode,
-                    },
-                    {
-                        "name": "median",
-                        "type": Median,
-                    },
-                    {
-                        "name": "variance",
-                        "type": Variance,
-                    },
-                    {
-                        "name": "sdev",
-                        "type": Sdev,
-                    },
-                    {
-                        "name": "mean",
-                        "type": Mean,
-                    },
-                    {
-                        "name": "matrixrow",
-                        "type": Matrixrow,
-                    },
-                    {
-                        "name": "matrix",
-                        "type": Matrix,
-                    },
-                    {
-                        "name": "vector",
-                        "type": Vector,
-                    },
-                    {
-                        "name": "transpose",
-                        "type": Transpose,
-                    },
-                    {
-                        "name": "determinant",
-                        "type": Determinant,
-                    },
-                    {
-                        "name": "selector",
-                        "type": Selector,
-                    },
-                    {
-                        "name": "outerproduct",
-                        "type": Outerproduct,
-                    },
-                    {
-                        "name": "scalarproduct",
-                        "type": Scalarproduct,
-                    },
-                    {
-                        "name": "vectorproduct",
-                        "type": Vectorproduct,
-                    },
-                    {
-                        "name": "emptyset",
-                        "type": Emptyset,
-                    },
-                    {
-                        "name": "primes",
-                        "type": Primes,
-                    },
-                    {
-                        "name": "complexes",
-                        "type": Complexes,
-                    },
-                    {
-                        "name": "naturalnumbers",
-                        "type": Naturalnumbers,
-                    },
-                    {
-                        "name": "rationals",
-                        "type": Rationals,
-                    },
-                    {
-                        "name": "reals",
-                        "type": Reals,
-                    },
-                    {
-                        "name": "integers",
-                        "type": Integers,
-                    },
-                    {
-                        "name": "infinity",
-                        "type": Infinity,
-                    },
-                    {
-                        "name": "eulergamma",
-                        "type": Eulergamma,
-                    },
-                    {
-                        "name": "pi",
-                        "type": Pi,
-                    },
-                    {
-                        "name": "false",
-                        "type": FalseType,
-                    },
-                    {
-                        "name": "true",
-                        "type": TrueType,
-                    },
-                    {
-                        "name": "notanumber",
-                        "type": Notanumber,
-                    },
-                    {
-                        "name": "imaginaryi",
-                        "type": Imaginaryi,
-                    },
-                    {
-                        "name": "exponentiale",
-                        "type": Exponentiale,
-                    },
-                    {
-                        "name": "maction",
-                        "type": Maction,
-                    },
-                    {
-                        "name": "mlongdiv",
-                        "type": Mlongdiv,
-                    },
-                    {
-                        "name": "mstack",
-                        "type": Mstack,
-                    },
-                    {
-                        "name": "mtable",
-                        "type": Mtable,
-                    },
-                    {
-                        "name": "mmultiscripts",
-                        "type": Mmultiscripts,
-                    },
-                    {
-                        "name": "munderover",
-                        "type": Munderover,
-                    },
-                    {
-                        "name": "mover",
-                        "type": Mover,
-                    },
-                    {
-                        "name": "munder",
-                        "type": Munder,
-                    },
-                    {
-                        "name": "msubsup",
-                        "type": Msubsup,
-                    },
-                    {
-                        "name": "msup",
-                        "type": Msup,
-                    },
-                    {
-                        "name": "msub",
-                        "type": Msub,
-                    },
-                    {
-                        "name": "menclose",
-                        "type": Menclose,
-                    },
-                    {
-                        "name": "mfenced",
-                        "type": Mfenced,
-                    },
-                    {
-                        "name": "mphantom",
-                        "type": Mphantom,
-                    },
-                    {
-                        "name": "mpadded",
-                        "type": Mpadded,
-                    },
-                    {
-                        "name": "merror",
-                        "type": Merror,
-                    },
-                    {
-                        "name": "mstyle",
-                        "type": Mstyle,
-                    },
-                    {
-                        "name": "mroot",
-                        "type": Mroot,
-                    },
-                    {
-                        "name": "msqrt",
-                        "type": Msqrt,
-                    },
-                    {
-                        "name": "mfrac",
-                        "type": Mfrac,
-                    },
-                    {
-                        "name": "mrow",
-                        "type": Mrow,
-                    },
-                    {
-                        "name": "maligngroup",
-                        "type": Maligngroup,
-                    },
-                    {
-                        "name": "malignmark",
-                        "type": Malignmark,
-                    },
-                    {
-                        "name": "ms",
-                        "type": Ms,
-                    },
-                    {
-                        "name": "mspace",
-                        "type": Mspace,
-                    },
-                    {
-                        "name": "mtext",
-                        "type": Mtext,
-                    },
-                    {
-                        "name": "mo",
-                        "type": Mo,
-                    },
-                    {
-                        "name": "mn",
-                        "type": Mn,
-                    },
-                    {
-                        "name": "mi",
-                        "type": Mi,
-                    },
-                    {
-                        "name": "semantics",
-                        "type": ForwardRef("Math.Semantics"),
-                    },
-                ),
-            }
-        )
-        annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "annotation",
-                        "type": Annotation,
-                    },
-                    {
-                        "name": "annotation-xml",
-                        "type": AnnotationXml,
-                    },
-                ),
-            },
-        )
-        id: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-                "id": True,
-            },
-        )
-        xref: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        class_value: list[str] = field(
-            default_factory=list,
-            metadata={
-                "name": "class",
-                "type": "Attribute",
-                "tokens": True,
-            },
-        )
-        style: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        href: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other_attributes: dict[str, str] = field(
-            default_factory=dict,
-            metadata={
-                "type": "Attributes",
-                "namespace": "##other",
-            },
-        )
-        encoding: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        definition_url: str | None = field(
-            default=None,
-            metadata={
-                "name": "definitionURL",
-                "type": "Attribute",
-            },
-        )
-        cd: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        name: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-
 
 @dataclass(kw_only=True)
 class Mscarry:
@@ -57203,7 +43151,7 @@ class Mscarry:
         | Mo
         | Mn
         | Mi
-        | Mscarry.Semantics
+        | SemanticsSemantics
         | NoneType
     ] = field(
         default_factory=list,
@@ -57880,7 +43828,7 @@ class Mscarry:
                 },
                 {
                     "name": "semantics",
-                    "type": ForwardRef("Mscarry.Semantics"),
+                    "type": SemanticsSemantics,
                 },
                 {
                     "name": "none",
@@ -57962,944 +43910,6 @@ class Mscarry:
             "tokens": True,
         },
     )
-
-    @dataclass(kw_only=True)
-    class Semantics:
-        choice: (
-            Apply
-            | Bind
-            | Ci
-            | Cn
-            | Csymbol
-            | Cbytes
-            | Cerror
-            | Cs
-            | Share
-            | Piecewise
-            | Declare
-            | Fn
-            | Reln
-            | Interval
-            | Moment
-            | Log
-            | Ln
-            | Image
-            | Codomain
-            | Domain
-            | Ident
-            | Inverse
-            | Lambda
-            | Compose
-            | Quotient
-            | Divide
-            | Minus
-            | Power
-            | Rem
-            | Root
-            | Factorial
-            | Abs
-            | Conjugate
-            | Arg
-            | Real
-            | Imaginary
-            | Floor
-            | Ceiling
-            | Exp
-            | Min
-            | Max
-            | Lcm
-            | Gcd
-            | Times
-            | Plus
-            | Xor
-            | Or
-            | And
-            | Not
-            | Equivalent
-            | Implies
-            | Exists
-            | Forall
-            | Leq
-            | Geq
-            | Lt
-            | Gt
-            | Eq
-            | Tendsto
-            | Factorof
-            | Approx
-            | Neq
-            | Int
-            | Diff
-            | Partialdiff
-            | Laplacian
-            | Curl
-            | Grad
-            | Divergence
-            | List
-            | Set
-            | Cartesianproduct
-            | Intersect
-            | Union
-            | Setdiff
-            | Notprsubset
-            | Notsubset
-            | Notin
-            | In
-            | Prsubset
-            | Subset
-            | Card
-            | Sum
-            | Product
-            | Limit
-            | Arctanh
-            | Arcsinh
-            | Arcsech
-            | Arcsec
-            | Arccsch
-            | Arccsc
-            | Arccoth
-            | Arccot
-            | Arccosh
-            | Arctan
-            | Arccos
-            | Arcsin
-            | Coth
-            | Csch
-            | Sech
-            | Tanh
-            | Cosh
-            | Sinh
-            | Cot
-            | Csc
-            | Sec
-            | Tan
-            | Cos
-            | Sin
-            | Mode
-            | Median
-            | Variance
-            | Sdev
-            | Mean
-            | Matrixrow
-            | Matrix
-            | Vector
-            | Transpose
-            | Determinant
-            | Selector
-            | Outerproduct
-            | Scalarproduct
-            | Vectorproduct
-            | Emptyset
-            | Primes
-            | Complexes
-            | Naturalnumbers
-            | Rationals
-            | Reals
-            | Integers
-            | Infinity
-            | Eulergamma
-            | Pi
-            | FalseType
-            | TrueType
-            | Notanumber
-            | Imaginaryi
-            | Exponentiale
-            | Maction
-            | Mlongdiv
-            | Mstack
-            | Mtable
-            | Mmultiscripts
-            | Munderover
-            | Mover
-            | Munder
-            | Msubsup
-            | Msup
-            | Msub
-            | Menclose
-            | Mfenced
-            | Mphantom
-            | Mpadded
-            | Merror
-            | Mstyle
-            | Mroot
-            | Msqrt
-            | Mfrac
-            | Mrow
-            | Maligngroup
-            | Malignmark
-            | Ms
-            | Mspace
-            | Mtext
-            | Mo
-            | Mn
-            | Mi
-            | Mscarry.Semantics
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "apply",
-                        "type": Apply,
-                    },
-                    {
-                        "name": "bind",
-                        "type": Bind,
-                    },
-                    {
-                        "name": "ci",
-                        "type": Ci,
-                    },
-                    {
-                        "name": "cn",
-                        "type": Cn,
-                    },
-                    {
-                        "name": "csymbol",
-                        "type": Csymbol,
-                    },
-                    {
-                        "name": "cbytes",
-                        "type": Cbytes,
-                    },
-                    {
-                        "name": "cerror",
-                        "type": Cerror,
-                    },
-                    {
-                        "name": "cs",
-                        "type": Cs,
-                    },
-                    {
-                        "name": "share",
-                        "type": Share,
-                    },
-                    {
-                        "name": "piecewise",
-                        "type": Piecewise,
-                    },
-                    {
-                        "name": "declare",
-                        "type": Declare,
-                    },
-                    {
-                        "name": "fn",
-                        "type": Fn,
-                    },
-                    {
-                        "name": "reln",
-                        "type": Reln,
-                    },
-                    {
-                        "name": "interval",
-                        "type": Interval,
-                    },
-                    {
-                        "name": "moment",
-                        "type": Moment,
-                    },
-                    {
-                        "name": "log",
-                        "type": Log,
-                    },
-                    {
-                        "name": "ln",
-                        "type": Ln,
-                    },
-                    {
-                        "name": "image",
-                        "type": Image,
-                    },
-                    {
-                        "name": "codomain",
-                        "type": Codomain,
-                    },
-                    {
-                        "name": "domain",
-                        "type": Domain,
-                    },
-                    {
-                        "name": "ident",
-                        "type": Ident,
-                    },
-                    {
-                        "name": "inverse",
-                        "type": Inverse,
-                    },
-                    {
-                        "name": "lambda",
-                        "type": Lambda,
-                    },
-                    {
-                        "name": "compose",
-                        "type": Compose,
-                    },
-                    {
-                        "name": "quotient",
-                        "type": Quotient,
-                    },
-                    {
-                        "name": "divide",
-                        "type": Divide,
-                    },
-                    {
-                        "name": "minus",
-                        "type": Minus,
-                    },
-                    {
-                        "name": "power",
-                        "type": Power,
-                    },
-                    {
-                        "name": "rem",
-                        "type": Rem,
-                    },
-                    {
-                        "name": "root",
-                        "type": Root,
-                    },
-                    {
-                        "name": "factorial",
-                        "type": Factorial,
-                    },
-                    {
-                        "name": "abs",
-                        "type": Abs,
-                    },
-                    {
-                        "name": "conjugate",
-                        "type": Conjugate,
-                    },
-                    {
-                        "name": "arg",
-                        "type": Arg,
-                    },
-                    {
-                        "name": "real",
-                        "type": Real,
-                    },
-                    {
-                        "name": "imaginary",
-                        "type": Imaginary,
-                    },
-                    {
-                        "name": "floor",
-                        "type": Floor,
-                    },
-                    {
-                        "name": "ceiling",
-                        "type": Ceiling,
-                    },
-                    {
-                        "name": "exp",
-                        "type": Exp,
-                    },
-                    {
-                        "name": "min",
-                        "type": Min,
-                    },
-                    {
-                        "name": "max",
-                        "type": Max,
-                    },
-                    {
-                        "name": "lcm",
-                        "type": Lcm,
-                    },
-                    {
-                        "name": "gcd",
-                        "type": Gcd,
-                    },
-                    {
-                        "name": "times",
-                        "type": Times,
-                    },
-                    {
-                        "name": "plus",
-                        "type": Plus,
-                    },
-                    {
-                        "name": "xor",
-                        "type": Xor,
-                    },
-                    {
-                        "name": "or",
-                        "type": Or,
-                    },
-                    {
-                        "name": "and",
-                        "type": And,
-                    },
-                    {
-                        "name": "not",
-                        "type": Not,
-                    },
-                    {
-                        "name": "equivalent",
-                        "type": Equivalent,
-                    },
-                    {
-                        "name": "implies",
-                        "type": Implies,
-                    },
-                    {
-                        "name": "exists",
-                        "type": Exists,
-                    },
-                    {
-                        "name": "forall",
-                        "type": Forall,
-                    },
-                    {
-                        "name": "leq",
-                        "type": Leq,
-                    },
-                    {
-                        "name": "geq",
-                        "type": Geq,
-                    },
-                    {
-                        "name": "lt",
-                        "type": Lt,
-                    },
-                    {
-                        "name": "gt",
-                        "type": Gt,
-                    },
-                    {
-                        "name": "eq",
-                        "type": Eq,
-                    },
-                    {
-                        "name": "tendsto",
-                        "type": Tendsto,
-                    },
-                    {
-                        "name": "factorof",
-                        "type": Factorof,
-                    },
-                    {
-                        "name": "approx",
-                        "type": Approx,
-                    },
-                    {
-                        "name": "neq",
-                        "type": Neq,
-                    },
-                    {
-                        "name": "int",
-                        "type": Int,
-                    },
-                    {
-                        "name": "diff",
-                        "type": Diff,
-                    },
-                    {
-                        "name": "partialdiff",
-                        "type": Partialdiff,
-                    },
-                    {
-                        "name": "laplacian",
-                        "type": Laplacian,
-                    },
-                    {
-                        "name": "curl",
-                        "type": Curl,
-                    },
-                    {
-                        "name": "grad",
-                        "type": Grad,
-                    },
-                    {
-                        "name": "divergence",
-                        "type": Divergence,
-                    },
-                    {
-                        "name": "list",
-                        "type": List,
-                    },
-                    {
-                        "name": "set",
-                        "type": Set,
-                    },
-                    {
-                        "name": "cartesianproduct",
-                        "type": Cartesianproduct,
-                    },
-                    {
-                        "name": "intersect",
-                        "type": Intersect,
-                    },
-                    {
-                        "name": "union",
-                        "type": Union,
-                    },
-                    {
-                        "name": "setdiff",
-                        "type": Setdiff,
-                    },
-                    {
-                        "name": "notprsubset",
-                        "type": Notprsubset,
-                    },
-                    {
-                        "name": "notsubset",
-                        "type": Notsubset,
-                    },
-                    {
-                        "name": "notin",
-                        "type": Notin,
-                    },
-                    {
-                        "name": "in",
-                        "type": In,
-                    },
-                    {
-                        "name": "prsubset",
-                        "type": Prsubset,
-                    },
-                    {
-                        "name": "subset",
-                        "type": Subset,
-                    },
-                    {
-                        "name": "card",
-                        "type": Card,
-                    },
-                    {
-                        "name": "sum",
-                        "type": Sum,
-                    },
-                    {
-                        "name": "product",
-                        "type": Product,
-                    },
-                    {
-                        "name": "limit",
-                        "type": Limit,
-                    },
-                    {
-                        "name": "arctanh",
-                        "type": Arctanh,
-                    },
-                    {
-                        "name": "arcsinh",
-                        "type": Arcsinh,
-                    },
-                    {
-                        "name": "arcsech",
-                        "type": Arcsech,
-                    },
-                    {
-                        "name": "arcsec",
-                        "type": Arcsec,
-                    },
-                    {
-                        "name": "arccsch",
-                        "type": Arccsch,
-                    },
-                    {
-                        "name": "arccsc",
-                        "type": Arccsc,
-                    },
-                    {
-                        "name": "arccoth",
-                        "type": Arccoth,
-                    },
-                    {
-                        "name": "arccot",
-                        "type": Arccot,
-                    },
-                    {
-                        "name": "arccosh",
-                        "type": Arccosh,
-                    },
-                    {
-                        "name": "arctan",
-                        "type": Arctan,
-                    },
-                    {
-                        "name": "arccos",
-                        "type": Arccos,
-                    },
-                    {
-                        "name": "arcsin",
-                        "type": Arcsin,
-                    },
-                    {
-                        "name": "coth",
-                        "type": Coth,
-                    },
-                    {
-                        "name": "csch",
-                        "type": Csch,
-                    },
-                    {
-                        "name": "sech",
-                        "type": Sech,
-                    },
-                    {
-                        "name": "tanh",
-                        "type": Tanh,
-                    },
-                    {
-                        "name": "cosh",
-                        "type": Cosh,
-                    },
-                    {
-                        "name": "sinh",
-                        "type": Sinh,
-                    },
-                    {
-                        "name": "cot",
-                        "type": Cot,
-                    },
-                    {
-                        "name": "csc",
-                        "type": Csc,
-                    },
-                    {
-                        "name": "sec",
-                        "type": Sec,
-                    },
-                    {
-                        "name": "tan",
-                        "type": Tan,
-                    },
-                    {
-                        "name": "cos",
-                        "type": Cos,
-                    },
-                    {
-                        "name": "sin",
-                        "type": Sin,
-                    },
-                    {
-                        "name": "mode",
-                        "type": Mode,
-                    },
-                    {
-                        "name": "median",
-                        "type": Median,
-                    },
-                    {
-                        "name": "variance",
-                        "type": Variance,
-                    },
-                    {
-                        "name": "sdev",
-                        "type": Sdev,
-                    },
-                    {
-                        "name": "mean",
-                        "type": Mean,
-                    },
-                    {
-                        "name": "matrixrow",
-                        "type": Matrixrow,
-                    },
-                    {
-                        "name": "matrix",
-                        "type": Matrix,
-                    },
-                    {
-                        "name": "vector",
-                        "type": Vector,
-                    },
-                    {
-                        "name": "transpose",
-                        "type": Transpose,
-                    },
-                    {
-                        "name": "determinant",
-                        "type": Determinant,
-                    },
-                    {
-                        "name": "selector",
-                        "type": Selector,
-                    },
-                    {
-                        "name": "outerproduct",
-                        "type": Outerproduct,
-                    },
-                    {
-                        "name": "scalarproduct",
-                        "type": Scalarproduct,
-                    },
-                    {
-                        "name": "vectorproduct",
-                        "type": Vectorproduct,
-                    },
-                    {
-                        "name": "emptyset",
-                        "type": Emptyset,
-                    },
-                    {
-                        "name": "primes",
-                        "type": Primes,
-                    },
-                    {
-                        "name": "complexes",
-                        "type": Complexes,
-                    },
-                    {
-                        "name": "naturalnumbers",
-                        "type": Naturalnumbers,
-                    },
-                    {
-                        "name": "rationals",
-                        "type": Rationals,
-                    },
-                    {
-                        "name": "reals",
-                        "type": Reals,
-                    },
-                    {
-                        "name": "integers",
-                        "type": Integers,
-                    },
-                    {
-                        "name": "infinity",
-                        "type": Infinity,
-                    },
-                    {
-                        "name": "eulergamma",
-                        "type": Eulergamma,
-                    },
-                    {
-                        "name": "pi",
-                        "type": Pi,
-                    },
-                    {
-                        "name": "false",
-                        "type": FalseType,
-                    },
-                    {
-                        "name": "true",
-                        "type": TrueType,
-                    },
-                    {
-                        "name": "notanumber",
-                        "type": Notanumber,
-                    },
-                    {
-                        "name": "imaginaryi",
-                        "type": Imaginaryi,
-                    },
-                    {
-                        "name": "exponentiale",
-                        "type": Exponentiale,
-                    },
-                    {
-                        "name": "maction",
-                        "type": Maction,
-                    },
-                    {
-                        "name": "mlongdiv",
-                        "type": Mlongdiv,
-                    },
-                    {
-                        "name": "mstack",
-                        "type": Mstack,
-                    },
-                    {
-                        "name": "mtable",
-                        "type": Mtable,
-                    },
-                    {
-                        "name": "mmultiscripts",
-                        "type": Mmultiscripts,
-                    },
-                    {
-                        "name": "munderover",
-                        "type": Munderover,
-                    },
-                    {
-                        "name": "mover",
-                        "type": Mover,
-                    },
-                    {
-                        "name": "munder",
-                        "type": Munder,
-                    },
-                    {
-                        "name": "msubsup",
-                        "type": Msubsup,
-                    },
-                    {
-                        "name": "msup",
-                        "type": Msup,
-                    },
-                    {
-                        "name": "msub",
-                        "type": Msub,
-                    },
-                    {
-                        "name": "menclose",
-                        "type": Menclose,
-                    },
-                    {
-                        "name": "mfenced",
-                        "type": Mfenced,
-                    },
-                    {
-                        "name": "mphantom",
-                        "type": Mphantom,
-                    },
-                    {
-                        "name": "mpadded",
-                        "type": Mpadded,
-                    },
-                    {
-                        "name": "merror",
-                        "type": Merror,
-                    },
-                    {
-                        "name": "mstyle",
-                        "type": Mstyle,
-                    },
-                    {
-                        "name": "mroot",
-                        "type": Mroot,
-                    },
-                    {
-                        "name": "msqrt",
-                        "type": Msqrt,
-                    },
-                    {
-                        "name": "mfrac",
-                        "type": Mfrac,
-                    },
-                    {
-                        "name": "mrow",
-                        "type": Mrow,
-                    },
-                    {
-                        "name": "maligngroup",
-                        "type": Maligngroup,
-                    },
-                    {
-                        "name": "malignmark",
-                        "type": Malignmark,
-                    },
-                    {
-                        "name": "ms",
-                        "type": Ms,
-                    },
-                    {
-                        "name": "mspace",
-                        "type": Mspace,
-                    },
-                    {
-                        "name": "mtext",
-                        "type": Mtext,
-                    },
-                    {
-                        "name": "mo",
-                        "type": Mo,
-                    },
-                    {
-                        "name": "mn",
-                        "type": Mn,
-                    },
-                    {
-                        "name": "mi",
-                        "type": Mi,
-                    },
-                    {
-                        "name": "semantics",
-                        "type": ForwardRef("Mscarry.Semantics"),
-                    },
-                ),
-            }
-        )
-        annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "annotation",
-                        "type": Annotation,
-                    },
-                    {
-                        "name": "annotation-xml",
-                        "type": AnnotationXml,
-                    },
-                ),
-            },
-        )
-        id: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-                "id": True,
-            },
-        )
-        xref: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        class_value: list[str] = field(
-            default_factory=list,
-            metadata={
-                "name": "class",
-                "type": "Attribute",
-                "tokens": True,
-            },
-        )
-        style: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        href: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other_attributes: dict[str, str] = field(
-            default_factory=dict,
-            metadata={
-                "type": "Attributes",
-                "namespace": "##other",
-            },
-        )
-        encoding: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        definition_url: str | None = field(
-            default=None,
-            metadata={
-                "name": "definitionURL",
-                "type": "Attribute",
-            },
-        )
-        cd: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        name: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
 
 
 @dataclass(kw_only=True)
@@ -59076,7 +44086,7 @@ class Msrow:
         | Mo
         | Mn
         | Mi
-        | Msrow.Semantics
+        | SemanticsSemantics
         | NoneType
     ] = field(
         default_factory=list,
@@ -59753,7 +44763,7 @@ class Msrow:
                 },
                 {
                     "name": "semantics",
-                    "type": ForwardRef("Msrow.Semantics"),
+                    "type": SemanticsSemantics,
                 },
                 {
                     "name": "none",
@@ -59828,944 +44838,6 @@ class Msrow:
             "type": "Attribute",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Semantics:
-        choice: (
-            Apply
-            | Bind
-            | Ci
-            | Cn
-            | Csymbol
-            | Cbytes
-            | Cerror
-            | Cs
-            | Share
-            | Piecewise
-            | Declare
-            | Fn
-            | Reln
-            | Interval
-            | Moment
-            | Log
-            | Ln
-            | Image
-            | Codomain
-            | Domain
-            | Ident
-            | Inverse
-            | Lambda
-            | Compose
-            | Quotient
-            | Divide
-            | Minus
-            | Power
-            | Rem
-            | Root
-            | Factorial
-            | Abs
-            | Conjugate
-            | Arg
-            | Real
-            | Imaginary
-            | Floor
-            | Ceiling
-            | Exp
-            | Min
-            | Max
-            | Lcm
-            | Gcd
-            | Times
-            | Plus
-            | Xor
-            | Or
-            | And
-            | Not
-            | Equivalent
-            | Implies
-            | Exists
-            | Forall
-            | Leq
-            | Geq
-            | Lt
-            | Gt
-            | Eq
-            | Tendsto
-            | Factorof
-            | Approx
-            | Neq
-            | Int
-            | Diff
-            | Partialdiff
-            | Laplacian
-            | Curl
-            | Grad
-            | Divergence
-            | List
-            | Set
-            | Cartesianproduct
-            | Intersect
-            | Union
-            | Setdiff
-            | Notprsubset
-            | Notsubset
-            | Notin
-            | In
-            | Prsubset
-            | Subset
-            | Card
-            | Sum
-            | Product
-            | Limit
-            | Arctanh
-            | Arcsinh
-            | Arcsech
-            | Arcsec
-            | Arccsch
-            | Arccsc
-            | Arccoth
-            | Arccot
-            | Arccosh
-            | Arctan
-            | Arccos
-            | Arcsin
-            | Coth
-            | Csch
-            | Sech
-            | Tanh
-            | Cosh
-            | Sinh
-            | Cot
-            | Csc
-            | Sec
-            | Tan
-            | Cos
-            | Sin
-            | Mode
-            | Median
-            | Variance
-            | Sdev
-            | Mean
-            | Matrixrow
-            | Matrix
-            | Vector
-            | Transpose
-            | Determinant
-            | Selector
-            | Outerproduct
-            | Scalarproduct
-            | Vectorproduct
-            | Emptyset
-            | Primes
-            | Complexes
-            | Naturalnumbers
-            | Rationals
-            | Reals
-            | Integers
-            | Infinity
-            | Eulergamma
-            | Pi
-            | FalseType
-            | TrueType
-            | Notanumber
-            | Imaginaryi
-            | Exponentiale
-            | Maction
-            | Mlongdiv
-            | Mstack
-            | Mtable
-            | Mmultiscripts
-            | Munderover
-            | Mover
-            | Munder
-            | Msubsup
-            | Msup
-            | Msub
-            | Menclose
-            | Mfenced
-            | Mphantom
-            | Mpadded
-            | Merror
-            | Mstyle
-            | Mroot
-            | Msqrt
-            | Mfrac
-            | Mrow
-            | Maligngroup
-            | Malignmark
-            | Ms
-            | Mspace
-            | Mtext
-            | Mo
-            | Mn
-            | Mi
-            | Msrow.Semantics
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "apply",
-                        "type": Apply,
-                    },
-                    {
-                        "name": "bind",
-                        "type": Bind,
-                    },
-                    {
-                        "name": "ci",
-                        "type": Ci,
-                    },
-                    {
-                        "name": "cn",
-                        "type": Cn,
-                    },
-                    {
-                        "name": "csymbol",
-                        "type": Csymbol,
-                    },
-                    {
-                        "name": "cbytes",
-                        "type": Cbytes,
-                    },
-                    {
-                        "name": "cerror",
-                        "type": Cerror,
-                    },
-                    {
-                        "name": "cs",
-                        "type": Cs,
-                    },
-                    {
-                        "name": "share",
-                        "type": Share,
-                    },
-                    {
-                        "name": "piecewise",
-                        "type": Piecewise,
-                    },
-                    {
-                        "name": "declare",
-                        "type": Declare,
-                    },
-                    {
-                        "name": "fn",
-                        "type": Fn,
-                    },
-                    {
-                        "name": "reln",
-                        "type": Reln,
-                    },
-                    {
-                        "name": "interval",
-                        "type": Interval,
-                    },
-                    {
-                        "name": "moment",
-                        "type": Moment,
-                    },
-                    {
-                        "name": "log",
-                        "type": Log,
-                    },
-                    {
-                        "name": "ln",
-                        "type": Ln,
-                    },
-                    {
-                        "name": "image",
-                        "type": Image,
-                    },
-                    {
-                        "name": "codomain",
-                        "type": Codomain,
-                    },
-                    {
-                        "name": "domain",
-                        "type": Domain,
-                    },
-                    {
-                        "name": "ident",
-                        "type": Ident,
-                    },
-                    {
-                        "name": "inverse",
-                        "type": Inverse,
-                    },
-                    {
-                        "name": "lambda",
-                        "type": Lambda,
-                    },
-                    {
-                        "name": "compose",
-                        "type": Compose,
-                    },
-                    {
-                        "name": "quotient",
-                        "type": Quotient,
-                    },
-                    {
-                        "name": "divide",
-                        "type": Divide,
-                    },
-                    {
-                        "name": "minus",
-                        "type": Minus,
-                    },
-                    {
-                        "name": "power",
-                        "type": Power,
-                    },
-                    {
-                        "name": "rem",
-                        "type": Rem,
-                    },
-                    {
-                        "name": "root",
-                        "type": Root,
-                    },
-                    {
-                        "name": "factorial",
-                        "type": Factorial,
-                    },
-                    {
-                        "name": "abs",
-                        "type": Abs,
-                    },
-                    {
-                        "name": "conjugate",
-                        "type": Conjugate,
-                    },
-                    {
-                        "name": "arg",
-                        "type": Arg,
-                    },
-                    {
-                        "name": "real",
-                        "type": Real,
-                    },
-                    {
-                        "name": "imaginary",
-                        "type": Imaginary,
-                    },
-                    {
-                        "name": "floor",
-                        "type": Floor,
-                    },
-                    {
-                        "name": "ceiling",
-                        "type": Ceiling,
-                    },
-                    {
-                        "name": "exp",
-                        "type": Exp,
-                    },
-                    {
-                        "name": "min",
-                        "type": Min,
-                    },
-                    {
-                        "name": "max",
-                        "type": Max,
-                    },
-                    {
-                        "name": "lcm",
-                        "type": Lcm,
-                    },
-                    {
-                        "name": "gcd",
-                        "type": Gcd,
-                    },
-                    {
-                        "name": "times",
-                        "type": Times,
-                    },
-                    {
-                        "name": "plus",
-                        "type": Plus,
-                    },
-                    {
-                        "name": "xor",
-                        "type": Xor,
-                    },
-                    {
-                        "name": "or",
-                        "type": Or,
-                    },
-                    {
-                        "name": "and",
-                        "type": And,
-                    },
-                    {
-                        "name": "not",
-                        "type": Not,
-                    },
-                    {
-                        "name": "equivalent",
-                        "type": Equivalent,
-                    },
-                    {
-                        "name": "implies",
-                        "type": Implies,
-                    },
-                    {
-                        "name": "exists",
-                        "type": Exists,
-                    },
-                    {
-                        "name": "forall",
-                        "type": Forall,
-                    },
-                    {
-                        "name": "leq",
-                        "type": Leq,
-                    },
-                    {
-                        "name": "geq",
-                        "type": Geq,
-                    },
-                    {
-                        "name": "lt",
-                        "type": Lt,
-                    },
-                    {
-                        "name": "gt",
-                        "type": Gt,
-                    },
-                    {
-                        "name": "eq",
-                        "type": Eq,
-                    },
-                    {
-                        "name": "tendsto",
-                        "type": Tendsto,
-                    },
-                    {
-                        "name": "factorof",
-                        "type": Factorof,
-                    },
-                    {
-                        "name": "approx",
-                        "type": Approx,
-                    },
-                    {
-                        "name": "neq",
-                        "type": Neq,
-                    },
-                    {
-                        "name": "int",
-                        "type": Int,
-                    },
-                    {
-                        "name": "diff",
-                        "type": Diff,
-                    },
-                    {
-                        "name": "partialdiff",
-                        "type": Partialdiff,
-                    },
-                    {
-                        "name": "laplacian",
-                        "type": Laplacian,
-                    },
-                    {
-                        "name": "curl",
-                        "type": Curl,
-                    },
-                    {
-                        "name": "grad",
-                        "type": Grad,
-                    },
-                    {
-                        "name": "divergence",
-                        "type": Divergence,
-                    },
-                    {
-                        "name": "list",
-                        "type": List,
-                    },
-                    {
-                        "name": "set",
-                        "type": Set,
-                    },
-                    {
-                        "name": "cartesianproduct",
-                        "type": Cartesianproduct,
-                    },
-                    {
-                        "name": "intersect",
-                        "type": Intersect,
-                    },
-                    {
-                        "name": "union",
-                        "type": Union,
-                    },
-                    {
-                        "name": "setdiff",
-                        "type": Setdiff,
-                    },
-                    {
-                        "name": "notprsubset",
-                        "type": Notprsubset,
-                    },
-                    {
-                        "name": "notsubset",
-                        "type": Notsubset,
-                    },
-                    {
-                        "name": "notin",
-                        "type": Notin,
-                    },
-                    {
-                        "name": "in",
-                        "type": In,
-                    },
-                    {
-                        "name": "prsubset",
-                        "type": Prsubset,
-                    },
-                    {
-                        "name": "subset",
-                        "type": Subset,
-                    },
-                    {
-                        "name": "card",
-                        "type": Card,
-                    },
-                    {
-                        "name": "sum",
-                        "type": Sum,
-                    },
-                    {
-                        "name": "product",
-                        "type": Product,
-                    },
-                    {
-                        "name": "limit",
-                        "type": Limit,
-                    },
-                    {
-                        "name": "arctanh",
-                        "type": Arctanh,
-                    },
-                    {
-                        "name": "arcsinh",
-                        "type": Arcsinh,
-                    },
-                    {
-                        "name": "arcsech",
-                        "type": Arcsech,
-                    },
-                    {
-                        "name": "arcsec",
-                        "type": Arcsec,
-                    },
-                    {
-                        "name": "arccsch",
-                        "type": Arccsch,
-                    },
-                    {
-                        "name": "arccsc",
-                        "type": Arccsc,
-                    },
-                    {
-                        "name": "arccoth",
-                        "type": Arccoth,
-                    },
-                    {
-                        "name": "arccot",
-                        "type": Arccot,
-                    },
-                    {
-                        "name": "arccosh",
-                        "type": Arccosh,
-                    },
-                    {
-                        "name": "arctan",
-                        "type": Arctan,
-                    },
-                    {
-                        "name": "arccos",
-                        "type": Arccos,
-                    },
-                    {
-                        "name": "arcsin",
-                        "type": Arcsin,
-                    },
-                    {
-                        "name": "coth",
-                        "type": Coth,
-                    },
-                    {
-                        "name": "csch",
-                        "type": Csch,
-                    },
-                    {
-                        "name": "sech",
-                        "type": Sech,
-                    },
-                    {
-                        "name": "tanh",
-                        "type": Tanh,
-                    },
-                    {
-                        "name": "cosh",
-                        "type": Cosh,
-                    },
-                    {
-                        "name": "sinh",
-                        "type": Sinh,
-                    },
-                    {
-                        "name": "cot",
-                        "type": Cot,
-                    },
-                    {
-                        "name": "csc",
-                        "type": Csc,
-                    },
-                    {
-                        "name": "sec",
-                        "type": Sec,
-                    },
-                    {
-                        "name": "tan",
-                        "type": Tan,
-                    },
-                    {
-                        "name": "cos",
-                        "type": Cos,
-                    },
-                    {
-                        "name": "sin",
-                        "type": Sin,
-                    },
-                    {
-                        "name": "mode",
-                        "type": Mode,
-                    },
-                    {
-                        "name": "median",
-                        "type": Median,
-                    },
-                    {
-                        "name": "variance",
-                        "type": Variance,
-                    },
-                    {
-                        "name": "sdev",
-                        "type": Sdev,
-                    },
-                    {
-                        "name": "mean",
-                        "type": Mean,
-                    },
-                    {
-                        "name": "matrixrow",
-                        "type": Matrixrow,
-                    },
-                    {
-                        "name": "matrix",
-                        "type": Matrix,
-                    },
-                    {
-                        "name": "vector",
-                        "type": Vector,
-                    },
-                    {
-                        "name": "transpose",
-                        "type": Transpose,
-                    },
-                    {
-                        "name": "determinant",
-                        "type": Determinant,
-                    },
-                    {
-                        "name": "selector",
-                        "type": Selector,
-                    },
-                    {
-                        "name": "outerproduct",
-                        "type": Outerproduct,
-                    },
-                    {
-                        "name": "scalarproduct",
-                        "type": Scalarproduct,
-                    },
-                    {
-                        "name": "vectorproduct",
-                        "type": Vectorproduct,
-                    },
-                    {
-                        "name": "emptyset",
-                        "type": Emptyset,
-                    },
-                    {
-                        "name": "primes",
-                        "type": Primes,
-                    },
-                    {
-                        "name": "complexes",
-                        "type": Complexes,
-                    },
-                    {
-                        "name": "naturalnumbers",
-                        "type": Naturalnumbers,
-                    },
-                    {
-                        "name": "rationals",
-                        "type": Rationals,
-                    },
-                    {
-                        "name": "reals",
-                        "type": Reals,
-                    },
-                    {
-                        "name": "integers",
-                        "type": Integers,
-                    },
-                    {
-                        "name": "infinity",
-                        "type": Infinity,
-                    },
-                    {
-                        "name": "eulergamma",
-                        "type": Eulergamma,
-                    },
-                    {
-                        "name": "pi",
-                        "type": Pi,
-                    },
-                    {
-                        "name": "false",
-                        "type": FalseType,
-                    },
-                    {
-                        "name": "true",
-                        "type": TrueType,
-                    },
-                    {
-                        "name": "notanumber",
-                        "type": Notanumber,
-                    },
-                    {
-                        "name": "imaginaryi",
-                        "type": Imaginaryi,
-                    },
-                    {
-                        "name": "exponentiale",
-                        "type": Exponentiale,
-                    },
-                    {
-                        "name": "maction",
-                        "type": Maction,
-                    },
-                    {
-                        "name": "mlongdiv",
-                        "type": Mlongdiv,
-                    },
-                    {
-                        "name": "mstack",
-                        "type": Mstack,
-                    },
-                    {
-                        "name": "mtable",
-                        "type": Mtable,
-                    },
-                    {
-                        "name": "mmultiscripts",
-                        "type": Mmultiscripts,
-                    },
-                    {
-                        "name": "munderover",
-                        "type": Munderover,
-                    },
-                    {
-                        "name": "mover",
-                        "type": Mover,
-                    },
-                    {
-                        "name": "munder",
-                        "type": Munder,
-                    },
-                    {
-                        "name": "msubsup",
-                        "type": Msubsup,
-                    },
-                    {
-                        "name": "msup",
-                        "type": Msup,
-                    },
-                    {
-                        "name": "msub",
-                        "type": Msub,
-                    },
-                    {
-                        "name": "menclose",
-                        "type": Menclose,
-                    },
-                    {
-                        "name": "mfenced",
-                        "type": Mfenced,
-                    },
-                    {
-                        "name": "mphantom",
-                        "type": Mphantom,
-                    },
-                    {
-                        "name": "mpadded",
-                        "type": Mpadded,
-                    },
-                    {
-                        "name": "merror",
-                        "type": Merror,
-                    },
-                    {
-                        "name": "mstyle",
-                        "type": Mstyle,
-                    },
-                    {
-                        "name": "mroot",
-                        "type": Mroot,
-                    },
-                    {
-                        "name": "msqrt",
-                        "type": Msqrt,
-                    },
-                    {
-                        "name": "mfrac",
-                        "type": Mfrac,
-                    },
-                    {
-                        "name": "mrow",
-                        "type": Mrow,
-                    },
-                    {
-                        "name": "maligngroup",
-                        "type": Maligngroup,
-                    },
-                    {
-                        "name": "malignmark",
-                        "type": Malignmark,
-                    },
-                    {
-                        "name": "ms",
-                        "type": Ms,
-                    },
-                    {
-                        "name": "mspace",
-                        "type": Mspace,
-                    },
-                    {
-                        "name": "mtext",
-                        "type": Mtext,
-                    },
-                    {
-                        "name": "mo",
-                        "type": Mo,
-                    },
-                    {
-                        "name": "mn",
-                        "type": Mn,
-                    },
-                    {
-                        "name": "mi",
-                        "type": Mi,
-                    },
-                    {
-                        "name": "semantics",
-                        "type": ForwardRef("Msrow.Semantics"),
-                    },
-                ),
-            }
-        )
-        annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "annotation",
-                        "type": Annotation,
-                    },
-                    {
-                        "name": "annotation-xml",
-                        "type": AnnotationXml,
-                    },
-                ),
-            },
-        )
-        id: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-                "id": True,
-            },
-        )
-        xref: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        class_value: list[str] = field(
-            default_factory=list,
-            metadata={
-                "name": "class",
-                "type": "Attribute",
-                "tokens": True,
-            },
-        )
-        style: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        href: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other_attributes: dict[str, str] = field(
-            default_factory=dict,
-            metadata={
-                "type": "Attributes",
-                "namespace": "##other",
-            },
-        )
-        encoding: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        definition_url: str | None = field(
-            default=None,
-            metadata={
-                "name": "definitionURL",
-                "type": "Attribute",
-            },
-        )
-        cd: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        name: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
 
 
 @dataclass(kw_only=True)
@@ -60942,7 +45014,7 @@ class Mscarries:
         | Mo
         | Mn
         | Mi
-        | Mscarries.Semantics
+        | SemanticsSemantics
         | NoneType
         | Mscarry
     ] = field(
@@ -61620,7 +45692,7 @@ class Mscarries:
                 },
                 {
                     "name": "semantics",
-                    "type": ForwardRef("Mscarries.Semantics"),
+                    "type": SemanticsSemantics,
                 },
                 {
                     "name": "none",
@@ -61718,944 +45790,6 @@ class Mscarries:
             "type": "Attribute",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Semantics:
-        choice: (
-            Apply
-            | Bind
-            | Ci
-            | Cn
-            | Csymbol
-            | Cbytes
-            | Cerror
-            | Cs
-            | Share
-            | Piecewise
-            | Declare
-            | Fn
-            | Reln
-            | Interval
-            | Moment
-            | Log
-            | Ln
-            | Image
-            | Codomain
-            | Domain
-            | Ident
-            | Inverse
-            | Lambda
-            | Compose
-            | Quotient
-            | Divide
-            | Minus
-            | Power
-            | Rem
-            | Root
-            | Factorial
-            | Abs
-            | Conjugate
-            | Arg
-            | Real
-            | Imaginary
-            | Floor
-            | Ceiling
-            | Exp
-            | Min
-            | Max
-            | Lcm
-            | Gcd
-            | Times
-            | Plus
-            | Xor
-            | Or
-            | And
-            | Not
-            | Equivalent
-            | Implies
-            | Exists
-            | Forall
-            | Leq
-            | Geq
-            | Lt
-            | Gt
-            | Eq
-            | Tendsto
-            | Factorof
-            | Approx
-            | Neq
-            | Int
-            | Diff
-            | Partialdiff
-            | Laplacian
-            | Curl
-            | Grad
-            | Divergence
-            | List
-            | Set
-            | Cartesianproduct
-            | Intersect
-            | Union
-            | Setdiff
-            | Notprsubset
-            | Notsubset
-            | Notin
-            | In
-            | Prsubset
-            | Subset
-            | Card
-            | Sum
-            | Product
-            | Limit
-            | Arctanh
-            | Arcsinh
-            | Arcsech
-            | Arcsec
-            | Arccsch
-            | Arccsc
-            | Arccoth
-            | Arccot
-            | Arccosh
-            | Arctan
-            | Arccos
-            | Arcsin
-            | Coth
-            | Csch
-            | Sech
-            | Tanh
-            | Cosh
-            | Sinh
-            | Cot
-            | Csc
-            | Sec
-            | Tan
-            | Cos
-            | Sin
-            | Mode
-            | Median
-            | Variance
-            | Sdev
-            | Mean
-            | Matrixrow
-            | Matrix
-            | Vector
-            | Transpose
-            | Determinant
-            | Selector
-            | Outerproduct
-            | Scalarproduct
-            | Vectorproduct
-            | Emptyset
-            | Primes
-            | Complexes
-            | Naturalnumbers
-            | Rationals
-            | Reals
-            | Integers
-            | Infinity
-            | Eulergamma
-            | Pi
-            | FalseType
-            | TrueType
-            | Notanumber
-            | Imaginaryi
-            | Exponentiale
-            | Maction
-            | Mlongdiv
-            | Mstack
-            | Mtable
-            | Mmultiscripts
-            | Munderover
-            | Mover
-            | Munder
-            | Msubsup
-            | Msup
-            | Msub
-            | Menclose
-            | Mfenced
-            | Mphantom
-            | Mpadded
-            | Merror
-            | Mstyle
-            | Mroot
-            | Msqrt
-            | Mfrac
-            | Mrow
-            | Maligngroup
-            | Malignmark
-            | Ms
-            | Mspace
-            | Mtext
-            | Mo
-            | Mn
-            | Mi
-            | Mscarries.Semantics
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "apply",
-                        "type": Apply,
-                    },
-                    {
-                        "name": "bind",
-                        "type": Bind,
-                    },
-                    {
-                        "name": "ci",
-                        "type": Ci,
-                    },
-                    {
-                        "name": "cn",
-                        "type": Cn,
-                    },
-                    {
-                        "name": "csymbol",
-                        "type": Csymbol,
-                    },
-                    {
-                        "name": "cbytes",
-                        "type": Cbytes,
-                    },
-                    {
-                        "name": "cerror",
-                        "type": Cerror,
-                    },
-                    {
-                        "name": "cs",
-                        "type": Cs,
-                    },
-                    {
-                        "name": "share",
-                        "type": Share,
-                    },
-                    {
-                        "name": "piecewise",
-                        "type": Piecewise,
-                    },
-                    {
-                        "name": "declare",
-                        "type": Declare,
-                    },
-                    {
-                        "name": "fn",
-                        "type": Fn,
-                    },
-                    {
-                        "name": "reln",
-                        "type": Reln,
-                    },
-                    {
-                        "name": "interval",
-                        "type": Interval,
-                    },
-                    {
-                        "name": "moment",
-                        "type": Moment,
-                    },
-                    {
-                        "name": "log",
-                        "type": Log,
-                    },
-                    {
-                        "name": "ln",
-                        "type": Ln,
-                    },
-                    {
-                        "name": "image",
-                        "type": Image,
-                    },
-                    {
-                        "name": "codomain",
-                        "type": Codomain,
-                    },
-                    {
-                        "name": "domain",
-                        "type": Domain,
-                    },
-                    {
-                        "name": "ident",
-                        "type": Ident,
-                    },
-                    {
-                        "name": "inverse",
-                        "type": Inverse,
-                    },
-                    {
-                        "name": "lambda",
-                        "type": Lambda,
-                    },
-                    {
-                        "name": "compose",
-                        "type": Compose,
-                    },
-                    {
-                        "name": "quotient",
-                        "type": Quotient,
-                    },
-                    {
-                        "name": "divide",
-                        "type": Divide,
-                    },
-                    {
-                        "name": "minus",
-                        "type": Minus,
-                    },
-                    {
-                        "name": "power",
-                        "type": Power,
-                    },
-                    {
-                        "name": "rem",
-                        "type": Rem,
-                    },
-                    {
-                        "name": "root",
-                        "type": Root,
-                    },
-                    {
-                        "name": "factorial",
-                        "type": Factorial,
-                    },
-                    {
-                        "name": "abs",
-                        "type": Abs,
-                    },
-                    {
-                        "name": "conjugate",
-                        "type": Conjugate,
-                    },
-                    {
-                        "name": "arg",
-                        "type": Arg,
-                    },
-                    {
-                        "name": "real",
-                        "type": Real,
-                    },
-                    {
-                        "name": "imaginary",
-                        "type": Imaginary,
-                    },
-                    {
-                        "name": "floor",
-                        "type": Floor,
-                    },
-                    {
-                        "name": "ceiling",
-                        "type": Ceiling,
-                    },
-                    {
-                        "name": "exp",
-                        "type": Exp,
-                    },
-                    {
-                        "name": "min",
-                        "type": Min,
-                    },
-                    {
-                        "name": "max",
-                        "type": Max,
-                    },
-                    {
-                        "name": "lcm",
-                        "type": Lcm,
-                    },
-                    {
-                        "name": "gcd",
-                        "type": Gcd,
-                    },
-                    {
-                        "name": "times",
-                        "type": Times,
-                    },
-                    {
-                        "name": "plus",
-                        "type": Plus,
-                    },
-                    {
-                        "name": "xor",
-                        "type": Xor,
-                    },
-                    {
-                        "name": "or",
-                        "type": Or,
-                    },
-                    {
-                        "name": "and",
-                        "type": And,
-                    },
-                    {
-                        "name": "not",
-                        "type": Not,
-                    },
-                    {
-                        "name": "equivalent",
-                        "type": Equivalent,
-                    },
-                    {
-                        "name": "implies",
-                        "type": Implies,
-                    },
-                    {
-                        "name": "exists",
-                        "type": Exists,
-                    },
-                    {
-                        "name": "forall",
-                        "type": Forall,
-                    },
-                    {
-                        "name": "leq",
-                        "type": Leq,
-                    },
-                    {
-                        "name": "geq",
-                        "type": Geq,
-                    },
-                    {
-                        "name": "lt",
-                        "type": Lt,
-                    },
-                    {
-                        "name": "gt",
-                        "type": Gt,
-                    },
-                    {
-                        "name": "eq",
-                        "type": Eq,
-                    },
-                    {
-                        "name": "tendsto",
-                        "type": Tendsto,
-                    },
-                    {
-                        "name": "factorof",
-                        "type": Factorof,
-                    },
-                    {
-                        "name": "approx",
-                        "type": Approx,
-                    },
-                    {
-                        "name": "neq",
-                        "type": Neq,
-                    },
-                    {
-                        "name": "int",
-                        "type": Int,
-                    },
-                    {
-                        "name": "diff",
-                        "type": Diff,
-                    },
-                    {
-                        "name": "partialdiff",
-                        "type": Partialdiff,
-                    },
-                    {
-                        "name": "laplacian",
-                        "type": Laplacian,
-                    },
-                    {
-                        "name": "curl",
-                        "type": Curl,
-                    },
-                    {
-                        "name": "grad",
-                        "type": Grad,
-                    },
-                    {
-                        "name": "divergence",
-                        "type": Divergence,
-                    },
-                    {
-                        "name": "list",
-                        "type": List,
-                    },
-                    {
-                        "name": "set",
-                        "type": Set,
-                    },
-                    {
-                        "name": "cartesianproduct",
-                        "type": Cartesianproduct,
-                    },
-                    {
-                        "name": "intersect",
-                        "type": Intersect,
-                    },
-                    {
-                        "name": "union",
-                        "type": Union,
-                    },
-                    {
-                        "name": "setdiff",
-                        "type": Setdiff,
-                    },
-                    {
-                        "name": "notprsubset",
-                        "type": Notprsubset,
-                    },
-                    {
-                        "name": "notsubset",
-                        "type": Notsubset,
-                    },
-                    {
-                        "name": "notin",
-                        "type": Notin,
-                    },
-                    {
-                        "name": "in",
-                        "type": In,
-                    },
-                    {
-                        "name": "prsubset",
-                        "type": Prsubset,
-                    },
-                    {
-                        "name": "subset",
-                        "type": Subset,
-                    },
-                    {
-                        "name": "card",
-                        "type": Card,
-                    },
-                    {
-                        "name": "sum",
-                        "type": Sum,
-                    },
-                    {
-                        "name": "product",
-                        "type": Product,
-                    },
-                    {
-                        "name": "limit",
-                        "type": Limit,
-                    },
-                    {
-                        "name": "arctanh",
-                        "type": Arctanh,
-                    },
-                    {
-                        "name": "arcsinh",
-                        "type": Arcsinh,
-                    },
-                    {
-                        "name": "arcsech",
-                        "type": Arcsech,
-                    },
-                    {
-                        "name": "arcsec",
-                        "type": Arcsec,
-                    },
-                    {
-                        "name": "arccsch",
-                        "type": Arccsch,
-                    },
-                    {
-                        "name": "arccsc",
-                        "type": Arccsc,
-                    },
-                    {
-                        "name": "arccoth",
-                        "type": Arccoth,
-                    },
-                    {
-                        "name": "arccot",
-                        "type": Arccot,
-                    },
-                    {
-                        "name": "arccosh",
-                        "type": Arccosh,
-                    },
-                    {
-                        "name": "arctan",
-                        "type": Arctan,
-                    },
-                    {
-                        "name": "arccos",
-                        "type": Arccos,
-                    },
-                    {
-                        "name": "arcsin",
-                        "type": Arcsin,
-                    },
-                    {
-                        "name": "coth",
-                        "type": Coth,
-                    },
-                    {
-                        "name": "csch",
-                        "type": Csch,
-                    },
-                    {
-                        "name": "sech",
-                        "type": Sech,
-                    },
-                    {
-                        "name": "tanh",
-                        "type": Tanh,
-                    },
-                    {
-                        "name": "cosh",
-                        "type": Cosh,
-                    },
-                    {
-                        "name": "sinh",
-                        "type": Sinh,
-                    },
-                    {
-                        "name": "cot",
-                        "type": Cot,
-                    },
-                    {
-                        "name": "csc",
-                        "type": Csc,
-                    },
-                    {
-                        "name": "sec",
-                        "type": Sec,
-                    },
-                    {
-                        "name": "tan",
-                        "type": Tan,
-                    },
-                    {
-                        "name": "cos",
-                        "type": Cos,
-                    },
-                    {
-                        "name": "sin",
-                        "type": Sin,
-                    },
-                    {
-                        "name": "mode",
-                        "type": Mode,
-                    },
-                    {
-                        "name": "median",
-                        "type": Median,
-                    },
-                    {
-                        "name": "variance",
-                        "type": Variance,
-                    },
-                    {
-                        "name": "sdev",
-                        "type": Sdev,
-                    },
-                    {
-                        "name": "mean",
-                        "type": Mean,
-                    },
-                    {
-                        "name": "matrixrow",
-                        "type": Matrixrow,
-                    },
-                    {
-                        "name": "matrix",
-                        "type": Matrix,
-                    },
-                    {
-                        "name": "vector",
-                        "type": Vector,
-                    },
-                    {
-                        "name": "transpose",
-                        "type": Transpose,
-                    },
-                    {
-                        "name": "determinant",
-                        "type": Determinant,
-                    },
-                    {
-                        "name": "selector",
-                        "type": Selector,
-                    },
-                    {
-                        "name": "outerproduct",
-                        "type": Outerproduct,
-                    },
-                    {
-                        "name": "scalarproduct",
-                        "type": Scalarproduct,
-                    },
-                    {
-                        "name": "vectorproduct",
-                        "type": Vectorproduct,
-                    },
-                    {
-                        "name": "emptyset",
-                        "type": Emptyset,
-                    },
-                    {
-                        "name": "primes",
-                        "type": Primes,
-                    },
-                    {
-                        "name": "complexes",
-                        "type": Complexes,
-                    },
-                    {
-                        "name": "naturalnumbers",
-                        "type": Naturalnumbers,
-                    },
-                    {
-                        "name": "rationals",
-                        "type": Rationals,
-                    },
-                    {
-                        "name": "reals",
-                        "type": Reals,
-                    },
-                    {
-                        "name": "integers",
-                        "type": Integers,
-                    },
-                    {
-                        "name": "infinity",
-                        "type": Infinity,
-                    },
-                    {
-                        "name": "eulergamma",
-                        "type": Eulergamma,
-                    },
-                    {
-                        "name": "pi",
-                        "type": Pi,
-                    },
-                    {
-                        "name": "false",
-                        "type": FalseType,
-                    },
-                    {
-                        "name": "true",
-                        "type": TrueType,
-                    },
-                    {
-                        "name": "notanumber",
-                        "type": Notanumber,
-                    },
-                    {
-                        "name": "imaginaryi",
-                        "type": Imaginaryi,
-                    },
-                    {
-                        "name": "exponentiale",
-                        "type": Exponentiale,
-                    },
-                    {
-                        "name": "maction",
-                        "type": Maction,
-                    },
-                    {
-                        "name": "mlongdiv",
-                        "type": Mlongdiv,
-                    },
-                    {
-                        "name": "mstack",
-                        "type": Mstack,
-                    },
-                    {
-                        "name": "mtable",
-                        "type": Mtable,
-                    },
-                    {
-                        "name": "mmultiscripts",
-                        "type": Mmultiscripts,
-                    },
-                    {
-                        "name": "munderover",
-                        "type": Munderover,
-                    },
-                    {
-                        "name": "mover",
-                        "type": Mover,
-                    },
-                    {
-                        "name": "munder",
-                        "type": Munder,
-                    },
-                    {
-                        "name": "msubsup",
-                        "type": Msubsup,
-                    },
-                    {
-                        "name": "msup",
-                        "type": Msup,
-                    },
-                    {
-                        "name": "msub",
-                        "type": Msub,
-                    },
-                    {
-                        "name": "menclose",
-                        "type": Menclose,
-                    },
-                    {
-                        "name": "mfenced",
-                        "type": Mfenced,
-                    },
-                    {
-                        "name": "mphantom",
-                        "type": Mphantom,
-                    },
-                    {
-                        "name": "mpadded",
-                        "type": Mpadded,
-                    },
-                    {
-                        "name": "merror",
-                        "type": Merror,
-                    },
-                    {
-                        "name": "mstyle",
-                        "type": Mstyle,
-                    },
-                    {
-                        "name": "mroot",
-                        "type": Mroot,
-                    },
-                    {
-                        "name": "msqrt",
-                        "type": Msqrt,
-                    },
-                    {
-                        "name": "mfrac",
-                        "type": Mfrac,
-                    },
-                    {
-                        "name": "mrow",
-                        "type": Mrow,
-                    },
-                    {
-                        "name": "maligngroup",
-                        "type": Maligngroup,
-                    },
-                    {
-                        "name": "malignmark",
-                        "type": Malignmark,
-                    },
-                    {
-                        "name": "ms",
-                        "type": Ms,
-                    },
-                    {
-                        "name": "mspace",
-                        "type": Mspace,
-                    },
-                    {
-                        "name": "mtext",
-                        "type": Mtext,
-                    },
-                    {
-                        "name": "mo",
-                        "type": Mo,
-                    },
-                    {
-                        "name": "mn",
-                        "type": Mn,
-                    },
-                    {
-                        "name": "mi",
-                        "type": Mi,
-                    },
-                    {
-                        "name": "semantics",
-                        "type": ForwardRef("Mscarries.Semantics"),
-                    },
-                ),
-            }
-        )
-        annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "annotation",
-                        "type": Annotation,
-                    },
-                    {
-                        "name": "annotation-xml",
-                        "type": AnnotationXml,
-                    },
-                ),
-            },
-        )
-        id: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-                "id": True,
-            },
-        )
-        xref: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        class_value: list[str] = field(
-            default_factory=list,
-            metadata={
-                "name": "class",
-                "type": "Attribute",
-                "tokens": True,
-            },
-        )
-        style: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        href: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other_attributes: dict[str, str] = field(
-            default_factory=dict,
-            metadata={
-                "type": "Attributes",
-                "namespace": "##other",
-            },
-        )
-        encoding: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        definition_url: str | None = field(
-            default=None,
-            metadata={
-                "name": "definitionURL",
-                "type": "Attribute",
-            },
-        )
-        cd: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        name: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
 
 
 @dataclass(kw_only=True)
@@ -62832,7 +45966,7 @@ class Msgroup:
         | Mo
         | Mn
         | Mi
-        | Msgroup.Semantics
+        | SemanticsSemantics
         | Mscarries
         | Msline
         | Msrow
@@ -63512,7 +46646,7 @@ class Msgroup:
                 },
                 {
                     "name": "semantics",
-                    "type": ForwardRef("Msgroup.Semantics"),
+                    "type": SemanticsSemantics,
                 },
                 {
                     "name": "mscarries",
@@ -63605,941 +46739,3 @@ class Msgroup:
             "type": "Attribute",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Semantics:
-        choice: (
-            Apply
-            | Bind
-            | Ci
-            | Cn
-            | Csymbol
-            | Cbytes
-            | Cerror
-            | Cs
-            | Share
-            | Piecewise
-            | Declare
-            | Fn
-            | Reln
-            | Interval
-            | Moment
-            | Log
-            | Ln
-            | Image
-            | Codomain
-            | Domain
-            | Ident
-            | Inverse
-            | Lambda
-            | Compose
-            | Quotient
-            | Divide
-            | Minus
-            | Power
-            | Rem
-            | Root
-            | Factorial
-            | Abs
-            | Conjugate
-            | Arg
-            | Real
-            | Imaginary
-            | Floor
-            | Ceiling
-            | Exp
-            | Min
-            | Max
-            | Lcm
-            | Gcd
-            | Times
-            | Plus
-            | Xor
-            | Or
-            | And
-            | Not
-            | Equivalent
-            | Implies
-            | Exists
-            | Forall
-            | Leq
-            | Geq
-            | Lt
-            | Gt
-            | Eq
-            | Tendsto
-            | Factorof
-            | Approx
-            | Neq
-            | Int
-            | Diff
-            | Partialdiff
-            | Laplacian
-            | Curl
-            | Grad
-            | Divergence
-            | List
-            | Set
-            | Cartesianproduct
-            | Intersect
-            | Union
-            | Setdiff
-            | Notprsubset
-            | Notsubset
-            | Notin
-            | In
-            | Prsubset
-            | Subset
-            | Card
-            | Sum
-            | Product
-            | Limit
-            | Arctanh
-            | Arcsinh
-            | Arcsech
-            | Arcsec
-            | Arccsch
-            | Arccsc
-            | Arccoth
-            | Arccot
-            | Arccosh
-            | Arctan
-            | Arccos
-            | Arcsin
-            | Coth
-            | Csch
-            | Sech
-            | Tanh
-            | Cosh
-            | Sinh
-            | Cot
-            | Csc
-            | Sec
-            | Tan
-            | Cos
-            | Sin
-            | Mode
-            | Median
-            | Variance
-            | Sdev
-            | Mean
-            | Matrixrow
-            | Matrix
-            | Vector
-            | Transpose
-            | Determinant
-            | Selector
-            | Outerproduct
-            | Scalarproduct
-            | Vectorproduct
-            | Emptyset
-            | Primes
-            | Complexes
-            | Naturalnumbers
-            | Rationals
-            | Reals
-            | Integers
-            | Infinity
-            | Eulergamma
-            | Pi
-            | FalseType
-            | TrueType
-            | Notanumber
-            | Imaginaryi
-            | Exponentiale
-            | Maction
-            | Mlongdiv
-            | Mstack
-            | Mtable
-            | Mmultiscripts
-            | Munderover
-            | Mover
-            | Munder
-            | Msubsup
-            | Msup
-            | Msub
-            | Menclose
-            | Mfenced
-            | Mphantom
-            | Mpadded
-            | Merror
-            | Mstyle
-            | Mroot
-            | Msqrt
-            | Mfrac
-            | Mrow
-            | Maligngroup
-            | Malignmark
-            | Ms
-            | Mspace
-            | Mtext
-            | Mo
-            | Mn
-            | Mi
-            | Msgroup.Semantics
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "apply",
-                        "type": Apply,
-                    },
-                    {
-                        "name": "bind",
-                        "type": Bind,
-                    },
-                    {
-                        "name": "ci",
-                        "type": Ci,
-                    },
-                    {
-                        "name": "cn",
-                        "type": Cn,
-                    },
-                    {
-                        "name": "csymbol",
-                        "type": Csymbol,
-                    },
-                    {
-                        "name": "cbytes",
-                        "type": Cbytes,
-                    },
-                    {
-                        "name": "cerror",
-                        "type": Cerror,
-                    },
-                    {
-                        "name": "cs",
-                        "type": Cs,
-                    },
-                    {
-                        "name": "share",
-                        "type": Share,
-                    },
-                    {
-                        "name": "piecewise",
-                        "type": Piecewise,
-                    },
-                    {
-                        "name": "declare",
-                        "type": Declare,
-                    },
-                    {
-                        "name": "fn",
-                        "type": Fn,
-                    },
-                    {
-                        "name": "reln",
-                        "type": Reln,
-                    },
-                    {
-                        "name": "interval",
-                        "type": Interval,
-                    },
-                    {
-                        "name": "moment",
-                        "type": Moment,
-                    },
-                    {
-                        "name": "log",
-                        "type": Log,
-                    },
-                    {
-                        "name": "ln",
-                        "type": Ln,
-                    },
-                    {
-                        "name": "image",
-                        "type": Image,
-                    },
-                    {
-                        "name": "codomain",
-                        "type": Codomain,
-                    },
-                    {
-                        "name": "domain",
-                        "type": Domain,
-                    },
-                    {
-                        "name": "ident",
-                        "type": Ident,
-                    },
-                    {
-                        "name": "inverse",
-                        "type": Inverse,
-                    },
-                    {
-                        "name": "lambda",
-                        "type": Lambda,
-                    },
-                    {
-                        "name": "compose",
-                        "type": Compose,
-                    },
-                    {
-                        "name": "quotient",
-                        "type": Quotient,
-                    },
-                    {
-                        "name": "divide",
-                        "type": Divide,
-                    },
-                    {
-                        "name": "minus",
-                        "type": Minus,
-                    },
-                    {
-                        "name": "power",
-                        "type": Power,
-                    },
-                    {
-                        "name": "rem",
-                        "type": Rem,
-                    },
-                    {
-                        "name": "root",
-                        "type": Root,
-                    },
-                    {
-                        "name": "factorial",
-                        "type": Factorial,
-                    },
-                    {
-                        "name": "abs",
-                        "type": Abs,
-                    },
-                    {
-                        "name": "conjugate",
-                        "type": Conjugate,
-                    },
-                    {
-                        "name": "arg",
-                        "type": Arg,
-                    },
-                    {
-                        "name": "real",
-                        "type": Real,
-                    },
-                    {
-                        "name": "imaginary",
-                        "type": Imaginary,
-                    },
-                    {
-                        "name": "floor",
-                        "type": Floor,
-                    },
-                    {
-                        "name": "ceiling",
-                        "type": Ceiling,
-                    },
-                    {
-                        "name": "exp",
-                        "type": Exp,
-                    },
-                    {
-                        "name": "min",
-                        "type": Min,
-                    },
-                    {
-                        "name": "max",
-                        "type": Max,
-                    },
-                    {
-                        "name": "lcm",
-                        "type": Lcm,
-                    },
-                    {
-                        "name": "gcd",
-                        "type": Gcd,
-                    },
-                    {
-                        "name": "times",
-                        "type": Times,
-                    },
-                    {
-                        "name": "plus",
-                        "type": Plus,
-                    },
-                    {
-                        "name": "xor",
-                        "type": Xor,
-                    },
-                    {
-                        "name": "or",
-                        "type": Or,
-                    },
-                    {
-                        "name": "and",
-                        "type": And,
-                    },
-                    {
-                        "name": "not",
-                        "type": Not,
-                    },
-                    {
-                        "name": "equivalent",
-                        "type": Equivalent,
-                    },
-                    {
-                        "name": "implies",
-                        "type": Implies,
-                    },
-                    {
-                        "name": "exists",
-                        "type": Exists,
-                    },
-                    {
-                        "name": "forall",
-                        "type": Forall,
-                    },
-                    {
-                        "name": "leq",
-                        "type": Leq,
-                    },
-                    {
-                        "name": "geq",
-                        "type": Geq,
-                    },
-                    {
-                        "name": "lt",
-                        "type": Lt,
-                    },
-                    {
-                        "name": "gt",
-                        "type": Gt,
-                    },
-                    {
-                        "name": "eq",
-                        "type": Eq,
-                    },
-                    {
-                        "name": "tendsto",
-                        "type": Tendsto,
-                    },
-                    {
-                        "name": "factorof",
-                        "type": Factorof,
-                    },
-                    {
-                        "name": "approx",
-                        "type": Approx,
-                    },
-                    {
-                        "name": "neq",
-                        "type": Neq,
-                    },
-                    {
-                        "name": "int",
-                        "type": Int,
-                    },
-                    {
-                        "name": "diff",
-                        "type": Diff,
-                    },
-                    {
-                        "name": "partialdiff",
-                        "type": Partialdiff,
-                    },
-                    {
-                        "name": "laplacian",
-                        "type": Laplacian,
-                    },
-                    {
-                        "name": "curl",
-                        "type": Curl,
-                    },
-                    {
-                        "name": "grad",
-                        "type": Grad,
-                    },
-                    {
-                        "name": "divergence",
-                        "type": Divergence,
-                    },
-                    {
-                        "name": "list",
-                        "type": List,
-                    },
-                    {
-                        "name": "set",
-                        "type": Set,
-                    },
-                    {
-                        "name": "cartesianproduct",
-                        "type": Cartesianproduct,
-                    },
-                    {
-                        "name": "intersect",
-                        "type": Intersect,
-                    },
-                    {
-                        "name": "union",
-                        "type": Union,
-                    },
-                    {
-                        "name": "setdiff",
-                        "type": Setdiff,
-                    },
-                    {
-                        "name": "notprsubset",
-                        "type": Notprsubset,
-                    },
-                    {
-                        "name": "notsubset",
-                        "type": Notsubset,
-                    },
-                    {
-                        "name": "notin",
-                        "type": Notin,
-                    },
-                    {
-                        "name": "in",
-                        "type": In,
-                    },
-                    {
-                        "name": "prsubset",
-                        "type": Prsubset,
-                    },
-                    {
-                        "name": "subset",
-                        "type": Subset,
-                    },
-                    {
-                        "name": "card",
-                        "type": Card,
-                    },
-                    {
-                        "name": "sum",
-                        "type": Sum,
-                    },
-                    {
-                        "name": "product",
-                        "type": Product,
-                    },
-                    {
-                        "name": "limit",
-                        "type": Limit,
-                    },
-                    {
-                        "name": "arctanh",
-                        "type": Arctanh,
-                    },
-                    {
-                        "name": "arcsinh",
-                        "type": Arcsinh,
-                    },
-                    {
-                        "name": "arcsech",
-                        "type": Arcsech,
-                    },
-                    {
-                        "name": "arcsec",
-                        "type": Arcsec,
-                    },
-                    {
-                        "name": "arccsch",
-                        "type": Arccsch,
-                    },
-                    {
-                        "name": "arccsc",
-                        "type": Arccsc,
-                    },
-                    {
-                        "name": "arccoth",
-                        "type": Arccoth,
-                    },
-                    {
-                        "name": "arccot",
-                        "type": Arccot,
-                    },
-                    {
-                        "name": "arccosh",
-                        "type": Arccosh,
-                    },
-                    {
-                        "name": "arctan",
-                        "type": Arctan,
-                    },
-                    {
-                        "name": "arccos",
-                        "type": Arccos,
-                    },
-                    {
-                        "name": "arcsin",
-                        "type": Arcsin,
-                    },
-                    {
-                        "name": "coth",
-                        "type": Coth,
-                    },
-                    {
-                        "name": "csch",
-                        "type": Csch,
-                    },
-                    {
-                        "name": "sech",
-                        "type": Sech,
-                    },
-                    {
-                        "name": "tanh",
-                        "type": Tanh,
-                    },
-                    {
-                        "name": "cosh",
-                        "type": Cosh,
-                    },
-                    {
-                        "name": "sinh",
-                        "type": Sinh,
-                    },
-                    {
-                        "name": "cot",
-                        "type": Cot,
-                    },
-                    {
-                        "name": "csc",
-                        "type": Csc,
-                    },
-                    {
-                        "name": "sec",
-                        "type": Sec,
-                    },
-                    {
-                        "name": "tan",
-                        "type": Tan,
-                    },
-                    {
-                        "name": "cos",
-                        "type": Cos,
-                    },
-                    {
-                        "name": "sin",
-                        "type": Sin,
-                    },
-                    {
-                        "name": "mode",
-                        "type": Mode,
-                    },
-                    {
-                        "name": "median",
-                        "type": Median,
-                    },
-                    {
-                        "name": "variance",
-                        "type": Variance,
-                    },
-                    {
-                        "name": "sdev",
-                        "type": Sdev,
-                    },
-                    {
-                        "name": "mean",
-                        "type": Mean,
-                    },
-                    {
-                        "name": "matrixrow",
-                        "type": Matrixrow,
-                    },
-                    {
-                        "name": "matrix",
-                        "type": Matrix,
-                    },
-                    {
-                        "name": "vector",
-                        "type": Vector,
-                    },
-                    {
-                        "name": "transpose",
-                        "type": Transpose,
-                    },
-                    {
-                        "name": "determinant",
-                        "type": Determinant,
-                    },
-                    {
-                        "name": "selector",
-                        "type": Selector,
-                    },
-                    {
-                        "name": "outerproduct",
-                        "type": Outerproduct,
-                    },
-                    {
-                        "name": "scalarproduct",
-                        "type": Scalarproduct,
-                    },
-                    {
-                        "name": "vectorproduct",
-                        "type": Vectorproduct,
-                    },
-                    {
-                        "name": "emptyset",
-                        "type": Emptyset,
-                    },
-                    {
-                        "name": "primes",
-                        "type": Primes,
-                    },
-                    {
-                        "name": "complexes",
-                        "type": Complexes,
-                    },
-                    {
-                        "name": "naturalnumbers",
-                        "type": Naturalnumbers,
-                    },
-                    {
-                        "name": "rationals",
-                        "type": Rationals,
-                    },
-                    {
-                        "name": "reals",
-                        "type": Reals,
-                    },
-                    {
-                        "name": "integers",
-                        "type": Integers,
-                    },
-                    {
-                        "name": "infinity",
-                        "type": Infinity,
-                    },
-                    {
-                        "name": "eulergamma",
-                        "type": Eulergamma,
-                    },
-                    {
-                        "name": "pi",
-                        "type": Pi,
-                    },
-                    {
-                        "name": "false",
-                        "type": FalseType,
-                    },
-                    {
-                        "name": "true",
-                        "type": TrueType,
-                    },
-                    {
-                        "name": "notanumber",
-                        "type": Notanumber,
-                    },
-                    {
-                        "name": "imaginaryi",
-                        "type": Imaginaryi,
-                    },
-                    {
-                        "name": "exponentiale",
-                        "type": Exponentiale,
-                    },
-                    {
-                        "name": "maction",
-                        "type": Maction,
-                    },
-                    {
-                        "name": "mlongdiv",
-                        "type": Mlongdiv,
-                    },
-                    {
-                        "name": "mstack",
-                        "type": Mstack,
-                    },
-                    {
-                        "name": "mtable",
-                        "type": Mtable,
-                    },
-                    {
-                        "name": "mmultiscripts",
-                        "type": Mmultiscripts,
-                    },
-                    {
-                        "name": "munderover",
-                        "type": Munderover,
-                    },
-                    {
-                        "name": "mover",
-                        "type": Mover,
-                    },
-                    {
-                        "name": "munder",
-                        "type": Munder,
-                    },
-                    {
-                        "name": "msubsup",
-                        "type": Msubsup,
-                    },
-                    {
-                        "name": "msup",
-                        "type": Msup,
-                    },
-                    {
-                        "name": "msub",
-                        "type": Msub,
-                    },
-                    {
-                        "name": "menclose",
-                        "type": Menclose,
-                    },
-                    {
-                        "name": "mfenced",
-                        "type": Mfenced,
-                    },
-                    {
-                        "name": "mphantom",
-                        "type": Mphantom,
-                    },
-                    {
-                        "name": "mpadded",
-                        "type": Mpadded,
-                    },
-                    {
-                        "name": "merror",
-                        "type": Merror,
-                    },
-                    {
-                        "name": "mstyle",
-                        "type": Mstyle,
-                    },
-                    {
-                        "name": "mroot",
-                        "type": Mroot,
-                    },
-                    {
-                        "name": "msqrt",
-                        "type": Msqrt,
-                    },
-                    {
-                        "name": "mfrac",
-                        "type": Mfrac,
-                    },
-                    {
-                        "name": "mrow",
-                        "type": Mrow,
-                    },
-                    {
-                        "name": "maligngroup",
-                        "type": Maligngroup,
-                    },
-                    {
-                        "name": "malignmark",
-                        "type": Malignmark,
-                    },
-                    {
-                        "name": "ms",
-                        "type": Ms,
-                    },
-                    {
-                        "name": "mspace",
-                        "type": Mspace,
-                    },
-                    {
-                        "name": "mtext",
-                        "type": Mtext,
-                    },
-                    {
-                        "name": "mo",
-                        "type": Mo,
-                    },
-                    {
-                        "name": "mn",
-                        "type": Mn,
-                    },
-                    {
-                        "name": "mi",
-                        "type": Mi,
-                    },
-                    {
-                        "name": "semantics",
-                        "type": ForwardRef("Msgroup.Semantics"),
-                    },
-                ),
-            }
-        )
-        annotation_or_annotation_xml: list[Annotation | AnnotationXml] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "annotation",
-                        "type": Annotation,
-                    },
-                    {
-                        "name": "annotation-xml",
-                        "type": AnnotationXml,
-                    },
-                ),
-            },
-        )
-        id: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-                "id": True,
-            },
-        )
-        xref: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        class_value: list[str] = field(
-            default_factory=list,
-            metadata={
-                "name": "class",
-                "type": "Attribute",
-                "tokens": True,
-            },
-        )
-        style: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        href: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other: object | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        other_attributes: dict[str, str] = field(
-            default_factory=dict,
-            metadata={
-                "type": "Attributes",
-                "namespace": "##other",
-            },
-        )
-        encoding: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        definition_url: str | None = field(
-            default=None,
-            metadata={
-                "name": "definitionURL",
-                "type": "Attribute",
-            },
-        )
-        cd: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
-        name: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )

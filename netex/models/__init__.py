@@ -673,6 +673,9 @@ from .check_constraints_rel_structure import CheckConstraintsRelStructure
 from .check_direction_enumeration import CheckDirectionEnumeration
 from .check_process_type_enumeration import CheckProcessTypeEnumeration
 from .check_service_enumeration import CheckServiceEnumeration
+from .check_status_payload_group_error_condition import (
+    CheckStatusPayloadGroupErrorCondition,
+)
 from .check_status_request import CheckStatusRequest
 from .check_status_request_structure import CheckStatusRequestStructure
 from .check_status_response import CheckStatusResponse
@@ -684,6 +687,8 @@ from .child_seat_enumeration import ChildSeatEnumeration
 from .class_attribute_in_frame import ClassAttributeInFrame
 from .class_attribute_in_frame_structure import ClassAttributeInFrameStructure
 from .class_in_frame import ClassInFrame
+from .class_in_frame_group_attributes import ClassInFrameGroupAttributes
+from .class_in_frame_group_relationships import ClassInFrameGroupRelationships
 from .class_in_frame_ref import ClassInFrameRef
 from .class_in_frame_ref_structure import ClassInFrameRefStructure
 from .class_in_frame_refs_rel_structure import ClassInFrameRefsRelStructure
@@ -1167,6 +1172,7 @@ from .data_object_delivery import DataObjectDelivery
 from .data_object_delivery_structure import DataObjectDeliveryStructure
 from .data_object_permissions import DataObjectPermissions
 from .data_object_request import DataObjectRequest
+from .data_object_request_group_topics import DataObjectRequestGroupTopics
 from .data_object_request_structure import DataObjectRequestStructure
 from .data_object_service_capabilities import DataObjectServiceCapabilities
 from .data_object_service_capabilities_structure import (
@@ -1183,6 +1189,9 @@ from .data_ready_notification import DataReadyNotification
 from .data_ready_request_structure import DataReadyRequestStructure
 from .data_ready_response_structure import DataReadyResponseStructure
 from .data_received_acknowledgement import DataReceivedAcknowledgement
+from .data_received_payload_group_error_condition import (
+    DataReceivedPayloadGroupErrorCondition,
+)
 from .data_received_response_structure import DataReceivedResponseStructure
 from .data_role_type_enumeration import DataRoleTypeEnumeration
 from .data_source import DataSource
@@ -1594,6 +1603,9 @@ from .distribution_assignments_rel_structure import (
     DistributionAssignmentsRelStructure,
 )
 from .distribution_channel import DistributionChannel
+from .distribution_channel_group_distribution_group_ref import (
+    DistributionChannelGroupDistributionGroupRef,
+)
 from .distribution_channel_ref import DistributionChannelRef
 from .distribution_channel_ref_structure_element import (
     DistributionChannelRefStructureElement,
@@ -2121,6 +2133,7 @@ from .flexible_area import FlexibleArea
 from .flexible_area_ref import FlexibleAreaRef
 from .flexible_area_ref_structure import FlexibleAreaRefStructure
 from .flexible_area_version_structure import FlexibleAreaVersionStructure
+from .flexible_areas_group_areas import FlexibleAreasGroupAreas
 from .flexible_areas_rel_structure import FlexibleAreasRelStructure
 from .flexible_line import FlexibleLine
 from .flexible_line_derived_view_structure import (
@@ -2509,6 +2522,9 @@ from .group_of_sales_offer_packages_version_structure import (
     GroupOfSalesOfferPackagesVersionStructure,
 )
 from .group_of_services import GroupOfServices
+from .group_of_services_common_group_day_types import (
+    GroupOfServicesCommonGroupDayTypes,
+)
 from .group_of_services_end_point_derived_view_structure import (
     GroupOfServicesEndPointDerivedViewStructure,
 )
@@ -5386,6 +5402,9 @@ from .navigation_type_enumeration import NavigationTypeEnumeration
 from .necessary_force_enumeration import NecessaryForceEnumeration
 from .network import Network
 from .network_derived_view_structure import NetworkDerivedViewStructure
+from .network_filter_by_value_group_places import (
+    NetworkFilterByValueGroupPlaces,
+)
 from .network_filter_by_value_structure import NetworkFilterByValueStructure
 from .network_frame_request_policy_structure import (
     NetworkFrameRequestPolicyStructure,
@@ -5446,6 +5465,9 @@ from .notices_rel_structure import NoticesRelStructure
 from .nuisance_facility import NuisanceFacility
 from .nuisance_facility_enumeration import NuisanceFacilityEnumeration
 from .nuisance_facility_list import NuisanceFacilityList
+from .object_by_value_group_object_references import (
+    ObjectByValueGroupObjectReferences,
+)
 from .object_filter_by_value import ObjectFilterByValue
 from .object_filter_by_value_structure import ObjectFilterByValueStructure
 from .object_refs_rel_structure import ObjectRefsRelStructure
@@ -5512,6 +5534,9 @@ from .onboard_stays_rel_structure import OnboardStaysRelStructure
 from .one_to_many_relationship_structure import OneToManyRelationshipStructure
 from .online_service import OnlineService
 from .online_service_operator import OnlineServiceOperator
+from .online_service_operator_group_address import (
+    OnlineServiceOperatorGroupAddress,
+)
 from .online_service_operator_ref import OnlineServiceOperatorRef
 from .online_service_operator_ref_structure import (
     OnlineServiceOperatorRefStructure,
@@ -5606,6 +5631,7 @@ from .organisation_derived_view_structure import (
     OrganisationDerivedViewStructure,
 )
 from .organisation_dummy import OrganisationDummy
+from .organisation_group_validity_period import OrganisationGroupValidityPeriod
 from .organisation_part import OrganisationPart
 from .organisation_part_dummy import OrganisationPartDummy
 from .organisation_part_ref import OrganisationPartRef
@@ -5986,6 +6012,7 @@ from .path_junction_ref import PathJunctionRef
 from .path_link import PathLink
 from .path_link_end_structure import PathLinkEndStructure
 from .path_link_in_sequence import PathLinkInSequence
+from .path_link_in_sequence_group_views import PathLinkInSequenceGroupViews
 from .path_link_in_sequence_ref import PathLinkInSequenceRef
 from .path_link_in_sequence_ref_structure import PathLinkInSequenceRefStructure
 from .path_link_in_sequence_versioned_child_structure import (
@@ -7200,6 +7227,9 @@ from .service_delivery_error_condition_element import (
 from .service_delivery_error_condition_structure import (
     ServiceDeliveryErrorConditionStructure,
 )
+from .service_delivery_request_status_group_error_condition import (
+    ServiceDeliveryRequestStatusGroupErrorCondition,
+)
 from .service_delivery_structure import ServiceDeliveryStructure
 from .service_designator import ServiceDesignator
 from .service_designator_structure import ServiceDesignatorStructure
@@ -7984,6 +8014,9 @@ from .timing_points_rel_structure import TimingPointsRelStructure
 from .toilets_type_enumeration import ToiletsTypeEnumeration
 from .topic import Topic
 from .topic_structure import TopicStructure
+from .topic_temporal_scope_group_selection_validity_conditions import (
+    TopicTemporalScopeGroupSelectionValidityConditions,
+)
 from .topographic_place import TopographicPlace
 from .topographic_place_derived_view_structure import (
     TopographicPlaceDerivedViewStructure,
@@ -8206,6 +8239,9 @@ from .transport_operators_in_frame_rel_structure import (
 )
 from .transport_organisation import TransportOrganisation
 from .transport_organisation_dummy import TransportOrganisationDummy
+from .transport_organisation_group_address import (
+    TransportOrganisationGroupAddress,
+)
 from .transport_organisation_ref import TransportOrganisationRef
 from .transport_organisation_ref_structure import (
     TransportOrganisationRefStructure,
@@ -10067,6 +10103,7 @@ __all__ = [
     "CheckDirectionEnumeration",
     "CheckProcessTypeEnumeration",
     "CheckServiceEnumeration",
+    "CheckStatusPayloadGroupErrorCondition",
     "CheckStatusRequest",
     "CheckStatusRequestStructure",
     "CheckStatusResponse",
@@ -10076,6 +10113,8 @@ __all__ = [
     "ClassAttributeInFrame",
     "ClassAttributeInFrameStructure",
     "ClassInFrame",
+    "ClassInFrameGroupAttributes",
+    "ClassInFrameGroupRelationships",
     "ClassInFrameRef",
     "ClassInFrameRefStructure",
     "ClassInFrameRefsRelStructure",
@@ -10381,6 +10420,7 @@ __all__ = [
     "DataObjectDeliveryStructure",
     "DataObjectPermissions",
     "DataObjectRequest",
+    "DataObjectRequestGroupTopics",
     "DataObjectRequestStructure",
     "DataObjectServiceCapabilities",
     "DataObjectServiceCapabilitiesStructure",
@@ -10393,6 +10433,7 @@ __all__ = [
     "DataReadyRequestStructure",
     "DataReadyResponseStructure",
     "DataReceivedAcknowledgement",
+    "DataReceivedPayloadGroupErrorCondition",
     "DataReceivedResponseStructure",
     "DataRoleTypeEnumeration",
     "DataSource",
@@ -10656,6 +10697,7 @@ __all__ = [
     "DistributionAssignmentsInFrameRelStructure",
     "DistributionAssignmentsRelStructure",
     "DistributionChannel",
+    "DistributionChannelGroupDistributionGroupRef",
     "DistributionChannelRef",
     "DistributionChannelRefStructureElement",
     "DistributionChannelRefsRelStructure",
@@ -11002,6 +11044,7 @@ __all__ = [
     "FlexibleAreaRef",
     "FlexibleAreaRefStructure",
     "FlexibleAreaVersionStructure",
+    "FlexibleAreasGroupAreas",
     "FlexibleAreasRelStructure",
     "FlexibleLine",
     "FlexibleLineDerivedViewStructure",
@@ -11237,6 +11280,7 @@ __all__ = [
     "GroupOfSalesOfferPackagesRefStructure",
     "GroupOfSalesOfferPackagesVersionStructure",
     "GroupOfServices",
+    "GroupOfServicesCommonGroupDayTypes",
     "GroupOfServicesEndPointDerivedViewStructure",
     "GroupOfServicesMemberStructure",
     "GroupOfServicesMembersRelStructure",
@@ -12493,6 +12537,7 @@ __all__ = [
     "NecessaryForceEnumeration",
     "Network",
     "NetworkDerivedViewStructure",
+    "NetworkFilterByValueGroupPlaces",
     "NetworkFilterByValueStructure",
     "NetworkFrameRequestPolicyStructure",
     "NetworkFrameSubscriptionPolicyStructure",
@@ -12533,6 +12578,7 @@ __all__ = [
     "NuisanceFacility",
     "NuisanceFacilityEnumeration",
     "NuisanceFacilityList",
+    "ObjectByValueGroupObjectReferences",
     "ObjectFilterByValue",
     "ObjectFilterByValueStructure",
     "ObjectRefsRelStructure",
@@ -12577,6 +12623,7 @@ __all__ = [
     "OneToManyRelationshipStructure",
     "OnlineService",
     "OnlineServiceOperator",
+    "OnlineServiceOperatorGroupAddress",
     "OnlineServiceOperatorRef",
     "OnlineServiceOperatorRefStructure",
     "OnlineServiceOperatorRefsRelStructure",
@@ -12642,6 +12689,7 @@ __all__ = [
     "OrganisationDayTypeVersionStructure",
     "OrganisationDerivedViewStructure",
     "OrganisationDummy",
+    "OrganisationGroupValidityPeriod",
     "OrganisationPart",
     "OrganisationPartDummy",
     "OrganisationPartRef",
@@ -12895,6 +12943,7 @@ __all__ = [
     "PathLink",
     "PathLinkEndStructure",
     "PathLinkInSequence",
+    "PathLinkInSequenceGroupViews",
     "PathLinkInSequenceRef",
     "PathLinkInSequenceRefStructure",
     "PathLinkInSequenceVersionedChildStructure",
@@ -13668,6 +13717,7 @@ __all__ = [
     "ServiceDeliveryBodyStructure",
     "ServiceDeliveryErrorConditionElement",
     "ServiceDeliveryErrorConditionStructure",
+    "ServiceDeliveryRequestStatusGroupErrorCondition",
     "ServiceDeliveryStructure",
     "ServiceDesignator",
     "ServiceDesignatorStructure",
@@ -14226,6 +14276,7 @@ __all__ = [
     "ToiletsTypeEnumeration",
     "Topic",
     "TopicStructure",
+    "TopicTemporalScopeGroupSelectionValidityConditions",
     "TopographicPlace",
     "TopographicPlaceDerivedViewStructure",
     "TopographicPlaceDescriptorVersionedChildStructure",
@@ -14360,6 +14411,7 @@ __all__ = [
     "TransportOperatorsInFrameRelStructure",
     "TransportOrganisation",
     "TransportOrganisationDummy",
+    "TransportOrganisationGroupAddress",
     "TransportOrganisationRef",
     "TransportOrganisationRefStructure",
     "TransportOrganisationRefsRelStructure",

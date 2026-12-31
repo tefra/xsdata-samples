@@ -1743,6 +1743,28 @@ class WireTapType:
 
 
 @dataclass(kw_only=True)
+class ChainElementsGroupRecipientListRouter(AbstractRouterType):
+    """
+    :ivar recipient: An expression to be evaluated to determine if this
+        recipient should be included in the recipient list for a given
+        input Message. The evaluation result of the expression must be a
+        boolean. If this attribute is not defined, the channel will
+        always be among the list of recipients.
+    """
+
+    class Meta:
+        global_type = False
+
+    recipient: list[RecipientSelectorExpressionChannelType] = field(
+        default_factory=list,
+        metadata={
+            "type": "Element",
+            "namespace": "http://www.springframework.org/schema/integration",
+        },
+    )
+
+
+@dataclass(kw_only=True)
 class ChannelInterceptorsType:
     """
     Defines a list of interceptors.
@@ -7998,48 +8020,12 @@ class StreamTransformer(StreamTransformerType):
 
 
 @dataclass(kw_only=True)
-class Chain:
-    """
-    Defines a Consumer Endpoint for the
-    'org.springframework.integration.handler.MessageHandlerChain' composed
-    of a chain of Message Handlers.
-
-    :ivar choice:
-    :ivar output_channel: Identifies the Message channel where Message
-        will be sent after it's being processed by this endpoint
-    :ivar send_timeout: Specify the maximum amount of time in
-        milliseconds to wait when sending a reply Message to the output
-        channel. It is applied only if the output channel has some
-        'sending' limitations, e.g. QueueChannel with fixed a
-        'capacity'. In this case a MessageDeliveryException is thrown.
-        The 'send-timeout' is ignored in case of
-        AbstractSubscribableChannel implementations. Defaults to 30
-        seconds to not block the process indefinitely.
-    :ivar input_channel: The receiving Message channel of this endpoint
-    :ivar order: Specifies the order for invocation when this endpoint
-        is connected as a subscriber to a channel. This is particularly
-        relevant when that channel is using a "failover" dispatching
-        strategy. It has no effect when this endpoint itself is a
-        Polling Consumer for a channel with a queue.
-    :ivar auto_startup: Boolean value indicating whether this endpoint
-        should start automatically.
-    :ivar phase: The lifecycle phase within which this endpoint should
-        start and stop. The lower the value the earlier this endpoint
-        will start and the later it will stop. The default is 0. Values
-        can be negative. See SmartLifeCycle.
-    :ivar role: Assigns this endpoint to a role. Endpoints in a role can
-        be started/stopped as a group. See
-        'SmartLifecycleRoleController'.
-    :ivar id:
-    """
-
+class ChainElementsGroupChain:
     class Meta:
-        name = "chain"
-        namespace = "http://www.springframework.org/schema/integration"
+        global_type = False
 
     choice: list[
-        BasePollerType
-        | ServiceActivatorType
+        ServiceActivatorType
         | SplitterType
         | ExpressionOrInnerEndpointDefinitionAware
         | HeaderEnricherType
@@ -8050,7 +8036,7 @@ class Chain:
         | ResequencerType
         | RouterTypeChain
         | PayloadTypeRouterTypeChain
-        | Chain.RecipientListRouter
+        | ChainElementsGroupRecipientListRouter
         | ExceptionTypeRouterTypeChain
         | HeaderValueRouterTypeChain
         | DelayerType
@@ -8068,9 +8054,7 @@ class Chain:
         | ClaimCheckOutTypeChain
         | ControlBusType
         | ScatterGatherType
-        | Chain.ChainInner
-        | MethodInvokingChannelAdapterTypeChain
-        | LoggingChannelAdapterTypeChain
+        | ChainElementsGroupChain
         | object
     ] = field(
         default_factory=list,
@@ -8078,136 +8062,154 @@ class Chain:
             "type": "Elements",
             "choices": (
                 {
-                    "name": "poller",
-                    "type": BasePollerType,
-                },
-                {
                     "name": "service-activator",
                     "type": ServiceActivatorType,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "splitter",
                     "type": SplitterType,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "transformer",
                     "type": ExpressionOrInnerEndpointDefinitionAware,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "header-enricher",
                     "type": HeaderEnricherType,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "header-filter",
                     "type": HeaderFilterType,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "enricher",
                     "type": EnricherType,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "filter",
                     "type": FilterType,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "aggregator",
                     "type": AggregatorType,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "resequencer",
                     "type": ResequencerType,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "router",
                     "type": RouterTypeChain,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "payload-type-router",
                     "type": PayloadTypeRouterTypeChain,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "recipient-list-router",
-                    "type": ForwardRef("Chain.RecipientListRouter"),
+                    "type": ChainElementsGroupRecipientListRouter,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "exception-type-router",
                     "type": ExceptionTypeRouterTypeChain,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "header-value-router",
                     "type": HeaderValueRouterTypeChain,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "delayer",
                     "type": DelayerType,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "gateway",
                     "type": InnerGatewayType,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "payload-serializing-transformer",
                     "type": PayloadSerializingTransformerType,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "payload-deserializing-transformer",
                     "type": PayloadDeserializingTransformerType,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "object-to-string-transformer",
                     "type": SpecializedTransformerCharsetAwareType,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "object-to-map-transformer",
                     "type": ObjectToMapTransformerType,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "map-to-object-transformer",
                     "type": MapToObjectTransformerType,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "object-to-json-transformer",
                     "type": ObjectToJsonTransformerType,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "json-to-object-transformer",
                     "type": JsonToObjectTransformerType,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "stream-transformer",
                     "type": StreamTransformerType,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "syslog-to-map-transformer",
                     "type": SpecializedTransformerType,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "claim-check-in",
                     "type": ClaimCheckInTypeChain,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "claim-check-out",
                     "type": ClaimCheckOutTypeChain,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "control-bus",
                     "type": ControlBusType,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "scatter-gather",
                     "type": ScatterGatherType,
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "name": "chain",
-                    "type": ForwardRef("Chain.ChainInner"),
-                },
-                {
-                    "name": "outbound-channel-adapter",
-                    "type": MethodInvokingChannelAdapterTypeChain,
-                },
-                {
-                    "name": "logging-channel-adapter",
-                    "type": LoggingChannelAdapterTypeChain,
+                    "type": ForwardRef("ChainElementsGroupChain"),
+                    "namespace": "http://www.springframework.org/schema/integration",
                 },
                 {
                     "wildcard": True,
@@ -8217,50 +8219,26 @@ class Chain:
             ),
         },
     )
-    output_channel: str | None = field(
+    outbound_channel_adapter_or_logging_channel_adapter: (
+        MethodInvokingChannelAdapterTypeChain
+        | LoggingChannelAdapterTypeChain
+        | None
+    ) = field(
         default=None,
         metadata={
-            "name": "output-channel",
-            "type": "Attribute",
-        },
-    )
-    send_timeout: str | None = field(
-        default=None,
-        metadata={
-            "name": "send-timeout",
-            "type": "Attribute",
-        },
-    )
-    input_channel: str | None = field(
-        default=None,
-        metadata={
-            "name": "input-channel",
-            "type": "Attribute",
-        },
-    )
-    order: str | None = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    auto_startup: bool | str | None = field(
-        default=None,
-        metadata={
-            "name": "auto-startup",
-            "type": "Attribute",
-        },
-    )
-    phase: str | None = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
-        },
-    )
-    role: str | None = field(
-        default=None,
-        metadata={
-            "type": "Attribute",
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "outbound-channel-adapter",
+                    "type": MethodInvokingChannelAdapterTypeChain,
+                    "namespace": "http://www.springframework.org/schema/integration",
+                },
+                {
+                    "name": "logging-channel-adapter",
+                    "type": LoggingChannelAdapterTypeChain,
+                    "namespace": "http://www.springframework.org/schema/integration",
+                },
+            ),
         },
     )
     id: str | None = field(
@@ -8269,218 +8247,6 @@ class Chain:
             "type": "Attribute",
         },
     )
-
-    @dataclass(kw_only=True)
-    class RecipientListRouter(AbstractRouterType):
-        """
-        :ivar recipient: An expression to be evaluated to determine if
-            this recipient should be included in the recipient list for
-            a given input Message. The evaluation result of the
-            expression must be a boolean. If this attribute is not
-            defined, the channel will always be among the list of
-            recipients.
-        """
-
-        recipient: list[RecipientSelectorExpressionChannelType] = field(
-            default_factory=list,
-            metadata={
-                "type": "Element",
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class ChainInner:
-        choice: list[
-            ServiceActivatorType
-            | SplitterType
-            | ExpressionOrInnerEndpointDefinitionAware
-            | HeaderEnricherType
-            | HeaderFilterType
-            | EnricherType
-            | FilterType
-            | AggregatorType
-            | ResequencerType
-            | RouterTypeChain
-            | PayloadTypeRouterTypeChain
-            | Chain.RecipientListRouter
-            | ExceptionTypeRouterTypeChain
-            | HeaderValueRouterTypeChain
-            | DelayerType
-            | InnerGatewayType
-            | PayloadSerializingTransformerType
-            | PayloadDeserializingTransformerType
-            | SpecializedTransformerCharsetAwareType
-            | ObjectToMapTransformerType
-            | MapToObjectTransformerType
-            | ObjectToJsonTransformerType
-            | JsonToObjectTransformerType
-            | StreamTransformerType
-            | SpecializedTransformerType
-            | ClaimCheckInTypeChain
-            | ClaimCheckOutTypeChain
-            | ControlBusType
-            | ScatterGatherType
-            | Chain.ChainInner
-            | object
-        ] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "service-activator",
-                        "type": ServiceActivatorType,
-                    },
-                    {
-                        "name": "splitter",
-                        "type": SplitterType,
-                    },
-                    {
-                        "name": "transformer",
-                        "type": ExpressionOrInnerEndpointDefinitionAware,
-                    },
-                    {
-                        "name": "header-enricher",
-                        "type": HeaderEnricherType,
-                    },
-                    {
-                        "name": "header-filter",
-                        "type": HeaderFilterType,
-                    },
-                    {
-                        "name": "enricher",
-                        "type": EnricherType,
-                    },
-                    {
-                        "name": "filter",
-                        "type": FilterType,
-                    },
-                    {
-                        "name": "aggregator",
-                        "type": AggregatorType,
-                    },
-                    {
-                        "name": "resequencer",
-                        "type": ResequencerType,
-                    },
-                    {
-                        "name": "router",
-                        "type": RouterTypeChain,
-                    },
-                    {
-                        "name": "payload-type-router",
-                        "type": PayloadTypeRouterTypeChain,
-                    },
-                    {
-                        "name": "recipient-list-router",
-                        "type": ForwardRef("Chain.RecipientListRouter"),
-                    },
-                    {
-                        "name": "exception-type-router",
-                        "type": ExceptionTypeRouterTypeChain,
-                    },
-                    {
-                        "name": "header-value-router",
-                        "type": HeaderValueRouterTypeChain,
-                    },
-                    {
-                        "name": "delayer",
-                        "type": DelayerType,
-                    },
-                    {
-                        "name": "gateway",
-                        "type": InnerGatewayType,
-                    },
-                    {
-                        "name": "payload-serializing-transformer",
-                        "type": PayloadSerializingTransformerType,
-                    },
-                    {
-                        "name": "payload-deserializing-transformer",
-                        "type": PayloadDeserializingTransformerType,
-                    },
-                    {
-                        "name": "object-to-string-transformer",
-                        "type": SpecializedTransformerCharsetAwareType,
-                    },
-                    {
-                        "name": "object-to-map-transformer",
-                        "type": ObjectToMapTransformerType,
-                    },
-                    {
-                        "name": "map-to-object-transformer",
-                        "type": MapToObjectTransformerType,
-                    },
-                    {
-                        "name": "object-to-json-transformer",
-                        "type": ObjectToJsonTransformerType,
-                    },
-                    {
-                        "name": "json-to-object-transformer",
-                        "type": JsonToObjectTransformerType,
-                    },
-                    {
-                        "name": "stream-transformer",
-                        "type": StreamTransformerType,
-                    },
-                    {
-                        "name": "syslog-to-map-transformer",
-                        "type": SpecializedTransformerType,
-                    },
-                    {
-                        "name": "claim-check-in",
-                        "type": ClaimCheckInTypeChain,
-                    },
-                    {
-                        "name": "claim-check-out",
-                        "type": ClaimCheckOutTypeChain,
-                    },
-                    {
-                        "name": "control-bus",
-                        "type": ControlBusType,
-                    },
-                    {
-                        "name": "scatter-gather",
-                        "type": ScatterGatherType,
-                    },
-                    {
-                        "name": "chain",
-                        "type": ForwardRef("Chain.ChainInner"),
-                    },
-                    {
-                        "wildcard": True,
-                        "type": object,
-                        "namespace": "##other",
-                    },
-                ),
-            },
-        )
-        outbound_channel_adapter_or_logging_channel_adapter: (
-            MethodInvokingChannelAdapterTypeChain
-            | LoggingChannelAdapterTypeChain
-            | None
-        ) = field(
-            default=None,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "outbound-channel-adapter",
-                        "type": MethodInvokingChannelAdapterTypeChain,
-                    },
-                    {
-                        "name": "logging-channel-adapter",
-                        "type": LoggingChannelAdapterTypeChain,
-                    },
-                ),
-            },
-        )
-        id: str | None = field(
-            default=None,
-            metadata={
-                "type": "Attribute",
-            },
-        )
 
 
 @dataclass(kw_only=True)
@@ -8568,6 +8334,280 @@ class ScatterGather(ScatterGatherType):
         },
     )
     role: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+
+
+@dataclass(kw_only=True)
+class Chain:
+    """
+    Defines a Consumer Endpoint for the
+    'org.springframework.integration.handler.MessageHandlerChain' composed
+    of a chain of Message Handlers.
+
+    :ivar choice:
+    :ivar output_channel: Identifies the Message channel where Message
+        will be sent after it's being processed by this endpoint
+    :ivar send_timeout: Specify the maximum amount of time in
+        milliseconds to wait when sending a reply Message to the output
+        channel. It is applied only if the output channel has some
+        'sending' limitations, e.g. QueueChannel with fixed a
+        'capacity'. In this case a MessageDeliveryException is thrown.
+        The 'send-timeout' is ignored in case of
+        AbstractSubscribableChannel implementations. Defaults to 30
+        seconds to not block the process indefinitely.
+    :ivar input_channel: The receiving Message channel of this endpoint
+    :ivar order: Specifies the order for invocation when this endpoint
+        is connected as a subscriber to a channel. This is particularly
+        relevant when that channel is using a "failover" dispatching
+        strategy. It has no effect when this endpoint itself is a
+        Polling Consumer for a channel with a queue.
+    :ivar auto_startup: Boolean value indicating whether this endpoint
+        should start automatically.
+    :ivar phase: The lifecycle phase within which this endpoint should
+        start and stop. The lower the value the earlier this endpoint
+        will start and the later it will stop. The default is 0. Values
+        can be negative. See SmartLifeCycle.
+    :ivar role: Assigns this endpoint to a role. Endpoints in a role can
+        be started/stopped as a group. See
+        'SmartLifecycleRoleController'.
+    :ivar id:
+    """
+
+    class Meta:
+        name = "chain"
+        namespace = "http://www.springframework.org/schema/integration"
+
+    choice: list[
+        BasePollerType
+        | ServiceActivatorType
+        | SplitterType
+        | ExpressionOrInnerEndpointDefinitionAware
+        | HeaderEnricherType
+        | HeaderFilterType
+        | EnricherType
+        | FilterType
+        | AggregatorType
+        | ResequencerType
+        | RouterTypeChain
+        | PayloadTypeRouterTypeChain
+        | ChainElementsGroupRecipientListRouter
+        | ExceptionTypeRouterTypeChain
+        | HeaderValueRouterTypeChain
+        | DelayerType
+        | InnerGatewayType
+        | PayloadSerializingTransformerType
+        | PayloadDeserializingTransformerType
+        | SpecializedTransformerCharsetAwareType
+        | ObjectToMapTransformerType
+        | MapToObjectTransformerType
+        | ObjectToJsonTransformerType
+        | JsonToObjectTransformerType
+        | StreamTransformerType
+        | SpecializedTransformerType
+        | ClaimCheckInTypeChain
+        | ClaimCheckOutTypeChain
+        | ControlBusType
+        | ScatterGatherType
+        | ChainElementsGroupChain
+        | MethodInvokingChannelAdapterTypeChain
+        | LoggingChannelAdapterTypeChain
+        | object
+    ] = field(
+        default_factory=list,
+        metadata={
+            "type": "Elements",
+            "choices": (
+                {
+                    "name": "poller",
+                    "type": BasePollerType,
+                },
+                {
+                    "name": "service-activator",
+                    "type": ServiceActivatorType,
+                },
+                {
+                    "name": "splitter",
+                    "type": SplitterType,
+                },
+                {
+                    "name": "transformer",
+                    "type": ExpressionOrInnerEndpointDefinitionAware,
+                },
+                {
+                    "name": "header-enricher",
+                    "type": HeaderEnricherType,
+                },
+                {
+                    "name": "header-filter",
+                    "type": HeaderFilterType,
+                },
+                {
+                    "name": "enricher",
+                    "type": EnricherType,
+                },
+                {
+                    "name": "filter",
+                    "type": FilterType,
+                },
+                {
+                    "name": "aggregator",
+                    "type": AggregatorType,
+                },
+                {
+                    "name": "resequencer",
+                    "type": ResequencerType,
+                },
+                {
+                    "name": "router",
+                    "type": RouterTypeChain,
+                },
+                {
+                    "name": "payload-type-router",
+                    "type": PayloadTypeRouterTypeChain,
+                },
+                {
+                    "name": "recipient-list-router",
+                    "type": ChainElementsGroupRecipientListRouter,
+                },
+                {
+                    "name": "exception-type-router",
+                    "type": ExceptionTypeRouterTypeChain,
+                },
+                {
+                    "name": "header-value-router",
+                    "type": HeaderValueRouterTypeChain,
+                },
+                {
+                    "name": "delayer",
+                    "type": DelayerType,
+                },
+                {
+                    "name": "gateway",
+                    "type": InnerGatewayType,
+                },
+                {
+                    "name": "payload-serializing-transformer",
+                    "type": PayloadSerializingTransformerType,
+                },
+                {
+                    "name": "payload-deserializing-transformer",
+                    "type": PayloadDeserializingTransformerType,
+                },
+                {
+                    "name": "object-to-string-transformer",
+                    "type": SpecializedTransformerCharsetAwareType,
+                },
+                {
+                    "name": "object-to-map-transformer",
+                    "type": ObjectToMapTransformerType,
+                },
+                {
+                    "name": "map-to-object-transformer",
+                    "type": MapToObjectTransformerType,
+                },
+                {
+                    "name": "object-to-json-transformer",
+                    "type": ObjectToJsonTransformerType,
+                },
+                {
+                    "name": "json-to-object-transformer",
+                    "type": JsonToObjectTransformerType,
+                },
+                {
+                    "name": "stream-transformer",
+                    "type": StreamTransformerType,
+                },
+                {
+                    "name": "syslog-to-map-transformer",
+                    "type": SpecializedTransformerType,
+                },
+                {
+                    "name": "claim-check-in",
+                    "type": ClaimCheckInTypeChain,
+                },
+                {
+                    "name": "claim-check-out",
+                    "type": ClaimCheckOutTypeChain,
+                },
+                {
+                    "name": "control-bus",
+                    "type": ControlBusType,
+                },
+                {
+                    "name": "scatter-gather",
+                    "type": ScatterGatherType,
+                },
+                {
+                    "name": "chain",
+                    "type": ChainElementsGroupChain,
+                },
+                {
+                    "name": "outbound-channel-adapter",
+                    "type": MethodInvokingChannelAdapterTypeChain,
+                },
+                {
+                    "name": "logging-channel-adapter",
+                    "type": LoggingChannelAdapterTypeChain,
+                },
+                {
+                    "wildcard": True,
+                    "type": object,
+                    "namespace": "##other",
+                },
+            ),
+        },
+    )
+    output_channel: str | None = field(
+        default=None,
+        metadata={
+            "name": "output-channel",
+            "type": "Attribute",
+        },
+    )
+    send_timeout: str | None = field(
+        default=None,
+        metadata={
+            "name": "send-timeout",
+            "type": "Attribute",
+        },
+    )
+    input_channel: str | None = field(
+        default=None,
+        metadata={
+            "name": "input-channel",
+            "type": "Attribute",
+        },
+    )
+    order: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    auto_startup: bool | str | None = field(
+        default=None,
+        metadata={
+            "name": "auto-startup",
+            "type": "Attribute",
+        },
+    )
+    phase: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    role: str | None = field(
+        default=None,
+        metadata={
+            "type": "Attribute",
+        },
+    )
+    id: str | None = field(
         default=None,
         metadata={
             "type": "Attribute",

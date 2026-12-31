@@ -3,11 +3,9 @@ from ipxact.models.access import Access
 from ipxact.models.access_policies import AccessPolicies
 from ipxact.models.access_type import AccessType
 from ipxact.models.address_block import AddressBlock
-from ipxact.models.address_block_type import AddressBlockType
 from ipxact.models.address_spaces import AddressSpaces
 from ipxact.models.base_address import BaseAddress
 from ipxact.models.bus_interface import BusInterface
-from ipxact.models.bus_interface_type import BusInterfaceType
 from ipxact.models.bus_interfaces import BusInterfaces
 from ipxact.models.component import Component
 from ipxact.models.component_instantiation_type import ComponentInstantiationType
@@ -15,6 +13,7 @@ from ipxact.models.component_port_direction_type import ComponentPortDirectionTy
 from ipxact.models.configurable_library_ref_type import ConfigurableLibraryRefType
 from ipxact.models.dependency import Dependency
 from ipxact.models.description import Description
+from ipxact.models.field_data_field_access_policies import FieldDataFieldAccessPolicies
 from ipxact.models.field_type import FieldType
 from ipxact.models.file import File
 from ipxact.models.file_set import FileSet
@@ -24,6 +23,8 @@ from ipxact.models.file_type import FileType
 from ipxact.models.format_type import FormatType
 from ipxact.models.initiative import Initiative
 from ipxact.models.initiative_type import InitiativeType
+from ipxact.models.interface_mode_initiator import InterfaceModeInitiator
+from ipxact.models.interface_mode_target import InterfaceModeTarget
 from ipxact.models.ipxact_uri import IpxactUri
 from ipxact.models.language_type import LanguageType
 from ipxact.models.memory_map_ref import MemoryMapRef
@@ -36,6 +37,7 @@ from ipxact.models.parameters import Parameters
 from ipxact.models.port import Port
 from ipxact.models.port_transactional_type import PortTransactionalType
 from ipxact.models.port_wire_type import PortWireType
+from ipxact.models.register_data_register import RegisterDataRegister
 from ipxact.models.simple_file_type import SimpleFileType
 from ipxact.models.trans_type_def import TransTypeDef
 from ipxact.models.trans_type_defs import TransTypeDefs
@@ -90,8 +92,8 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Initiator(
-                    address_space_ref=BusInterfaceType.Initiator.AddressSpaceRef(
+                choice=InterfaceModeInitiator(
+                    address_space_ref=InterfaceModeInitiator.AddressSpaceRef(
                         address_space_ref='AHB_AS'
                     )
                 ),
@@ -129,7 +131,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
                     memory_map_ref_or_transparent_bridge=[
                         MemoryMapRef(
                             memory_map_ref='APB_MM'
@@ -170,7 +172,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Initiator(
+                choice=InterfaceModeInitiator(
 
                 )
             ),
@@ -218,7 +220,7 @@ obj = Component(
                                     ),
                                 ]
                             ),
-                            AddressBlockType.Register(
+                            RegisterDataRegister(
                                 name='sourceAddress',
                                 address_offset=UnsignedLongintExpression(
                                     value="'h0"
@@ -247,7 +249,7 @@ obj = Component(
                                     ),
                                 ]
                             ),
-                            AddressBlockType.Register(
+                            RegisterDataRegister(
                                 name='destinationAddress',
                                 address_offset=UnsignedLongintExpression(
                                     value="'h4"
@@ -276,7 +278,7 @@ obj = Component(
                                     ),
                                 ]
                             ),
-                            AddressBlockType.Register(
+                            RegisterDataRegister(
                                 name='control',
                                 address_offset=UnsignedLongintExpression(
                                     value="'h8"
@@ -304,9 +306,9 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='8'
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
@@ -329,9 +331,9 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='2'
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
@@ -354,9 +356,9 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='2'
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
@@ -379,9 +381,9 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='1'
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.WRITE_ONLY

@@ -7,6 +7,7 @@ from ipxact.models.qualifier_type import QualifierType
 from ipxact.models.requires_driver import RequiresDriver
 from ipxact.models.requires_driver_driver_type import RequiresDriverDriverType
 from ipxact.models.wire import Wire
+from ipxact.models.wire_port_width import WirePortWidth
 
 
 obj = AbstractionDefinition(
@@ -31,20 +32,20 @@ obj = AbstractionDefinition(
                     on_system=[
                         Wire.OnSystem(
                             group='ahb_clk',
-                            width=Wire.OnSystem.Width(
+                            width=WirePortWidth(
                                 value='1'
                             ),
                             direction=Direction.OUT
                         ),
                     ],
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
@@ -66,20 +67,20 @@ obj = AbstractionDefinition(
                     on_system=[
                         Wire.OnSystem(
                             group='ahb_reset',
-                            width=Wire.OnSystem.Width(
+                            width=WirePortWidth(
                                 value='1'
                             ),
                             direction=Direction.OUT
                         ),
                     ],
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
@@ -97,13 +98,13 @@ obj = AbstractionDefinition(
                         is_address=True
                     ),
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='32'
                         ),
                         direction=Direction.OUT
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='32'
                         ),
                         direction=Direction.IN
@@ -114,13 +115,13 @@ obj = AbstractionDefinition(
                 logical_name='HTRANS',
                 wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='2'
                         ),
                         direction=Direction.OUT
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='2'
                         ),
                         direction=Direction.IN
@@ -131,13 +132,13 @@ obj = AbstractionDefinition(
                 logical_name='HWRITE',
                 wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.OUT
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
@@ -148,13 +149,13 @@ obj = AbstractionDefinition(
                 logical_name='HSIZE',
                 wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='3'
                         ),
                         direction=Direction.OUT
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='3'
                         ),
                         direction=Direction.IN
@@ -165,13 +166,13 @@ obj = AbstractionDefinition(
                 logical_name='HBURST',
                 wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='3'
                         ),
                         direction=Direction.OUT
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='3'
                         ),
                         direction=Direction.IN
@@ -212,7 +213,7 @@ obj = AbstractionDefinition(
                         )
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
@@ -223,13 +224,13 @@ obj = AbstractionDefinition(
                 logical_name='HMASTLOCK',
                 wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.OUT
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
@@ -254,13 +255,13 @@ obj = AbstractionDefinition(
                 logical_name='HREADY',
                 wire_or_transactional=Wire(
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN
@@ -276,7 +277,7 @@ obj = AbstractionDefinition(
                         )
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.OUT

@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import ForwardRef
 
 from xsdata.models.datatype import XmlDateTime, XmlDuration
 
@@ -25,7 +24,6 @@ from siri.models.half_open_timestamp_input_range_structure import (
 from siri.models.include_translations import IncludeTranslations
 from siri.models.information_status_enum import InformationStatusEnum
 from siri.models.interchange_ref import InterchangeRef
-from siri.models.line_direction_structure import LineDirectionStructure
 from siri.models.line_ref import LineRef
 from siri.models.location_structure import LocationStructure
 from siri.models.metro_submode import MetroSubmode
@@ -38,9 +36,14 @@ from siri.models.passenger_accessibility_needs_structure import (
 )
 from siri.models.predictability_enumeration import PredictabilityEnumeration
 from siri.models.rail_submode import RailSubmode
-from siri.models.road_filter_structure import RoadFilterStructure
 from siri.models.scope_type_enumeration import ScopeTypeEnumeration
 from siri.models.severity_enumeration import SeverityEnumeration
+from siri.models.situation_exchange_topic_group_situation_road_filter import (
+    SituationExchangeTopicGroupSituationRoadFilter,
+)
+from siri.models.situation_network_filter_group_lines import (
+    SituationNetworkFilterGroupLines,
+)
 from siri.models.stop_place_ref_structure import StopPlaceRefStructure
 from siri.models.stop_place_space_ref_structure import (
     StopPlaceSpaceRefStructure,
@@ -326,27 +329,25 @@ class SituationExchangeRequestStructure(
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    line_ref_or_lines: list[
-        LineRef | SituationExchangeRequestStructure.Lines
-    ] = field(
-        default_factory=list,
-        metadata={
-            "type": "Elements",
-            "choices": (
-                {
-                    "name": "LineRef",
-                    "type": LineRef,
-                    "namespace": "http://www.siri.org.uk/siri",
-                },
-                {
-                    "name": "Lines",
-                    "type": ForwardRef(
-                        "SituationExchangeRequestStructure.Lines"
-                    ),
-                    "namespace": "http://www.siri.org.uk/siri",
-                },
-            ),
-        },
+    line_ref_or_lines: list[LineRef | SituationNetworkFilterGroupLines] = (
+        field(
+            default_factory=list,
+            metadata={
+                "type": "Elements",
+                "choices": (
+                    {
+                        "name": "LineRef",
+                        "type": LineRef,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                    {
+                        "name": "Lines",
+                        "type": SituationNetworkFilterGroupLines,
+                        "namespace": "http://www.siri.org.uk/siri",
+                    },
+                ),
+            },
+        )
     )
     stop_point_ref: list[StopPointRef] = field(
         default_factory=list,
@@ -450,7 +451,7 @@ class SituationExchangeRequestStructure(
         },
     )
     situation_road_filter: (
-        SituationExchangeRequestStructure.SituationRoadFilter | None
+        SituationExchangeTopicGroupSituationRoadFilter | None
     ) = field(
         default=None,
         metadata={
@@ -508,32 +509,3 @@ class SituationExchangeRequestStructure(
             "type": "Attribute",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Lines:
-        """
-        :ivar line_direction: Filter the results to include only the
-            given line. and direction
-        """
-
-        line_direction: list[LineDirectionStructure] = field(
-            default_factory=list,
-            metadata={
-                "name": "LineDirection",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-                "min_occurs": 1,
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class SituationRoadFilter:
-        road_filter: list[RoadFilterStructure] = field(
-            default_factory=list,
-            metadata={
-                "name": "RoadFilter",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-                "min_occurs": 1,
-            },
-        )

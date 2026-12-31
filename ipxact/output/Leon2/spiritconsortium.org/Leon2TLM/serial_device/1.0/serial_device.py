@@ -1,6 +1,5 @@
 from ipxact.models.abstraction_types import AbstractionTypes
 from ipxact.models.bus_interface import BusInterface
-from ipxact.models.bus_interface_type import BusInterfaceType
 from ipxact.models.bus_interfaces import BusInterfaces
 from ipxact.models.component import Component
 from ipxact.models.component_instantiation_type import ComponentInstantiationType
@@ -12,6 +11,8 @@ from ipxact.models.file_sets import FileSets
 from ipxact.models.file_type import FileType
 from ipxact.models.initiative import Initiative
 from ipxact.models.initiative_type import InitiativeType
+from ipxact.models.interface_mode_initiator import InterfaceModeInitiator
+from ipxact.models.interface_mode_target import InterfaceModeTarget
 from ipxact.models.ipxact_uri import IpxactUri
 from ipxact.models.language_type import LanguageType
 from ipxact.models.model import Model
@@ -72,7 +73,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Initiator(
+                choice=InterfaceModeInitiator(
 
                 ),
                 connection_required=True
@@ -109,7 +110,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
 
                 ),
                 connection_required=True

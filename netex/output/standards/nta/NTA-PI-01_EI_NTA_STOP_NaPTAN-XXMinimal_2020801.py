@@ -16,7 +16,7 @@ from netex.models.multilingual_string import MultilingualString
 from netex.models.network_filter_by_value_structure import NetworkFilterByValueStructure
 from netex.models.network_frame_topic_structure import NetworkFrameTopicStructure
 from netex.models.network_ref import NetworkRef
-from netex.models.object_filter_by_value_structure import ObjectFilterByValueStructure
+from netex.models.object_by_value_group_object_references import ObjectByValueGroupObjectReferences
 from netex.models.participant_ref import ParticipantRef
 from netex.models.pos import Pos
 from netex.models.public_code_structure import PublicCodeStructure
@@ -74,7 +74,7 @@ obj = PublicationDelivery(
                     ),
                     choice_1=[
                         NetworkFilterByValueStructure(
-                            object_references=ObjectFilterByValueStructure.ObjectReferences(
+                            object_references=ObjectByValueGroupObjectReferences(
                                 choice=[
                                     TransportAdministrativeZoneRef(
                                         value='',

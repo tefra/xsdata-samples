@@ -2,15 +2,14 @@ from ipxact.models.abstraction_types import AbstractionTypes
 from ipxact.models.access import Access
 from ipxact.models.access_policies import AccessPolicies
 from ipxact.models.access_type import AccessType
-from ipxact.models.address_bank_type import AddressBankType
 from ipxact.models.address_block import AddressBlock
 from ipxact.models.address_spaces import AddressSpaces
 from ipxact.models.bank import Bank
 from ipxact.models.bank_alignment_type import BankAlignmentType
+from ipxact.models.banked_bank_type import BankBaseBank
 from ipxact.models.banked_block_type import BankedBlockType
 from ipxact.models.base_address import BaseAddress
 from ipxact.models.bus_interface import BusInterface
-from ipxact.models.bus_interface_type import BusInterfaceType
 from ipxact.models.bus_interfaces import BusInterfaces
 from ipxact.models.choices import Choices
 from ipxact.models.clearbox_element_ref_type import ClearboxElementRefType
@@ -25,6 +24,7 @@ from ipxact.models.description import Description
 from ipxact.models.driver import Driver
 from ipxact.models.drivers import Drivers
 from ipxact.models.extended_vectors_type import ExtendedVectorsType
+from ipxact.models.field_data_field_access_policies import FieldDataFieldAccessPolicies
 from ipxact.models.field_type import FieldType
 from ipxact.models.file import File
 from ipxact.models.file_set import FileSet
@@ -32,6 +32,8 @@ from ipxact.models.file_set_ref import FileSetRef
 from ipxact.models.file_sets import FileSets
 from ipxact.models.file_type import FileType
 from ipxact.models.format_type import FormatType
+from ipxact.models.interface_mode_initiator import InterfaceModeInitiator
+from ipxact.models.interface_mode_target import InterfaceModeTarget
 from ipxact.models.ipxact_uri import IpxactUri
 from ipxact.models.language_type import LanguageType
 from ipxact.models.left import Left
@@ -49,6 +51,7 @@ from ipxact.models.path_segment_type import PathSegmentType
 from ipxact.models.port import Port
 from ipxact.models.port_wire_type import PortWireType
 from ipxact.models.range import Range
+from ipxact.models.register_data_register import RegisterDataRegister
 from ipxact.models.right import Right
 from ipxact.models.signed_longint_expression import SignedLongintExpression
 from ipxact.models.simple_clearbox_type import SimpleClearboxType
@@ -103,7 +106,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
 
                 )
             ),
@@ -139,7 +142,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
 
                 )
             ),
@@ -279,8 +282,8 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Initiator(
-                    address_space_ref=BusInterfaceType.Initiator.AddressSpaceRef(
+                choice=InterfaceModeInitiator(
+                    address_space_ref=InterfaceModeInitiator.AddressSpaceRef(
                         address_space_ref='main'
                     )
                 ),
@@ -318,7 +321,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
 
                 )
             ),
@@ -354,7 +357,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
 
                 )
             ),
@@ -446,7 +449,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
                     memory_map_ref_or_transparent_bridge=[
                         MemoryMapRef(
                             memory_map_ref='ambaAPB'
@@ -502,7 +505,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
 
                 )
             ),
@@ -570,7 +573,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
 
                 )
             ),
@@ -677,7 +680,7 @@ obj = Component(
                                     ]
                                 ),
                                 register_or_register_file=[
-                                    BankedBlockType.Register(
+                                    RegisterDataRegister(
                                         name='Failures',
                                         address_offset=UnsignedLongintExpression(
                                             value="'h0"
@@ -705,9 +708,9 @@ obj = Component(
                                                     UnsignedPositiveIntExpression(
                                                         value='32'
                                                     ),
-                                                    FieldType.FieldAccessPolicies(
+                                                    FieldDataFieldAccessPolicies(
                                                         field_access_policy=[
-                                                            FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                            FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                                 choice=[
                                                                     Access(
                                                                         value=AccessType.READ_ONLY
@@ -773,7 +776,7 @@ obj = Component(
                                     ]
                                 )
                             ),
-                            AddressBankType.Bank(
+                            BankBaseBank(
                                 name='defaultid4490406',
                                 choice=[
                                     BankedBlockType(

@@ -31,9 +31,9 @@ from netex.models.entity_in_version_structure import ValidityConditionsRelStruct
 from netex.models.general_version_frame_structure import CompositeFrame
 from netex.models.general_version_frame_structure import FramesRelStructure
 from netex.models.group_of_services import GroupOfServices
+from netex.models.group_of_services_common_group_day_types import GroupOfServicesCommonGroupDayTypes
 from netex.models.group_of_services_member_structure import GroupOfServicesMemberStructure
 from netex.models.group_of_services_members_rel_structure import GroupOfServicesMembersRelStructure
-from netex.models.group_of_services_version_structure import GroupOfServicesVersionStructure
 from netex.models.groups_of_services_in_frame_rel_structure import GroupsOfServicesInFrameRelStructure
 from netex.models.holiday_type_enumeration import HolidayTypeEnumeration
 from netex.models.journey_interchanges_in_frame_rel_structure import JourneyInterchangesInFrameRelStructure
@@ -2961,7 +2961,7 @@ obj = PublicationDelivery(
                                                 'Line 24    Monday to Friday timetable - Outbound services ',
                                             ]
                                         ),
-                                        day_types=GroupOfServicesVersionStructure.DayTypes(
+                                        day_types=GroupOfServicesCommonGroupDayTypes(
                                             day_type_ref=[
                                                 DayTypeRefStructure(
                                                     value='',

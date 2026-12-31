@@ -83,9 +83,9 @@ from netex.models.general_organisation_ref import GeneralOrganisationRef
 from netex.models.general_version_frame_structure import CompositeFrame
 from netex.models.general_version_frame_structure import FramesRelStructure
 from netex.models.group_of_services import GroupOfServices
+from netex.models.group_of_services_common_group_day_types import GroupOfServicesCommonGroupDayTypes
 from netex.models.group_of_services_member_structure import GroupOfServicesMemberStructure
 from netex.models.group_of_services_members_rel_structure import GroupOfServicesMembersRelStructure
-from netex.models.group_of_services_version_structure import GroupOfServicesVersionStructure
 from netex.models.groups_of_services_in_frame_rel_structure import GroupsOfServicesInFrameRelStructure
 from netex.models.holiday_type_enumeration import HolidayTypeEnumeration
 from netex.models.iana_country_tld_enumeration import IanaCountryTldEnumeration
@@ -275,7 +275,7 @@ from netex.models.train_numbers_in_frame_rel_structure import TrainNumbersInFram
 from netex.models.train_ref import TrainRef
 from netex.models.transfer_duration_structure import TransferDurationStructure
 from netex.models.transfers_in_frame_rel_structure import TransfersInFrameRelStructure
-from netex.models.transport_organisation_version_structure import TransportOrganisationVersionStructure
+from netex.models.transport_organisation_group_address import TransportOrganisationGroupAddress
 from netex.models.type_of_place import TypeOfPlace
 from netex.models.type_of_place_ref import TypeOfPlaceRef
 from netex.models.type_of_place_refs_rel_structure import TypeOfPlaceRefsRelStructure
@@ -738,7 +738,7 @@ obj = PublicationDelivery(
                                         organisation_type=[
                                             OrganisationTypeEnumeration.RAIL_OPERATOR,
                                         ],
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='uic920-1:Address:0019',
                                             version='any',
                                             name=MultilingualString(
@@ -24360,7 +24360,7 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='eos:POG_matrix'
                                         ),
-                                        day_types=GroupOfServicesVersionStructure.DayTypes(
+                                        day_types=GroupOfServicesCommonGroupDayTypes(
                                             day_type_ref=[
                                                 DayTypeRefStructure(
                                                     value='',
@@ -24772,7 +24772,7 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='eos:POG_matrix'
                                         ),
-                                        day_types=GroupOfServicesVersionStructure.DayTypes(
+                                        day_types=GroupOfServicesCommonGroupDayTypes(
                                             day_type_ref=[
                                                 DayTypeRefStructure(
                                                     value='',
@@ -27283,7 +27283,7 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='eos:POG_matrix'
                                         ),
-                                        day_types=GroupOfServicesVersionStructure.DayTypes(
+                                        day_types=GroupOfServicesCommonGroupDayTypes(
                                             day_type_ref=[
                                                 DayTypeRefStructure(
                                                     value='',
@@ -27351,7 +27351,7 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='eos:POG_matrix'
                                         ),
-                                        day_types=GroupOfServicesVersionStructure.DayTypes(
+                                        day_types=GroupOfServicesCommonGroupDayTypes(
                                             day_type_ref=[
                                                 DayTypeRefStructure(
                                                     value='',
@@ -29294,7 +29294,7 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='eos:POG_matrix'
                                         ),
-                                        day_types=GroupOfServicesVersionStructure.DayTypes(
+                                        day_types=GroupOfServicesCommonGroupDayTypes(
                                             day_type_ref=[
                                                 DayTypeRefStructure(
                                                     value='',
@@ -29391,7 +29391,7 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='eos:POG_matrix'
                                         ),
-                                        day_types=GroupOfServicesVersionStructure.DayTypes(
+                                        day_types=GroupOfServicesCommonGroupDayTypes(
                                             day_type_ref=[
                                                 DayTypeRefStructure(
                                                     value='',
@@ -30836,7 +30836,7 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='eos:POG_matrix'
                                         ),
-                                        day_types=GroupOfServicesVersionStructure.DayTypes(
+                                        day_types=GroupOfServicesCommonGroupDayTypes(
                                             day_type_ref=[
                                                 DayTypeRefStructure(
                                                     value='',
@@ -30903,7 +30903,7 @@ obj = PublicationDelivery(
                                             version='any',
                                             ref='eos:POG_matrix'
                                         ),
-                                        day_types=GroupOfServicesVersionStructure.DayTypes(
+                                        day_types=GroupOfServicesCommonGroupDayTypes(
                                             day_type_ref=[
                                                 DayTypeRefStructure(
                                                     value='',

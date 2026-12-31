@@ -46,6 +46,7 @@ from netex.models.stop_type_enumeration import StopTypeEnumeration
 from netex.models.timetable_frame import TimetableFrame
 from netex.models.timetable_frame_ref import TimetableFrameRef
 from netex.models.timing_point_status_enumeration import TimingPointStatusEnumeration
+from netex.models.topic_temporal_scope_group_selection_validity_conditions import TopicTemporalScopeGroupSelectionValidityConditions
 from netex.models.transfer_duration_structure import TransferDurationStructure
 from netex.models.transfers_in_frame_rel_structure import TransfersInFrameRelStructure
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
@@ -66,7 +67,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice=NetworkFrameTopicStructure.SelectionValidityConditions(
+                    choice=TopicTemporalScopeGroupSelectionValidityConditions(
                         validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='hde:CAL_02',

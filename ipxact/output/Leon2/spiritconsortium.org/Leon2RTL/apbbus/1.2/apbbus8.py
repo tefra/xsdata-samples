@@ -1,6 +1,5 @@
 from ipxact.models.abstraction_types import AbstractionTypes
 from ipxact.models.bus_interface import BusInterface
-from ipxact.models.bus_interface_type import BusInterfaceType
 from ipxact.models.bus_interfaces import BusInterfaces
 from ipxact.models.channels import Channels
 from ipxact.models.choices import Choices
@@ -16,6 +15,7 @@ from ipxact.models.file_set_ref import FileSetRef
 from ipxact.models.file_sets import FileSets
 from ipxact.models.file_type import FileType
 from ipxact.models.format_type import FormatType
+from ipxact.models.interface_mode_mirrored_target import InterfaceModeMirroredTarget
 from ipxact.models.ipxact_uri import IpxactUri
 from ipxact.models.language_type import LanguageType
 from ipxact.models.left import Left
@@ -191,10 +191,10 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.MirroredTarget(
-                    base_addresses=BusInterfaceType.MirroredTarget.BaseAddresses(
+                choice=InterfaceModeMirroredTarget(
+                    base_addresses=InterfaceModeMirroredTarget.BaseAddresses(
                         remap_addresses=[
-                            BusInterfaceType.MirroredTarget.BaseAddresses.RemapAddresses(
+                            InterfaceModeMirroredTarget.BaseAddresses.RemapAddresses(
                                 remap_address=UnsignedLongintExpression(
                                     value='remapAddressSlv0'
                                 )
@@ -312,10 +312,10 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.MirroredTarget(
-                    base_addresses=BusInterfaceType.MirroredTarget.BaseAddresses(
+                choice=InterfaceModeMirroredTarget(
+                    base_addresses=InterfaceModeMirroredTarget.BaseAddresses(
                         remap_addresses=[
-                            BusInterfaceType.MirroredTarget.BaseAddresses.RemapAddresses(
+                            InterfaceModeMirroredTarget.BaseAddresses.RemapAddresses(
                                 remap_address=UnsignedLongintExpression(
                                     value='remapAddressSlv1'
                                 )
@@ -433,10 +433,10 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.MirroredTarget(
-                    base_addresses=BusInterfaceType.MirroredTarget.BaseAddresses(
+                choice=InterfaceModeMirroredTarget(
+                    base_addresses=InterfaceModeMirroredTarget.BaseAddresses(
                         remap_addresses=[
-                            BusInterfaceType.MirroredTarget.BaseAddresses.RemapAddresses(
+                            InterfaceModeMirroredTarget.BaseAddresses.RemapAddresses(
                                 remap_address=UnsignedLongintExpression(
                                     value='remapAddressSlv2'
                                 )
@@ -554,10 +554,10 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.MirroredTarget(
-                    base_addresses=BusInterfaceType.MirroredTarget.BaseAddresses(
+                choice=InterfaceModeMirroredTarget(
+                    base_addresses=InterfaceModeMirroredTarget.BaseAddresses(
                         remap_addresses=[
-                            BusInterfaceType.MirroredTarget.BaseAddresses.RemapAddresses(
+                            InterfaceModeMirroredTarget.BaseAddresses.RemapAddresses(
                                 remap_address=UnsignedLongintExpression(
                                     value='remapAddressSlv3'
                                 )
@@ -675,10 +675,10 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.MirroredTarget(
-                    base_addresses=BusInterfaceType.MirroredTarget.BaseAddresses(
+                choice=InterfaceModeMirroredTarget(
+                    base_addresses=InterfaceModeMirroredTarget.BaseAddresses(
                         remap_addresses=[
-                            BusInterfaceType.MirroredTarget.BaseAddresses.RemapAddresses(
+                            InterfaceModeMirroredTarget.BaseAddresses.RemapAddresses(
                                 remap_address=UnsignedLongintExpression(
                                     value='remapAddressSlv4'
                                 )
@@ -796,10 +796,10 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.MirroredTarget(
-                    base_addresses=BusInterfaceType.MirroredTarget.BaseAddresses(
+                choice=InterfaceModeMirroredTarget(
+                    base_addresses=InterfaceModeMirroredTarget.BaseAddresses(
                         remap_addresses=[
-                            BusInterfaceType.MirroredTarget.BaseAddresses.RemapAddresses(
+                            InterfaceModeMirroredTarget.BaseAddresses.RemapAddresses(
                                 remap_address=UnsignedLongintExpression(
                                     value='remapAddressSlv5'
                                 )
@@ -917,10 +917,10 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.MirroredTarget(
-                    base_addresses=BusInterfaceType.MirroredTarget.BaseAddresses(
+                choice=InterfaceModeMirroredTarget(
+                    base_addresses=InterfaceModeMirroredTarget.BaseAddresses(
                         remap_addresses=[
-                            BusInterfaceType.MirroredTarget.BaseAddresses.RemapAddresses(
+                            InterfaceModeMirroredTarget.BaseAddresses.RemapAddresses(
                                 remap_address=UnsignedLongintExpression(
                                     value='remapAddressSlv6'
                                 )
@@ -1038,10 +1038,10 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.MirroredTarget(
-                    base_addresses=BusInterfaceType.MirroredTarget.BaseAddresses(
+                choice=InterfaceModeMirroredTarget(
+                    base_addresses=InterfaceModeMirroredTarget.BaseAddresses(
                         remap_addresses=[
-                            BusInterfaceType.MirroredTarget.BaseAddresses.RemapAddresses(
+                            InterfaceModeMirroredTarget.BaseAddresses.RemapAddresses(
                                 remap_address=UnsignedLongintExpression(
                                     value='remapAddressSlv7'
                                 )

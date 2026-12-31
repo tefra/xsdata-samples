@@ -135,6 +135,7 @@ from netex.models.ticketing_service_facility_enumeration import TicketingService
 from netex.models.ticketing_service_facility_list import TicketingServiceFacilityList
 from netex.models.timetable_frame import TimetableFrame
 from netex.models.timetable_frame_ref import TimetableFrameRef
+from netex.models.topic_temporal_scope_group_selection_validity_conditions import TopicTemporalScopeGroupSelectionValidityConditions
 from netex.models.trailing_element_type_ref import TrailingElementTypeRef
 from netex.models.train import Train
 from netex.models.train_block import TrainBlock
@@ -180,7 +181,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice=NetworkFrameTopicStructure.SelectionValidityConditions(
+                    choice=TopicTemporalScopeGroupSelectionValidityConditions(
                         validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='bbd:TIM_23_O',

@@ -4,6 +4,7 @@ from ipxact.models.direction import Direction
 from ipxact.models.library_ref_type import LibraryRefType
 from ipxact.models.qualifier_type import QualifierType
 from ipxact.models.wire import Wire
+from ipxact.models.wire_port_width import WirePortWidth
 
 
 obj = AbstractionDefinition(
@@ -35,13 +36,13 @@ obj = AbstractionDefinition(
                         is_clock=True
                     ),
                     on_initiator=Wire.OnInitiator(
-                        width=Wire.OnInitiator.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.OUT
                     ),
                     on_target=Wire.OnTarget(
-                        width=Wire.OnTarget.Width(
+                        width=WirePortWidth(
                             value='1'
                         ),
                         direction=Direction.IN

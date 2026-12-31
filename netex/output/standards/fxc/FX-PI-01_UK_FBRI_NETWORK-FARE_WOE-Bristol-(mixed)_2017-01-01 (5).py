@@ -148,13 +148,13 @@ from netex.models.multilingual_string import MultilingualString
 from netex.models.name_of_class import NameOfClass
 from netex.models.network_filter_by_value_structure import NetworkFilterByValueStructure
 from netex.models.network_frame_topic_structure import NetworkFrameTopicStructure
-from netex.models.object_filter_by_value_structure import ObjectFilterByValueStructure
+from netex.models.object_by_value_group_object_references import ObjectByValueGroupObjectReferences
 from netex.models.offered_travel_specification import OfferedTravelSpecification
 from netex.models.operator import Operator
 from netex.models.operator_ref import OperatorRef
+from netex.models.organisation_group_validity_period import OrganisationGroupValidityPeriod
 from netex.models.organisation_ref_structure import OrganisationRefStructure
 from netex.models.organisation_type_enumeration import OrganisationTypeEnumeration
-from netex.models.organisation_version_structure import OrganisationVersionStructure
 from netex.models.organisations_in_frame_rel_structure import OrganisationsInFrameRelStructure
 from netex.models.participant_ref import ParticipantRef
 from netex.models.payment_method_enumeration import PaymentMethodEnumeration
@@ -247,12 +247,13 @@ from netex.models.time_interval_price import TimeIntervalPrice
 from netex.models.time_interval_price_ref import TimeIntervalPriceRef
 from netex.models.time_interval_ref import TimeIntervalRef
 from netex.models.time_intervals_rel_structure import TimeIntervalsRelStructure
+from netex.models.topic_temporal_scope_group_selection_validity_conditions import TopicTemporalScopeGroupSelectionValidityConditions
 from netex.models.topographic_place_ref import TopographicPlaceRef
 from netex.models.topographic_place_view import TopographicPlaceView
 from netex.models.topographic_projection_ref import TopographicProjectionRef
 from netex.models.transferability import Transferability
+from netex.models.transport_organisation_group_address import TransportOrganisationGroupAddress
 from netex.models.transport_organisation_refs_rel_structure import TransportOrganisationRefsRelStructure
-from netex.models.transport_organisation_version_structure import TransportOrganisationVersionStructure
 from netex.models.travel_credit_policy_enumeration import TravelCreditPolicyEnumeration
 from netex.models.travel_document import TravelDocument
 from netex.models.travel_documents_rel_structure import TravelDocumentsRelStructure
@@ -332,7 +333,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice=NetworkFrameTopicStructure.SelectionValidityConditions(
+                    choice=TopicTemporalScopeGroupSelectionValidityConditions(
                         validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='r1',
@@ -343,7 +344,7 @@ obj = PublicationDelivery(
                     ),
                     choice_1=[
                         NetworkFilterByValueStructure(
-                            object_references=ObjectFilterByValueStructure.ObjectReferences(
+                            object_references=ObjectByValueGroupObjectReferences(
                                 choice=[
                                     OperatorRef(
                                         value='First WoE',
@@ -19143,7 +19144,7 @@ obj = PublicationDelivery(
                                         organisation_type=[
                                             OrganisationTypeEnumeration.OPERATOR,
                                         ],
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             building_name=MultilingualString(
                                                 content=[
                                                     'Enterprise House',
@@ -25315,7 +25316,7 @@ obj = PublicationDelivery(
                                                 'UIC',
                                             ]
                                         ),
-                                        validity_period=OrganisationVersionStructure.ValidityPeriod(
+                                        validity_period=OrganisationGroupValidityPeriod(
                                             from_date=XmlDateTime(2001, 1, 1, 0, 0, 0, 0, 0),
                                             to_date=XmlDateTime(2020, 1, 1, 0, 0, 0, 0, 0)
                                         ),
@@ -25341,7 +25342,7 @@ obj = PublicationDelivery(
                                                 'Network Rail',
                                             ]
                                         ),
-                                        validity_period=OrganisationVersionStructure.ValidityPeriod(
+                                        validity_period=OrganisationGroupValidityPeriod(
                                             from_date=XmlDateTime(2003, 9, 22, 0, 0, 0, 0, 0),
                                             to_date=XmlDateTime(2020, 1, 1, 0, 0, 0, 0, 0)
                                         ),

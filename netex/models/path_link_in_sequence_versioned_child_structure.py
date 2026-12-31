@@ -9,8 +9,8 @@ from .link_in_link_sequence_versioned_child_structure import (
 from .multilingual_string import MultilingualString
 from .off_site_path_link_ref import OffSitePathLinkRef
 from .path_heading_enumeration import PathHeadingEnumeration
+from .path_link_in_sequence_group_views import PathLinkInSequenceGroupViews
 from .path_link_ref import PathLinkRef
-from .path_link_view import PathLinkView
 from .site_path_link_ref import SitePathLinkRef
 from .transition_enumeration import TransitionEnumeration
 
@@ -108,20 +108,10 @@ class PathLinkInSequenceVersionedChildStructure(
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    views: PathLinkInSequenceVersionedChildStructure.Views | None = field(
+    views: PathLinkInSequenceGroupViews | None = field(
         default=None,
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Views:
-        path_link_view: PathLinkView = field(
-            metadata={
-                "name": "PathLinkView",
-                "type": "Element",
-                "namespace": "http://www.netex.org.uk/netex",
-            }
-        )

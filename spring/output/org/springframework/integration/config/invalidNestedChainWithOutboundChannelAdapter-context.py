@@ -1,5 +1,6 @@
 from spring.models.org.springframework.schema.beans import Beans
 from spring.models.org.springframework.schema.integration import Chain
+from spring.models.org.springframework.schema.integration import ChainElementsGroupChain
 from spring.models.org.springframework.schema.integration import LoggingChannelAdapterTypeChain
 
 
@@ -7,7 +8,7 @@ obj = Beans(
     choice=[
         Chain(
             choice=[
-                Chain.ChainInner(
+                ChainElementsGroupChain(
                     outbound_channel_adapter_or_logging_channel_adapter=LoggingChannelAdapterTypeChain(
 
                     )

@@ -31,9 +31,9 @@ from netex.models.entity_in_version_structure import ValidityConditionsRelStruct
 from netex.models.general_version_frame_structure import CompositeFrame
 from netex.models.general_version_frame_structure import FramesRelStructure
 from netex.models.group_of_services import GroupOfServices
+from netex.models.group_of_services_common_group_day_types import GroupOfServicesCommonGroupDayTypes
 from netex.models.group_of_services_member_structure import GroupOfServicesMemberStructure
 from netex.models.group_of_services_members_rel_structure import GroupOfServicesMembersRelStructure
-from netex.models.group_of_services_version_structure import GroupOfServicesVersionStructure
 from netex.models.groups_of_services_in_frame_rel_structure import GroupsOfServicesInFrameRelStructure
 from netex.models.holiday_type_enumeration import HolidayTypeEnumeration
 from netex.models.journey_pattern_refs_rel_structure import JourneyPatternRefsRelStructure
@@ -109,6 +109,7 @@ from netex.models.timing_point_ref_structure import TimingPointRefStructure
 from netex.models.timing_point_status_enumeration import TimingPointStatusEnumeration
 from netex.models.timing_points_in_frame_rel_structure import TimingPointsInFrameRelStructure
 from netex.models.timing_points_in_journey_pattern_rel_structure import TimingPointsInJourneyPatternRelStructure
+from netex.models.topic_temporal_scope_group_selection_validity_conditions import TopicTemporalScopeGroupSelectionValidityConditions
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
 from netex.models.via_versioned_child_structure import ViaVersionedChildStructure
 from netex.models.vias_rel_structure import ViasRelStructure
@@ -132,7 +133,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice=NetworkFrameTopicStructure.SelectionValidityConditions(
+                    choice=TopicTemporalScopeGroupSelectionValidityConditions(
                         validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='hde:CAL_02',
@@ -3117,7 +3118,7 @@ obj = PublicationDelivery(
                                                 'Line 24    Monday to Friday timetable - Outbound services ',
                                             ]
                                         ),
-                                        day_types=GroupOfServicesVersionStructure.DayTypes(
+                                        day_types=GroupOfServicesCommonGroupDayTypes(
                                             day_type_ref=[
                                                 DayTypeRefStructure(
                                                     value='',
@@ -3209,7 +3210,7 @@ obj = PublicationDelivery(
                                                 'Line 24 EXPRESS    Monday to Friday timetable - Outbound services ',
                                             ]
                                         ),
-                                        day_types=GroupOfServicesVersionStructure.DayTypes(
+                                        day_types=GroupOfServicesCommonGroupDayTypes(
                                             day_type_ref=[
                                                 DayTypeRefStructure(
                                                     value='',

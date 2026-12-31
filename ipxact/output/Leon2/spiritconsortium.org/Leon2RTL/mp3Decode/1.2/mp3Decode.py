@@ -3,11 +3,9 @@ from ipxact.models.access import Access
 from ipxact.models.access_policies import AccessPolicies
 from ipxact.models.access_type import AccessType
 from ipxact.models.address_block import AddressBlock
-from ipxact.models.address_block_type import AddressBlockType
 from ipxact.models.array import Array
 from ipxact.models.base_address import BaseAddress
 from ipxact.models.bus_interface import BusInterface
-from ipxact.models.bus_interface_type import BusInterfaceType
 from ipxact.models.bus_interfaces import BusInterfaces
 from ipxact.models.component import Component
 from ipxact.models.component_instantiation_type import ComponentInstantiationType
@@ -18,12 +16,15 @@ from ipxact.models.dim import Dim
 from ipxact.models.enumerated_value_type import EnumeratedValueType
 from ipxact.models.enumerated_values import EnumeratedValues
 from ipxact.models.extended_vectors_type import ExtendedVectorsType
+from ipxact.models.field_data_field_access_policies import FieldDataFieldAccessPolicies
+from ipxact.models.field_definition_group_resets import FieldDefinitionGroupResets
 from ipxact.models.field_type import FieldType
 from ipxact.models.file import File
 from ipxact.models.file_set import FileSet
 from ipxact.models.file_set_ref import FileSetRef
 from ipxact.models.file_sets import FileSets
 from ipxact.models.file_type import FileType
+from ipxact.models.interface_mode_target import InterfaceModeTarget
 from ipxact.models.ipxact_uri import IpxactUri
 from ipxact.models.language_type import LanguageType
 from ipxact.models.left import Left
@@ -34,6 +35,7 @@ from ipxact.models.model import Model
 from ipxact.models.model_type import ModelType
 from ipxact.models.port import Port
 from ipxact.models.port_wire_type import PortWireType
+from ipxact.models.register_data_register import RegisterDataRegister
 from ipxact.models.reset import Reset
 from ipxact.models.right import Right
 from ipxact.models.simple_file_type import SimpleFileType
@@ -85,7 +87,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
 
                 )
             ),
@@ -121,7 +123,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
 
                 )
             ),
@@ -261,7 +263,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
                     memory_map_ref_or_transparent_bridge=[
                         MemoryMapRef(
                             memory_map_ref='ambaAHB'
@@ -296,7 +298,7 @@ obj = Component(
                                     ),
                                 ]
                             ),
-                            AddressBlockType.Register(
+                            RegisterDataRegister(
                                 name='datain',
                                 address_offset=UnsignedLongintExpression(
                                     value="'h0"
@@ -327,7 +329,7 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='32'
                                             ),
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -336,9 +338,9 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
@@ -351,7 +353,7 @@ obj = Component(
                                     ),
                                 ]
                             ),
-                            AddressBlockType.Register(
+                            RegisterDataRegister(
                                 name='control0',
                                 address_offset=UnsignedLongintExpression(
                                     value="'h4"
@@ -382,7 +384,7 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='31'
                                             ),
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -391,9 +393,9 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
@@ -416,7 +418,7 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='1'
                                             ),
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -425,9 +427,9 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
@@ -462,7 +464,7 @@ obj = Component(
                                     ),
                                 ]
                             ),
-                            AddressBlockType.Register(
+                            RegisterDataRegister(
                                 name='memory1',
                                 array=Array(
                                     dim=[
@@ -503,7 +505,7 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='8'
                                             ),
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -512,9 +514,9 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_WRITE
@@ -527,7 +529,7 @@ obj = Component(
                                     ),
                                 ]
                             ),
-                            AddressBlockType.Register(
+                            RegisterDataRegister(
                                 name='IDReg',
                                 description=Description(
                                     value='ID register'
@@ -558,7 +560,7 @@ obj = Component(
                                             UnsignedPositiveIntExpression(
                                                 value='32'
                                             ),
-                                            FieldType.Resets(
+                                            FieldDefinitionGroupResets(
                                                 reset=[
                                                     Reset(
                                                         value=UnsignedBitVectorExpression(
@@ -567,9 +569,9 @@ obj = Component(
                                                     ),
                                                 ]
                                             ),
-                                            FieldType.FieldAccessPolicies(
+                                            FieldDataFieldAccessPolicies(
                                                 field_access_policy=[
-                                                    FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                    FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                         choice=[
                                                             Access(
                                                                 value=AccessType.READ_ONLY

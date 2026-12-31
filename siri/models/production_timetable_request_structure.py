@@ -10,10 +10,12 @@ from siri.models.include_interchanges import IncludeInterchanges
 from siri.models.include_journey_relations import IncludeJourneyRelations
 from siri.models.include_train_formations import IncludeTrainFormations
 from siri.models.include_translations import IncludeTranslations
-from siri.models.line_direction_structure import LineDirectionStructure
 from siri.models.operator_ref_structure import OperatorRefStructure
 from siri.models.product_category_ref_structure import (
     ProductCategoryRefStructure,
+)
+from siri.models.production_timetable_topic_group_lines import (
+    ProductionTimetableTopicGroupLines,
 )
 from siri.models.stop_point_ref_structure import StopPointRefStructure
 from siri.models.timetable_validity_period import TimetableValidityPeriod
@@ -81,7 +83,7 @@ class ProductionTimetableRequestStructure(
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    lines: ProductionTimetableRequestStructure.Lines | None = field(
+    lines: ProductionTimetableTopicGroupLines | None = field(
         default=None,
         metadata={
             "name": "Lines",
@@ -177,20 +179,3 @@ class ProductionTimetableRequestStructure(
             "type": "Attribute",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Lines:
-        """
-        :ivar line_direction: Include only vehicles along the given
-            LINE.
-        """
-
-        line_direction: list[LineDirectionStructure] = field(
-            default_factory=list,
-            metadata={
-                "name": "LineDirection",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-                "min_occurs": 1,
-            },
-        )

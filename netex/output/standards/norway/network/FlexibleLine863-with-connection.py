@@ -31,6 +31,7 @@ from netex.models.entity_in_version_structure import ValidBetween
 from netex.models.entity_in_version_structure import ValidityConditionsRelStructure
 from netex.models.exterior import Exterior
 from netex.models.flexible_area import FlexibleArea
+from netex.models.flexible_areas_group_areas import FlexibleAreasGroupAreas
 from netex.models.flexible_line import FlexibleLine
 from netex.models.flexible_line_ref import FlexibleLineRef
 from netex.models.flexible_line_type_enumeration import FlexibleLineTypeEnumeration
@@ -38,7 +39,6 @@ from netex.models.flexible_line_version_structure import FlexibleLineVersionStru
 from netex.models.flexible_stop_assignment import FlexibleStopAssignment
 from netex.models.flexible_stop_place import FlexibleStopPlace
 from netex.models.flexible_stop_place_ref import FlexibleStopPlaceRef
-from netex.models.flexible_stop_place_version_structure import FlexibleStopPlaceVersionStructure
 from netex.models.flexible_stop_places_in_frame_rel_structure import FlexibleStopPlacesInFrameRelStructure
 from netex.models.general_version_frame_structure import CompositeFrame
 from netex.models.general_version_frame_structure import FramesRelStructure
@@ -291,7 +291,7 @@ obj = PublicationDelivery(
                                             ]
                                         ),
                                         transport_mode=AllPublicTransportModesEnumeration.BUS,
-                                        areas=FlexibleStopPlaceVersionStructure.Areas(
+                                        areas=FlexibleAreasGroupAreas(
                                             choice=[
                                                 FlexibleArea(
                                                     id='NHR:FlexibleArea:ID-HANABORG-NORD-AREA',

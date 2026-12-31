@@ -1,12 +1,11 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import ForwardRef
 
 from ipxact.models.access_policies import AccessPolicies
 from ipxact.models.address_unit_bits import AddressUnitBits
 from ipxact.models.banked_block_type import BankedBlockType
-from ipxact.models.banked_definition_bank_type import BankedDefinitionBankType
+from ipxact.models.banked_definition_bank_type import BankDefinitionBaseBank
 from ipxact.models.description import Description
 from ipxact.models.display_name import DisplayName
 from ipxact.models.parameters import Parameters
@@ -78,7 +77,7 @@ class BankDefinitions:
             },
         )
         address_block_or_bank: list[
-            BankedBlockType | BankDefinitions.BankDefinition.Bank
+            BankedBlockType | BankDefinitionBaseBank
         ] = field(
             default_factory=list,
             metadata={
@@ -90,9 +89,7 @@ class BankDefinitions:
                     },
                     {
                         "name": "bank",
-                        "type": ForwardRef(
-                            "BankDefinitions.BankDefinition.Bank"
-                        ),
+                        "type": BankDefinitionBaseBank,
                     },
                 ),
                 "min_occurs": 1,
@@ -145,13 +142,3 @@ class BankDefinitions:
                 "id": True,
             },
         )
-
-        @dataclass(kw_only=True)
-        class Bank(BankedDefinitionBankType):
-            vendor_extensions: VendorExtensions | None = field(
-                default=None,
-                metadata={
-                    "name": "vendorExtensions",
-                    "type": "Element",
-                },
-            )

@@ -1,6 +1,5 @@
 from ipxact.models.abstraction_types import AbstractionTypes
 from ipxact.models.bus_interface import BusInterface
-from ipxact.models.bus_interface_type import BusInterfaceType
 from ipxact.models.bus_interfaces import BusInterfaces
 from ipxact.models.channels import Channels
 from ipxact.models.component import Component
@@ -13,6 +12,7 @@ from ipxact.models.file_set import FileSet
 from ipxact.models.file_set_ref import FileSetRef
 from ipxact.models.file_sets import FileSets
 from ipxact.models.file_type import FileType
+from ipxact.models.interface_mode_mirrored_target import InterfaceModeMirroredTarget
 from ipxact.models.ipxact_uri import IpxactUri
 from ipxact.models.language_type import LanguageType
 from ipxact.models.model import Model
@@ -156,7 +156,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.MirroredTarget(
+                choice=InterfaceModeMirroredTarget(
 
                 )
             ),
@@ -200,7 +200,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.MirroredTarget(
+                choice=InterfaceModeMirroredTarget(
 
                 )
             ),

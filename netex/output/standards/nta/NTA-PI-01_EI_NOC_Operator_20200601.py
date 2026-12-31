@@ -14,6 +14,7 @@ from netex.models.entity_in_version_structure import ValidBetween
 from netex.models.general_version_frame_structure import CompositeFrame
 from netex.models.general_version_frame_structure import FramesRelStructure
 from netex.models.multilingual_string import MultilingualString
+from netex.models.network_filter_by_value_group_places import NetworkFilterByValueGroupPlaces
 from netex.models.network_filter_by_value_structure import NetworkFilterByValueStructure
 from netex.models.network_frame_request_policy_structure import NetworkFrameRequestPolicyStructure
 from netex.models.network_frame_topic_structure import NetworkFrameTopicStructure
@@ -31,8 +32,9 @@ from netex.models.responsibility_set import ResponsibilitySet
 from netex.models.responsibility_set_ref_structure import ResponsibilitySetRefStructure
 from netex.models.responsibility_sets_in_frame_rel_structure import ResponsibilitySetsInFrameRelStructure
 from netex.models.stakeholder_role_type_enumeration import StakeholderRoleTypeEnumeration
+from netex.models.topic_temporal_scope_group_selection_validity_conditions import TopicTemporalScopeGroupSelectionValidityConditions
 from netex.models.topographic_place_ref import TopographicPlaceRef
-from netex.models.transport_organisation_version_structure import TransportOrganisationVersionStructure
+from netex.models.transport_organisation_group_address import TransportOrganisationGroupAddress
 from netex.models.type_of_frame_ref import TypeOfFrameRef
 from netex.models.version_frame_defaults_structure import VersionFrameDefaultsStructure
 from xsdata.models.datatype import XmlDateTime
@@ -57,7 +59,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice=NetworkFrameTopicStructure.SelectionValidityConditions(
+                    choice=TopicTemporalScopeGroupSelectionValidityConditions(
                         validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='r1',
@@ -72,7 +74,7 @@ obj = PublicationDelivery(
                     ),
                     choice_1=[
                         NetworkFilterByValueStructure(
-                            places=NetworkFilterByValueStructure.Places(
+                            places=NetworkFilterByValueGroupPlaces(
                                 choice=[
                                     TopographicPlaceRef(
                                         value='',
@@ -234,7 +236,7 @@ obj = PublicationDelivery(
                                             email='info@luas.ie',
                                             phone='1850 300 604'
                                         ),
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             id='noc:TII',
                                             version='2',
                                             address_line1=MultilingualString(

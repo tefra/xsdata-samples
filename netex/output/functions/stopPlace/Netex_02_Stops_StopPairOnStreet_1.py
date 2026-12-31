@@ -20,9 +20,10 @@ from netex.models.lighting_enumeration import LightingEnumeration
 from netex.models.limitation_status_enumeration import LimitationStatusEnumeration
 from netex.models.location_structure_2 import LocationStructure2
 from netex.models.multilingual_string import MultilingualString
+from netex.models.network_filter_by_value_group_places import NetworkFilterByValueGroupPlaces
 from netex.models.network_filter_by_value_structure import NetworkFilterByValueStructure
 from netex.models.network_frame_topic_structure import NetworkFrameTopicStructure
-from netex.models.object_filter_by_value_structure import ObjectFilterByValueStructure
+from netex.models.object_by_value_group_object_references import ObjectByValueGroupObjectReferences
 from netex.models.participant_ref import ParticipantRef
 from netex.models.passenger_information_equipment import PassengerInformationEquipment
 from netex.models.passenger_stop_assignment import PassengerStopAssignment
@@ -81,7 +82,7 @@ obj = PublicationDelivery(
                     choice=EmptyType2.VALUE,
                     choice_1=[
                         NetworkFilterByValueStructure(
-                            object_references=ObjectFilterByValueStructure.ObjectReferences(
+                            object_references=ObjectByValueGroupObjectReferences(
                                 choice=[
                                     TopographicPlaceRef(
                                         value='',
@@ -89,7 +90,7 @@ obj = PublicationDelivery(
                                     ),
                                 ]
                             ),
-                            places=NetworkFilterByValueStructure.Places(
+                            places=NetworkFilterByValueGroupPlaces(
                                 choice=[
                                     TopographicPlaceRef(
                                         value='',

@@ -8,7 +8,7 @@ from tpdb.models.var import Var
 
 
 @dataclass(kw_only=True)
-class LhsFunapp:
+class TermFunapp:
     class Meta:
         global_type = False
 
@@ -17,7 +17,7 @@ class LhsFunapp:
             "type": "Element",
         }
     )
-    arg: list[LhsFunappArg] = field(
+    arg: list[TermFunappArg] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -26,7 +26,7 @@ class LhsFunapp:
 
 
 @dataclass(kw_only=True)
-class LhsLambda:
+class TermLambda:
     """
     :ivar var:
     :ivar type_value:
@@ -53,20 +53,20 @@ class LhsLambda:
             "type": "Element",
         }
     )
-    funapp: LhsFunapp | None = field(
+    funapp: TermFunapp | None = field(
         default=None,
         metadata={
             "type": "Element",
         },
     )
-    lambda_value: LhsLambda | None = field(
+    lambda_value: TermLambda | None = field(
         default=None,
         metadata={
             "name": "lambda",
             "type": "Element",
         },
     )
-    application: LhsApplication | None = field(
+    application: TermApplication | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -75,7 +75,7 @@ class LhsLambda:
 
 
 @dataclass(kw_only=True)
-class LhsApplication:
+class TermApplication:
     """
     :ivar funapp:
     :ivar var:
@@ -87,7 +87,7 @@ class LhsApplication:
     class Meta:
         global_type = False
 
-    funapp: list[LhsFunapp] = field(
+    funapp: list[TermFunapp] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -101,7 +101,7 @@ class LhsApplication:
             "max_occurs": 2,
         },
     )
-    lambda_value: list[LhsLambda] = field(
+    lambda_value: list[TermLambda] = field(
         default_factory=list,
         metadata={
             "name": "lambda",
@@ -109,7 +109,7 @@ class LhsApplication:
             "max_occurs": 2,
         },
     )
-    application: list[LhsApplication] = field(
+    application: list[TermApplication] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -119,7 +119,7 @@ class LhsApplication:
 
 
 @dataclass(kw_only=True)
-class LhsFunappArg:
+class TermFunappArg:
     """
     :ivar funapp:
     :ivar var:
@@ -131,7 +131,7 @@ class LhsFunappArg:
     class Meta:
         global_type = False
 
-    funapp: LhsFunapp | None = field(
+    funapp: TermFunapp | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -143,14 +143,14 @@ class LhsFunappArg:
             "type": "Element",
         },
     )
-    lambda_value: LhsLambda | None = field(
+    lambda_value: TermLambda | None = field(
         default=None,
         metadata={
             "name": "lambda",
             "type": "Element",
         },
     )
-    application: LhsApplication | None = field(
+    application: TermApplication | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -79,6 +79,9 @@ from sabre.models.exchange_air_search_prefs_type import (
     ExchangeAirSearchPrefsType,
 )
 from sabre.models.exchange_fare_type import ExchangeFareType
+from sabre.models.exchange_origin_destination_flight_fare_group_fare import (
+    ExchangeOriginDestinationFlightFareGroupFare,
+)
 from sabre.models.exchange_origin_destination_flight_type import (
     ExchangeOriginDestinationFlightType,
 )
@@ -134,6 +137,10 @@ from sabre.models.maximum_stay_return_type import MaximumStayReturnType
 from sabre.models.message_class_type import MessageClassType
 from sabre.models.mileage_display_type import MileageDisplayType
 from sabre.models.multi_ticket_display_policy import MultiTicketDisplayPolicy
+from sabre.models.multiple_dates_group_day import MultipleDatesGroupDay
+from sabre.models.multiple_dates_group_days_range import (
+    MultipleDatesGroupDaysRange,
+)
 from sabre.models.num_trips_type import NumTripsType
 from sabre.models.obfee_type import ObfeeType
 from sabre.models.ocfee_type import OcfeeType
@@ -144,6 +151,36 @@ from sabre.models.operating_airline_type import OperatingAirlineType
 from sabre.models.options_per_date_pair_type import OptionsPerDatePairType
 from sabre.models.origin_destination_flight_type import (
     OriginDestinationFlightType,
+)
+from sabre.models.origin_destination_information_tpa_extensions_group_alternate_time import (
+    OriginDestinationInformationTpaExtensionsGroupAlternateTime,
+)
+from sabre.models.origin_destination_information_tpa_extensions_group_connection_time import (
+    OriginDestinationInformationTpaExtensionsGroupConnectionTime,
+)
+from sabre.models.origin_destination_information_tpa_extensions_group_date_flexibility import (
+    OriginDestinationInformationTpaExtensionsGroupDateFlexibility,
+)
+from sabre.models.origin_destination_information_tpa_extensions_group_max_one_way_options import (
+    OriginDestinationInformationTpaExtensionsGroupMaxOneWayOptions,
+)
+from sabre.models.origin_destination_information_tpa_extensions_group_num_one_way_options import (
+    OriginDestinationInformationTpaExtensionsGroupNumOneWayOptions,
+)
+from sabre.models.origin_destination_information_tpa_extensions_group_segment_type import (
+    OriginDestinationInformationTpaExtensionsGroupSegmentType,
+)
+from sabre.models.origin_destination_information_tpa_extensions_group_segment_type_code import (
+    OriginDestinationInformationTpaExtensionsGroupSegmentTypeCode,
+)
+from sabre.models.origin_destination_information_tpa_extensions_group_sister_destination_mileage import (
+    OriginDestinationInformationTpaExtensionsGroupSisterDestinationMileage,
+)
+from sabre.models.origin_destination_information_tpa_extensions_group_sister_origin_mileage import (
+    OriginDestinationInformationTpaExtensionsGroupSisterOriginMileage,
+)
+from sabre.models.origin_destination_information_tpa_extensions_group_total_travel_time import (
+    OriginDestinationInformationTpaExtensionsGroupTotalTravelTime,
 )
 from sabre.models.origin_destination_information_type import (
     OriginDestinationInformationType,
@@ -202,7 +239,6 @@ from sabre.models.routing_definition_type import RoutingDefinitionType
 from sabre.models.routing_leg_type import RoutingLegType
 from sabre.models.rule_info_type import RuleInfoType
 from sabre.models.seat_status_sim_type import SeatStatusSimType
-from sabre.models.segment_type_code import SegmentTypeCode
 from sabre.models.selling_fare_data_type import SellingFareDataType
 from sabre.models.side_trip_type import SideTripType
 from sabre.models.single_vendor_ind_group_single_vendor_ind import (
@@ -229,6 +265,21 @@ from sabre.models.ticketing_info_rs_type import TicketingInfoRsType
 from sabre.models.tickets_pricing_type import TicketsPricingType
 from sabre.models.transaction_type import TransactionType
 from sabre.models.travel_date_time_type import TravelDateTimeType
+from sabre.models.travel_preferences_tpa_extensions_online_interline_indicator_group_interline_indicator import (
+    TravelPreferencesTpaExtensionsOnlineInterlineIndicatorGroupInterlineIndicator,
+)
+from sabre.models.travel_preferences_tpa_extensions_online_interline_indicator_group_online_indicator import (
+    TravelPreferencesTpaExtensionsOnlineInterlineIndicatorGroupOnlineIndicator,
+)
+from sabre.models.travel_preferences_tpa_extensions_taxes_group_exempt_all_taxes import (
+    TravelPreferencesTpaExtensionsTaxesGroupExemptAllTaxes,
+)
+from sabre.models.travel_preferences_tpa_extensions_taxes_group_exempt_all_taxes_and_fees import (
+    TravelPreferencesTpaExtensionsTaxesGroupExemptAllTaxesAndFees,
+)
+from sabre.models.travel_preferences_tpa_extensions_taxes_group_taxes import (
+    TravelPreferencesTpaExtensionsTaxesGroupTaxes,
+)
 from sabre.models.traveler_count_type import TravelerCountType
 from sabre.models.traveler_info_summary_tpa_extensions_type import (
     TravelerInfoSummaryTpaExtensionsType,
@@ -313,6 +364,7 @@ __all__ = [
     "ErrorsType",
     "ExchangeAirSearchPrefsType",
     "ExchangeFareType",
+    "ExchangeOriginDestinationFlightFareGroupFare",
     "ExchangeOriginDestinationFlightType",
     "ExchangeOriginDestinationInformationType",
     "ExchangePostype",
@@ -352,6 +404,8 @@ __all__ = [
     "MessageClassType",
     "MileageDisplayType",
     "MultiTicketDisplayPolicy",
+    "MultipleDatesGroupDay",
+    "MultipleDatesGroupDaysRange",
     "NumTripsType",
     "ObfeeType",
     "OcfeeType",
@@ -359,6 +413,16 @@ __all__ = [
     "OperatingAirlineType",
     "OptionsPerDatePairType",
     "OriginDestinationFlightType",
+    "OriginDestinationInformationTpaExtensionsGroupAlternateTime",
+    "OriginDestinationInformationTpaExtensionsGroupConnectionTime",
+    "OriginDestinationInformationTpaExtensionsGroupDateFlexibility",
+    "OriginDestinationInformationTpaExtensionsGroupMaxOneWayOptions",
+    "OriginDestinationInformationTpaExtensionsGroupNumOneWayOptions",
+    "OriginDestinationInformationTpaExtensionsGroupSegmentType",
+    "OriginDestinationInformationTpaExtensionsGroupSegmentTypeCode",
+    "OriginDestinationInformationTpaExtensionsGroupSisterDestinationMileage",
+    "OriginDestinationInformationTpaExtensionsGroupSisterOriginMileage",
+    "OriginDestinationInformationTpaExtensionsGroupTotalTravelTime",
     "OriginDestinationInformationType",
     "OriginDestinationOptionType",
     "OtaAirLowFareSearchRq",
@@ -398,7 +462,6 @@ __all__ = [
     "RoutingLegType",
     "RuleInfoType",
     "SeatStatusSimType",
-    "SegmentTypeCode",
     "SellingFareDataType",
     "SideTripType",
     "SingleVendorIndGroupSingleVendorInd",
@@ -421,6 +484,11 @@ __all__ = [
     "TicketsPricingType",
     "TransactionType",
     "TravelDateTimeType",
+    "TravelPreferencesTpaExtensionsOnlineInterlineIndicatorGroupInterlineIndicator",
+    "TravelPreferencesTpaExtensionsOnlineInterlineIndicatorGroupOnlineIndicator",
+    "TravelPreferencesTpaExtensionsTaxesGroupExemptAllTaxes",
+    "TravelPreferencesTpaExtensionsTaxesGroupExemptAllTaxesAndFees",
+    "TravelPreferencesTpaExtensionsTaxesGroupTaxes",
     "TravelerCountType",
     "TravelerInfoSummaryTpaExtensionsType",
     "TravelerInfoSummaryType",

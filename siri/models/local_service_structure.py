@@ -6,8 +6,8 @@ from siri.models.extensions_2 import Extensions2
 from siri.models.installed_equipment_structure import (
     InstalledEquipmentStructure,
 )
-from siri.models.service_feature_ref_structure import (
-    ServiceFeatureRefStructure,
+from siri.models.local_service_group_feature_refs import (
+    LocalServiceGroupFeatureRefs,
 )
 from siri.models.validity_conditions_structure import (
     ValidityConditionsStructure,
@@ -35,7 +35,7 @@ class LocalServiceStructure(InstalledEquipmentStructure):
             "namespace": "http://www.ifopt.org.uk/ifopt",
         },
     )
-    feature_refs: LocalServiceStructure.FeatureRefs | None = field(
+    feature_refs: LocalServiceGroupFeatureRefs | None = field(
         default=None,
         metadata={
             "name": "FeatureRefs",
@@ -51,18 +51,3 @@ class LocalServiceStructure(InstalledEquipmentStructure):
             "namespace": "http://www.ifopt.org.uk/ifopt",
         },
     )
-
-    @dataclass(kw_only=True)
-    class FeatureRefs:
-        """
-        :ivar feature_ref: Features of LOCAL SERVICE.
-        """
-
-        feature_ref: list[ServiceFeatureRefStructure] = field(
-            default_factory=list,
-            metadata={
-                "name": "FeatureRef",
-                "type": "Element",
-                "namespace": "http://www.ifopt.org.uk/ifopt",
-            },
-        )

@@ -11,8 +11,8 @@ from netex.models.call import Call
 from netex.models.calls_rel_structure import CallsRelStructure
 from netex.models.charging_moment import ChargingMoment
 from netex.models.class_in_frame import ClassInFrame
+from netex.models.class_in_frame_group_relationships import ClassInFrameGroupRelationships
 from netex.models.class_in_frame_ref import ClassInFrameRef
-from netex.models.class_in_frame_structure import ClassInFrameStructure
 from netex.models.class_ref_structure import ClassRefStructure
 from netex.models.class_ref_type_enumeration import ClassRefTypeEnumeration
 from netex.models.class_relationship_in_frame import ClassRelationshipInFrame
@@ -3630,7 +3630,7 @@ obj = PublicationDelivery(
                                                                         ),
                                                                         ClassInFrame(
                                                                             class_ref_type=ClassRefTypeEnumeration.MEMBERS,
-                                                                            relationships=ClassInFrameStructure.Relationships(
+                                                                            relationships=ClassInFrameGroupRelationships(
                                                                                 class_relationship_in_frame=[
                                                                                     ClassRelationshipInFrame(
                                                                                         relationship_ref=RelationshipRef(
@@ -3664,7 +3664,7 @@ obj = PublicationDelivery(
                                                                     class_in_frame_ref_or_class_in_frame=[
                                                                         ClassInFrame(
                                                                             class_ref_type=ClassRefTypeEnumeration.MEMBERS,
-                                                                            relationships=ClassInFrameStructure.Relationships(
+                                                                            relationships=ClassInFrameGroupRelationships(
                                                                                 class_relationship_in_frame=[
                                                                                     ClassRelationshipInFrame(
                                                                                         relationship_ref=RelationshipRef(
@@ -3681,7 +3681,7 @@ obj = PublicationDelivery(
                                                                         ),
                                                                         ClassInFrame(
                                                                             class_ref_type=ClassRefTypeEnumeration.MEMBERS,
-                                                                            relationships=ClassInFrameStructure.Relationships(
+                                                                            relationships=ClassInFrameGroupRelationships(
                                                                                 class_relationship_in_frame=[
                                                                                     ClassRelationshipInFrame(
                                                                                         relationship_ref=RelationshipRef(
@@ -3698,7 +3698,7 @@ obj = PublicationDelivery(
                                                                         ),
                                                                         ClassInFrame(
                                                                             class_ref_type=ClassRefTypeEnumeration.MEMBERS,
-                                                                            relationships=ClassInFrameStructure.Relationships(
+                                                                            relationships=ClassInFrameGroupRelationships(
                                                                                 class_relationship_in_frame=[
                                                                                     ClassRelationshipInFrame(
                                                                                         relationship_ref=RelationshipRef(
@@ -3715,7 +3715,7 @@ obj = PublicationDelivery(
                                                                         ),
                                                                         ClassInFrame(
                                                                             class_ref_type=ClassRefTypeEnumeration.MEMBERS,
-                                                                            relationships=ClassInFrameStructure.Relationships(
+                                                                            relationships=ClassInFrameGroupRelationships(
                                                                                 class_relationship_in_frame=[
                                                                                     ClassRelationshipInFrame(
                                                                                         relationship_ref=RelationshipRef(

@@ -1,6 +1,5 @@
 from ipxact.models.abstraction_types import AbstractionTypes
 from ipxact.models.bus_interface import BusInterface
-from ipxact.models.bus_interface_type import BusInterfaceType
 from ipxact.models.bus_interfaces import BusInterfaces
 from ipxact.models.component import Component
 from ipxact.models.component_port_direction_type import ComponentPortDirectionType
@@ -11,11 +10,14 @@ from ipxact.models.file import File
 from ipxact.models.file_set import FileSet
 from ipxact.models.file_sets import FileSets
 from ipxact.models.file_type import FileType
+from ipxact.models.interface_mode_initiator import InterfaceModeInitiator
+from ipxact.models.interface_mode_mirrored_target import InterfaceModeMirroredTarget
+from ipxact.models.interface_mode_monitor import InterfaceModeMonitor
+from ipxact.models.interface_mode_monitor_interface_mode import InterfaceModeMonitorInterfaceMode
 from ipxact.models.ipxact_uri import IpxactUri
 from ipxact.models.left import Left
 from ipxact.models.model import Model
 from ipxact.models.model_type import ModelType
-from ipxact.models.monitor_interface_mode import MonitorInterfaceMode
 from ipxact.models.port import Port
 from ipxact.models.port_wire_type import PortWireType
 from ipxact.models.right import Right
@@ -335,7 +337,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.MirroredTarget(
+                choice=InterfaceModeMirroredTarget(
 
                 )
             ),
@@ -371,7 +373,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Initiator(
+                choice=InterfaceModeInitiator(
 
                 )
             ),
@@ -463,8 +465,8 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Monitor(
-                    interface_mode=MonitorInterfaceMode.TARGET
+                choice=InterfaceModeMonitor(
+                    interface_mode=InterfaceModeMonitorInterfaceMode.TARGET
                 )
             ),
         ]

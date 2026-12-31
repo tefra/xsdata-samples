@@ -21,6 +21,7 @@ from netex.models.publication_request_structure import PublicationRequestStructu
 from netex.models.resource_frame import ResourceFrame
 from netex.models.service_journey import ServiceJourney
 from netex.models.timetable_frame import TimetableFrame
+from netex.models.topic_temporal_scope_group_selection_validity_conditions import TopicTemporalScopeGroupSelectionValidityConditions
 from netex.models.type_of_frame_ref import TypeOfFrameRef
 from netex.models.vehicle import Vehicle
 from netex.models.vehicle_ref import VehicleRef
@@ -46,7 +47,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice=NetworkFrameTopicStructure.SelectionValidityConditions(
+                    choice=TopicTemporalScopeGroupSelectionValidityConditions(
                         validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='xj:cf_12',

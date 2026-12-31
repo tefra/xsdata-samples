@@ -60,6 +60,7 @@ from netex.models.sales_offer_package_ref import SalesOfferPackageRef
 from netex.models.sales_offer_packages_in_frame_rel_structure import SalesOfferPackagesInFrameRelStructure
 from netex.models.tariff import Tariff
 from netex.models.tariffs_in_frame_rel_structure import TariffsInFrameRelStructure
+from netex.models.topic_temporal_scope_group_selection_validity_conditions import TopicTemporalScopeGroupSelectionValidityConditions
 from netex.models.type_of_access_right_assignment import TypeOfAccessRightAssignment
 from netex.models.type_of_access_right_assignment_ref import TypeOfAccessRightAssignmentRef
 from netex.models.type_of_fare_product import TypeOfFareProduct
@@ -97,7 +98,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice=NetworkFrameTopicStructure.SelectionValidityConditions(
+                    choice=TopicTemporalScopeGroupSelectionValidityConditions(
                         validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='mybus:range',

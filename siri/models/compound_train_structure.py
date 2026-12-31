@@ -3,16 +3,18 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from decimal import Decimal
 
-from siri.models.facility_ref import FacilityRef
-from siri.models.facility_structure import FacilityStructure
 from siri.models.natural_language_string_structure import (
     NaturalLanguageStringStructure,
 )
-from siri.models.passenger_capacity_structure import PassengerCapacityStructure
 from siri.models.train_in_compound_train import TrainInCompoundTrain
 from siri.models.train_in_compound_train_ref import TrainInCompoundTrainRef
 from siri.models.type_of_fuel_enumeration import TypeOfFuelEnumeration
-from siri.models.vehicle_feature import VehicleFeature
+from siri.models.vehicle_type_group_facilities import (
+    VehicleTypeGroupFacilities,
+)
+from siri.models.vehicle_type_properties_group_maximum_passenger_capacities import (
+    VehicleTypePropertiesGroupMaximumPassengerCapacities,
+)
 
 __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
@@ -126,7 +128,7 @@ class CompoundTrainStructure:
         },
     )
     maximum_passenger_capacities: (
-        CompoundTrainStructure.MaximumPassengerCapacities | None
+        VehicleTypePropertiesGroupMaximumPassengerCapacities | None
     ) = field(
         default=None,
         metadata={
@@ -191,7 +193,7 @@ class CompoundTrainStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    facilities: CompoundTrainStructure.Facilities | None = field(
+    facilities: VehicleTypeGroupFacilities | None = field(
         default=None,
         metadata={
             "name": "Facilities",
@@ -227,47 +229,6 @@ class CompoundTrainStructure:
                     {
                         "name": "TrainInCompoundTrain",
                         "type": TrainInCompoundTrain,
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                ),
-                "min_occurs": 1,
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class MaximumPassengerCapacities:
-        maximum_passenger_capacity: list[PassengerCapacityStructure] = field(
-            default_factory=list,
-            metadata={
-                "name": "MaximumPassengerCapacity",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-                "min_occurs": 1,
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class Facilities:
-        vehicle_feature_or_facility_or_facility_ref: list[
-            VehicleFeature | FacilityStructure | FacilityRef
-        ] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "VehicleFeature",
-                        "type": VehicleFeature,
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                    {
-                        "name": "Facility",
-                        "type": FacilityStructure,
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                    {
-                        "name": "FacilityRef",
-                        "type": FacilityRef,
                         "namespace": "http://www.siri.org.uk/siri",
                     },
                 ),

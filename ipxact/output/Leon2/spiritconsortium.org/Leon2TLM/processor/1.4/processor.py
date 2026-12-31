@@ -2,15 +2,14 @@ from ipxact.models.abstraction_types import AbstractionTypes
 from ipxact.models.access import Access
 from ipxact.models.access_policies import AccessPolicies
 from ipxact.models.access_type import AccessType
-from ipxact.models.address_bank_type import AddressBankType
 from ipxact.models.address_block import AddressBlock
 from ipxact.models.address_spaces import AddressSpaces
 from ipxact.models.bank import Bank
 from ipxact.models.bank_alignment_type import BankAlignmentType
+from ipxact.models.banked_bank_type import BankBaseBank
 from ipxact.models.banked_block_type import BankedBlockType
 from ipxact.models.base_address import BaseAddress
 from ipxact.models.bus_interface import BusInterface
-from ipxact.models.bus_interface_type import BusInterfaceType
 from ipxact.models.bus_interfaces import BusInterfaces
 from ipxact.models.choices import Choices
 from ipxact.models.component import Component
@@ -23,6 +22,7 @@ from ipxact.models.dependency import Dependency
 from ipxact.models.description import Description
 from ipxact.models.driver import Driver
 from ipxact.models.drivers import Drivers
+from ipxact.models.field_data_field_access_policies import FieldDataFieldAccessPolicies
 from ipxact.models.field_type import FieldType
 from ipxact.models.file import File
 from ipxact.models.file_set import FileSet
@@ -32,6 +32,8 @@ from ipxact.models.file_type import FileType
 from ipxact.models.format_type import FormatType
 from ipxact.models.initiative import Initiative
 from ipxact.models.initiative_type import InitiativeType
+from ipxact.models.interface_mode_initiator import InterfaceModeInitiator
+from ipxact.models.interface_mode_target import InterfaceModeTarget
 from ipxact.models.ipxact_uri import IpxactUri
 from ipxact.models.language_type import LanguageType
 from ipxact.models.local_memory_map_type import LocalMemoryMapType
@@ -48,6 +50,7 @@ from ipxact.models.parameters import Parameters
 from ipxact.models.port import Port
 from ipxact.models.port_transactional_type import PortTransactionalType
 from ipxact.models.port_wire_type import PortWireType
+from ipxact.models.register_data_register import RegisterDataRegister
 from ipxact.models.signed_longint_expression import SignedLongintExpression
 from ipxact.models.simple_file_type import SimpleFileType
 from ipxact.models.subspace_map import SubspaceMap
@@ -105,8 +108,8 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Initiator(
-                    address_space_ref=BusInterfaceType.Initiator.AddressSpaceRef(
+                choice=InterfaceModeInitiator(
+                    address_space_ref=InterfaceModeInitiator.AddressSpaceRef(
                         address_space_ref='main_AS'
                     )
                 ),
@@ -144,7 +147,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
                     memory_map_ref_or_transparent_bridge=[
                         MemoryMapRef(
                             memory_map_ref='APB_MM'
@@ -200,7 +203,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Target(
+                choice=InterfaceModeTarget(
 
                 )
             ),
@@ -305,7 +308,7 @@ obj = Component(
                                     ]
                                 ),
                                 register_or_register_file=[
-                                    BankedBlockType.Register(
+                                    RegisterDataRegister(
                                         name='Failures',
                                         address_offset=UnsignedLongintExpression(
                                             value="'h0"
@@ -333,9 +336,9 @@ obj = Component(
                                                     UnsignedPositiveIntExpression(
                                                         value='32'
                                                     ),
-                                                    FieldType.FieldAccessPolicies(
+                                                    FieldDataFieldAccessPolicies(
                                                         field_access_policy=[
-                                                            FieldType.FieldAccessPolicies.FieldAccessPolicy(
+                                                            FieldDataFieldAccessPolicies.FieldAccessPolicy(
                                                                 choice=[
                                                                     Access(
                                                                         value=AccessType.READ_ONLY
@@ -401,7 +404,7 @@ obj = Component(
                                     ]
                                 )
                             ),
-                            AddressBankType.Bank(
+                            BankBaseBank(
                                 name='defaultid4490406',
                                 choice=[
                                     BankedBlockType(

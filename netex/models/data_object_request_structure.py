@@ -5,11 +5,11 @@ from dataclasses import dataclass, field
 from .abstract_functional_service_request_structure import (
     AbstractFunctionalServiceRequestStructure,
 )
+from .data_object_request_group_topics import DataObjectRequestGroupTopics
 from .extensions_1 import Extensions1
 from .network_frame_request_policy_structure import (
     NetworkFrameRequestPolicyStructure,
 )
-from .network_frame_topic import NetworkFrameTopic
 
 __NAMESPACE__ = "http://www.netex.org.uk/netex"
 
@@ -28,7 +28,7 @@ class DataObjectRequestStructure(AbstractFunctionalServiceRequestStructure):
         extensions:
     """
 
-    topics: DataObjectRequestStructure.Topics = field(
+    topics: DataObjectRequestGroupTopics = field(
         metadata={
             "type": "Element",
             "namespace": "http://www.netex.org.uk/netex",
@@ -50,13 +50,3 @@ class DataObjectRequestStructure(AbstractFunctionalServiceRequestStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Topics:
-        network_frame_topic: NetworkFrameTopic = field(
-            metadata={
-                "name": "NetworkFrameTopic",
-                "type": "Element",
-                "namespace": "http://www.netex.org.uk/netex",
-            }
-        )

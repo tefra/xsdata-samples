@@ -10,6 +10,12 @@ from siri.models.framed_vehicle_journey_ref_structure import (
 )
 from siri.models.line_ref import LineRef
 from siri.models.operator_ref_structure import OperatorRefStructure
+from siri.models.part_of_journey_pattern_scope_calls_between_points import (
+    PartOfJourneyPatternScopeCallsBetweenPoints,
+)
+from siri.models.part_of_journey_pattern_scope_selected_calls import (
+    PartOfJourneyPatternScopeSelectedCalls,
+)
 from siri.models.point_in_journey_pattern_ref import PointInJourneyPatternRef
 from siri.models.validity_condition_structure import ValidityConditionStructure
 from siri.models.vehicle_journey_ref import VehicleJourneyRef
@@ -84,8 +90,8 @@ class CallCancellationActionStructure:
     choice_1: (
         CallCancellationActionStructure.AllCallsBeforePointInJourneyPatterRef
         | CallCancellationActionStructure.AllCallsAfterPointInJourneyPatternRef
-        | CallCancellationActionStructure.SelectedCalls
-        | CallCancellationActionStructure.CallsBetweenPoints
+        | PartOfJourneyPatternScopeSelectedCalls
+        | PartOfJourneyPatternScopeCallsBetweenPoints
     ) = field(
         metadata={
             "type": "Elements",
@@ -106,16 +112,12 @@ class CallCancellationActionStructure:
                 },
                 {
                     "name": "SelectedCalls",
-                    "type": ForwardRef(
-                        "CallCancellationActionStructure.SelectedCalls"
-                    ),
+                    "type": PartOfJourneyPatternScopeSelectedCalls,
                     "namespace": "http://www.siri.org.uk/siri",
                 },
                 {
                     "name": "CallsBetweenPoints",
-                    "type": ForwardRef(
-                        "CallCancellationActionStructure.CallsBetweenPoints"
-                    ),
+                    "type": PartOfJourneyPatternScopeCallsBetweenPoints,
                     "namespace": "http://www.siri.org.uk/siri",
                 },
             ),
@@ -139,49 +141,6 @@ class CallCancellationActionStructure:
             "empty_value": "true",
         },
     )
-
-    @dataclass(kw_only=True)
-    class SelectedCalls:
-        """
-        :ivar point_in_journey_pattern_ref: If attribute VisitCount is
-            omitted then there will be no filtering based on VisitCount.
-            I.e. if this stop is visited several times in the same
-            vehicle journey then all those calls are affected.
-        """
-
-        point_in_journey_pattern_ref: list[PointInJourneyPatternRef] = field(
-            default_factory=list,
-            metadata={
-                "name": "PointInJourneyPatternRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-                "min_occurs": 1,
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class CallsBetweenPoints:
-        """
-        :ivar from_point_in_journey_pattern_ref: The first call at this
-            point is assumed.
-        :ivar to_point_in_journey_pattern_ref: The last call at this
-            point is assumed.
-        """
-
-        from_point_in_journey_pattern_ref: PointInJourneyPatternRef = field(
-            metadata={
-                "name": "FromPointInJourneyPatternRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            }
-        )
-        to_point_in_journey_pattern_ref: PointInJourneyPatternRef = field(
-            metadata={
-                "name": "ToPointInJourneyPatternRef",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            }
-        )
 
     @dataclass(kw_only=True)
     class AllCallsBeforePointInJourneyPatterRef(PointInJourneyPatternRef):

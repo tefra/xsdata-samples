@@ -8,11 +8,12 @@ from mathml.models.org.w3.pkg_1998.math.math_ml import Math
 from mathml.models.org.w3.pkg_1998.math.math_ml import Menclose
 from mathml.models.org.w3.pkg_1998.math.math_ml import Mi
 from mathml.models.org.w3.pkg_1998.math.math_ml import Mo
+from mathml.models.org.w3.pkg_1998.math.math_ml import SemanticsSemantics
 
 
 obj = Math(
     choice=[
-        Math.Semantics(
+        SemanticsSemantics(
             choice=Mi(
                 content=[
                     'x',

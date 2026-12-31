@@ -1,6 +1,5 @@
 from ipxact.models.abstraction_types import AbstractionTypes
 from ipxact.models.bus_interface import BusInterface
-from ipxact.models.bus_interface_type import BusInterfaceType
 from ipxact.models.bus_interfaces import BusInterfaces
 from ipxact.models.clock_driver import ClockDriver
 from ipxact.models.clock_driver_type import ClockDriverType
@@ -15,6 +14,7 @@ from ipxact.models.file import File
 from ipxact.models.file_set import FileSet
 from ipxact.models.file_sets import FileSets
 from ipxact.models.file_type import FileType
+from ipxact.models.interface_mode_initiator import InterfaceModeInitiator
 from ipxact.models.ipxact_uri import IpxactUri
 from ipxact.models.left import Left
 from ipxact.models.model import Model
@@ -75,7 +75,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.Initiator(
+                choice=InterfaceModeInitiator(
 
                 )
             ),

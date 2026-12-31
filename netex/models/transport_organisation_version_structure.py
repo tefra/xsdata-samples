@@ -2,7 +2,6 @@ from __future__ import annotations
 
 from collections.abc import Sequence
 from dataclasses import dataclass, field
-from typing import Any, ForwardRef
 
 from .air_submode import AirSubmode
 from .all_modes_enumeration import AllModesEnumeration
@@ -18,16 +17,16 @@ from .mode_refs_rel_structure import ModeRefsRelStructure
 from .operator_activities_enumeration import OperatorActivitiesEnumeration
 from .organisation_version_structure import OrganisationVersionStructure
 from .personal_mode_of_operation_ref import PersonalModeOfOperationRef
-from .postal_address import PostalAddress
-from .postal_address_version_structure import PostalAddressVersionStructure
 from .rail_submode import RailSubmode
-from .road_address import RoadAddress
 from .scheduled_mode_of_operation_ref import ScheduledModeOfOperationRef
 from .self_drive_submode import SelfDriveSubmode
 from .snow_and_ice_submode import SnowAndIceSubmode
 from .taxi_submode import TaxiSubmode
 from .telecabin_submode import TelecabinSubmode
 from .tram_submode import TramSubmode
+from .transport_organisation_group_address import (
+    TransportOrganisationGroupAddress,
+)
 from .vehicle_pooling_ref import VehiclePoolingRef
 from .vehicle_rental_ref import VehicleRentalRef
 from .vehicle_sharing_ref import VehicleSharingRef
@@ -43,7 +42,7 @@ class TransportOrganisationVersionStructure(OrganisationVersionStructure):
 
     Attributes:
         country_ref:
-        address:
+        address: Address of TRANSPORT ORGANISATION.
         primary_mode: Primary MODE of TRANSPORT ORGANISATION
         choice:
         mode_of_operation_ref_or_alternative_mode_of_operation_ref_or_conventional_mode_of_operation_ref:
@@ -65,34 +64,12 @@ class TransportOrganisationVersionStructure(OrganisationVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-    address: (
-        PostalAddress
-        | RoadAddress
-        | TransportOrganisationVersionStructure.Address
-        | None
-    ) = field(
+    address: TransportOrganisationGroupAddress | None = field(
         default=None,
         metadata={
-            "type": "Elements",
-            "choices": (
-                {
-                    "name": "PostalAddress",
-                    "type": PostalAddress,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "RoadAddress",
-                    "type": RoadAddress,
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-                {
-                    "name": "Address",
-                    "type": ForwardRef(
-                        "TransportOrganisationVersionStructure.Address"
-                    ),
-                    "namespace": "http://www.netex.org.uk/netex",
-                },
-            ),
+            "name": "Address",
+            "type": "Element",
+            "namespace": "http://www.netex.org.uk/netex",
         },
     )
     primary_mode: AllModesEnumeration | None = field(
@@ -264,68 +241,3 @@ class TransportOrganisationVersionStructure(OrganisationVersionStructure):
             "namespace": "http://www.netex.org.uk/netex",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Address(PostalAddressVersionStructure):
-        """
-        Attributes:
-            members: POINTs in GROUP OF POINTs.
-            key_list: A list of alternative Key values for an element.
-            private_codes: A list of private codes that uniquely
-                identify the element. May be used for inter-operating
-                with other (legacy) systems. +v2.0
-            extensions:
-            branding_ref:
-            validity_conditions_or_valid_between:
-            alternative_texts: Additional Translations of text elements.
-        """
-
-        members: Any = field(
-            init=False,
-            default=None,
-            metadata={
-                "type": "Ignore",
-            },
-        )
-        key_list: Any = field(
-            init=False,
-            default=None,
-            metadata={
-                "type": "Ignore",
-            },
-        )
-        private_codes: Any = field(
-            init=False,
-            default=None,
-            metadata={
-                "type": "Ignore",
-            },
-        )
-        extensions: Any = field(
-            init=False,
-            default=None,
-            metadata={
-                "type": "Ignore",
-            },
-        )
-        branding_ref: Any = field(
-            init=False,
-            default=None,
-            metadata={
-                "type": "Ignore",
-            },
-        )
-        validity_conditions_or_valid_between: Any = field(
-            init=False,
-            default=None,
-            metadata={
-                "type": "Ignore",
-            },
-        )
-        alternative_texts: Any = field(
-            init=False,
-            default=None,
-            metadata={
-                "type": "Ignore",
-            },
-        )

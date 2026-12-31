@@ -76,7 +76,7 @@ from netex.models.notice_ref import NoticeRef
 from netex.models.notices_in_frame_rel_structure import NoticesInFrameRelStructure
 from netex.models.operator import Operator
 from netex.models.operator_ref import OperatorRef
-from netex.models.organisation_version_structure import OrganisationVersionStructure
+from netex.models.organisation_group_validity_period import OrganisationGroupValidityPeriod
 from netex.models.organisations_in_frame_rel_structure import OrganisationsInFrameRelStructure
 from netex.models.participant_ref import ParticipantRef
 from netex.models.point_refs_rel_structure import PointRefsRelStructure
@@ -12380,7 +12380,7 @@ obj = PublicationDelivery(
                                                 'UIC',
                                             ]
                                         ),
-                                        validity_period=OrganisationVersionStructure.ValidityPeriod(
+                                        validity_period=OrganisationGroupValidityPeriod(
                                             from_date=XmlDateTime(2001, 1, 1, 0, 0, 0, 0, 0),
                                             to_date=XmlDateTime(2020, 1, 1, 0, 0, 0, 0, 0)
                                         )

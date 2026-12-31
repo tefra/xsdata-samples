@@ -84,7 +84,7 @@ from netex.models.luggage_spots_rel_structure import LuggageSpotsRelStructure
 from netex.models.multilingual_string import MultilingualString
 from netex.models.network_filter_by_value_structure import NetworkFilterByValueStructure
 from netex.models.network_frame_topic_structure import NetworkFrameTopicStructure
-from netex.models.object_filter_by_value_structure import ObjectFilterByValueStructure
+from netex.models.object_by_value_group_object_references import ObjectByValueGroupObjectReferences
 from netex.models.operator import Operator
 from netex.models.operator_ref import OperatorRef
 from netex.models.organisation_ref_structure import OrganisationRefStructure
@@ -162,7 +162,8 @@ from netex.models.ticketing_equipment_ref import TicketingEquipmentRef
 from netex.models.ticketing_service_facility_enumeration import TicketingServiceFacilityEnumeration
 from netex.models.ticketing_service_facility_list import TicketingServiceFacilityList
 from netex.models.timetable_frame import TimetableFrame
-from netex.models.transport_organisation_version_structure import TransportOrganisationVersionStructure
+from netex.models.topic_temporal_scope_group_selection_validity_conditions import TopicTemporalScopeGroupSelectionValidityConditions
+from netex.models.transport_organisation_group_address import TransportOrganisationGroupAddress
 from netex.models.type_of_locatable_spot_enumeration import TypeOfLocatableSpotEnumeration
 from netex.models.validity_condition_ref import ValidityConditionRef
 from netex.models.vehicle_access_facility_enumeration import VehicleAccessFacilityEnumeration
@@ -201,7 +202,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice=NetworkFrameTopicStructure.SelectionValidityConditions(
+                    choice=TopicTemporalScopeGroupSelectionValidityConditions(
                         validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='r1',
@@ -212,7 +213,7 @@ obj = PublicationDelivery(
                     ),
                     choice_1=[
                         NetworkFilterByValueStructure(
-                            object_references=ObjectFilterByValueStructure.ObjectReferences(
+                            object_references=ObjectByValueGroupObjectReferences(
                                 choice=[
                                     OperatorRef(
                                         value='',
@@ -393,7 +394,7 @@ obj = PublicationDelivery(
                                         organisation_type=[
                                             OrganisationTypeEnumeration.OPERATOR,
                                         ],
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             street=MultilingualString(
                                                 content=[
                                                     'Alpha1',

@@ -1,16 +1,16 @@
 from mathml.models.org.w3.pkg_1998.math.math_ml import Annotation
 from mathml.models.org.w3.pkg_1998.math.math_ml import Apply
-from mathml.models.org.w3.pkg_1998.math.math_ml import ApplyContent
 from mathml.models.org.w3.pkg_1998.math.math_ml import Ci
 from mathml.models.org.w3.pkg_1998.math.math_ml import Csymbol
 from mathml.models.org.w3.pkg_1998.math.math_ml import Math
+from mathml.models.org.w3.pkg_1998.math.math_ml import SemanticsContexpSemantics
 
 
 obj = Math(
     choice=[
         Apply(
             choice=[
-                ApplyContent.Semantics(
+                SemanticsContexpSemantics(
                     choice=Csymbol(
                         content=[
                             'OP',
@@ -25,7 +25,7 @@ obj = Math(
                         ),
                     ]
                 ),
-                ApplyContent.Semantics(
+                SemanticsContexpSemantics(
                     choice=Ci(
                         content=[
                             'x',

@@ -93,7 +93,7 @@ from netex.models.train_component_coupling_structure import TrainComponentCoupli
 from netex.models.train_components_rel_structure import TrainComponentsRelStructure
 from netex.models.train_element_type_type_enumeration import TrainElementTypeTypeEnumeration
 from netex.models.train_element_types_in_frame_rel_structure import TrainElementTypesInFrameRelStructure
-from netex.models.transport_organisation_version_structure import TransportOrganisationVersionStructure
+from netex.models.transport_organisation_group_address import TransportOrganisationGroupAddress
 from netex.models.type_of_deck_entrance_usage import TypeOfDeckEntranceUsage
 from netex.models.type_of_deck_entrance_usage_ref import TypeOfDeckEntranceUsageRef
 from netex.models.type_of_locatable_spot_enumeration import TypeOfLocatableSpotEnumeration
@@ -230,7 +230,7 @@ obj = PublicationDelivery(
                                         organisation_type=[
                                             OrganisationTypeEnumeration.OPERATOR,
                                         ],
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             street=MultilingualString(
                                                 content=[
                                                     'Prince Rupert Street',

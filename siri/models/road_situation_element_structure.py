@@ -6,9 +6,13 @@ from siri.models.actions_structure import ActionsStructure
 from siri.models.affects_scope_structure import AffectsScopeStructure
 from siri.models.alert_cause import AlertCause
 from siri.models.audience_enumeration import AudienceEnumeration
+from siri.models.classifier_group_secondary_reasons import (
+    ClassifierGroupSecondaryReasons,
+)
 from siri.models.control_action_ref_structure import ControlActionRefStructure
-from siri.models.day_type import DayType
 from siri.models.defaulted_text_structure import DefaultedTextStructure
+from siri.models.description_group_images import DescriptionGroupImages
+from siri.models.description_group_info_links import DescriptionGroupInfoLinks
 from siri.models.environment_reason import EnvironmentReason
 from siri.models.environment_sub_reason import EnvironmentSubReason
 from siri.models.equipment_reason import EquipmentReason
@@ -17,8 +21,6 @@ from siri.models.extensions_1 import Extensions1
 from siri.models.half_open_timestamp_output_range_structure import (
     HalfOpenTimestampOutputRangeStructure,
 )
-from siri.models.image_structure import ImageStructure
-from siri.models.info_link_structure_2 import InfoLinkStructure2
 from siri.models.information_status_enum import InformationStatusEnum
 from siri.models.miscellaneous_reason import MiscellaneousReason
 from siri.models.miscellaneous_sub_reason import MiscellaneousSubReason
@@ -39,6 +41,7 @@ from siri.models.sensitivity_enumeration import SensitivityEnumeration
 from siri.models.severity import Severity
 from siri.models.situation_element_structure import SituationElementStructure
 from siri.models.situation_record import SituationRecord
+from siri.models.temporal_group_repetitions import TemporalGroupRepetitions
 from siri.models.undefined_reason import UndefinedReason
 from siri.models.unknown_reason import UnknownReason
 from siri.models.verification_status_enumeration import (
@@ -194,7 +197,7 @@ class RoadSituationElementStructure(SituationElementStructure):
             "min_occurs": 1,
         },
     )
-    repetitions: RoadSituationElementStructure.Repetitions | None = field(
+    repetitions: TemporalGroupRepetitions | None = field(
         default=None,
         metadata={
             "name": "Repetitions",
@@ -385,9 +388,7 @@ class RoadSituationElementStructure(SituationElementStructure):
             "tokens": True,
         },
     )
-    secondary_reasons: (
-        RoadSituationElementStructure.SecondaryReasons | None
-    ) = field(
+    secondary_reasons: ClassifierGroupSecondaryReasons | None = field(
         default=None,
         metadata={
             "name": "SecondaryReasons",
@@ -444,7 +445,7 @@ class RoadSituationElementStructure(SituationElementStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    images: RoadSituationElementStructure.Images | None = field(
+    images: DescriptionGroupImages | None = field(
         default=None,
         metadata={
             "name": "Images",
@@ -452,7 +453,7 @@ class RoadSituationElementStructure(SituationElementStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    info_links: RoadSituationElementStructure.InfoLinks | None = field(
+    info_links: DescriptionGroupInfoLinks | None = field(
         default=None,
         metadata={
             "name": "InfoLinks",
@@ -500,202 +501,3 @@ class RoadSituationElementStructure(SituationElementStructure):
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Repetitions:
-        day_type: list[DayType] = field(
-            default_factory=list,
-            metadata={
-                "name": "DayType",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-                "min_occurs": 1,
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class SecondaryReasons:
-        """
-        :ivar reason: Reason
-        """
-
-        reason: list[RoadSituationElementStructure.SecondaryReasons.Reason] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "Reason",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                    "min_occurs": 1,
-                },
-            )
-        )
-
-        @dataclass(kw_only=True)
-        class Reason:
-            """
-            :ivar choice:
-            :ivar choice_1:
-            :ivar public_event_reason: Structured classification of
-                Public Event, from which a standardized message can be
-                generated.
-            :ivar reason_name: Textual classification of nature of
-                SITUATION, from which a standardized message can be
-                generated. Not normally needed, except when TpegReason
-                and PublicEventReason are absent. (Unbounded since SIRI
-                2.0)
-            :ivar control_action_ref: Reference to a ControlAction being
-                a reason for the situation. It is place in the
-                ReasonGroup to emphasise that the CONTROL ACTION is the
-                reason for the SITUATION, and not the way around: in the
-                opposite case (a SITUATION being the reason for the
-                CONTROL ACTION, some weather condition, or an accident,
-                for example) the CONTROL ACTION will refer the
-                SITUATION.
-
-                Note that if the ControlAction is the master
-                ControlAction of a GroupOfControlActions it is assumed
-                that the reference is valid for all the ControlActions
-                of the group.
-            """
-
-            choice: (
-                AlertCause
-                | UnknownReason
-                | MiscellaneousReason
-                | PersonnelReason
-                | EquipmentReason
-                | EnvironmentReason
-                | UndefinedReason
-            ) = field(
-                metadata={
-                    "type": "Elements",
-                    "choices": (
-                        {
-                            "name": "AlertCause",
-                            "type": AlertCause,
-                            "namespace": "http://www.siri.org.uk/siri",
-                        },
-                        {
-                            "name": "UnknownReason",
-                            "type": UnknownReason,
-                            "namespace": "http://www.siri.org.uk/siri",
-                        },
-                        {
-                            "name": "MiscellaneousReason",
-                            "type": MiscellaneousReason,
-                            "namespace": "http://www.siri.org.uk/siri",
-                        },
-                        {
-                            "name": "PersonnelReason",
-                            "type": PersonnelReason,
-                            "namespace": "http://www.siri.org.uk/siri",
-                        },
-                        {
-                            "name": "EquipmentReason",
-                            "type": EquipmentReason,
-                            "namespace": "http://www.siri.org.uk/siri",
-                        },
-                        {
-                            "name": "EnvironmentReason",
-                            "type": EnvironmentReason,
-                            "namespace": "http://www.siri.org.uk/siri",
-                        },
-                        {
-                            "name": "UndefinedReason",
-                            "type": UndefinedReason,
-                            "namespace": "http://www.siri.org.uk/siri",
-                        },
-                    ),
-                }
-            )
-            choice_1: (
-                MiscellaneousSubReason
-                | PersonnelSubReason
-                | EquipmentSubReason
-                | EnvironmentSubReason
-                | None
-            ) = field(
-                default=None,
-                metadata={
-                    "type": "Elements",
-                    "choices": (
-                        {
-                            "name": "MiscellaneousSubReason",
-                            "type": MiscellaneousSubReason,
-                            "namespace": "http://www.siri.org.uk/siri",
-                        },
-                        {
-                            "name": "PersonnelSubReason",
-                            "type": PersonnelSubReason,
-                            "namespace": "http://www.siri.org.uk/siri",
-                        },
-                        {
-                            "name": "EquipmentSubReason",
-                            "type": EquipmentSubReason,
-                            "namespace": "http://www.siri.org.uk/siri",
-                        },
-                        {
-                            "name": "EnvironmentSubReason",
-                            "type": EnvironmentSubReason,
-                            "namespace": "http://www.siri.org.uk/siri",
-                        },
-                    ),
-                },
-            )
-            public_event_reason: PublicEventTypeEnum | None = field(
-                default=None,
-                metadata={
-                    "name": "PublicEventReason",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                },
-            )
-            reason_name: list[NaturalLanguageStringStructure] = field(
-                default_factory=list,
-                metadata={
-                    "name": "ReasonName",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                },
-            )
-            control_action_ref: ControlActionRefStructure | None = field(
-                default=None,
-                metadata={
-                    "name": "ControlActionRef",
-                    "type": "Element",
-                    "namespace": "http://www.siri.org.uk/siri",
-                },
-            )
-
-    @dataclass(kw_only=True)
-    class Images:
-        """
-        :ivar image: Image description.
-        """
-
-        image: list[ImageStructure] = field(
-            default_factory=list,
-            metadata={
-                "name": "Image",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-                "min_occurs": 1,
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class InfoLinks:
-        """
-        :ivar info_link: Hyperlink description.
-        """
-
-        info_link: list[InfoLinkStructure2] = field(
-            default_factory=list,
-            metadata={
-                "name": "InfoLink",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-                "min_occurs": 1,
-            },
-        )

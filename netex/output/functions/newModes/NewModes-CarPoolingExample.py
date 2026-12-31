@@ -143,13 +143,13 @@ from netex.models.network_filter_by_value_structure import NetworkFilterByValueS
 from netex.models.network_frame_topic_structure import NetworkFrameTopicStructure
 from netex.models.nuisance_facility_enumeration import NuisanceFacilityEnumeration
 from netex.models.nuisance_facility_list import NuisanceFacilityList
-from netex.models.object_filter_by_value_structure import ObjectFilterByValueStructure
+from netex.models.object_by_value_group_object_references import ObjectByValueGroupObjectReferences
 from netex.models.offered_travel_specification import OfferedTravelSpecification
 from netex.models.offered_travel_specification_ref import OfferedTravelSpecificationRef
 from netex.models.online_service import OnlineService
 from netex.models.online_service_operator import OnlineServiceOperator
+from netex.models.online_service_operator_group_address import OnlineServiceOperatorGroupAddress
 from netex.models.online_service_operator_ref import OnlineServiceOperatorRef
-from netex.models.online_service_operator_version_structure import OnlineServiceOperatorVersionStructure
 from netex.models.online_service_ref import OnlineServiceRef
 from netex.models.online_service_refs_rel_structure import OnlineServiceRefsRelStructure
 from netex.models.online_services_rel_structure import OnlineServicesRelStructure
@@ -283,6 +283,7 @@ from netex.models.third_party_product import ThirdPartyProduct
 from netex.models.third_party_product_ref import ThirdPartyProductRef
 from netex.models.ticketing_service_facility_enumeration import TicketingServiceFacilityEnumeration
 from netex.models.ticketing_service_facility_list import TicketingServiceFacilityList
+from netex.models.topic_temporal_scope_group_selection_validity_conditions import TopicTemporalScopeGroupSelectionValidityConditions
 from netex.models.topographic_place import TopographicPlace
 from netex.models.topographic_place_descriptor_versioned_child_structure import TopographicPlaceDescriptorVersionedChildStructure
 from netex.models.topographic_place_ref import TopographicPlaceRef
@@ -292,7 +293,7 @@ from netex.models.transfers_in_frame_rel_structure import TransfersInFrameRelStr
 from netex.models.transmission_enumeration import TransmissionEnumeration
 from netex.models.transport_mode_structure import TransportModeStructure
 from netex.models.transport_modes_rel_structure import TransportModesRelStructure
-from netex.models.transport_organisation_version_structure import TransportOrganisationVersionStructure
+from netex.models.transport_organisation_group_address import TransportOrganisationGroupAddress
 from netex.models.transport_submode import TransportSubmode
 from netex.models.travel_document import TravelDocument
 from netex.models.travel_document_ref import TravelDocumentRef
@@ -391,7 +392,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice=NetworkFrameTopicStructure.SelectionValidityConditions(
+                    choice=TopicTemporalScopeGroupSelectionValidityConditions(
                         validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='r1',
@@ -406,7 +407,7 @@ obj = PublicationDelivery(
                                 value='',
                                 ref='fxc:fareNetwork_fareProducts_farePrices'
                             ),
-                            object_references=ObjectFilterByValueStructure.ObjectReferences(
+                            object_references=ObjectByValueGroupObjectReferences(
                                 choice=[
                                     OperatorRef(
                                         value='',
@@ -634,7 +635,7 @@ obj = PublicationDelivery(
                                         organisation_type=[
                                             OrganisationTypeEnumeration.OPERATOR,
                                         ],
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             street=MultilingualString(
                                                 content=[
                                                     'Alpha1',
@@ -682,7 +683,7 @@ obj = PublicationDelivery(
                                         organisation_type=[
                                             OrganisationTypeEnumeration.ONLINE_PROVIDER,
                                         ],
-                                        address=OnlineServiceOperatorVersionStructure.Address(
+                                        address=OnlineServiceOperatorGroupAddress(
                                             street=MultilingualString(
                                                 content=[
                                                     'Rue des Postes.',

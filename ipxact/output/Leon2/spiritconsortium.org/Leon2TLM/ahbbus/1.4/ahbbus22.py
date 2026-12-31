@@ -1,6 +1,5 @@
 from ipxact.models.abstraction_types import AbstractionTypes
 from ipxact.models.bus_interface import BusInterface
-from ipxact.models.bus_interface_type import BusInterfaceType
 from ipxact.models.bus_interfaces import BusInterfaces
 from ipxact.models.channels import Channels
 from ipxact.models.choices import Choices
@@ -16,6 +15,7 @@ from ipxact.models.file_type import FileType
 from ipxact.models.format_type import FormatType
 from ipxact.models.initiative import Initiative
 from ipxact.models.initiative_type import InitiativeType
+from ipxact.models.interface_mode_mirrored_target import InterfaceModeMirroredTarget
 from ipxact.models.ipxact_uri import IpxactUri
 from ipxact.models.language_type import LanguageType
 from ipxact.models.model import Model
@@ -145,10 +145,10 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.MirroredTarget(
-                    base_addresses=BusInterfaceType.MirroredTarget.BaseAddresses(
+                choice=InterfaceModeMirroredTarget(
+                    base_addresses=InterfaceModeMirroredTarget.BaseAddresses(
                         remap_addresses=[
-                            BusInterfaceType.MirroredTarget.BaseAddresses.RemapAddresses(
+                            InterfaceModeMirroredTarget.BaseAddresses.RemapAddresses(
                                 remap_address=UnsignedLongintExpression(
                                     value='start_addr_slv0_mirror'
                                 )
@@ -223,10 +223,10 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.MirroredTarget(
-                    base_addresses=BusInterfaceType.MirroredTarget.BaseAddresses(
+                choice=InterfaceModeMirroredTarget(
+                    base_addresses=InterfaceModeMirroredTarget.BaseAddresses(
                         remap_addresses=[
-                            BusInterfaceType.MirroredTarget.BaseAddresses.RemapAddresses(
+                            InterfaceModeMirroredTarget.BaseAddresses.RemapAddresses(
                                 remap_address=UnsignedLongintExpression(
                                     value='start_addr_slv1_mirror'
                                 )

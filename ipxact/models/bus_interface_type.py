@@ -1,10 +1,8 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import ForwardRef
 
 from ipxact.models.abstraction_types import AbstractionTypes
-from ipxact.models.addr_space_ref_type import AddrSpaceRefType
 from ipxact.models.bits_in_lau import BitsInLau
 from ipxact.models.configurable_library_ref_type import (
     ConfigurableLibraryRefType,
@@ -12,20 +10,19 @@ from ipxact.models.configurable_library_ref_type import (
 from ipxact.models.description import Description
 from ipxact.models.display_name import DisplayName
 from ipxact.models.endianess_type import EndianessType
-from ipxact.models.file_set_ref import FileSetRef
-from ipxact.models.group import Group
-from ipxact.models.memory_map_ref import MemoryMapRef
-from ipxact.models.mode_ref import ModeRef as ModeRefModeRef
-from ipxact.models.monitor_interface_mode import MonitorInterfaceMode
+from ipxact.models.interface_mode_initiator import InterfaceModeInitiator
+from ipxact.models.interface_mode_mirrored_system import (
+    InterfaceModeMirroredSystem,
+)
+from ipxact.models.interface_mode_mirrored_target import (
+    InterfaceModeMirroredTarget,
+)
+from ipxact.models.interface_mode_monitor import InterfaceModeMonitor
+from ipxact.models.interface_mode_system import InterfaceModeSystem
+from ipxact.models.interface_mode_target import InterfaceModeTarget
 from ipxact.models.parameters import Parameters
 from ipxact.models.short_description import ShortDescription
-from ipxact.models.signed_longint_expression import SignedLongintExpression
-from ipxact.models.transparent_bridge import TransparentBridge
 from ipxact.models.unsigned_bit_expression import UnsignedBitExpression
-from ipxact.models.unsigned_longint_expression import UnsignedLongintExpression
-from ipxact.models.unsigned_positive_longint_expression import (
-    UnsignedPositiveLongintExpression,
-)
 from ipxact.models.vendor_extensions import VendorExtensions
 
 __NAMESPACE__ = "http://www.accellera.org/XMLSchema/IPXACT/1685-2022"
@@ -112,35 +109,35 @@ class BusInterfaceType:
         },
     )
     choice: (
-        BusInterfaceType.Initiator
-        | BusInterfaceType.Target
-        | BusInterfaceType.System
-        | BusInterfaceType.MirroredTarget
+        InterfaceModeInitiator
+        | InterfaceModeTarget
+        | InterfaceModeSystem
+        | InterfaceModeMirroredTarget
         | object
-        | BusInterfaceType.MirroredSystem
-        | BusInterfaceType.Monitor
+        | InterfaceModeMirroredSystem
+        | InterfaceModeMonitor
     ) = field(
         metadata={
             "type": "Elements",
             "choices": (
                 {
                     "name": "initiator",
-                    "type": ForwardRef("BusInterfaceType.Initiator"),
+                    "type": InterfaceModeInitiator,
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
                 {
                     "name": "target",
-                    "type": ForwardRef("BusInterfaceType.Target"),
+                    "type": InterfaceModeTarget,
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
                 {
                     "name": "system",
-                    "type": ForwardRef("BusInterfaceType.System"),
+                    "type": InterfaceModeSystem,
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
                 {
                     "name": "mirroredTarget",
-                    "type": ForwardRef("BusInterfaceType.MirroredTarget"),
+                    "type": InterfaceModeMirroredTarget,
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
                 {
@@ -150,12 +147,12 @@ class BusInterfaceType:
                 },
                 {
                     "name": "mirroredSystem",
-                    "type": ForwardRef("BusInterfaceType.MirroredSystem"),
+                    "type": InterfaceModeMirroredSystem,
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
                 {
                     "name": "monitor",
-                    "type": ForwardRef("BusInterfaceType.Monitor"),
+                    "type": InterfaceModeMonitor,
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
             ),
@@ -224,260 +221,3 @@ class BusInterfaceType:
             "namespace": "##other",
         },
     )
-
-    @dataclass(kw_only=True)
-    class Initiator:
-        """
-        :ivar address_space_ref: If this initiator connects to an
-            addressable bus, this element references the address space
-            it maps to.
-        """
-
-        address_space_ref: (
-            BusInterfaceType.Initiator.AddressSpaceRef | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "addressSpaceRef",
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-            },
-        )
-
-        @dataclass(kw_only=True)
-        class AddressSpaceRef(AddrSpaceRefType):
-            """
-            :ivar base_address: Base of an address space.
-            :ivar mode_ref:
-            """
-
-            base_address: SignedLongintExpression | None = field(
-                default=None,
-                metadata={
-                    "name": "baseAddress",
-                    "type": "Element",
-                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-                },
-            )
-            mode_ref: list[
-                BusInterfaceType.Initiator.AddressSpaceRef.ModeRef
-            ] = field(
-                default_factory=list,
-                metadata={
-                    "name": "modeRef",
-                    "type": "Element",
-                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-                },
-            )
-
-            @dataclass(kw_only=True)
-            class ModeRef:
-                """
-                A reference to a mode.
-                """
-
-                value: str = field()
-                id: str | None = field(
-                    default=None,
-                    metadata={
-                        "type": "Attribute",
-                        "namespace": "http://www.w3.org/XML/1998/namespace",
-                        "id": True,
-                    },
-                )
-
-    @dataclass(kw_only=True)
-    class Target:
-        """
-        :ivar memory_map_ref_or_transparent_bridge:
-        :ivar file_set_ref_group: This reference is used to point the
-            filesets that are associated with this target port.
-
-            Depending on the target port function, there may be
-            completely different software drivers associated with the
-            different ports.
-        """
-
-        memory_map_ref_or_transparent_bridge: list[
-            MemoryMapRef | TransparentBridge
-        ] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "memoryMapRef",
-                        "type": MemoryMapRef,
-                        "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-                    },
-                    {
-                        "name": "transparentBridge",
-                        "type": TransparentBridge,
-                        "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-                    },
-                ),
-            },
-        )
-        file_set_ref_group: list[BusInterfaceType.Target.FileSetRefGroup] = (
-            field(
-                default_factory=list,
-                metadata={
-                    "name": "fileSetRefGroup",
-                    "type": "Element",
-                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-                },
-            )
-        )
-
-        @dataclass(kw_only=True)
-        class FileSetRefGroup:
-            """
-            :ivar group: Abritray name assigned to the collections of
-                fileSets.
-            :ivar file_set_ref:
-            :ivar id:
-            """
-
-            group: str | None = field(
-                default=None,
-                metadata={
-                    "type": "Element",
-                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-                },
-            )
-            file_set_ref: list[FileSetRef] = field(
-                default_factory=list,
-                metadata={
-                    "name": "fileSetRef",
-                    "type": "Element",
-                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-                },
-            )
-            id: str | None = field(
-                default=None,
-                metadata={
-                    "type": "Attribute",
-                    "namespace": "http://www.w3.org/XML/1998/namespace",
-                    "id": True,
-                },
-            )
-
-    @dataclass(kw_only=True)
-    class System:
-        group: Group = field(
-            metadata={
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-            }
-        )
-
-    @dataclass(kw_only=True)
-    class MirroredTarget:
-        """
-        :ivar base_addresses: Represents a set of remap base addresses.
-        """
-
-        base_addresses: (
-            BusInterfaceType.MirroredTarget.BaseAddresses | None
-        ) = field(
-            default=None,
-            metadata={
-                "name": "baseAddresses",
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-            },
-        )
-
-        @dataclass(kw_only=True)
-        class BaseAddresses:
-            """
-            :ivar remap_addresses:
-            :ivar range: The address range of mirrored target, expressed
-                as the number of bitsInLAU from the containing
-                busInterface.
-            """
-
-            remap_addresses: list[
-                BusInterfaceType.MirroredTarget.BaseAddresses.RemapAddresses
-            ] = field(
-                default_factory=list,
-                metadata={
-                    "name": "remapAddresses",
-                    "type": "Element",
-                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-                    "min_occurs": 1,
-                },
-            )
-            range: UnsignedPositiveLongintExpression = field(
-                metadata={
-                    "type": "Element",
-                    "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-                }
-            )
-
-            @dataclass(kw_only=True)
-            class RemapAddresses:
-                """
-                :ivar remap_address: Base of an address block, expressed
-                    as the number of bitsInLAU from the containing
-                    busInterface. The modeRef element indicates the name
-                    of the mode for which this address is valid.
-                :ivar mode_ref:
-                :ivar id:
-                """
-
-                remap_address: UnsignedLongintExpression = field(
-                    metadata={
-                        "name": "remapAddress",
-                        "type": "Element",
-                        "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-                    }
-                )
-                mode_ref: list[ModeRefModeRef] = field(
-                    default_factory=list,
-                    metadata={
-                        "name": "modeRef",
-                        "type": "Element",
-                        "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-                    },
-                )
-                id: str | None = field(
-                    default=None,
-                    metadata={
-                        "type": "Attribute",
-                        "namespace": "http://www.w3.org/XML/1998/namespace",
-                        "id": True,
-                    },
-                )
-
-    @dataclass(kw_only=True)
-    class MirroredSystem:
-        group: Group = field(
-            metadata={
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-            }
-        )
-
-    @dataclass(kw_only=True)
-    class Monitor:
-        """
-        :ivar group: Indicates which system interface is being
-            monitored. Name must match a group name present on one or
-            more ports in the corresonding bus definition.
-        :ivar interface_mode:
-        """
-
-        group: Group | None = field(
-            default=None,
-            metadata={
-                "type": "Element",
-                "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
-            },
-        )
-        interface_mode: MonitorInterfaceMode = field(
-            metadata={
-                "name": "interfaceMode",
-                "type": "Attribute",
-            }
-        )

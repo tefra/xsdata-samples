@@ -3,11 +3,11 @@ from __future__ import annotations
 from collections.abc import Sequence
 from dataclasses import dataclass, field
 
-from .capability_not_supported_error import CapabilityNotSupportedError
 from .data_object_delivery import DataObjectDelivery
-from .error_description_structure import ErrorDescriptionStructure
-from .other_error import OtherError
 from .producer_response_structure import ProducerResponseStructure
+from .service_delivery_request_status_group_error_condition import (
+    ServiceDeliveryRequestStatusGroupErrorCondition,
+)
 
 __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
@@ -42,13 +42,15 @@ class ServiceDeliveryStructure(ProducerResponseStructure):
             "empty_value": "true",
         },
     )
-    error_condition: ServiceDeliveryStructure.ErrorCondition | None = field(
-        default=None,
-        metadata={
-            "name": "ErrorCondition",
-            "type": "Element",
-            "namespace": "http://www.siri.org.uk/siri",
-        },
+    error_condition: ServiceDeliveryRequestStatusGroupErrorCondition | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "ErrorCondition",
+                "type": "Element",
+                "namespace": "http://www.siri.org.uk/siri",
+            },
+        )
     )
     more_data: bool | None = field(
         default=None,
@@ -75,39 +77,3 @@ class ServiceDeliveryStructure(ProducerResponseStructure):
             "type": "Attribute",
         },
     )
-
-    @dataclass(kw_only=True)
-    class ErrorCondition:
-        """
-        Attributes:
-            capability_not_supported_error_or_other_error:
-            description: Text description of error.
-        """
-
-        capability_not_supported_error_or_other_error: (
-            CapabilityNotSupportedError | OtherError
-        ) = field(
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "CapabilityNotSupportedError",
-                        "type": CapabilityNotSupportedError,
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                    {
-                        "name": "OtherError",
-                        "type": OtherError,
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                ),
-            }
-        )
-        description: ErrorDescriptionStructure | None = field(
-            default=None,
-            metadata={
-                "name": "Description",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-            },
-        )

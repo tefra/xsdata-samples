@@ -47,9 +47,9 @@ from netex.models.distance_matrix_element_view import DistanceMatrixElementView
 from netex.models.distribution_assignment import DistributionAssignment
 from netex.models.distribution_assignments_rel_structure import DistributionAssignmentsRelStructure
 from netex.models.distribution_channel import DistributionChannel
+from netex.models.distribution_channel_group_distribution_group_ref import DistributionChannelGroupDistributionGroupRef
 from netex.models.distribution_channel_ref import DistributionChannelRef
 from netex.models.distribution_channel_type_enumeration import DistributionChannelTypeEnumeration
-from netex.models.distribution_channel_version_structure import DistributionChannelVersionStructure
 from netex.models.distribution_channels_in_frame_rel_structure import DistributionChannelsInFrameRelStructure
 from netex.models.entity_in_version_structure import AvailabilityCondition
 from netex.models.entity_in_version_structure import DayTypesRelStructure
@@ -129,13 +129,13 @@ from netex.models.network_filter_by_value_structure import NetworkFilterByValueS
 from netex.models.network_frame_request_policy_structure import NetworkFrameRequestPolicyStructure
 from netex.models.network_frame_topic_structure import NetworkFrameTopicStructure
 from netex.models.network_ref import NetworkRef
-from netex.models.object_filter_by_value_structure import ObjectFilterByValueStructure
+from netex.models.object_by_value_group_object_references import ObjectByValueGroupObjectReferences
 from netex.models.offered_travel_specification import OfferedTravelSpecification
 from netex.models.operator import Operator
 from netex.models.operator_ref import OperatorRef
+from netex.models.organisation_group_validity_period import OrganisationGroupValidityPeriod
 from netex.models.organisation_ref_structure import OrganisationRefStructure
 from netex.models.organisation_type_enumeration import OrganisationTypeEnumeration
-from netex.models.organisation_version_structure import OrganisationVersionStructure
 from netex.models.organisations_in_frame_rel_structure import OrganisationsInFrameRelStructure
 from netex.models.output_detail_enumeration import OutputDetailEnumeration
 from netex.models.participant_ref import ParticipantRef
@@ -205,10 +205,11 @@ from netex.models.tariff_basis_enumeration import TariffBasisEnumeration
 from netex.models.tariff_zone_ref import TariffZoneRef
 from netex.models.tariff_zone_refs_rel_structure import TariffZoneRefsRelStructure
 from netex.models.tariffs_in_frame_rel_structure import TariffsInFrameRelStructure
+from netex.models.topic_temporal_scope_group_selection_validity_conditions import TopicTemporalScopeGroupSelectionValidityConditions
 from netex.models.topographic_place_ref import TopographicPlaceRef
 from netex.models.topographic_place_view import TopographicPlaceView
 from netex.models.transferability import Transferability
-from netex.models.transport_organisation_version_structure import TransportOrganisationVersionStructure
+from netex.models.transport_organisation_group_address import TransportOrganisationGroupAddress
 from netex.models.transport_submode import TransportSubmode
 from netex.models.travel_document import TravelDocument
 from netex.models.travel_documents_rel_structure import TravelDocumentsRelStructure
@@ -279,7 +280,7 @@ obj = PublicationDelivery(
         topics=PublicationRequestStructure.Topics(
             network_frame_topic=[
                 NetworkFrameTopicStructure(
-                    choice=NetworkFrameTopicStructure.SelectionValidityConditions(
+                    choice=TopicTemporalScopeGroupSelectionValidityConditions(
                         validity_condition_dummy=[
                             AvailabilityCondition(
                                 id='r1',
@@ -299,7 +300,7 @@ obj = PublicationDelivery(
                                 value='',
                                 ref='fxc:fareNetwork_fareProducts_farePrices'
                             ),
-                            object_references=ObjectFilterByValueStructure.ObjectReferences(
+                            object_references=ObjectByValueGroupObjectReferences(
                                 choice=[
                                     LineRef(
                                         value='',
@@ -6401,7 +6402,7 @@ obj = PublicationDelivery(
                                             version='1.0',
                                             ref='noc:FBRI'
                                         ),
-                                        distribution_points_or_distribution_group_ref=DistributionChannelVersionStructure.DistributionGroupRef(
+                                        distribution_points_or_distribution_group_ref=DistributionChannelGroupDistributionGroupRef(
                                             value='',
                                             version='1.0',
                                             ref='frst:travel_shops'
@@ -6775,7 +6776,7 @@ obj = PublicationDelivery(
                                         organisation_type=[
                                             OrganisationTypeEnumeration.OPERATOR,
                                         ],
-                                        address=TransportOrganisationVersionStructure.Address(
+                                        address=TransportOrganisationGroupAddress(
                                             building_name=MultilingualString(
                                                 content=[
                                                     'Enterprise House',
@@ -9642,7 +9643,7 @@ obj = PublicationDelivery(
                                                 'UIC',
                                             ]
                                         ),
-                                        validity_period=OrganisationVersionStructure.ValidityPeriod(
+                                        validity_period=OrganisationGroupValidityPeriod(
                                             from_date=XmlDateTime(2001, 1, 1, 0, 0, 0, 0, 0),
                                             to_date=XmlDateTime(2020, 1, 1, 0, 0, 0, 0, 0)
                                         ),
@@ -9668,7 +9669,7 @@ obj = PublicationDelivery(
                                                 'Network Rail',
                                             ]
                                         ),
-                                        validity_period=OrganisationVersionStructure.ValidityPeriod(
+                                        validity_period=OrganisationGroupValidityPeriod(
                                             from_date=XmlDateTime(2003, 9, 22, 0, 0, 0, 0, 0),
                                             to_date=XmlDateTime(2020, 1, 1, 0, 0, 0, 0, 0)
                                         ),

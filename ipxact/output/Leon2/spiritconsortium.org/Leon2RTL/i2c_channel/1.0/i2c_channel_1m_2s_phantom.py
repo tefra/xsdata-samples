@@ -1,12 +1,12 @@
 from ipxact.models.abstraction_types import AbstractionTypes
 from ipxact.models.bus_interface import BusInterface
-from ipxact.models.bus_interface_type import BusInterfaceType
 from ipxact.models.bus_interfaces import BusInterfaces
 from ipxact.models.channels import Channels
 from ipxact.models.component import Component
 from ipxact.models.component_port_direction_type import ComponentPortDirectionType
 from ipxact.models.configurable_library_ref_type import ConfigurableLibraryRefType
 from ipxact.models.description import Description
+from ipxact.models.interface_mode_mirrored_target import InterfaceModeMirroredTarget
 from ipxact.models.model import Model
 from ipxact.models.model_type import ModelType
 from ipxact.models.port import Port
@@ -105,7 +105,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.MirroredTarget(
+                choice=InterfaceModeMirroredTarget(
 
                 )
             ),
@@ -149,7 +149,7 @@ obj = Component(
                         ),
                     ]
                 ),
-                choice=BusInterfaceType.MirroredTarget(
+                choice=InterfaceModeMirroredTarget(
 
                 )
             ),

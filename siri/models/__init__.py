@@ -413,6 +413,9 @@ from siri.models.check_point_service_enumeration import (
 )
 from siri.models.check_point_structure import CheckPointStructure
 from siri.models.check_status_answer import CheckStatusAnswer
+from siri.models.check_status_payload_group_error_condition import (
+    CheckStatusPayloadGroupErrorCondition,
+)
 from siri.models.check_status_request_1 import CheckStatusRequest1
 from siri.models.check_status_request_2 import CheckStatusRequest2
 from siri.models.check_status_request_structure import (
@@ -426,6 +429,9 @@ from siri.models.check_status_response_structure import (
     CheckStatusResponseStructure,
 )
 from siri.models.circular_area_structure import CircularAreaStructure
+from siri.models.classifier_group_secondary_reasons import (
+    ClassifierGroupSecondaryReasons,
+)
 from siri.models.clear_down_ref_structure import ClearDownRefStructure
 from siri.models.closed_time_range_structure import ClosedTimeRangeStructure
 from siri.models.closed_timestamp_range_structure import (
@@ -650,6 +656,21 @@ from siri.models.control_action_multiple_request import (
 from siri.models.control_action_multiple_request_structure import (
     ControlActionMultipleRequestStructure,
 )
+from siri.models.control_action_payload_group_control_actions import (
+    ControlActionPayloadGroupControlActions,
+)
+from siri.models.control_action_payload_group_driver_messages import (
+    ControlActionPayloadGroupDriverMessages,
+)
+from siri.models.control_action_payload_group_groups_of_control_actions import (
+    ControlActionPayloadGroupGroupsOfControlActions,
+)
+from siri.models.control_action_payload_group_revoked_control_actions import (
+    ControlActionPayloadGroupRevokedControlActions,
+)
+from siri.models.control_action_payload_group_vehicle_detectings import (
+    ControlActionPayloadGroupVehicleDetectings,
+)
 from siri.models.control_action_permissions import ControlActionPermissions
 from siri.models.control_action_reason import ControlActionReason
 from siri.models.control_action_reason_category import (
@@ -677,6 +698,9 @@ from siri.models.control_action_subscription_request import (
 )
 from siri.models.control_action_subscription_structure import (
     ControlActionSubscriptionStructure,
+)
+from siri.models.control_action_topic_group_lines import (
+    ControlActionTopicGroupLines,
 )
 from siri.models.control_action_version import ControlActionVersion
 from siri.models.coordinates_structure import CoordinatesStructure
@@ -713,6 +737,9 @@ from siri.models.data_ready_response_structure import (
 from siri.models.data_received_acknowledgement import (
     DataReceivedAcknowledgement,
 )
+from siri.models.data_received_payload_group_error_condition import (
+    DataReceivedPayloadGroupErrorCondition,
+)
 from siri.models.data_received_response_structure import (
     DataReceivedResponseStructure,
 )
@@ -736,6 +763,12 @@ from siri.models.dated_timetable_version_frame import (
 )
 from siri.models.dated_timetable_version_frame_structure import (
     DatedTimetableVersionFrameStructure,
+)
+from siri.models.dated_train_operational_info_group_journey_parts import (
+    DatedTrainOperationalInfoGroupJourneyParts,
+)
+from siri.models.dated_train_operational_info_group_train_numbers import (
+    DatedTrainOperationalInfoGroupTrainNumbers,
 )
 from siri.models.dated_vehicle_journey import DatedVehicleJourney
 from siri.models.dated_vehicle_journey_indirect_ref_structure import (
@@ -786,6 +819,8 @@ from siri.models.departure_status import DepartureStatus
 from siri.models.description_content_structure import (
     DescriptionContentStructure,
 )
+from siri.models.description_group_images import DescriptionGroupImages
+from siri.models.description_group_info_links import DescriptionGroupInfoLinks
 from siri.models.description_reference import DescriptionReference
 from siri.models.destination import Destination
 from siri.models.destination_abstract import DestinationAbstract
@@ -927,6 +962,9 @@ from siri.models.estimated_timetable_subscription_request import (
 from siri.models.estimated_timetable_subscription_structure import (
     EstimatedTimetableSubscriptionStructure,
 )
+from siri.models.estimated_timetable_topic_group_lines import (
+    EstimatedTimetableTopicGroupLines,
+)
 from siri.models.estimated_vehicle_journey import EstimatedVehicleJourney
 from siri.models.estimated_vehicle_journey_structure import (
     EstimatedVehicleJourneyStructure,
@@ -954,6 +992,12 @@ from siri.models.external_referencing import ExternalReferencing
 from siri.models.extra_call import ExtraCall
 from siri.models.extra_connection import ExtraConnection
 from siri.models.extra_interchange import ExtraInterchange
+from siri.models.facility_accessibility_group_limitations import (
+    FacilityAccessibilityGroupLimitations,
+)
+from siri.models.facility_accessibility_group_suitabilities import (
+    FacilityAccessibilityGroupSuitabilities,
+)
 from siri.models.facility_category_enumeration import (
     FacilityCategoryEnumeration,
 )
@@ -1256,6 +1300,15 @@ from siri.models.itinerary import Itinerary
 from siri.models.journey_cancellation import JourneyCancellation
 from siri.models.journey_creation import JourneyCreation
 from siri.models.journey_end_structure import JourneyEndStructure
+from siri.models.journey_formation_group_compound_trains import (
+    JourneyFormationGroupCompoundTrains,
+)
+from siri.models.journey_formation_group_train_elements import (
+    JourneyFormationGroupTrainElements,
+)
+from siri.models.journey_formation_group_trains import (
+    JourneyFormationGroupTrains,
+)
 from siri.models.journey_note import JourneyNote
 from siri.models.journey_part_info_structure import JourneyPartInfoStructure
 from siri.models.journey_part_ref_structure import JourneyPartRefStructure
@@ -1265,6 +1318,9 @@ from siri.models.journey_pattern_ref_structure import (
     JourneyPatternRefStructure,
 )
 from siri.models.journey_place_ref_structure import JourneyPlaceRefStructure
+from siri.models.journey_relation_info_group_journey_parts import (
+    JourneyRelationInfoGroupJourneyParts,
+)
 from siri.models.journey_relation_structure import JourneyRelationStructure
 from siri.models.journey_relation_type_enumeration import (
     JourneyRelationTypeEnumeration,
@@ -1308,6 +1364,9 @@ from siri.models.link_projection import LinkProjection
 from siri.models.link_projection_structure import LinkProjectionStructure
 from siri.models.load_type_enum import LoadTypeEnum
 from siri.models.local_service import LocalService
+from siri.models.local_service_group_feature_refs import (
+    LocalServiceGroupFeatureRefs,
+)
 from siri.models.local_service_structure import LocalServiceStructure
 from siri.models.location import Location
 from siri.models.location_by_reference import LocationByReference
@@ -1505,6 +1564,12 @@ from siri.models.parameters_ignored_error_structure import (
 )
 from siri.models.parking_facility import ParkingFacility
 from siri.models.parking_facility_enumeration import ParkingFacilityEnumeration
+from siri.models.part_of_journey_pattern_scope_calls_between_points import (
+    PartOfJourneyPatternScopeCallsBetweenPoints,
+)
+from siri.models.part_of_journey_pattern_scope_selected_calls import (
+    PartOfJourneyPatternScopeSelectedCalls,
+)
 from siri.models.participant_ref_structure import ParticipantRefStructure
 from siri.models.passage_between_trains_structure import (
     PassageBetweenTrainsStructure,
@@ -1654,6 +1719,9 @@ from siri.models.production_timetable_subscription_request import (
 )
 from siri.models.production_timetable_subscription_structure import (
     ProductionTimetableSubscriptionStructure,
+)
+from siri.models.production_timetable_topic_group_lines import (
+    ProductionTimetableTopicGroupLines,
 )
 from siri.models.progress_between_stops_structure import (
     ProgressBetweenStopsStructure,
@@ -1845,6 +1913,9 @@ from siri.models.service_delivery_error_condition_element import (
 )
 from siri.models.service_delivery_error_condition_structure import (
     ServiceDeliveryErrorConditionStructure,
+)
+from siri.models.service_delivery_request_status_group_error_condition import (
+    ServiceDeliveryRequestStatusGroupErrorCondition,
 )
 from siri.models.service_delivery_structure import ServiceDeliveryStructure
 from siri.models.service_exception import ServiceException
@@ -2105,6 +2176,9 @@ from siri.models.situation_exchange_delivery import SituationExchangeDelivery
 from siri.models.situation_exchange_delivery_structure import (
     SituationExchangeDeliveryStructure,
 )
+from siri.models.situation_exchange_payload_group_situations import (
+    SituationExchangePayloadGroupSituations,
+)
 from siri.models.situation_exchange_permissions import (
     SituationExchangePermissions,
 )
@@ -2128,8 +2202,14 @@ from siri.models.situation_exchange_subscription_request import (
 from siri.models.situation_exchange_subscription_structure import (
     SituationExchangeSubscriptionStructure,
 )
+from siri.models.situation_exchange_topic_group_situation_road_filter import (
+    SituationExchangeTopicGroupSituationRoadFilter,
+)
 from siri.models.situation_full_ref import SituationFullRef
 from siri.models.situation_full_ref_structure import SituationFullRefStructure
+from siri.models.situation_network_filter_group_lines import (
+    SituationNetworkFilterGroupLines,
+)
 from siri.models.situation_number import SituationNumber
 from siri.models.situation_publication import SituationPublication
 from siri.models.situation_record import SituationRecord
@@ -2208,6 +2288,9 @@ from siri.models.stop_monitoring_multiple_request_structure import (
 from siri.models.stop_monitoring_permissions import StopMonitoringPermissions
 from siri.models.stop_monitoring_request_1 import StopMonitoringRequest1
 from siri.models.stop_monitoring_request_2 import StopMonitoringRequest2
+from siri.models.stop_monitoring_request_policy_group_maximum_number_of_calls import (
+    StopMonitoringRequestPolicyGroupMaximumNumberOfCalls,
+)
 from siri.models.stop_monitoring_request_structure import (
     StopMonitoringRequestStructure,
 )
@@ -2390,6 +2473,7 @@ from siri.models.telecabin_submodes_of_transport_enumeration import (
 )
 from siri.models.temperature import Temperature
 from siri.models.temperature_information import TemperatureInformation
+from siri.models.temporal_group_repetitions import TemporalGroupRepetitions
 from siri.models.terminate_subscription_request import (
     TerminateSubscriptionRequest,
 )
@@ -2525,7 +2609,11 @@ from siri.models.train_element_structure import TrainElementStructure
 from siri.models.train_element_type_enumeration import (
     TrainElementTypeEnumeration,
 )
+from siri.models.train_group_train_components import TrainGroupTrainComponents
 from siri.models.train_in_compound_train import TrainInCompoundTrain
+from siri.models.train_in_compound_train_group_passages import (
+    TrainInCompoundTrainGroupPassages,
+)
 from siri.models.train_in_compound_train_ref import TrainInCompoundTrainRef
 from siri.models.train_in_compound_train_ref_structure import (
     TrainInCompoundTrainRefStructure,
@@ -2534,6 +2622,12 @@ from siri.models.train_in_compound_train_structure import (
     TrainInCompoundTrainStructure,
 )
 from siri.models.train_number_ref_structure import TrainNumberRefStructure
+from siri.models.train_operational_info_group_journey_parts import (
+    TrainOperationalInfoGroupJourneyParts,
+)
+from siri.models.train_operational_info_group_train_numbers import (
+    TrainOperationalInfoGroupTrainNumbers,
+)
 from siri.models.train_part_ref_structure import TrainPartRefStructure
 from siri.models.train_ref import TrainRef
 from siri.models.train_ref_structure import TrainRefStructure
@@ -2686,6 +2780,9 @@ from siri.models.vehicle_monitoring_ref_structure import (
 )
 from siri.models.vehicle_monitoring_request_1 import VehicleMonitoringRequest1
 from siri.models.vehicle_monitoring_request_2 import VehicleMonitoringRequest2
+from siri.models.vehicle_monitoring_request_policy_group_maximum_number_of_calls import (
+    VehicleMonitoringRequestPolicyGroupMaximumNumberOfCalls,
+)
 from siri.models.vehicle_monitoring_request_structure import (
     VehicleMonitoringRequestStructure,
 )
@@ -2724,6 +2821,12 @@ from siri.models.vehicle_stopping_position_ref_structure import (
     VehicleStoppingPositionRefStructure,
 )
 from siri.models.vehicle_type_enum import VehicleTypeEnum
+from siri.models.vehicle_type_group_facilities import (
+    VehicleTypeGroupFacilities,
+)
+from siri.models.vehicle_type_properties_group_maximum_passenger_capacities import (
+    VehicleTypePropertiesGroupMaximumPassengerCapacities,
+)
 from siri.models.vehicle_usage_enum import VehicleUsageEnum
 from siri.models.vehicle_work_assignment import VehicleWorkAssignment
 from siri.models.verification_status import VerificationStatus
@@ -3019,6 +3122,7 @@ __all__ = [
     "CheckPointServiceEnumeration",
     "CheckPointStructure",
     "CheckStatusAnswer",
+    "CheckStatusPayloadGroupErrorCondition",
     "CheckStatusRequest1",
     "CheckStatusRequest2",
     "CheckStatusRequestStructure",
@@ -3026,6 +3130,7 @@ __all__ = [
     "CheckStatusResponseBodyStructure",
     "CheckStatusResponseStructure",
     "CircularAreaStructure",
+    "ClassifierGroupSecondaryReasons",
     "ClearDownRefStructure",
     "ClosedTimeRangeStructure",
     "ClosedTimestampRangeStructure",
@@ -3124,6 +3229,11 @@ __all__ = [
     "ControlActionFilterStructure",
     "ControlActionMultipleRequest",
     "ControlActionMultipleRequestStructure",
+    "ControlActionPayloadGroupControlActions",
+    "ControlActionPayloadGroupDriverMessages",
+    "ControlActionPayloadGroupGroupsOfControlActions",
+    "ControlActionPayloadGroupRevokedControlActions",
+    "ControlActionPayloadGroupVehicleDetectings",
     "ControlActionPermissions",
     "ControlActionReason",
     "ControlActionReasonCategory",
@@ -3138,6 +3248,7 @@ __all__ = [
     "ControlActionStructure",
     "ControlActionSubscriptionRequest",
     "ControlActionSubscriptionStructure",
+    "ControlActionTopicGroupLines",
     "ControlActionVersion",
     "CoordinatesStructure",
     "CoordinatesType",
@@ -3161,6 +3272,7 @@ __all__ = [
     "DataReadyRequestStructure",
     "DataReadyResponseStructure",
     "DataReceivedAcknowledgement",
+    "DataReceivedPayloadGroupErrorCondition",
     "DataReceivedResponseStructure",
     "DataSupplyAnswer",
     "DataSupplyRequest1",
@@ -3173,6 +3285,8 @@ __all__ = [
     "DatedJourneyPartInfoStructure",
     "DatedTimetableVersionFrame",
     "DatedTimetableVersionFrameStructure",
+    "DatedTrainOperationalInfoGroupJourneyParts",
+    "DatedTrainOperationalInfoGroupTrainNumbers",
     "DatedVehicleJourney",
     "DatedVehicleJourneyIndirectRefStructure",
     "DatedVehicleJourneyRef",
@@ -3206,6 +3320,8 @@ __all__ = [
     "DepartureProximityText",
     "DepartureStatus",
     "DescriptionContentStructure",
+    "DescriptionGroupImages",
+    "DescriptionGroupInfoLinks",
     "DescriptionReference",
     "Destination",
     "DestinationAbstract",
@@ -3289,6 +3405,7 @@ __all__ = [
     "EstimatedTimetableServiceCapabilitiesStructure",
     "EstimatedTimetableSubscriptionRequest",
     "EstimatedTimetableSubscriptionStructure",
+    "EstimatedTimetableTopicGroupLines",
     "EstimatedVehicleJourney",
     "EstimatedVehicleJourneyStructure",
     "EstimatedVersionFrameStructure",
@@ -3308,6 +3425,8 @@ __all__ = [
     "ExtraCall",
     "ExtraConnection",
     "ExtraInterchange",
+    "FacilityAccessibilityGroupLimitations",
+    "FacilityAccessibilityGroupSuitabilities",
     "FacilityCategoryEnumeration",
     "FacilityChangeElement",
     "FacilityChangeStructure",
@@ -3490,6 +3609,9 @@ __all__ = [
     "JourneyCancellation",
     "JourneyCreation",
     "JourneyEndStructure",
+    "JourneyFormationGroupCompoundTrains",
+    "JourneyFormationGroupTrainElements",
+    "JourneyFormationGroupTrains",
     "JourneyNote",
     "JourneyPartInfoStructure",
     "JourneyPartRefStructure",
@@ -3497,6 +3619,7 @@ __all__ = [
     "JourneyPatternRef",
     "JourneyPatternRefStructure",
     "JourneyPlaceRefStructure",
+    "JourneyRelationInfoGroupJourneyParts",
     "JourneyRelationStructure",
     "JourneyRelationTypeEnumeration",
     "JourneyRelationsStructure",
@@ -3536,6 +3659,7 @@ __all__ = [
     "LinkProjectionStructure",
     "LoadTypeEnum",
     "LocalService",
+    "LocalServiceGroupFeatureRefs",
     "LocalServiceStructure",
     "Location",
     "LocationByReference",
@@ -3661,6 +3785,8 @@ __all__ = [
     "ParametersIgnoredErrorStructure",
     "ParkingFacility",
     "ParkingFacilityEnumeration",
+    "PartOfJourneyPatternScopeCallsBetweenPoints",
+    "PartOfJourneyPatternScopeSelectedCalls",
     "ParticipantRefStructure",
     "PassageBetweenTrainsStructure",
     "PassengerAccessibilityNeedsStructure",
@@ -3749,6 +3875,7 @@ __all__ = [
     "ProductionTimetableServiceCapabilitiesStructure",
     "ProductionTimetableSubscriptionRequest",
     "ProductionTimetableSubscriptionStructure",
+    "ProductionTimetableTopicGroupLines",
     "ProgressBetweenStopsStructure",
     "ProgressRateEnumeration",
     "PromptType",
@@ -3866,6 +3993,7 @@ __all__ = [
     "ServiceDeliveryBodyStructure",
     "ServiceDeliveryErrorConditionElement",
     "ServiceDeliveryErrorConditionStructure",
+    "ServiceDeliveryRequestStatusGroupErrorCondition",
     "ServiceDeliveryStructure",
     "ServiceException",
     "ServiceExceptionEnumeration",
@@ -3971,6 +4099,7 @@ __all__ = [
     "SituationExchangeDeliveriesStructure",
     "SituationExchangeDelivery",
     "SituationExchangeDeliveryStructure",
+    "SituationExchangePayloadGroupSituations",
     "SituationExchangePermissions",
     "SituationExchangeRequest1",
     "SituationExchangeRequest2",
@@ -3980,8 +4109,10 @@ __all__ = [
     "SituationExchangeServicePermissionStructure",
     "SituationExchangeSubscriptionRequest",
     "SituationExchangeSubscriptionStructure",
+    "SituationExchangeTopicGroupSituationRoadFilter",
     "SituationFullRef",
     "SituationFullRefStructure",
+    "SituationNetworkFilterGroupLines",
     "SituationNumber",
     "SituationPublication",
     "SituationRecord",
@@ -4026,6 +4157,7 @@ __all__ = [
     "StopMonitoringPermissions",
     "StopMonitoringRequest1",
     "StopMonitoringRequest2",
+    "StopMonitoringRequestPolicyGroupMaximumNumberOfCalls",
     "StopMonitoringRequestStructure",
     "StopMonitoringServiceCapabilities",
     "StopMonitoringServiceCapabilitiesStructure",
@@ -4120,6 +4252,7 @@ __all__ = [
     "TelecabinSubmodesOfTransportEnumeration",
     "Temperature",
     "TemperatureInformation",
+    "TemporalGroupRepetitions",
     "TerminateSubscriptionRequest",
     "TerminateSubscriptionRequestBodyStructure",
     "TerminateSubscriptionRequestStructure",
@@ -4199,11 +4332,15 @@ __all__ = [
     "TrainElementRefStructure",
     "TrainElementStructure",
     "TrainElementTypeEnumeration",
+    "TrainGroupTrainComponents",
     "TrainInCompoundTrain",
+    "TrainInCompoundTrainGroupPassages",
     "TrainInCompoundTrainRef",
     "TrainInCompoundTrainRefStructure",
     "TrainInCompoundTrainStructure",
     "TrainNumberRefStructure",
+    "TrainOperationalInfoGroupJourneyParts",
+    "TrainOperationalInfoGroupTrainNumbers",
     "TrainPartRefStructure",
     "TrainRef",
     "TrainRefStructure",
@@ -4292,6 +4429,7 @@ __all__ = [
     "VehicleMonitoringRefStructure",
     "VehicleMonitoringRequest1",
     "VehicleMonitoringRequest2",
+    "VehicleMonitoringRequestPolicyGroupMaximumNumberOfCalls",
     "VehicleMonitoringRequestStructure",
     "VehicleMonitoringServiceCapabilities",
     "VehicleMonitoringServiceCapabilitiesStructure",
@@ -4310,6 +4448,8 @@ __all__ = [
     "VehicleStoppingPlaceRefStructure",
     "VehicleStoppingPositionRefStructure",
     "VehicleTypeEnum",
+    "VehicleTypeGroupFacilities",
+    "VehicleTypePropertiesGroupMaximumPassengerCapacities",
     "VehicleUsageEnum",
     "VehicleWorkAssignment",
     "VerificationStatus",

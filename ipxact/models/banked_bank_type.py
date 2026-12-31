@@ -77,7 +77,7 @@ class BankedBankType:
     choice: list[
         BankedBankType.BankDefinitionRef
         | BankedBlockType
-        | BankedBankTypeBank
+        | BankBaseBank
         | BankedSubspaceType
         | UsageType
         | Volatile
@@ -100,7 +100,7 @@ class BankedBankType:
                 },
                 {
                     "name": "bank",
-                    "type": ForwardRef("BankedBankTypeBank"),
+                    "type": ForwardRef("BankBaseBank"),
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
                 {
@@ -171,7 +171,7 @@ class BankedBankType:
 
 
 @dataclass(kw_only=True)
-class BankedBankTypeBank(BankedBankType):
+class BankBaseBank(BankedBankType):
     class Meta:
         global_type = False
 

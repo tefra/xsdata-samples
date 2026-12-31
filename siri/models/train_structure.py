@@ -3,17 +3,18 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from decimal import Decimal
 
-from siri.models.facility_ref import FacilityRef
-from siri.models.facility_structure import FacilityStructure
 from siri.models.natural_language_string_structure import (
     NaturalLanguageStringStructure,
 )
-from siri.models.passenger_capacity_structure import PassengerCapacityStructure
-from siri.models.train_component import TrainComponent
-from siri.models.train_component_ref import TrainComponentRef
+from siri.models.train_group_train_components import TrainGroupTrainComponents
 from siri.models.train_size_enumeration import TrainSizeEnumeration
 from siri.models.type_of_fuel_enumeration import TypeOfFuelEnumeration
-from siri.models.vehicle_feature import VehicleFeature
+from siri.models.vehicle_type_group_facilities import (
+    VehicleTypeGroupFacilities,
+)
+from siri.models.vehicle_type_properties_group_maximum_passenger_capacities import (
+    VehicleTypePropertiesGroupMaximumPassengerCapacities,
+)
 
 __NAMESPACE__ = "http://www.siri.org.uk/siri"
 
@@ -130,7 +131,7 @@ class TrainStructure:
         },
     )
     maximum_passenger_capacities: (
-        TrainStructure.MaximumPassengerCapacities | None
+        VehicleTypePropertiesGroupMaximumPassengerCapacities | None
     ) = field(
         default=None,
         metadata={
@@ -195,7 +196,7 @@ class TrainStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-    facilities: TrainStructure.Facilities | None = field(
+    facilities: VehicleTypeGroupFacilities | None = field(
         default=None,
         metadata={
             "name": "Facilities",
@@ -220,7 +221,7 @@ class TrainStructure:
             "empty_value": "normal",
         },
     )
-    train_components: TrainStructure.TrainComponents | None = field(
+    train_components: TrainGroupTrainComponents | None = field(
         default=None,
         metadata={
             "name": "TrainComponents",
@@ -228,68 +229,3 @@ class TrainStructure:
             "namespace": "http://www.siri.org.uk/siri",
         },
     )
-
-    @dataclass(kw_only=True)
-    class MaximumPassengerCapacities:
-        maximum_passenger_capacity: list[PassengerCapacityStructure] = field(
-            default_factory=list,
-            metadata={
-                "name": "MaximumPassengerCapacity",
-                "type": "Element",
-                "namespace": "http://www.siri.org.uk/siri",
-                "min_occurs": 1,
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class Facilities:
-        vehicle_feature_or_facility_or_facility_ref: list[
-            VehicleFeature | FacilityStructure | FacilityRef
-        ] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "VehicleFeature",
-                        "type": VehicleFeature,
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                    {
-                        "name": "Facility",
-                        "type": FacilityStructure,
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                    {
-                        "name": "FacilityRef",
-                        "type": FacilityRef,
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                ),
-                "min_occurs": 1,
-            },
-        )
-
-    @dataclass(kw_only=True)
-    class TrainComponents:
-        train_component_ref_or_train_component: list[
-            TrainComponentRef | TrainComponent
-        ] = field(
-            default_factory=list,
-            metadata={
-                "type": "Elements",
-                "choices": (
-                    {
-                        "name": "TrainComponentRef",
-                        "type": TrainComponentRef,
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                    {
-                        "name": "TrainComponent",
-                        "type": TrainComponent,
-                        "namespace": "http://www.siri.org.uk/siri",
-                    },
-                ),
-                "min_occurs": 1,
-            },
-        )
