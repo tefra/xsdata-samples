@@ -51,7 +51,7 @@ from cda.models.adxp_street_name_type import AdxpStreetNameType
 from cda.models.adxp_unit_id import AdxpUnitId
 from cda.models.adxp_unit_type import AdxpUnitType
 from cda.models.alternate_identification import AlternateIdentification
-from cda.models.any import AnyType
+from cda.models.any import Any
 from cda.models.anynon_null import AnynonNull
 from cda.models.as_patient_relationship import AsPatientRelationship
 from cda.models.as_patient_relationship_1 import AsPatientRelationship1
@@ -494,7 +494,7 @@ __all__ = [
     "AllFalse",
     "AllTrue",
     "AlternateIdentification",
-    "AnyType",
+    "Any",
     "AnynonNull",
     "AsPatientRelationship",
     "AsPatientRelationship1",

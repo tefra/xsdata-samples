@@ -3915,7 +3915,7 @@ from .ubl_signature_basic_components_2_5 import (
 )
 from .ubl_xad_es01903v132_201601_2_5 import (
     AllDataObjectsTimeStamp,
-    AnyModel,
+    Any,
     AnyType,
     AttrAuthoritiesCertValues,
     AttributeCertificateRefs,
@@ -4308,7 +4308,7 @@ __all__ = [
     "AntennaLocus",
     "AntennaLocusType",
     "AnticipatedMonetaryTotal",
-    "AnyModel",
+    "Any",
     "AnyType",
     "AppealInformationParty",
     "AppealReceiverParty",

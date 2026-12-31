@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from ihe.models.any import AnyType
+from ihe.models.any import Any
 from ihe.models.en_delimiter import EnDelimiter
 from ihe.models.en_family import EnFamily
 from ihe.models.en_given import EnGiven
@@ -15,7 +15,7 @@ __NAMESPACE__ = "urn:hl7-org:v3"
 
 
 @dataclass(kw_only=True)
-class En(AnyType):
+class En(Any):
     """
     A name for a person, organization, place or thing.
 

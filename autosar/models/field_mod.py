@@ -22,7 +22,7 @@ __NAMESPACE__ = "http://autosar.org/schema/r4.0"
 
 
 @dataclass(kw_only=True)
-class FieldType:
+class Field:
     """
     This meta-class represents the ability to define a piece of data that
     can be accessed with read and/or write semantics.
@@ -112,7 +112,7 @@ class FieldType:
             "namespace": "http://autosar.org/schema/r4.0",
         }
     )
-    short_name_fragments: FieldType.ShortNameFragments | None = field(
+    short_name_fragments: Field.ShortNameFragments | None = field(
         default=None,
         metadata={
             "name": "SHORT-NAME-FRAGMENTS",
@@ -160,7 +160,7 @@ class FieldType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    annotations: FieldType.Annotations | None = field(
+    annotations: Field.Annotations | None = field(
         default=None,
         metadata={
             "name": "ANNOTATIONS",
@@ -176,7 +176,7 @@ class FieldType:
             "namespace": "http://autosar.org/schema/r4.0",
         },
     )
-    type_tref: FieldType.TypeTref | None = field(
+    type_tref: Field.TypeTref | None = field(
         default=None,
         metadata={
             "name": "TYPE-TREF",

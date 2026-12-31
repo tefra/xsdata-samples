@@ -9,7 +9,7 @@ from ooxml.models.bstr import Bstr
 from ooxml.models.clsid import Clsid
 from ooxml.models.cy import Cy
 from ooxml.models.date import Date
-from ooxml.models.decimal import DecimalType
+from ooxml.models.decimal import Decimal
 from ooxml.models.empty import Empty
 from ooxml.models.error import Error
 from ooxml.models.filetime import Filetime
@@ -59,7 +59,7 @@ class CtArray:
         | Uint
         | R4
         | R8
-        | DecimalType
+        | Decimal
         | Bstr
         | Date
         | Bool
@@ -127,7 +127,7 @@ class CtArray:
                 },
                 {
                     "name": "decimal",
-                    "type": DecimalType,
+                    "type": Decimal,
                     "namespace": "http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes",
                 },
                 {
@@ -366,7 +366,7 @@ class CtVariant:
         | Uint
         | R4
         | R8
-        | DecimalType
+        | Decimal
         | Lpstr
         | Lpwstr
         | Bstr
@@ -482,7 +482,7 @@ class CtVariant:
                 },
                 {
                     "name": "decimal",
-                    "type": DecimalType,
+                    "type": Decimal,
                     "namespace": "http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes",
                 },
                 {

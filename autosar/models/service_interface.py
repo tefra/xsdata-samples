@@ -14,7 +14,7 @@ from .blueprint_policy_single import BlueprintPolicySingle
 from .boolean_value_variation_point import BooleanValueVariationPoint
 from .category_string import CategoryString
 from .client_server_operation import ClientServerOperation
-from .field_mod import FieldType
+from .field_mod import Field
 from .identifier import Identifier
 from .multi_language_overview_paragraph import MultiLanguageOverviewParagraph
 from .multilanguage_long_name import MultilanguageLongName
@@ -400,7 +400,7 @@ class ServiceInterface:
 
     @dataclass(kw_only=True)
     class Fields:
-        field_value: list[FieldType] = field(
+        field_value: list[Field] = field(
             default_factory=list,
             metadata={
                 "name": "FIELD",

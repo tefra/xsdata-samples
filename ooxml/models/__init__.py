@@ -1598,7 +1598,7 @@ from ooxml.models.cy import Cy
 from ooxml.models.data_model import DataModel
 from ooxml.models.datastore_item import DatastoreItem
 from ooxml.models.date import Date
-from ooxml.models.decimal import DecimalType
+from ooxml.models.decimal import Decimal
 from ooxml.models.diagram import Diagram
 from ooxml.models.dialogsheet import Dialogsheet
 from ooxml.models.document import Document
@@ -3655,7 +3655,7 @@ __all__ = [
     "DataModel",
     "DatastoreItem",
     "Date",
-    "DecimalType",
+    "Decimal",
     "Del",
     "Diagram",
     "Dialogsheet",

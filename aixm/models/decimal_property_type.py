@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from aixm.models.decimal import DecimalType
+from aixm.models.decimal import Decimal
 from aixm.models.nil_reason_enumeration_value import NilReasonEnumerationValue
 
 __NAMESPACE__ = "http://www.isotc211.org/2005/gco"
@@ -13,7 +13,7 @@ class DecimalPropertyType:
     class Meta:
         name = "Decimal_PropertyType"
 
-    decimal: DecimalType | None = field(
+    decimal: Decimal | None = field(
         default=None,
         metadata={
             "name": "Decimal",

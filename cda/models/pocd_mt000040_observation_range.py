@@ -4,7 +4,7 @@ from dataclasses import dataclass, field
 
 from cda.models.act_class_observation import ActClassObservation
 from cda.models.act_mood import ActMood
-from cda.models.any import AnyType
+from cda.models.any import Any
 from cda.models.cd import (
     Cd,
     Ce,
@@ -64,7 +64,7 @@ class PocdMt000040ObservationRange:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    value: AnyType | None = field(
+    value: Any | None = field(
         default=None,
         metadata={
             "type": "Element",

@@ -4,7 +4,7 @@ from dataclasses import dataclass, field
 
 from ihe.models.act_class_observation import ActClassObservation
 from ihe.models.act_mood import ActMood
-from ihe.models.any import AnyType
+from ihe.models.any import Any
 from ihe.models.cd import Cd
 from ihe.models.cs import Cs
 from ihe.models.ed import Ed
@@ -57,7 +57,7 @@ class CoctMt230100UvObservationGoal:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    value: AnyType | None = field(
+    value: Any | None = field(
         default=None,
         metadata={
             "type": "Element",

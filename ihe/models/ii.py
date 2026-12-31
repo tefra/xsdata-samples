@@ -2,13 +2,13 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from ihe.models.any import AnyType
+from ihe.models.any import Any
 
 __NAMESPACE__ = "urn:hl7-org:v3"
 
 
 @dataclass(kw_only=True)
-class Ii(AnyType):
+class Ii(Any):
     """
     An identifier that uniquely identifies a thing or object.
 

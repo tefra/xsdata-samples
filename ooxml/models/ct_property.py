@@ -12,7 +12,7 @@ from ooxml.models.ct_array import (
 )
 from ooxml.models.cy import Cy
 from ooxml.models.date import Date
-from ooxml.models.decimal import DecimalType
+from ooxml.models.decimal import Decimal
 from ooxml.models.empty import Empty
 from ooxml.models.error import Error
 from ooxml.models.filetime import Filetime
@@ -67,7 +67,7 @@ class CtProperty:
         | Uint
         | R4
         | R8
-        | DecimalType
+        | Decimal
         | Lpstr
         | Lpwstr
         | Bstr
@@ -178,7 +178,7 @@ class CtProperty:
                 },
                 {
                     "name": "decimal",
-                    "type": DecimalType,
+                    "type": Decimal,
                     "namespace": "http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes",
                 },
                 {

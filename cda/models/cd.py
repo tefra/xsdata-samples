@@ -1,16 +1,16 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import Any
+from typing import Any as Any_
 
-from cda.models.any import AnyType
+from cda.models.any import Any
 from cda.models.ed import Ed
 
 __NAMESPACE__ = "urn:hl7-org:v3"
 
 
 @dataclass(kw_only=True)
-class Cd(AnyType):
+class Cd(Any):
     """
     A concept descriptor represents any kind of concept usually by giving a
     code defined in a code system.
@@ -138,7 +138,7 @@ class Ce(Cd):
     class Meta:
         name = "CE"
 
-    qualifier: Any = field(
+    qualifier: Any_ = field(
         init=False,
         default=None,
         metadata={
@@ -159,14 +159,14 @@ class Cv(Ce):
     class Meta:
         name = "CV"
 
-    qualifier: Any = field(
+    qualifier: Any_ = field(
         init=False,
         default=None,
         metadata={
             "type": "Ignore",
         },
     )
-    translation: Any = field(
+    translation: Any_ = field(
         init=False,
         default=None,
         metadata={
@@ -176,7 +176,7 @@ class Cv(Ce):
 
 
 @dataclass(kw_only=True)
-class Cr(AnyType):
+class Cr(Any):
     """
     A concept qualifier code with optionally named role.
 

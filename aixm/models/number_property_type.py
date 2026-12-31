@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from aixm.models.decimal import DecimalType
+from aixm.models.decimal import Decimal
 from aixm.models.integer import Integer
 from aixm.models.nil_reason_enumeration_value import NilReasonEnumerationValue
 from aixm.models.real import Real
@@ -15,7 +15,7 @@ class NumberPropertyType:
     class Meta:
         name = "Number_PropertyType"
 
-    real_or_decimal_or_integer: Real | DecimalType | Integer | None = field(
+    real_or_decimal_or_integer: Real | Decimal | Integer | None = field(
         default=None,
         metadata={
             "type": "Elements",
@@ -27,7 +27,7 @@ class NumberPropertyType:
                 },
                 {
                     "name": "Decimal",
-                    "type": DecimalType,
+                    "type": Decimal,
                     "namespace": "http://www.isotc211.org/2005/gco",
                 },
                 {

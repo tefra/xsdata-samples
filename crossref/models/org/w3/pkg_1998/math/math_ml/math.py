@@ -326,7 +326,7 @@ from crossref.models.org.w3.pkg_1998.math.math_ml.tendsto import Tendsto
 from crossref.models.org.w3.pkg_1998.math.math_ml.times import Times
 from crossref.models.org.w3.pkg_1998.math.math_ml.transpose import Transpose
 from crossref.models.org.w3.pkg_1998.math.math_ml.true import TrueType
-from crossref.models.org.w3.pkg_1998.math.math_ml.union import UnionType
+from crossref.models.org.w3.pkg_1998.math.math_ml.union import Union
 from crossref.models.org.w3.pkg_1998.math.math_ml.variance import Variance
 from crossref.models.org.w3.pkg_1998.math.math_ml.vectorproduct import (
     Vectorproduct,
@@ -789,7 +789,7 @@ class Math:
             "type": "Element",
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -2477,7 +2477,7 @@ class Math:
                 "type": "Element",
             },
         )
-        union: UnionType | None = field(
+        union: Union | None = field(
             default=None,
             metadata={
                 "type": "Element",

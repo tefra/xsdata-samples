@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from decimal import Decimal
+from decimal import Decimal as Decimal_
 
 __NAMESPACE__ = (
     "http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes"
@@ -9,9 +9,9 @@ __NAMESPACE__ = (
 
 
 @dataclass(kw_only=True)
-class DecimalType:
+class Decimal:
     class Meta:
         name = "decimal"
         namespace = "http://schemas.openxmlformats.org/officeDocument/2006/docPropsVTypes"
 
-    value: Decimal = field()
+    value: Decimal_ = field()

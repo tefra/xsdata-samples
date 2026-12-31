@@ -2,13 +2,13 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 
-from ihe.models.any import AnyType
+from ihe.models.any import Any
 
 __NAMESPACE__ = "urn:hl7-org:v3"
 
 
 @dataclass(kw_only=True)
-class Qty(AnyType):
+class Qty(Any):
     """
     is an abstract generalization for all data types (1) whose value set
     has an order relation (less-or-equal) and (2) where difference is

@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from cda.models.any import AnyType
+from cda.models.any import Any
 from cda.models.pq import Pq
 from cda.models.ts import Ts
 
@@ -10,7 +10,7 @@ __NAMESPACE__ = "urn:hl7-org:v3"
 
 
 @dataclass(kw_only=True)
-class SlistTs(AnyType):
+class SlistTs(Any):
     """
     :ivar origin: The origin of the list item value scale, i.e., the
         physical quantity that a zero-digit in the sequence would

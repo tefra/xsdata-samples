@@ -388,7 +388,7 @@ from crossref.models.org.w3.pkg_1998.math.math_ml.tendsto import Tendsto
 from crossref.models.org.w3.pkg_1998.math.math_ml.times import Times
 from crossref.models.org.w3.pkg_1998.math.math_ml.transpose import Transpose
 from crossref.models.org.w3.pkg_1998.math.math_ml.true import TrueType
-from crossref.models.org.w3.pkg_1998.math.math_ml.union import UnionType
+from crossref.models.org.w3.pkg_1998.math.math_ml.union import Union
 from crossref.models.org.w3.pkg_1998.math.math_ml.variance import Variance
 from crossref.models.org.w3.pkg_1998.math.math_ml.vectorproduct import (
     Vectorproduct,
@@ -931,7 +931,7 @@ class Cerror:
             "type": "Element",
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -2632,7 +2632,7 @@ class ApplyContent:
             "namespace": "http://www.w3.org/1998/Math/MathML",
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -3885,7 +3885,7 @@ class Condition:
             "type": "Element",
         },
     )
-    union: UnionType | None = field(
+    union: Union | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -4728,7 +4728,7 @@ class Domainofapplication:
             "type": "Element",
         },
     )
-    union: UnionType | None = field(
+    union: Union | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -5571,7 +5571,7 @@ class Lowlimit:
             "type": "Element",
         },
     )
-    union: UnionType | None = field(
+    union: Union | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -6414,7 +6414,7 @@ class Reln:
             "type": "Element",
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -7257,7 +7257,7 @@ class Uplimit:
             "type": "Element",
         },
     )
-    union: UnionType | None = field(
+    union: Union | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -8100,7 +8100,7 @@ class Fn:
             "type": "Element",
         },
     )
-    union: UnionType | None = field(
+    union: Union | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -8943,7 +8943,7 @@ class Declare:
             "type": "Element",
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -9897,7 +9897,7 @@ class IntervalType:
             "max_occurs": 2,
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -10909,7 +10909,7 @@ class LambdaType:
             "type": "Element",
         },
     )
-    union: UnionType | None = field(
+    union: Union | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -11852,7 +11852,7 @@ class Set:
             "type": "Element",
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -12795,7 +12795,7 @@ class List:
             "type": "Element",
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -13735,7 +13735,7 @@ class NaryConstructorType:
             "type": "Element",
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -14727,7 +14727,7 @@ class ImpliedMrow:
             "namespace": "http://www.w3.org/1998/Math/MathML",
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -15913,7 +15913,7 @@ class ImpliedMrow:
                 "namespace": "http://www.w3.org/1998/Math/MathML",
             },
         )
-        union: UnionType | None = field(
+        union: Union | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -17117,7 +17117,7 @@ class Degree:
             "type": "Element",
         },
     )
-    union: UnionType | None = field(
+    union: Union | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -17960,7 +17960,7 @@ class Logbase:
             "type": "Element",
         },
     )
-    union: UnionType | None = field(
+    union: Union | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -18803,7 +18803,7 @@ class Momentabout:
             "type": "Element",
         },
     )
-    union: UnionType | None = field(
+    union: Union | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -19646,7 +19646,7 @@ class Otherwise:
             "type": "Element",
         },
     )
-    union: UnionType | None = field(
+    union: Union | None = field(
         default=None,
         metadata={
             "type": "Element",
@@ -20621,7 +20621,7 @@ class Piece:
             "max_occurs": 2,
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -23164,7 +23164,7 @@ class Mrow:
             "type": "Element",
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -24248,7 +24248,7 @@ class Mrow:
                 "type": "Element",
             },
         )
-        union: UnionType | None = field(
+        union: Union | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -25428,7 +25428,7 @@ class Mfrac:
             "max_occurs": 2,
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -26626,7 +26626,7 @@ class Mfrac:
                 "type": "Element",
             },
         )
-        union: UnionType | None = field(
+        union: Union | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -27806,7 +27806,7 @@ class Mroot:
             "max_occurs": 2,
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -28979,7 +28979,7 @@ class Mroot:
                 "type": "Element",
             },
         )
-        union: UnionType | None = field(
+        union: Union | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -30086,7 +30086,7 @@ class Mfenced:
             "type": "Element",
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -31182,7 +31182,7 @@ class Mfenced:
                 "type": "Element",
             },
         )
-        union: UnionType | None = field(
+        union: Union | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -32362,7 +32362,7 @@ class Msub:
             "max_occurs": 2,
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -33542,7 +33542,7 @@ class Msub:
                 "type": "Element",
             },
         )
-        union: UnionType | None = field(
+        union: Union | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -34722,7 +34722,7 @@ class Msup:
             "max_occurs": 2,
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -35902,7 +35902,7 @@ class Msup:
                 "type": "Element",
             },
         )
-        union: UnionType | None = field(
+        union: Union | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -37082,7 +37082,7 @@ class Msubsup:
             "max_occurs": 3,
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -38269,7 +38269,7 @@ class Msubsup:
                 "type": "Element",
             },
         )
-        union: UnionType | None = field(
+        union: Union | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -39449,7 +39449,7 @@ class Munder:
             "max_occurs": 2,
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -40634,7 +40634,7 @@ class Munder:
                 "type": "Element",
             },
         )
-        union: UnionType | None = field(
+        union: Union | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -41814,7 +41814,7 @@ class Mover:
             "max_occurs": 2,
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -42999,7 +42999,7 @@ class Mover:
                 "type": "Element",
             },
         )
-        union: UnionType | None = field(
+        union: Union | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -44179,7 +44179,7 @@ class Munderover:
             "max_occurs": 3,
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -45370,7 +45370,7 @@ class Munderover:
                 "type": "Element",
             },
         )
-        union: UnionType | None = field(
+        union: Union | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -46477,7 +46477,7 @@ class Mmultiscripts:
             "type": "Element",
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -47581,7 +47581,7 @@ class Mmultiscripts:
                 "type": "Element",
             },
         )
-        union: UnionType | None = field(
+        union: Union | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -48688,7 +48688,7 @@ class Mstack:
             "type": "Element",
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -49816,7 +49816,7 @@ class Mstack:
                 "type": "Element",
             },
         )
-        union: UnionType | None = field(
+        union: Union | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -50923,7 +50923,7 @@ class Mlongdiv:
             "type": "Element",
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -52043,7 +52043,7 @@ class Mlongdiv:
                 "type": "Element",
             },
         )
-        union: UnionType | None = field(
+        union: Union | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -53150,7 +53150,7 @@ class Maction:
             "type": "Element",
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -54239,7 +54239,7 @@ class Maction:
                 "type": "Element",
             },
         )
-        union: UnionType | None = field(
+        union: Union | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -55346,7 +55346,7 @@ class Mscarry:
             "type": "Element",
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -56443,7 +56443,7 @@ class Mscarry:
                 "type": "Element",
             },
         )
-        union: UnionType | None = field(
+        union: Union | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -57550,7 +57550,7 @@ class Msrow:
             "type": "Element",
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -58640,7 +58640,7 @@ class Msrow:
                 "type": "Element",
             },
         )
-        union: UnionType | None = field(
+        union: Union | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -59747,7 +59747,7 @@ class Mscarries:
             "type": "Element",
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -60862,7 +60862,7 @@ class Mscarries:
                 "type": "Element",
             },
         )
-        union: UnionType | None = field(
+        union: Union | None = field(
             default=None,
             metadata={
                 "type": "Element",
@@ -61969,7 +61969,7 @@ class Msgroup:
             "type": "Element",
         },
     )
-    union: list[UnionType] = field(
+    union: list[Union] = field(
         default_factory=list,
         metadata={
             "type": "Element",
@@ -63083,7 +63083,7 @@ class Msgroup:
                 "type": "Element",
             },
         )
-        union: UnionType | None = field(
+        union: Union | None = field(
             default=None,
             metadata={
                 "type": "Element",

@@ -287,9 +287,8 @@ class SigningTime:
 
 
 @dataclass(frozen=True, kw_only=True)
-class AnyModel(AnyType):
+class Any(AnyType):
     class Meta:
-        name = "Any"
         namespace = "http://uri.etsi.org/01903/v1.3.2#"
 
 
