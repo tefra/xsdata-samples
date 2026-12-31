@@ -7492,7 +7492,7 @@ class PortTypeEchoAnySimpleTypeElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -7611,7 +7611,7 @@ class PortTypeEchoAnyTypeElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -7730,7 +7730,7 @@ class PortTypeEchoAnyUrielementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -7849,7 +7849,7 @@ class PortTypeEchoAppinfoElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -7968,7 +7968,7 @@ class PortTypeEchoBase64BinaryElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -8087,7 +8087,7 @@ class PortTypeEchoBooleanElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -8206,7 +8206,7 @@ class PortTypeEchoByteElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -8329,7 +8329,7 @@ class PortTypeEchoByteSimpleTypePatternOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -8448,7 +8448,7 @@ class PortTypeEchoDateElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -8571,7 +8571,7 @@ class PortTypeEchoDateSimpleTypePatternOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -8690,7 +8690,7 @@ class PortTypeEchoDateTimeElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -8809,7 +8809,7 @@ class PortTypeEchoDecimalElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -8936,7 +8936,7 @@ class PortTypeEchoDecimalSimpleTypeFractionDigitsOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -9059,7 +9059,7 @@ class PortTypeEchoDecimalSimpleTypePatternOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -9186,7 +9186,7 @@ class PortTypeEchoDecimalSimpleTypeTotalDigitsOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -9307,7 +9307,7 @@ class PortTypeEchoDocumentationElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -9426,7 +9426,7 @@ class PortTypeEchoDoubleElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -9549,7 +9549,7 @@ class PortTypeEchoDoubleSimpleTypePatternOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -9668,7 +9668,7 @@ class PortTypeEchoDurationElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -9787,7 +9787,7 @@ class PortTypeEchoEntitiesattributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -9906,7 +9906,7 @@ class PortTypeEchoEntitieselementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -10025,7 +10025,7 @@ class PortTypeEchoEntityattributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -10144,7 +10144,7 @@ class PortTypeEchoEntityelementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -10267,7 +10267,7 @@ class PortTypeEchoElementEmptyComplexTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -10388,7 +10388,7 @@ class PortTypeEchoElementEmptySequenceOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -10507,7 +10507,7 @@ class PortTypeEchoElementFixedOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -10632,7 +10632,7 @@ class PortTypeEchoElementTypeDefaultNamespaceOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -10751,7 +10751,7 @@ class PortTypeEchoFloatElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -10874,7 +10874,7 @@ class PortTypeEchoFloatSimpleTypePatternOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -10993,7 +10993,7 @@ class PortTypeEchoGdayElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -11116,7 +11116,7 @@ class PortTypeEchoGdaySimpleTypePatternOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -11235,7 +11235,7 @@ class PortTypeEchoGmonthDayElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -11358,7 +11358,7 @@ class PortTypeEchoGmonthDaySimpleTypePatternOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -11477,7 +11477,7 @@ class PortTypeEchoGmonthElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -11600,7 +11600,7 @@ class PortTypeEchoGmonthSimpleTypePatternOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -11719,7 +11719,7 @@ class PortTypeEchoGyearElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -11838,7 +11838,7 @@ class PortTypeEchoGyearMonthElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -11963,7 +11963,7 @@ class PortTypeEchoGyearMonthSimpleTypePatternOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -12086,7 +12086,7 @@ class PortTypeEchoGyearSimpleTypePatternOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -12205,7 +12205,7 @@ class PortTypeEchoGlobalElementAllOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -12324,7 +12324,7 @@ class PortTypeEchoGlobalElementBlockOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -12443,7 +12443,7 @@ class PortTypeEchoGlobalElementChoiceOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -12573,7 +12573,7 @@ class PortTypeEchoGlobalElementComplexTypeEmptyExtensionOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -12707,7 +12707,7 @@ class PortTypeEchoGlobalElementComplexTypeSequenceExtensionOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -12828,7 +12828,7 @@ class PortTypeEchoGlobalElementConcreteOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -12949,7 +12949,7 @@ class PortTypeEchoGlobalElementDefaultOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -13068,7 +13068,7 @@ class PortTypeEchoGlobalElementFinalOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -13191,7 +13191,7 @@ class PortTypeEchoGlobalElementSequenceAnyOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -13312,7 +13312,7 @@ class PortTypeEchoGlobalElementSequenceOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -13431,7 +13431,7 @@ class PortTypeEchoGlobalElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -13550,7 +13550,7 @@ class PortTypeEchoHexBinaryElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -13669,7 +13669,7 @@ class PortTypeEchoIdattributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -13788,7 +13788,7 @@ class PortTypeEchoIdelementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -13907,7 +13907,7 @@ class PortTypeEchoIdrefattributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -14026,7 +14026,7 @@ class PortTypeEchoIdrefelementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -14145,7 +14145,7 @@ class PortTypeEchoIdrefsattributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -14264,7 +14264,7 @@ class PortTypeEchoIdrefselementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -14383,7 +14383,7 @@ class PortTypeEchoIdentifierNameOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -14502,7 +14502,7 @@ class PortTypeEchoIntElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -14623,7 +14623,7 @@ class PortTypeEchoIntSimpleTypePatternOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -14742,7 +14742,7 @@ class PortTypeEchoIntegerElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -14865,7 +14865,7 @@ class PortTypeEchoIntegerSimpleTypePatternOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -14984,7 +14984,7 @@ class PortTypeEchoLanguageElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -15103,7 +15103,7 @@ class PortTypeEchoListOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -15222,7 +15222,7 @@ class PortTypeEchoLongElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -15345,7 +15345,7 @@ class PortTypeEchoLongSimpleTypePatternOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -15464,7 +15464,7 @@ class PortTypeEchoNcnameAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -15583,7 +15583,7 @@ class PortTypeEchoNcnameElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -15702,7 +15702,7 @@ class PortTypeEchoNmtokenattributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -15821,7 +15821,7 @@ class PortTypeEchoNmtokenelementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -15940,7 +15940,7 @@ class PortTypeEchoNmtokensattributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -16059,7 +16059,7 @@ class PortTypeEchoNmtokenselementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -16178,7 +16178,7 @@ class PortTypeEchoNameElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -16301,7 +16301,7 @@ class PortTypeEchoNegativeIntegerElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -16420,7 +16420,7 @@ class PortTypeEchoNonIdentifierNameOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -16543,7 +16543,7 @@ class PortTypeEchoNonNegativeIntegerElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -16671,7 +16671,7 @@ class PortTypeEchoNonNegativeIntegerSimpleTypePatternOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -16794,7 +16794,7 @@ class PortTypeEchoNonPositiveIntegerElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -16917,7 +16917,7 @@ class PortTypeEchoNormalizedStringElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -17040,7 +17040,7 @@ class PortTypeEchoPositiveIntegerElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -17168,7 +17168,7 @@ class PortTypeEchoPositiveIntegerSimpleTypePatternOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -17287,7 +17287,7 @@ class PortTypeEchoQnameAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -17406,7 +17406,7 @@ class PortTypeEchoQnameElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -17525,7 +17525,7 @@ class PortTypeEchoRestrictedLengthOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -17648,7 +17648,7 @@ class PortTypeEchoRestrictedMaxExclusiveOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -17771,7 +17771,7 @@ class PortTypeEchoRestrictedMaxInclusiveOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -17890,7 +17890,7 @@ class PortTypeEchoRestrictedMaxLengthOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -18013,7 +18013,7 @@ class PortTypeEchoRestrictedMinExclusiveOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -18136,7 +18136,7 @@ class PortTypeEchoRestrictedMinInclusiveOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -18255,7 +18255,7 @@ class PortTypeEchoRestrictedMinLengthOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -18378,7 +18378,7 @@ class PortTypeEchoRestrictedStringMaxLengthOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -18501,7 +18501,7 @@ class PortTypeEchoRestrictedStringMinLengthOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -18628,7 +18628,7 @@ class PortTypeEchoRestrictedStringMinMaxLengthOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -18747,7 +18747,7 @@ class PortTypeEchoShortElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -18870,7 +18870,7 @@ class PortTypeEchoShortSimpleTypePatternOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -18989,7 +18989,7 @@ class PortTypeEchoSimpleTypeRenamedOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -19108,7 +19108,7 @@ class PortTypeEchoStringElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -19231,7 +19231,7 @@ class PortTypeEchoStringSimpleTypePatternOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -19350,7 +19350,7 @@ class PortTypeEchoTimeElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -19469,7 +19469,7 @@ class PortTypeEchoTokenElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -19592,7 +19592,7 @@ class PortTypeEchoTokenSimpleTypePatternOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -19711,7 +19711,7 @@ class PortTypeEchoUnionDateStringOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -19830,7 +19830,7 @@ class PortTypeEchoUnionMemberTypesOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -19953,7 +19953,7 @@ class PortTypeEchoUnionSimpleAndMemberTypesOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -20076,7 +20076,7 @@ class PortTypeEchoUnionSimpleDateStringOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -20195,7 +20195,7 @@ class PortTypeEchoUnsignedByteElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -20314,7 +20314,7 @@ class PortTypeEchoUnsignedIntElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -20441,7 +20441,7 @@ class PortTypeEchoUnsignedIntSimpleTypePatternOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -20560,7 +20560,7 @@ class PortTypeEchoUnsignedLongElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -20687,7 +20687,7 @@ class PortTypeEchoUnsignedLongSimpleTypePatternOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -20808,7 +20808,7 @@ class PortTypeEchoUnsignedShortElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -20935,7 +20935,7 @@ class PortTypeEchoUnsignedShortSimpleTypePatternOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -23116,7 +23116,7 @@ class PortTypeEchoAllElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -23235,7 +23235,7 @@ class PortTypeEchoAnyAttributeLaxOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -23356,7 +23356,7 @@ class PortTypeEchoAnyAttributeOtherLaxOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -23479,7 +23479,7 @@ class PortTypeEchoAnyAttributeOtherSkipOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -23602,7 +23602,7 @@ class PortTypeEchoAnyAttributeOtherStrictOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -23721,7 +23721,7 @@ class PortTypeEchoAnyAttributeSkipOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -23840,7 +23840,7 @@ class PortTypeEchoAnyAttributeStrictOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -23963,7 +23963,7 @@ class PortTypeEchoAnySimpleTypeAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -24100,7 +24100,7 @@ class PortTypeEchoAnyUriattributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -24237,7 +24237,7 @@ class PortTypeEchoAttributeDefaultOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -24360,7 +24360,7 @@ class PortTypeEchoAttributeElementNameClashOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -24479,7 +24479,7 @@ class PortTypeEchoAttributeFixedOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -24602,7 +24602,7 @@ class PortTypeEchoAttributeFormQualifiedOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -24725,7 +24725,7 @@ class PortTypeEchoAttributeFormUnqualifiedOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -24844,7 +24844,7 @@ class PortTypeEchoAttributeGroupOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -24963,7 +24963,7 @@ class PortTypeEchoAttributeOptionalOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -25082,7 +25082,7 @@ class PortTypeEchoAttributeReferenceOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -25201,7 +25201,7 @@ class PortTypeEchoAttributeRequiredOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -25324,7 +25324,7 @@ class PortTypeEchoAttributeTypeReferenceOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -25443,7 +25443,7 @@ class PortTypeEchoBareVectorOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -25564,7 +25564,7 @@ class PortTypeEchoBase64BinaryAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -25692,7 +25692,7 @@ class PortTypeEchoBooleanAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -25820,7 +25820,7 @@ class PortTypeEchoByteAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -25959,7 +25959,7 @@ class PortTypeEchoChoiceChoiceOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -26078,7 +26078,7 @@ class PortTypeEchoChoiceElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -26201,7 +26201,7 @@ class PortTypeEchoChoiceMaxOccursFiniteOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -26324,7 +26324,7 @@ class PortTypeEchoChoiceMaxOccursUnboundedOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -26443,7 +26443,7 @@ class PortTypeEchoChoiceMinOccurs0Output:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -26566,7 +26566,7 @@ class PortTypeEchoChoiceMinOccursFiniteOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -26685,7 +26685,7 @@ class PortTypeEchoChoiceSequenceOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -26804,7 +26804,7 @@ class PortTypeEchoComplexTypeAllOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -26927,7 +26927,7 @@ class PortTypeEchoComplexTypeAnyAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -27048,7 +27048,7 @@ class PortTypeEchoComplexTypeAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -27167,7 +27167,7 @@ class PortTypeEchoComplexTypeChoiceOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -27286,7 +27286,7 @@ class PortTypeEchoComplexTypeConcreteOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -27413,7 +27413,7 @@ class PortTypeEchoComplexTypeOnlyAttributeGroupOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -27536,7 +27536,7 @@ class PortTypeEchoComplexTypeOnlyAttributesOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -27655,7 +27655,7 @@ class PortTypeEchoComplexTypeSequenceOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -27774,7 +27774,7 @@ class PortTypeEchoDateAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -27913,7 +27913,7 @@ class PortTypeEchoDateTimeAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -28041,7 +28041,7 @@ class PortTypeEchoDecimalAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -28173,7 +28173,7 @@ class PortTypeEchoDecimalEnumerationTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -28328,7 +28328,7 @@ class PortTypeEchoDoubleAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -28458,7 +28458,7 @@ class PortTypeEchoDoubleEnumerationTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -28586,7 +28586,7 @@ class PortTypeEchoDurationAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -28750,7 +28750,7 @@ class PortTypeEchoElementDefaultOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -28900,7 +28900,7 @@ class PortTypeEchoElementFormQualifiedOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -29023,7 +29023,7 @@ class PortTypeEchoElementFormUnqualifiedOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -29142,7 +29142,7 @@ class PortTypeEchoElementGroupOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -29261,7 +29261,7 @@ class PortTypeEchoElementMaxOccurs1Output:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -29384,7 +29384,7 @@ class PortTypeEchoElementMaxOccursFiniteOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -29507,7 +29507,7 @@ class PortTypeEchoElementMaxOccursUnboundedOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -29635,7 +29635,7 @@ class PortTypeEchoElementMinOccurs0MaxOccursFiniteOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -29763,7 +29763,7 @@ class PortTypeEchoElementMinOccurs0MaxOccursUnboundedOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -29882,7 +29882,7 @@ class PortTypeEchoElementMinOccurs0Output:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -30010,7 +30010,7 @@ class PortTypeEchoElementMinOccurs1MaxOccursUnboundedOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -30129,7 +30129,7 @@ class PortTypeEchoElementMinOccurs1Output:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -30254,7 +30254,7 @@ class PortTypeEchoElementMinOccurs2MaxOccurs2Output:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -30377,7 +30377,7 @@ class PortTypeEchoElementMinOccurs2OrMoreOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -30500,7 +30500,7 @@ class PortTypeEchoElementMinOccursFiniteOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -30630,7 +30630,7 @@ class PortTypeEchoExtendedSimpleContentOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -30749,7 +30749,7 @@ class PortTypeEchoExtendedSimpleTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -30868,7 +30868,7 @@ class PortTypeEchoFloatAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -31000,7 +31000,7 @@ class PortTypeEchoFloatEnumerationTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -31128,7 +31128,7 @@ class PortTypeEchoGdayAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -31267,7 +31267,7 @@ class PortTypeEchoGmonthAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -31386,7 +31386,7 @@ class PortTypeEchoGmonthDayAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -31541,7 +31541,7 @@ class PortTypeEchoGyearAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -31671,7 +31671,7 @@ class PortTypeEchoGyearMonthAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -31817,7 +31817,7 @@ class PortTypeEchoGlobalAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -31940,7 +31940,7 @@ class PortTypeEchoGlobalComplexTypeBlockOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -32067,7 +32067,7 @@ class PortTypeEchoGlobalComplexTypeEmptyExtensionOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -32186,7 +32186,7 @@ class PortTypeEchoGlobalComplexTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -32408,7 +32408,7 @@ class PortTypeEchoGlobalElementSimpleTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -32527,7 +32527,7 @@ class PortTypeEchoGlobalSimpleTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -32646,7 +32646,7 @@ class PortTypeEchoHexBinaryAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -32834,7 +32834,7 @@ class PortTypeEchoIdOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -32962,7 +32962,7 @@ class PortTypeEchoIntAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -33092,7 +33092,7 @@ class PortTypeEchoIntEnumerationTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -33220,7 +33220,7 @@ class PortTypeEchoIntegerAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -33352,7 +33352,7 @@ class PortTypeEchoIntegerEnumerationTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -33480,7 +33480,7 @@ class PortTypeEchoLanguageAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -33612,7 +33612,7 @@ class PortTypeEchoLanguageEnumerationTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -33746,7 +33746,7 @@ class PortTypeEchoLocalElementComplexTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -33865,7 +33865,7 @@ class PortTypeEchoLongAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -33995,7 +33995,7 @@ class PortTypeEchoLongEnumerationTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -34123,7 +34123,7 @@ class PortTypeEchoMaxOccurs1Output:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -34242,7 +34242,7 @@ class PortTypeEchoMinOccurs1Output:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -34361,7 +34361,7 @@ class PortTypeEchoMixedComplexContentOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -34480,7 +34480,7 @@ class PortTypeEchoMixedContentTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -34639,7 +34639,7 @@ class PortTypeEchoNmtokenenumerationTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -34776,7 +34776,7 @@ class PortTypeEchoNameAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -34910,7 +34910,7 @@ class PortTypeEchoNegativeIntegerAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -35038,7 +35038,7 @@ class PortTypeEchoNillableElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -35161,7 +35161,7 @@ class PortTypeEchoNillableOptionalElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -35295,7 +35295,7 @@ class PortTypeEchoNonNegativeIntegerAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -35432,7 +35432,7 @@ class PortTypeEchoNonNegativeIntegerEnumerationTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -35566,7 +35566,7 @@ class PortTypeEchoNonPositiveIntegerAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -35698,7 +35698,7 @@ class PortTypeEchoNormalizedStringAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -35826,7 +35826,7 @@ class PortTypeEchoNotMixedOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -35945,7 +35945,7 @@ class PortTypeEchoNotNillableElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -36064,7 +36064,7 @@ class PortTypeEchoNullEnumerationTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -36187,7 +36187,7 @@ class PortTypeEchoPositiveIntegerAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -36323,7 +36323,7 @@ class PortTypeEchoPositiveIntegerEnumerationTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -36451,7 +36451,7 @@ class PortTypeEchoPrecisionDecimalOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -36680,7 +36680,7 @@ class PortTypeEchoSequenceAnyStrictOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -36799,7 +36799,7 @@ class PortTypeEchoSequenceChoiceOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -36918,7 +36918,7 @@ class PortTypeEchoSequenceElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -37037,7 +37037,7 @@ class PortTypeEchoSequenceMaxOccurs1Output:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -37160,7 +37160,7 @@ class PortTypeEchoSequenceMaxOccursFiniteOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -37283,7 +37283,7 @@ class PortTypeEchoSequenceMaxOccursUnboundedOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -37411,7 +37411,7 @@ class PortTypeEchoSequenceMinOccurs0MaxOccursUnboundedOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -37530,7 +37530,7 @@ class PortTypeEchoSequenceMinOccurs0Output:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -37658,7 +37658,7 @@ class PortTypeEchoSequenceMinOccurs1MaxOccursUnboundedOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -37777,7 +37777,7 @@ class PortTypeEchoSequenceMinOccurs1Output:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -37900,7 +37900,7 @@ class PortTypeEchoSequenceMinOccursFiniteOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -38023,7 +38023,7 @@ class PortTypeEchoSequenceSequenceElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -38150,7 +38150,7 @@ class PortTypeEchoSequenceSingleRepeatedElementOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -38269,7 +38269,7 @@ class PortTypeEchoShortAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -38401,7 +38401,7 @@ class PortTypeEchoShortEnumerationTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -38533,7 +38533,7 @@ class PortTypeEchoSimpleContentAnyAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -38654,7 +38654,7 @@ class PortTypeEchoSimpleTypeAttributesOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -38777,7 +38777,7 @@ class PortTypeEchoSimpleTypeEnumerationTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -38905,7 +38905,7 @@ class PortTypeEchoStringAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -39035,7 +39035,7 @@ class PortTypeEchoStringEnumerationTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -39163,7 +39163,7 @@ class PortTypeEchoSubstitutionGroupOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -39282,7 +39282,7 @@ class PortTypeEchoTimeAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -39412,7 +39412,7 @@ class PortTypeEchoTokenAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -39544,7 +39544,7 @@ class PortTypeEchoTokenEnumerationTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -39708,7 +39708,7 @@ class PortTypeEchoUniqueOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -39829,7 +39829,7 @@ class PortTypeEchoUnsignedByteAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -39959,7 +39959,7 @@ class PortTypeEchoUnsignedIntAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -40091,7 +40091,7 @@ class PortTypeEchoUnsignedIntEnumerationTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -40221,7 +40221,7 @@ class PortTypeEchoUnsignedLongAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -40355,7 +40355,7 @@ class PortTypeEchoUnsignedLongEnumerationTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -40487,7 +40487,7 @@ class PortTypeEchoUnsignedShortAttributeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -40623,7 +40623,7 @@ class PortTypeEchoUnsignedShortEnumerationTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -41347,7 +41347,7 @@ class PortTypeEchoComplexTypeAttributeExtensionOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -41515,7 +41515,7 @@ class PortTypeEchoComplexTypeSequenceChoiceOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -41642,7 +41642,7 @@ class PortTypeEchoComplexTypeSequenceExtensionOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -41961,7 +41961,7 @@ class PortTypeEchoElementReferenceOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -42082,7 +42082,7 @@ class PortTypeEchoElementTypeReferenceOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -42205,7 +42205,7 @@ class PortTypeEchoExtendedSequenceLaxAnyOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -42328,7 +42328,7 @@ class PortTypeEchoExtendedSequenceLaxOtherOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -42447,7 +42447,7 @@ class PortTypeEchoExtendedSequenceLaxOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -42570,7 +42570,7 @@ class PortTypeEchoExtendedSequenceSkipAnyOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -42693,7 +42693,7 @@ class PortTypeEchoExtendedSequenceSkipOtherOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -42814,7 +42814,7 @@ class PortTypeEchoExtendedSequenceSkipOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -42937,7 +42937,7 @@ class PortTypeEchoExtendedSequenceStrictAnyOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -43062,7 +43062,7 @@ class PortTypeEchoExtendedSequenceStrictOtherOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -43185,7 +43185,7 @@ class PortTypeEchoExtendedSequenceStrictOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -43398,7 +43398,7 @@ class PortTypeEchoGlobalAttributeSimpleTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -43530,7 +43530,7 @@ class PortTypeEchoGlobalComplexTypeAbstractOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -43763,7 +43763,7 @@ class PortTypeEchoLocalAttributeSimpleTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -43895,7 +43895,7 @@ class PortTypeEchoLocalElementSimpleTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -44103,7 +44103,7 @@ class PortTypeEchoNestedSequenceElementListOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -44556,7 +44556,7 @@ class PortTypeEchoTypeSubstitutionUsingXsiTypeOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
@@ -44909,7 +44909,7 @@ class PortTypeEchoGlobalElementAbstractOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",

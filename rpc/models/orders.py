@@ -85,6 +85,13 @@ class OrdersPlaceOrderInput:
                 "namespace": "urn:orders:types",
             }
         )
+        any_element: list[object] = field(
+            default_factory=list,
+            metadata={
+                "type": "Wildcard",
+                "namespace": "##any",
+            },
+        )
 
     @dataclass(kw_only=True)
     class Body:
@@ -172,6 +179,13 @@ class OrdersPlaceOrderOutput:
                         "name": "OrderRejected",
                         "type": "Element",
                         "namespace": "urn:orders:types",
+                    },
+                )
+                any_element: list[object] = field(
+                    default_factory=list,
+                    metadata={
+                        "type": "Wildcard",
+                        "namespace": "##any",
                     },
                 )
 

@@ -80,7 +80,7 @@ class DocumentRegistryPortTypeDocumentRegistryPrpaIn201301Uv02Output:
                     "type": "Element",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "name": "Detail",

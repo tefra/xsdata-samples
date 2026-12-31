@@ -153,7 +153,7 @@ class NFeStatusServico4Soap12nfeStatusServicoNFoutput:
                     "type": "Element",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "name": "Detail",
@@ -315,7 +315,7 @@ class NFeStatusServico4SoapnfeStatusServicoNFoutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",

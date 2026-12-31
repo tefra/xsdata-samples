@@ -73,7 +73,7 @@ class UpdateResponderPortTypeUpdateResponderRestrictedUpdateDocumentSetOutput:
                     "namespace": "",
                 },
             )
-            detail: str | None = field(
+            detail: object | None = field(
                 default=None,
                 metadata={
                     "type": "Element",
