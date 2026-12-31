@@ -119,11 +119,14 @@ class MDFeStatusServicoSoap12mdfeStatusServicoMDFoutput:
         name = "Envelope"
         namespace = "http://www.w3.org/2003/05/soap-envelope"
 
-    header: MDFeStatusServicoSoap12mdfeStatusServicoMDFoutput.Header = field(
-        metadata={
-            "name": "Header",
-            "type": "Element",
-        }
+    header: MDFeStatusServicoSoap12mdfeStatusServicoMDFoutput.Header | None = (
+        field(
+            default=None,
+            metadata={
+                "name": "Header",
+                "type": "Element",
+            },
+        )
     )
     body: MDFeStatusServicoSoap12mdfeStatusServicoMDFoutput.Body = field(
         metadata={
