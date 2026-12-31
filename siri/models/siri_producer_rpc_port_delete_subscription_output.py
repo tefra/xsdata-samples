@@ -91,6 +91,13 @@ class SiriProducerRpcPortDeleteSubscriptionOutput:
                         "namespace": "http://www.siri.org.uk/siri",
                     },
                 )
+                any_element: list[object] = field(
+                    default_factory=list,
+                    metadata={
+                        "type": "Wildcard",
+                        "namespace": "##any",
+                    },
+                )
 
     @dataclass(kw_only=True)
     class Header:
