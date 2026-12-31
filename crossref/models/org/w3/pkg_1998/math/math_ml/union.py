@@ -10,7 +10,7 @@ __NAMESPACE__ = "http://www.w3.org/1998/Math/MathML"
 
 
 @dataclass(kw_only=True)
-class UnionType(NarySetType):
+class Union(NarySetType):
     class Meta:
         name = "union"
         namespace = "http://www.w3.org/1998/Math/MathML"

@@ -2,14 +2,14 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from cda.models.any import AnyType
+from cda.models.any import Any
 from cda.models.pq import Pq
 
 __NAMESPACE__ = "urn:hl7-org:v3"
 
 
 @dataclass(kw_only=True)
-class SlistPq(AnyType):
+class SlistPq(Any):
     """
     :ivar origin: The origin of the list item value scale, i.e., the
         physical quantity that a zero-digit in the sequence would

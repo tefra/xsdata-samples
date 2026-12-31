@@ -2832,7 +2832,7 @@ from aixm.models.date_type import DateType
 from aixm.models.date_year_type import DateYearType
 from aixm.models.datum_property_type import DatumPropertyType
 from aixm.models.datum_ref import DatumRef
-from aixm.models.decimal import DecimalType
+from aixm.models.decimal import Decimal
 from aixm.models.decimal_minutes import DecimalMinutes
 from aixm.models.decimal_property_type import DecimalPropertyType
 from aixm.models.default_code_space import DefaultCodeSpace
@@ -7241,9 +7241,9 @@ __all__ = [
     "DateYearType",
     "DatumPropertyType",
     "DatumRef",
+    "Decimal",
     "DecimalMinutes",
     "DecimalPropertyType",
-    "DecimalType",
     "DefaultCodeSpace",
     "DefinedByConversion",
     "Definition",

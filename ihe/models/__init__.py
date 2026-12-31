@@ -79,7 +79,7 @@ from ihe.models.adxp_street_name_base import AdxpStreetNameBase
 from ihe.models.adxp_street_name_type import AdxpStreetNameType
 from ihe.models.adxp_unit_id import AdxpUnitId
 from ihe.models.adxp_unit_type import AdxpUnitType
-from ihe.models.any import AnyType
+from ihe.models.any import Any
 from ihe.models.anynon_null import AnynonNull
 from ihe.models.approve_objects_request import ApproveObjectsRequest
 from ihe.models.association import Association
@@ -2346,7 +2346,7 @@ __all__ = [
     "AdxpStreetNameType",
     "AdxpUnitId",
     "AdxpUnitType",
-    "AnyType",
+    "Any",
     "AnynonNull",
     "ApproveObjectsRequest",
     "Association",

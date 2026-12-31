@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from ihe.models.any import AnyType
+from ihe.models.any import Any
 from ihe.models.cs import Cs
 from ihe.models.ii import Ii
 from ihe.models.null_flavor import NullFlavor
@@ -40,7 +40,7 @@ class PrpaMt201306Uv02MatchAlgorithm:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    value: AnyType | None = field(
+    value: Any | None = field(
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",

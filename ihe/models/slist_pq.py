@@ -2,14 +2,14 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from ihe.models.any import AnyType
+from ihe.models.any import Any
 from ihe.models.pq import Pq
 
 __NAMESPACE__ = "urn:hl7-org:v3"
 
 
 @dataclass(kw_only=True)
-class SlistPq(AnyType):
+class SlistPq(Any):
     """
     Parameters
     ----------

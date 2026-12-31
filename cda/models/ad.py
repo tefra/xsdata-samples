@@ -35,7 +35,7 @@ from cda.models.adxp_street_name_base import AdxpStreetNameBase
 from cda.models.adxp_street_name_type import AdxpStreetNameType
 from cda.models.adxp_unit_id import AdxpUnitId
 from cda.models.adxp_unit_type import AdxpUnitType
-from cda.models.any import AnyType
+from cda.models.any import Any
 from cda.models.postal_address_use import PostalAddressUse
 from cda.models.sxcm_ts import SxcmTs
 
@@ -43,7 +43,7 @@ __NAMESPACE__ = "urn:hl7-org:v3"
 
 
 @dataclass(kw_only=True)
-class Ad(AnyType):
+class Ad(Any):
     """
     Mailing and home or office addresses.
 

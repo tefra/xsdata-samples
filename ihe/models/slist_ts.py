@@ -2,7 +2,7 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from ihe.models.any import AnyType
+from ihe.models.any import Any
 from ihe.models.pq import Pq
 from ihe.models.ts import Ts
 
@@ -10,7 +10,7 @@ __NAMESPACE__ = "urn:hl7-org:v3"
 
 
 @dataclass(kw_only=True)
-class SlistTs(AnyType):
+class SlistTs(Any):
     """
     Parameters
     ----------

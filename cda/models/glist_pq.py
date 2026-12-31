@@ -2,14 +2,14 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from cda.models.any import AnyType
+from cda.models.any import Any
 from cda.models.pq import Pq
 
 __NAMESPACE__ = "urn:hl7-org:v3"
 
 
 @dataclass(kw_only=True)
-class GlistPq(AnyType):
+class GlistPq(Any):
     """
     :ivar head: This is the start-value of the generated list.
     :ivar increment: The difference between one value and its previous

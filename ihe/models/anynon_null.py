@@ -1,15 +1,15 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import Any
+from typing import Any as Any_
 
-from ihe.models.any import AnyType
+from ihe.models.any import Any
 
 __NAMESPACE__ = "urn:hl7-org:v3"
 
 
 @dataclass(kw_only=True)
-class AnynonNull(AnyType):
+class AnynonNull(Any):
     """
     The BooleanNonNull type is used where a Boolean cannot have a null
     value.
@@ -20,7 +20,7 @@ class AnynonNull(AnyType):
     class Meta:
         name = "ANYNonNull"
 
-    null_flavor: Any = field(
+    null_flavor: Any_ = field(
         init=False,
         default=None,
         metadata={

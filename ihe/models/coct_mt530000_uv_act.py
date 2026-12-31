@@ -27,7 +27,7 @@ from ihe.models.act_relationship_sequel import ActRelationshipSequel
 from ihe.models.act_relationship_temporally_pertains import (
     ActRelationshipTemporallyPertains,
 )
-from ihe.models.any import AnyType
+from ihe.models.any import Any
 from ihe.models.bl import Bl
 from ihe.models.cd import (
     Cd,
@@ -784,7 +784,7 @@ class CoctMt530000UvObservation:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    value: AnyType | None = field(
+    value: Any | None = field(
         default=None,
         metadata={
             "type": "Element",

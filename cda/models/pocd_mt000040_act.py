@@ -9,7 +9,7 @@ from cda.models.act_mood import ActMood
 from cda.models.act_relationship_has_component import (
     ActRelationshipHasComponent,
 )
-from cda.models.any import AnyType
+from cda.models.any import Any
 from cda.models.bl import Bl
 from cda.models.category import Category
 from cda.models.cd import (
@@ -1000,7 +1000,7 @@ class PocdMt000040Observation:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    value: list[AnyType] = field(
+    value: list[Any] = field(
         default_factory=list,
         metadata={
             "type": "Element",

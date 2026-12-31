@@ -4,7 +4,7 @@ from dataclasses import dataclass, field
 
 from ihe.models.act_class import ActClass
 from ihe.models.act_mood import ActMood
-from ihe.models.any import AnyType
+from ihe.models.any import Any
 from ihe.models.cd import Ce
 from ihe.models.coct_mt960000_uv05_device1 import CoctMt960000Uv05Device1
 from ihe.models.cs import Cs
@@ -57,7 +57,7 @@ class CoctMt960000Uv05PositionCoordinate:
             "namespace": "urn:hl7-org:v3",
         },
     )
-    value: AnyType | None = field(
+    value: Any | None = field(
         metadata={
             "type": "Element",
             "namespace": "urn:hl7-org:v3",

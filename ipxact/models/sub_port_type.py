@@ -147,7 +147,7 @@ class PortStructuredType:
 
     struct_or_union_or_interface: (
         PortStructuredType.Struct
-        | PortStructuredType.UnionType
+        | PortStructuredType.Union
         | PortStructuredType.Interface
     ) = field(
         metadata={
@@ -160,7 +160,7 @@ class PortStructuredType:
                 },
                 {
                     "name": "union",
-                    "type": ForwardRef("PortStructuredType.UnionType"),
+                    "type": ForwardRef("PortStructuredType.Union"),
                     "namespace": "http://www.accellera.org/XMLSchema/IPXACT/1685-2022",
                 },
                 {
@@ -231,7 +231,7 @@ class PortStructuredType:
         )
 
     @dataclass(kw_only=True)
-    class UnionType:
+    class Union:
         """
         :ivar direction: The direction of a wire style port. The basic
             directions for a port are 'in' for input ports, 'out' for

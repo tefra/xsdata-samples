@@ -5850,7 +5850,7 @@ class TrueType(ConstantArithType):
 
 
 @dataclass(kw_only=True)
-class UnionType(NarySetType):
+class Union(NarySetType):
     class Meta:
         name = "union"
         namespace = "http://www.w3.org/1998/Math/MathML"
@@ -5957,7 +5957,7 @@ class Cerror:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -6321,7 +6321,7 @@ class Cerror:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -8328,7 +8328,7 @@ class ApplyContent:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -8774,7 +8774,7 @@ class ApplyContent:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                     "namespace": "http://www.w3.org/1998/Math/MathML",
                 },
                 {
@@ -9223,7 +9223,7 @@ class ApplyContent:
             | Set
             | Cartesianproduct
             | Intersect
-            | UnionType
+            | Union
             | Setdiff
             | Notprsubset
             | Notsubset
@@ -9659,7 +9659,7 @@ class ApplyContent:
                     },
                     {
                         "name": "union",
-                        "type": UnionType,
+                        "type": Union,
                         "namespace": "http://www.w3.org/1998/Math/MathML",
                     },
                     {
@@ -10449,7 +10449,7 @@ class Condition:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -10812,7 +10812,7 @@ class Condition:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -11155,7 +11155,7 @@ class Domainofapplication:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -11518,7 +11518,7 @@ class Domainofapplication:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -11861,7 +11861,7 @@ class Lowlimit:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -12224,7 +12224,7 @@ class Lowlimit:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -12567,7 +12567,7 @@ class Reln:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -12931,7 +12931,7 @@ class Reln:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -13274,7 +13274,7 @@ class Uplimit:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -13637,7 +13637,7 @@ class Uplimit:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -13980,7 +13980,7 @@ class Fn:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -14343,7 +14343,7 @@ class Fn:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -14686,7 +14686,7 @@ class Declare:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -15050,7 +15050,7 @@ class Declare:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -15432,7 +15432,7 @@ class IntervalType:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -15869,7 +15869,7 @@ class IntervalType:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                     "max_occurs": 2,
                 },
                 {
@@ -16381,7 +16381,7 @@ class LambdaType:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -16744,7 +16744,7 @@ class LambdaType:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -17183,7 +17183,7 @@ class Set:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -17547,7 +17547,7 @@ class Set:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -17986,7 +17986,7 @@ class List:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -18350,7 +18350,7 @@ class List:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -18788,7 +18788,7 @@ class NaryConstructorType:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -19152,7 +19152,7 @@ class NaryConstructorType:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -19571,7 +19571,7 @@ class ImpliedMrow:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -20038,7 +20038,7 @@ class ImpliedMrow:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                     "namespace": "http://www.w3.org/1998/Math/MathML",
                 },
                 {
@@ -20591,7 +20591,7 @@ class ImpliedMrow:
             | Set
             | Cartesianproduct
             | Intersect
-            | UnionType
+            | Union
             | Setdiff
             | Notprsubset
             | Notsubset
@@ -21057,7 +21057,7 @@ class ImpliedMrow:
                     },
                     {
                         "name": "union",
-                        "type": UnionType,
+                        "type": Union,
                         "namespace": "http://www.w3.org/1998/Math/MathML",
                     },
                     {
@@ -21704,7 +21704,7 @@ class Degree:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -22067,7 +22067,7 @@ class Degree:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -22410,7 +22410,7 @@ class Logbase:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -22773,7 +22773,7 @@ class Logbase:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -23116,7 +23116,7 @@ class Momentabout:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -23479,7 +23479,7 @@ class Momentabout:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -23822,7 +23822,7 @@ class Otherwise:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -24185,7 +24185,7 @@ class Otherwise:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -24587,7 +24587,7 @@ class Piece:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -25024,7 +25024,7 @@ class Piece:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                     "max_occurs": 2,
                 },
                 {
@@ -27073,7 +27073,7 @@ class Mrow:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -27467,7 +27467,7 @@ class Mrow:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -27991,7 +27991,7 @@ class Mrow:
             | Set
             | Cartesianproduct
             | Intersect
-            | UnionType
+            | Union
             | Setdiff
             | Notprsubset
             | Notsubset
@@ -28384,7 +28384,7 @@ class Mrow:
                     },
                     {
                         "name": "union",
-                        "type": UnionType,
+                        "type": Union,
                     },
                     {
                         "name": "setdiff",
@@ -28934,7 +28934,7 @@ class Mfrac:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -29401,7 +29401,7 @@ class Mfrac:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                     "max_occurs": 2,
                 },
                 {
@@ -30041,7 +30041,7 @@ class Mfrac:
             | Set
             | Cartesianproduct
             | Intersect
-            | UnionType
+            | Union
             | Setdiff
             | Notprsubset
             | Notsubset
@@ -30434,7 +30434,7 @@ class Mfrac:
                     },
                     {
                         "name": "union",
-                        "type": UnionType,
+                        "type": Union,
                     },
                     {
                         "name": "setdiff",
@@ -30984,7 +30984,7 @@ class Mroot:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -31451,7 +31451,7 @@ class Mroot:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                     "max_occurs": 2,
                 },
                 {
@@ -32066,7 +32066,7 @@ class Mroot:
             | Set
             | Cartesianproduct
             | Intersect
-            | UnionType
+            | Union
             | Setdiff
             | Notprsubset
             | Notsubset
@@ -32459,7 +32459,7 @@ class Mroot:
                     },
                     {
                         "name": "union",
-                        "type": UnionType,
+                        "type": Union,
                     },
                     {
                         "name": "setdiff",
@@ -33009,7 +33009,7 @@ class Mfenced:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -33403,7 +33403,7 @@ class Mfenced:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -33939,7 +33939,7 @@ class Mfenced:
             | Set
             | Cartesianproduct
             | Intersect
-            | UnionType
+            | Union
             | Setdiff
             | Notprsubset
             | Notsubset
@@ -34332,7 +34332,7 @@ class Mfenced:
                     },
                     {
                         "name": "union",
-                        "type": UnionType,
+                        "type": Union,
                     },
                     {
                         "name": "setdiff",
@@ -34882,7 +34882,7 @@ class Msub:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -35349,7 +35349,7 @@ class Msub:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                     "max_occurs": 2,
                 },
                 {
@@ -35971,7 +35971,7 @@ class Msub:
             | Set
             | Cartesianproduct
             | Intersect
-            | UnionType
+            | Union
             | Setdiff
             | Notprsubset
             | Notsubset
@@ -36364,7 +36364,7 @@ class Msub:
                     },
                     {
                         "name": "union",
-                        "type": UnionType,
+                        "type": Union,
                     },
                     {
                         "name": "setdiff",
@@ -36914,7 +36914,7 @@ class Msup:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -37381,7 +37381,7 @@ class Msup:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                     "max_occurs": 2,
                 },
                 {
@@ -38003,7 +38003,7 @@ class Msup:
             | Set
             | Cartesianproduct
             | Intersect
-            | UnionType
+            | Union
             | Setdiff
             | Notprsubset
             | Notsubset
@@ -38396,7 +38396,7 @@ class Msup:
                     },
                     {
                         "name": "union",
-                        "type": UnionType,
+                        "type": Union,
                     },
                     {
                         "name": "setdiff",
@@ -38946,7 +38946,7 @@ class Msubsup:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -39413,7 +39413,7 @@ class Msubsup:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                     "max_occurs": 3,
                 },
                 {
@@ -40042,7 +40042,7 @@ class Msubsup:
             | Set
             | Cartesianproduct
             | Intersect
-            | UnionType
+            | Union
             | Setdiff
             | Notprsubset
             | Notsubset
@@ -40435,7 +40435,7 @@ class Msubsup:
                     },
                     {
                         "name": "union",
-                        "type": UnionType,
+                        "type": Union,
                     },
                     {
                         "name": "setdiff",
@@ -40985,7 +40985,7 @@ class Munder:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -41452,7 +41452,7 @@ class Munder:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                     "max_occurs": 2,
                 },
                 {
@@ -42079,7 +42079,7 @@ class Munder:
             | Set
             | Cartesianproduct
             | Intersect
-            | UnionType
+            | Union
             | Setdiff
             | Notprsubset
             | Notsubset
@@ -42472,7 +42472,7 @@ class Munder:
                     },
                     {
                         "name": "union",
-                        "type": UnionType,
+                        "type": Union,
                     },
                     {
                         "name": "setdiff",
@@ -43022,7 +43022,7 @@ class Mover:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -43489,7 +43489,7 @@ class Mover:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                     "max_occurs": 2,
                 },
                 {
@@ -44116,7 +44116,7 @@ class Mover:
             | Set
             | Cartesianproduct
             | Intersect
-            | UnionType
+            | Union
             | Setdiff
             | Notprsubset
             | Notsubset
@@ -44509,7 +44509,7 @@ class Mover:
                     },
                     {
                         "name": "union",
-                        "type": UnionType,
+                        "type": Union,
                     },
                     {
                         "name": "setdiff",
@@ -45059,7 +45059,7 @@ class Munderover:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -45526,7 +45526,7 @@ class Munderover:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                     "max_occurs": 3,
                 },
                 {
@@ -46159,7 +46159,7 @@ class Munderover:
             | Set
             | Cartesianproduct
             | Intersect
-            | UnionType
+            | Union
             | Setdiff
             | Notprsubset
             | Notsubset
@@ -46552,7 +46552,7 @@ class Munderover:
                     },
                     {
                         "name": "union",
-                        "type": UnionType,
+                        "type": Union,
                     },
                     {
                         "name": "setdiff",
@@ -47102,7 +47102,7 @@ class Mmultiscripts:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -47498,7 +47498,7 @@ class Mmultiscripts:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -48039,7 +48039,7 @@ class Mmultiscripts:
             | Set
             | Cartesianproduct
             | Intersect
-            | UnionType
+            | Union
             | Setdiff
             | Notprsubset
             | Notsubset
@@ -48432,7 +48432,7 @@ class Mmultiscripts:
                     },
                     {
                         "name": "union",
-                        "type": UnionType,
+                        "type": Union,
                     },
                     {
                         "name": "setdiff",
@@ -48982,7 +48982,7 @@ class Mstack:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -49380,7 +49380,7 @@ class Mstack:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -49940,7 +49940,7 @@ class Mstack:
             | Set
             | Cartesianproduct
             | Intersect
-            | UnionType
+            | Union
             | Setdiff
             | Notprsubset
             | Notsubset
@@ -50333,7 +50333,7 @@ class Mstack:
                     },
                     {
                         "name": "union",
-                        "type": UnionType,
+                        "type": Union,
                     },
                     {
                         "name": "setdiff",
@@ -50883,7 +50883,7 @@ class Mlongdiv:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -51281,7 +51281,7 @@ class Mlongdiv:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -51834,7 +51834,7 @@ class Mlongdiv:
             | Set
             | Cartesianproduct
             | Intersect
-            | UnionType
+            | Union
             | Setdiff
             | Notprsubset
             | Notsubset
@@ -52227,7 +52227,7 @@ class Mlongdiv:
                     },
                     {
                         "name": "union",
-                        "type": UnionType,
+                        "type": Union,
                     },
                     {
                         "name": "setdiff",
@@ -52777,7 +52777,7 @@ class Maction:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -53171,7 +53171,7 @@ class Maction:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -53701,7 +53701,7 @@ class Maction:
             | Set
             | Cartesianproduct
             | Intersect
-            | UnionType
+            | Union
             | Setdiff
             | Notprsubset
             | Notsubset
@@ -54094,7 +54094,7 @@ class Maction:
                     },
                     {
                         "name": "union",
-                        "type": UnionType,
+                        "type": Union,
                     },
                     {
                         "name": "setdiff",
@@ -54644,7 +54644,7 @@ class Math:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -55038,7 +55038,7 @@ class Math:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -56166,7 +56166,7 @@ class Math:
             | Set
             | Cartesianproduct
             | Intersect
-            | UnionType
+            | Union
             | Setdiff
             | Notprsubset
             | Notsubset
@@ -56559,7 +56559,7 @@ class Math:
                     },
                     {
                         "name": "union",
-                        "type": UnionType,
+                        "type": Union,
                     },
                     {
                         "name": "setdiff",
@@ -57109,7 +57109,7 @@ class Mscarry:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -57504,7 +57504,7 @@ class Mscarry:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -58039,7 +58039,7 @@ class Mscarry:
             | Set
             | Cartesianproduct
             | Intersect
-            | UnionType
+            | Union
             | Setdiff
             | Notprsubset
             | Notsubset
@@ -58432,7 +58432,7 @@ class Mscarry:
                     },
                     {
                         "name": "union",
-                        "type": UnionType,
+                        "type": Union,
                     },
                     {
                         "name": "setdiff",
@@ -58982,7 +58982,7 @@ class Msrow:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -59377,7 +59377,7 @@ class Msrow:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -59905,7 +59905,7 @@ class Msrow:
             | Set
             | Cartesianproduct
             | Intersect
-            | UnionType
+            | Union
             | Setdiff
             | Notprsubset
             | Notsubset
@@ -60298,7 +60298,7 @@ class Msrow:
                     },
                     {
                         "name": "union",
-                        "type": UnionType,
+                        "type": Union,
                     },
                     {
                         "name": "setdiff",
@@ -60848,7 +60848,7 @@ class Mscarries:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -61244,7 +61244,7 @@ class Mscarries:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -61795,7 +61795,7 @@ class Mscarries:
             | Set
             | Cartesianproduct
             | Intersect
-            | UnionType
+            | Union
             | Setdiff
             | Notprsubset
             | Notsubset
@@ -62188,7 +62188,7 @@ class Mscarries:
                     },
                     {
                         "name": "union",
-                        "type": UnionType,
+                        "type": Union,
                     },
                     {
                         "name": "setdiff",
@@ -62738,7 +62738,7 @@ class Msgroup:
         | Set
         | Cartesianproduct
         | Intersect
-        | UnionType
+        | Union
         | Setdiff
         | Notprsubset
         | Notsubset
@@ -63136,7 +63136,7 @@ class Msgroup:
                 },
                 {
                     "name": "union",
-                    "type": UnionType,
+                    "type": Union,
                 },
                 {
                     "name": "setdiff",
@@ -63682,7 +63682,7 @@ class Msgroup:
             | Set
             | Cartesianproduct
             | Intersect
-            | UnionType
+            | Union
             | Setdiff
             | Notprsubset
             | Notsubset
@@ -64075,7 +64075,7 @@ class Msgroup:
                     },
                     {
                         "name": "union",
-                        "type": UnionType,
+                        "type": Union,
                     },
                     {
                         "name": "setdiff",

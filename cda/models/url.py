@@ -2,13 +2,13 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from cda.models.any import AnyType
+from cda.models.any import Any
 
 __NAMESPACE__ = "urn:hl7-org:v3"
 
 
 @dataclass(kw_only=True)
-class Url(AnyType):
+class Url(Any):
     """
     A telecommunications address specified according to Internet standard
     RFC 1738 [http://www.ietf.org/rfc/rfc1738.txt].

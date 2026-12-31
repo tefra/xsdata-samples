@@ -8,7 +8,7 @@ __NAMESPACE__ = "urn:hl7-org:v3"
 
 
 @dataclass(kw_only=True)
-class AnyType:
+class Any:
     """
     Defines the basic properties of every data value.
 

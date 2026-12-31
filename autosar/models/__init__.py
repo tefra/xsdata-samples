@@ -2877,7 +2877,7 @@ from .field_access_enum import FieldAccessEnum
 from .field_access_enum_simple import FieldAccessEnumSimple
 from .field_in_executable_instance_ref import FieldInExecutableInstanceRef
 from .field_mapping import FieldMapping
-from .field_mod import FieldType
+from .field_mod import Field
 from .field_sender_com_spec import FieldSenderComSpec
 from .field_subtypes_enum import FieldSubtypesEnum
 from .file_info_comment import FileInfoComment
@@ -7222,13 +7222,13 @@ __all__ = [
     "ExternalTriggeringPointIdent",
     "FibexElementRefConditional",
     "FibexElementSubtypesEnum",
+    "Field",
     "FieldAccessEnum",
     "FieldAccessEnumSimple",
     "FieldInExecutableInstanceRef",
     "FieldMapping",
     "FieldSenderComSpec",
     "FieldSubtypesEnum",
-    "FieldType",
     "FileInfoComment",
     "FilterDebouncingEnum",
     "FilterDebouncingEnumSimple",

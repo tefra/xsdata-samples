@@ -2,14 +2,14 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from ihe.models.any import AnyType
+from ihe.models.any import Any
 from ihe.models.binary_data_encoding import BinaryDataEncoding
 
 __NAMESPACE__ = "urn:hl7-org:v3"
 
 
 @dataclass(kw_only=True)
-class Bin(AnyType):
+class Bin(Any):
     """
     Binary data is a raw block of bits.
 

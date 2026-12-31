@@ -648,7 +648,7 @@ from crossref.models.org.w3.pkg_1998.math.math_ml.unary_set_class import (
 from crossref.models.org.w3.pkg_1998.math.math_ml.unary_veccalc_class import (
     UnaryVeccalcType,
 )
-from crossref.models.org.w3.pkg_1998.math.math_ml.union import UnionType
+from crossref.models.org.w3.pkg_1998.math.math_ml.union import Union
 from crossref.models.org.w3.pkg_1998.math.math_ml.variance import Variance
 from crossref.models.org.w3.pkg_1998.math.math_ml.vectorproduct import (
     Vectorproduct,
@@ -1001,7 +1001,7 @@ __all__ = [
     "UnaryLogicalType",
     "UnarySetType",
     "UnaryVeccalcType",
-    "UnionType",
+    "Union",
     "Uplimit",
     "Variance",
     "Vector",
