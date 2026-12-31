@@ -130,11 +130,10 @@ class CoctMt030000Uv04Employment:
             "type": "Attribute",
         }
     )
-    negation_ind: str | None = field(
+    negation_ind: bool | None = field(
         default=None,
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )

@@ -365,12 +365,11 @@ class CoctMt530000UvAct:
             "type": "Attribute",
         }
     )
-    negation_ind: str | None = field(
+    negation_ind: bool | None = field(
         default=None,
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -971,12 +970,11 @@ class CoctMt530000UvObservation:
             "type": "Attribute",
         }
     )
-    negation_ind: str | None = field(
+    negation_ind: bool | None = field(
         default=None,
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -1281,12 +1279,11 @@ class CoctMt530000UvProcedure:
             "type": "Attribute",
         }
     )
-    negation_ind: str | None = field(
+    negation_ind: bool | None = field(
         default=None,
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -1423,12 +1420,11 @@ class CoctMt530000UvComponent:
             "type": "Attribute",
         },
     )
-    context_conduction_ind: str = field(
-        default="true",
+    context_conduction_ind: bool = field(
+        default=True,
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -1844,20 +1840,18 @@ class CoctMt530000UvSourceOf2:
             "type": "Attribute",
         },
     )
-    context_conduction_ind: str = field(
-        default="true",
+    context_conduction_ind: bool = field(
+        default=True,
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
-    negation_ind: str | None = field(
+    negation_ind: bool | None = field(
         default=None,
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -2024,20 +2018,18 @@ class CoctMt530000UvSourceOf3:
             "type": "Attribute",
         },
     )
-    context_conduction_ind: str = field(
-        default="true",
+    context_conduction_ind: bool = field(
+        default=True,
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
-    negation_ind: str | None = field(
+    negation_ind: bool | None = field(
         default=None,
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -2361,12 +2353,11 @@ class CoctMt530000UvSubstanceAdministration:
             "type": "Attribute",
         }
     )
-    negation_ind: str | None = field(
+    negation_ind: bool | None = field(
         default=None,
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
 

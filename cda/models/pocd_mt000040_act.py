@@ -247,12 +247,11 @@ class PocdMt000040Act:
             "type": "Attribute",
         }
     )
-    negation_ind: str | None = field(
+    negation_ind: bool | None = field(
         default=None,
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -575,13 +574,12 @@ class PocdMt000040Component4:
             "type": "Attribute",
         },
     )
-    context_conduction_ind: str = field(
+    context_conduction_ind: bool = field(
         init=False,
-        default="true",
+        default=True,
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -875,28 +873,25 @@ class PocdMt000040EntryRelationship:
             "type": "Attribute",
         }
     )
-    inversion_ind: str | None = field(
+    inversion_ind: bool | None = field(
         default=None,
         metadata={
             "name": "inversionInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
-    context_conduction_ind: str = field(
-        default="true",
+    context_conduction_ind: bool = field(
+        default=True,
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
-    negation_ind: str | None = field(
+    negation_ind: bool | None = field(
         default=None,
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -1142,12 +1137,11 @@ class PocdMt000040Observation:
             "type": "Attribute",
         }
     )
-    negation_ind: str | None = field(
+    negation_ind: bool | None = field(
         default=None,
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -1513,12 +1507,11 @@ class PocdMt000040Procedure:
             "type": "Attribute",
         }
     )
-    negation_ind: str | None = field(
+    negation_ind: bool | None = field(
         default=None,
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -1910,12 +1903,11 @@ class PocdMt000040SubstanceAdministration:
             "type": "Attribute",
         }
     )
-    negation_ind: str | None = field(
+    negation_ind: bool | None = field(
         default=None,
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
 

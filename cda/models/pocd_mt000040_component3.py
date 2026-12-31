@@ -66,12 +66,11 @@ class PocdMt000040Component3:
             "type": "Attribute",
         },
     )
-    context_conduction_ind: str = field(
+    context_conduction_ind: bool = field(
         init=False,
-        default="true",
+        default=True,
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )

@@ -64,11 +64,10 @@ class CoctMt510000Uv06CoveredParty2:
             "type": "Attribute",
         },
     )
-    negation_ind: str = field(
-        default="true",
+    negation_ind: bool = field(
+        default=True,
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )

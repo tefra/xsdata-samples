@@ -122,19 +122,17 @@ class McaiMt900001Uv01Requires:
             "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )
-    context_conduction_ind: str | None = field(
+    context_conduction_ind: bool | None = field(
         default=None,
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
-    negation_ind: str | None = field(
+    negation_ind: bool | None = field(
         default=None,
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )

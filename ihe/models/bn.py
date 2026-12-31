@@ -19,10 +19,9 @@ class Bn(AnynonNull):
     class Meta:
         name = "BN"
 
-    value: str | None = field(
+    value: bool | None = field(
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )

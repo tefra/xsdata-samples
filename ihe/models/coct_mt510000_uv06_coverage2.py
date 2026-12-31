@@ -119,11 +119,10 @@ class CoctMt510000Uv06Coverage2:
             "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )
-    negation_ind: str | None = field(
+    negation_ind: bool | None = field(
         default=None,
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )

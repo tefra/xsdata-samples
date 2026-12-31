@@ -127,11 +127,10 @@ class PrpaMt201301Uv02Employee:
             "type": "Attribute",
         }
     )
-    negation_ind: str | None = field(
+    negation_ind: bool | None = field(
         default=None,
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )

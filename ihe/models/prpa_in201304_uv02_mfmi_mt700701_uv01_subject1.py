@@ -124,11 +124,10 @@ class PrpaIn201304Uv02MfmiMt700701Uv01Subject1:
             "pattern": r"^(?:[^\t\n\r ]+)$",
         },
     )
-    context_conduction_ind: str = field(
-        default="false",
+    context_conduction_ind: bool = field(
+        default=False,
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )

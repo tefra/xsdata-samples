@@ -222,10 +222,9 @@ class Cr(AnyType):
             "namespace": "urn:hl7-org:v3",
         },
     )
-    inverted: str = field(
-        default="false",
+    inverted: bool = field(
+        default=False,
         metadata={
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
