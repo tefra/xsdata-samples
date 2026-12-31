@@ -141,12 +141,11 @@ class CoctMt530000UvCriterion:
             "required": True,
         },
     )
-    negation_ind: str = field(
-        default="false",
+    negation_ind: bool = field(
+        default=False,
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
 
@@ -247,11 +246,10 @@ class CoctMt530000UvPrecondition2:
             "type": "Attribute",
         },
     )
-    context_conduction_ind: str = field(
-        default="false",
+    context_conduction_ind: bool = field(
+        default=False,
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )

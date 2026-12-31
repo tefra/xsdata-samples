@@ -70,12 +70,11 @@ class Ad(AnyType):
             "tokens": True,
         },
     )
-    is_not_ordered: str | None = field(
+    is_not_ordered: bool | None = field(
         default=None,
         metadata={
             "name": "isNotOrdered",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
     content: list[object] = field(

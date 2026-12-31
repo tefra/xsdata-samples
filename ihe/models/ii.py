@@ -63,10 +63,9 @@ class Ii(AnyType):
             "min_length": 1,
         },
     )
-    displayable: str | None = field(
+    displayable: bool | None = field(
         default=None,
         metadata={
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )

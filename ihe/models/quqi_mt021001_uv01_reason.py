@@ -63,11 +63,10 @@ class QuqiMt021001Uv01Reason:
             "type": "Attribute",
         }
     )
-    context_conduction_ind: str | None = field(
+    context_conduction_ind: bool | None = field(
         default=None,
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )

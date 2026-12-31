@@ -96,11 +96,10 @@ class CoctMt530000UvObservationRange:
             "required": True,
         },
     )
-    negation_ind: str = field(
-        default="false",
+    negation_ind: bool = field(
+        default=False,
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )

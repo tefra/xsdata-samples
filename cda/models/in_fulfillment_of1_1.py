@@ -66,19 +66,17 @@ class InFulfillmentOf11:
             "required": True,
         },
     )
-    inversion_ind: str | None = field(
+    inversion_ind: bool | None = field(
         default=None,
         metadata={
             "name": "inversionInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
-    negation_ind: str | None = field(
+    negation_ind: bool | None = field(
         default=None,
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )

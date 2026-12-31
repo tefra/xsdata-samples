@@ -18,10 +18,9 @@ class IvxbPq(Pq):
     class Meta:
         name = "IVXB_PQ"
 
-    inclusive: str = field(
-        default="true",
+    inclusive: bool = field(
+        default=True,
         metadata={
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )

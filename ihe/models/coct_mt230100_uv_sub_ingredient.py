@@ -79,12 +79,11 @@ class CoctMt230100UvSubIngredient:
             "type": "Attribute",
         }
     )
-    negation_ind: str = field(
-        default="false",
+    negation_ind: bool = field(
+        default=False,
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
 

@@ -18,10 +18,9 @@ class IvxbMo(Mo):
     class Meta:
         name = "IVXB_MO"
 
-    inclusive: str = field(
-        default="true",
+    inclusive: bool = field(
+        default=True,
         metadata={
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )

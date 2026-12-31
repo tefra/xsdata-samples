@@ -130,11 +130,10 @@ class CoctMt530000UvDefinition:
             "type": "Attribute",
         },
     )
-    context_conduction_ind: str = field(
-        default="false",
+    context_conduction_ind: bool = field(
+        default=False,
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )

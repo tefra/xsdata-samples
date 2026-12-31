@@ -20,10 +20,9 @@ class IvxbInt(Int):
     class Meta:
         name = "IVXB_INT"
 
-    inclusive: str = field(
-        default="true",
+    inclusive: bool = field(
+        default=True,
         metadata={
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )

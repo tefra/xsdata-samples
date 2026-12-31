@@ -155,12 +155,11 @@ class CoctMt530000UvSourceOf1:
             "pattern": r"^(?:[^\t\n\r ]+)$",
         }
     )
-    inversion_ind: str | None = field(
+    inversion_ind: bool | None = field(
         default=None,
         metadata={
             "name": "inversionInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
     context_control_code: ContextControl | None = field(
@@ -170,19 +169,17 @@ class CoctMt530000UvSourceOf1:
             "type": "Attribute",
         },
     )
-    context_conduction_ind: str = field(
-        default="false",
+    context_conduction_ind: bool = field(
+        default=False,
         metadata={
             "name": "contextConductionInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
-    negation_ind: str | None = field(
+    negation_ind: bool | None = field(
         default=None,
         metadata={
             "name": "negationInd",
             "type": "Attribute",
-            "pattern": r"^(?:true|false)$",
         },
     )
