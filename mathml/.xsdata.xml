@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<Config xmlns="http://pypi.org/project/xsdata" version="26.2">
+<Config xmlns="http://pypi.org/project/xsdata" version="27.1">
   <Output maxLineLength="79" genericCollections="false">
     <Package>mathml.models</Package>
     <Format repr="true" eq="true" order="false" unsafeHash="false" frozen="false" slots="false">dataclasses</Format>
