@@ -61,6 +61,7 @@ from ooxml.models.st_black_white_mode import StBlackWhiteMode
 from ooxml.models.st_line_cap import StLineCap
 from ooxml.models.st_line_end_length import StLineEndLength
 from ooxml.models.st_line_end_width import StLineEndWidth
+from ooxml.models.st_pitch_family import StPitchFamily
 from ooxml.models.st_placeholder_size import StPlaceholderSize
 from ooxml.models.st_placeholder_type import StPlaceholderType
 from ooxml.models.st_preset_line_dash_val import StPresetLineDashVal
@@ -4414,7 +4415,7 @@ obj = SldLayout(
                             lvl1p_pr=CtTextParagraphProperties(
                                 bu_font_tx_or_bu_font=CtTextFont(
                                     typeface='Wingdings',
-                                    pitch_family='2',
+                                    pitch_family=StPitchFamily.VALUE_02,
                                     charset=2
                                 ),
                                 choice=CtTextNoBullet(

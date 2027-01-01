@@ -43,6 +43,7 @@ from ooxml.models.ct_transform2_d import CtTransform2D
 from ooxml.models.notes_master import NotesMaster
 from ooxml.models.st_black_white_mode import StBlackWhiteMode
 from ooxml.models.st_color_scheme_index import StColorSchemeIndex
+from ooxml.models.st_pitch_family import StPitchFamily
 from ooxml.models.st_placeholder_size import StPlaceholderSize
 from ooxml.models.st_placeholder_type import StPlaceholderType
 from ooxml.models.st_scheme_color_val import StSchemeColorVal
@@ -751,7 +752,7 @@ obj = NotesMaster(
                 ),
                 latin=CtTextFont(
                     typeface='Times New Roman',
-                    pitch_family='18',
+                    pitch_family=StPitchFamily.VALUE_18,
                     charset=0
                 ),
                 ea=CtTextFont(
@@ -786,7 +787,7 @@ obj = NotesMaster(
                 ),
                 latin=CtTextFont(
                     typeface='Times New Roman',
-                    pitch_family='18',
+                    pitch_family=StPitchFamily.VALUE_18,
                     charset=0
                 ),
                 ea=CtTextFont(
@@ -822,7 +823,7 @@ obj = NotesMaster(
                 ),
                 latin=CtTextFont(
                     typeface='Times New Roman',
-                    pitch_family='18',
+                    pitch_family=StPitchFamily.VALUE_18,
                     charset=0
                 ),
                 ea=CtTextFont(
@@ -858,7 +859,7 @@ obj = NotesMaster(
                 ),
                 latin=CtTextFont(
                     typeface='Times New Roman',
-                    pitch_family='18',
+                    pitch_family=StPitchFamily.VALUE_18,
                     charset=0
                 ),
                 ea=CtTextFont(
@@ -894,7 +895,7 @@ obj = NotesMaster(
                 ),
                 latin=CtTextFont(
                     typeface='Times New Roman',
-                    pitch_family='18',
+                    pitch_family=StPitchFamily.VALUE_18,
                     charset=0
                 ),
                 ea=CtTextFont(

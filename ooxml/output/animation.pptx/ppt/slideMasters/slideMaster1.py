@@ -41,6 +41,7 @@ from ooxml.models.ct_text_spacing_percent import CtTextSpacingPercent
 from ooxml.models.ct_transform2_d import CtTransform2D
 from ooxml.models.sld_master import SldMaster
 from ooxml.models.st_color_scheme_index import StColorSchemeIndex
+from ooxml.models.st_pitch_family import StPitchFamily
 from ooxml.models.st_placeholder_size import StPlaceholderSize
 from ooxml.models.st_placeholder_type import StPlaceholderType
 from ooxml.models.st_scheme_color_val import StSchemeColorVal
@@ -652,7 +653,7 @@ obj = SldMaster(
                 ),
                 bu_font_tx_or_bu_font=CtTextFont(
                     typeface='Arial',
-                    pitch_family='34',
+                    pitch_family=StPitchFamily.VALUE_34,
                     charset=0
                 ),
                 choice=CtTextCharBullet(
@@ -693,7 +694,7 @@ obj = SldMaster(
                 ),
                 bu_font_tx_or_bu_font=CtTextFont(
                     typeface='Arial',
-                    pitch_family='34',
+                    pitch_family=StPitchFamily.VALUE_34,
                     charset=0
                 ),
                 choice=CtTextCharBullet(
@@ -734,7 +735,7 @@ obj = SldMaster(
                 ),
                 bu_font_tx_or_bu_font=CtTextFont(
                     typeface='Arial',
-                    pitch_family='34',
+                    pitch_family=StPitchFamily.VALUE_34,
                     charset=0
                 ),
                 choice=CtTextCharBullet(
@@ -775,7 +776,7 @@ obj = SldMaster(
                 ),
                 bu_font_tx_or_bu_font=CtTextFont(
                     typeface='Arial',
-                    pitch_family='34',
+                    pitch_family=StPitchFamily.VALUE_34,
                     charset=0
                 ),
                 choice=CtTextCharBullet(
@@ -816,7 +817,7 @@ obj = SldMaster(
                 ),
                 bu_font_tx_or_bu_font=CtTextFont(
                     typeface='Arial',
-                    pitch_family='34',
+                    pitch_family=StPitchFamily.VALUE_34,
                     charset=0
                 ),
                 choice=CtTextCharBullet(
@@ -857,7 +858,7 @@ obj = SldMaster(
                 ),
                 bu_font_tx_or_bu_font=CtTextFont(
                     typeface='Arial',
-                    pitch_family='34',
+                    pitch_family=StPitchFamily.VALUE_34,
                     charset=0
                 ),
                 choice=CtTextCharBullet(
@@ -898,7 +899,7 @@ obj = SldMaster(
                 ),
                 bu_font_tx_or_bu_font=CtTextFont(
                     typeface='Arial',
-                    pitch_family='34',
+                    pitch_family=StPitchFamily.VALUE_34,
                     charset=0
                 ),
                 choice=CtTextCharBullet(
@@ -939,7 +940,7 @@ obj = SldMaster(
                 ),
                 bu_font_tx_or_bu_font=CtTextFont(
                     typeface='Arial',
-                    pitch_family='34',
+                    pitch_family=StPitchFamily.VALUE_34,
                     charset=0
                 ),
                 choice=CtTextCharBullet(
@@ -980,7 +981,7 @@ obj = SldMaster(
                 ),
                 bu_font_tx_or_bu_font=CtTextFont(
                     typeface='Arial',
-                    pitch_family='34',
+                    pitch_family=StPitchFamily.VALUE_34,
                     charset=0
                 ),
                 choice=CtTextCharBullet(

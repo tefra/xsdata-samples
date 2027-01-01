@@ -1168,7 +1168,7 @@ class DecimalAttribute1:
 
 
 class DecimalEnumerationType1(Enum):
-    VALUE_1000_0001 = "+1000.0001"
+    VALUE_1000_0001 = Decimal("1000.0001")
     VALUE_1000_0001_1 = Decimal("-1000.0001")
     VALUE_1000_0002 = Decimal("1000.0002")
 
@@ -1193,10 +1193,10 @@ class DoubleAttribute1:
     )
 
 
-class DoubleEnumerationType1(StrEnum):
-    VALUE_1267_43233_E12 = "1267.43233E12"
-    VALUE_7234_34541_E12 = "7234.34541E12"
-    VALUE_5733_65565_E12 = "5733.65565E12"
+class DoubleEnumerationType1(Enum):
+    VALUE_1267_43233_E12 = 1267432330000000.0
+    VALUE_7234_34541_E12 = 7234345410000000.0
+    VALUE_5733_65565_E12 = 5733655650000000.0
 
 
 @dataclass(kw_only=True)
@@ -1572,10 +1572,10 @@ class FloatAttribute1:
     )
 
 
-class FloatEnumerationType1(StrEnum):
-    VALUE_1267_43233_E12 = "1267.43233E12"
-    VALUE_7234_34541_E12 = "7234.34541E12"
-    VALUE_5733_65565_E12 = "5733.65565E12"
+class FloatEnumerationType1(Enum):
+    VALUE_1267_43233_E12 = 1267432330000000.0
+    VALUE_7234_34541_E12 = 7234345410000000.0
+    VALUE_5733_65565_E12 = 5733655650000000.0
 
 
 @dataclass(kw_only=True)

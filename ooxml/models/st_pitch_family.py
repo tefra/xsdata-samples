@@ -1,14 +1,14 @@
 from __future__ import annotations
 
-from enum import Enum
+from enum import IntEnum
 
 __NAMESPACE__ = "http://schemas.openxmlformats.org/drawingml/2006/main"
 
 
-class StPitchFamily(Enum):
-    VALUE_00 = "00"
-    VALUE_01 = "01"
-    VALUE_02 = "02"
+class StPitchFamily(IntEnum):
+    VALUE_00 = 0
+    VALUE_01 = 1
+    VALUE_02 = 2
     VALUE_16 = 16
     VALUE_17 = 17
     VALUE_18 = 18

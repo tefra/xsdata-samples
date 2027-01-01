@@ -69,6 +69,7 @@ from ooxml.models.st_line_end_length import StLineEndLength
 from ooxml.models.st_line_end_width import StLineEndWidth
 from ooxml.models.st_path_shade_type import StPathShadeType
 from ooxml.models.st_pen_alignment import StPenAlignment
+from ooxml.models.st_pitch_family import StPitchFamily
 from ooxml.models.st_preset_camera_type import StPresetCameraType
 from ooxml.models.st_preset_line_dash_val import StPresetLineDashVal
 from ooxml.models.st_scheme_color_val import StSchemeColorVal
@@ -680,7 +681,7 @@ obj = Theme(
                         ),
                         latin=CtTextFont(
                             typeface='Times New Roman',
-                            pitch_family='18',
+                            pitch_family=StPitchFamily.VALUE_18,
                             charset=0
                         ),
                         kumimoji=False,
@@ -843,7 +844,7 @@ obj = Theme(
                         ),
                         latin=CtTextFont(
                             typeface='Times New Roman',
-                            pitch_family='18',
+                            pitch_family=StPitchFamily.VALUE_18,
                             charset=0
                         ),
                         kumimoji=False,
