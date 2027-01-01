@@ -1,15 +1,15 @@
 [submodule "netex/NeTEx"]
 	path = netex/NeTEx
-	url = git@github.com:TransmodelEcosystem/NeTEx.git
+	url = https://github.com/TransmodelEcosystem/NeTEx.git
 [submodule "crossref/schema"]
 	path = crossref/schema
 	url = https://gitlab.com/crossref/schema.git
 [submodule "sdmx_ml/repo"]
 	path = sdmx_ml/repo
-	url = git@github.com:sdmx-twg/sdmx-ml.git
+	url = https://github.com/sdmx-twg/sdmx-ml.git
 [submodule "tpdb/repo"]
 	path = tpdb/repo
-	url = git@github.com:TermCOMP/TPDB.git
+	url = https://github.com/TermCOMP/TPDB.git
 [submodule "siri/SIRI"]
 	path = siri/SIRI
 	url = https://github.com/TransmodelEcosystem/SIRI.git
