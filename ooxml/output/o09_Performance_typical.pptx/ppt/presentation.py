@@ -15,6 +15,7 @@ from ooxml.models.ct_text_paragraph_properties import CtTextParagraphProperties
 from ooxml.models.ct_text_spacing import CtTextSpacing
 from ooxml.models.ct_text_spacing_percent import CtTextSpacingPercent
 from ooxml.models.presentation import Presentation
+from ooxml.models.st_pitch_family import StPitchFamily
 from ooxml.models.st_scheme_color_val import StSchemeColorVal
 from ooxml.models.st_slide_size_type import StSlideSizeType
 from ooxml.models.st_text_align_type import StTextAlignType
@@ -117,7 +118,7 @@ obj = Presentation(
                 ),
                 latin=CtTextFont(
                     typeface='Times New Roman',
-                    pitch_family='18',
+                    pitch_family=StPitchFamily.VALUE_18,
                     charset=0
                 ),
                 ea=CtTextFont(
@@ -152,7 +153,7 @@ obj = Presentation(
                 ),
                 latin=CtTextFont(
                     typeface='Times New Roman',
-                    pitch_family='18',
+                    pitch_family=StPitchFamily.VALUE_18,
                     charset=0
                 ),
                 ea=CtTextFont(
@@ -188,7 +189,7 @@ obj = Presentation(
                 ),
                 latin=CtTextFont(
                     typeface='Times New Roman',
-                    pitch_family='18',
+                    pitch_family=StPitchFamily.VALUE_18,
                     charset=0
                 ),
                 ea=CtTextFont(
@@ -224,7 +225,7 @@ obj = Presentation(
                 ),
                 latin=CtTextFont(
                     typeface='Times New Roman',
-                    pitch_family='18',
+                    pitch_family=StPitchFamily.VALUE_18,
                     charset=0
                 ),
                 ea=CtTextFont(
@@ -260,7 +261,7 @@ obj = Presentation(
                 ),
                 latin=CtTextFont(
                     typeface='Times New Roman',
-                    pitch_family='18',
+                    pitch_family=StPitchFamily.VALUE_18,
                     charset=0
                 ),
                 ea=CtTextFont(
@@ -286,7 +287,7 @@ obj = Presentation(
                 ),
                 latin=CtTextFont(
                     typeface='Times New Roman',
-                    pitch_family='18',
+                    pitch_family=StPitchFamily.VALUE_18,
                     charset=0
                 ),
                 ea=CtTextFont(
@@ -315,7 +316,7 @@ obj = Presentation(
                 ),
                 latin=CtTextFont(
                     typeface='Times New Roman',
-                    pitch_family='18',
+                    pitch_family=StPitchFamily.VALUE_18,
                     charset=0
                 ),
                 ea=CtTextFont(
@@ -344,7 +345,7 @@ obj = Presentation(
                 ),
                 latin=CtTextFont(
                     typeface='Times New Roman',
-                    pitch_family='18',
+                    pitch_family=StPitchFamily.VALUE_18,
                     charset=0
                 ),
                 ea=CtTextFont(
@@ -373,7 +374,7 @@ obj = Presentation(
                 ),
                 latin=CtTextFont(
                     typeface='Times New Roman',
-                    pitch_family='18',
+                    pitch_family=StPitchFamily.VALUE_18,
                     charset=0
                 ),
                 ea=CtTextFont(

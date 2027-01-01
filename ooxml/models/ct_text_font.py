@@ -2,6 +2,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from ooxml.models.st_pitch_family import StPitchFamily
+
 __NAMESPACE__ = "http://schemas.openxmlformats.org/drawingml/2006/main"
 
 
@@ -23,8 +25,8 @@ class CtTextFont:
             "format": "base16",
         },
     )
-    pitch_family: str = field(
-        default="0",
+    pitch_family: StPitchFamily = field(
+        default=StPitchFamily.VALUE_00,
         metadata={
             "name": "pitchFamily",
             "type": "Attribute",

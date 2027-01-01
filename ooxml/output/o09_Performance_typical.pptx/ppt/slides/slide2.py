@@ -51,6 +51,7 @@ from ooxml.models.ct_tltime_condition_list import CtTltimeConditionList
 from ooxml.models.ct_tltime_target_element import CtTltimeTargetElement
 from ooxml.models.sld import Sld
 from ooxml.models.st_iterate_type import StIterateType
+from ooxml.models.st_pitch_family import StPitchFamily
 from ooxml.models.st_placeholder_type import StPlaceholderType
 from ooxml.models.st_tlanimate_behavior_calc_mode import StTlanimateBehaviorCalcMode
 from ooxml.models.st_tlanimate_behavior_value_type import StTlanimateBehaviorValueType
@@ -217,7 +218,7 @@ obj = Sld(
                                         r_pr=CtTextCharacterProperties(
                                             latin=CtTextFont(
                                                 typeface='Century',
-                                                pitch_family='18',
+                                                pitch_family=StPitchFamily.VALUE_18,
                                                 charset=0
                                             ),
                                             lang='en-US'
@@ -228,7 +229,7 @@ obj = Sld(
                                         r_pr=CtTextCharacterProperties(
                                             latin=CtTextFont(
                                                 typeface='Century',
-                                                pitch_family='18',
+                                                pitch_family=StPitchFamily.VALUE_18,
                                                 charset=0
                                             ),
                                             lang='en-US',
@@ -240,7 +241,7 @@ obj = Sld(
                                         r_pr=CtTextCharacterProperties(
                                             latin=CtTextFont(
                                                 typeface='Century',
-                                                pitch_family='18',
+                                                pitch_family=StPitchFamily.VALUE_18,
                                                 charset=0
                                             ),
                                             lang='en-US'
@@ -258,7 +259,7 @@ obj = Sld(
                                         r_pr=CtTextCharacterProperties(
                                             latin=CtTextFont(
                                                 typeface='Verdana',
-                                                pitch_family='34',
+                                                pitch_family=StPitchFamily.VALUE_34,
                                                 charset=0
                                             ),
                                             lang='en-US'
@@ -269,7 +270,7 @@ obj = Sld(
                                         r_pr=CtTextCharacterProperties(
                                             latin=CtTextFont(
                                                 typeface='Verdana',
-                                                pitch_family='34',
+                                                pitch_family=StPitchFamily.VALUE_34,
                                                 charset=0
                                             ),
                                             lang='en-US',
@@ -281,7 +282,7 @@ obj = Sld(
                                         r_pr=CtTextCharacterProperties(
                                             latin=CtTextFont(
                                                 typeface='Verdana',
-                                                pitch_family='34',
+                                                pitch_family=StPitchFamily.VALUE_34,
                                                 charset=0
                                             ),
                                             lang='en-US'
@@ -299,7 +300,7 @@ obj = Sld(
                                         r_pr=CtTextCharacterProperties(
                                             latin=CtTextFont(
                                                 typeface='Georgia',
-                                                pitch_family='18',
+                                                pitch_family=StPitchFamily.VALUE_18,
                                                 charset=0
                                             ),
                                             lang='en-US'

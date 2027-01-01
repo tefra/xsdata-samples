@@ -83,6 +83,7 @@ from ooxml.models.st_black_white_mode import StBlackWhiteMode
 from ooxml.models.st_line_end_length import StLineEndLength
 from ooxml.models.st_line_end_type import StLineEndType
 from ooxml.models.st_line_end_width import StLineEndWidth
+from ooxml.models.st_pitch_family import StPitchFamily
 from ooxml.models.st_placeholder_type import StPlaceholderType
 from ooxml.models.st_rect_alignment import StRectAlignment
 from ooxml.models.st_scheme_color_val import StSchemeColorVal
@@ -170,12 +171,12 @@ obj = Sld(
                                         r_pr=CtTextCharacterProperties(
                                             latin=CtTextFont(
                                                 typeface='Tahoma',
-                                                pitch_family='34',
+                                                pitch_family=StPitchFamily.VALUE_34,
                                                 charset=0
                                             ),
                                             cs=CtTextFont(
                                                 typeface='Tahoma',
-                                                pitch_family='34',
+                                                pitch_family=StPitchFamily.VALUE_34,
                                                 charset=0
                                             ),
                                             lang='en-US'
@@ -186,12 +187,12 @@ obj = Sld(
                                         r_pr=CtTextCharacterProperties(
                                             latin=CtTextFont(
                                                 typeface='Tahoma',
-                                                pitch_family='34',
+                                                pitch_family=StPitchFamily.VALUE_34,
                                                 charset=0
                                             ),
                                             cs=CtTextFont(
                                                 typeface='Tahoma',
-                                                pitch_family='34',
+                                                pitch_family=StPitchFamily.VALUE_34,
                                                 charset=0
                                             ),
                                             lang='en-US'
@@ -201,12 +202,12 @@ obj = Sld(
                                 end_para_rpr=CtTextCharacterProperties(
                                     latin=CtTextFont(
                                         typeface='Tahoma',
-                                        pitch_family='34',
+                                        pitch_family=StPitchFamily.VALUE_34,
                                         charset=0
                                     ),
                                     cs=CtTextFont(
                                         typeface='Tahoma',
-                                        pitch_family='34',
+                                        pitch_family=StPitchFamily.VALUE_34,
                                         charset=0
                                     ),
                                     lang='en-US'
