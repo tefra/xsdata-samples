@@ -33,6 +33,7 @@ jobs:
           - { name: "Generali", id: "generali" }
           - { name: "IHE", id: "ihe" }
           - { name: "IPXACT", id: "ipxact" }
+          - { name: "LIDO", id: "lido" }
           - { name: "MathML", id: "mathml" }
           - { name: "MusicXML", id: "musicxml" }
           - { name: "NeTEx", id: "netex" }

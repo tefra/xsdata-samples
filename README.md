@@ -24,6 +24,7 @@ with the schema.
 | [generali](generali)       | Generali, insurance services                |
 | [ihe](ihe)                 | IHE ITI, health record exchange, with SOAP  |
 | [ipxact](ipxact)           | IP-XACT, chip design                        |
+| [lido](lido)               | LIDO, museum objects                        |
 | [mathml](mathml)           | MathML, mathematical notation               |
 | [musicxml](musicxml)       | MusicXML, sheet music, from a DTD           |
 | [netex](netex)             | NeTEx, public transport timetables          |
