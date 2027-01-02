@@ -31,4 +31,8 @@
     <Substitution type="class" search="Class" replace="Type"/>
   </Substitutions>
   <Extensions/>
+  <Filters>
+    <Filter type="namespace" action="ignore" name="http://www.ncbi.nlm.nih.gov/JATS1"/>
+    <Filter type="namespace" action="exclude" name="http://www.w3.org/1998/Math/MathML"/>
+  </Filters>
 </Config>

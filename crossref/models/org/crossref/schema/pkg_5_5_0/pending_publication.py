@@ -2,7 +2,6 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
-from crossref.models.gov.nih.nlm.ncbi.jats1.abbrev import Abstract
 from crossref.models.org.crossref.access_indicators.program import (
     Program as AccessIndicatorsProgram,
 )
@@ -98,10 +97,11 @@ class PendingPublication:
             "type": "Element",
         },
     )
-    abstract: list[Abstract] = field(
-        default_factory=list,
+    abstract: None = field(
+        default=None,
         metadata={
-            "type": "Element",
+            "type": "Ignore",
+            "name": "abstract",
             "namespace": "http://www.ncbi.nlm.nih.gov/JATS1",
         },
     )
