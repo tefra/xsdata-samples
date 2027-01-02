@@ -2,7 +2,9 @@ from pathlib import Path
 
 import pytest
 import xmlschema
+from lxml import etree
 
+from conftest import get_tags
 from crossref.models.org.crossref.schema.pkg_5_5_0 import DoiBatch
 
 here = Path(__file__).parent
@@ -37,3 +39,10 @@ def test_bindings(example, xml_parser, xml_serializer):
         output.write_text(result)
 
     validator.validate(result)
+
+    source = etree.parse(example)
+    etree.strip_elements(
+        source, "{http://www.ncbi.nlm.nih.gov/JATS1}*", with_tail=False
+    )
+    root = etree.fromstring(result.encode())
+    assert sorted(get_tags(root)) == sorted(get_tags(source.getroot()))
